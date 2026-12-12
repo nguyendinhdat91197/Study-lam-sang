@@ -16,7 +16,7 @@ Bộ thẻ NẾU → THÌ soạn từ **Sổ tay hướng dẫn quản lý và d
 | 1. Chẩn đoán hen | CD | 19 |
 | 2. Đánh giá kiểm soát và nguy cơ | DG | 12 |
 | 3. Nguyên tắc điều trị chung | NT | 12 |
-| 4. Điều trị người lớn và thanh thiếu niên (≥ 12 tuổi) | NL | 19 |
+| 4. Điều trị người lớn và thanh thiếu niên | NL | 19 |
 | 5. Điều trị trẻ 6–11 tuổi | TE | 13 |
 | 6. Quần thể và bối cảnh đặc biệt | DB | 10 |
 | 7. Cơn kịch phát hen | KP | 15 |
