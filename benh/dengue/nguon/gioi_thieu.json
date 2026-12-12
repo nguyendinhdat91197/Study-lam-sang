@@ -1,0 +1,98 @@
+[
+ {
+  "muc": "Tên",
+  "noi_dung": "Dengue – thẻ lâm sàng tuyến cơ sở (QĐ 3848/QĐ-BYT)"
+ },
+ {
+  "muc": "Bản nguồn",
+  "noi_dung": "Claude Doc cùng tên, bản sửa 8 (11/12/2026), cộng quyết định Bước 3 ngày 12/12/2026"
+ },
+ {
+  "muc": null,
+  "noi_dung": "Bộ thẻ này rút từ QĐ 3848/QĐ-BYT ngày 08/12/2026 (thay QĐ 2760/QĐ-BYT năm 2023), cho khám ban đầu ngoại trú tuyến cơ sở, người lớn và trẻ em. Mỗi quy tắc viết dạng NẾU → THÌ, có mã thẻ để chuyển sang Google Sheets. Chỗ hướng dẫn tự mâu thuẫn đã được chốt, ghi ở mục Quyết định đã chốt; riêng nguồn cho Bước 3 còn chờ."
+ },
+ {
+  "muc": null,
+  "noi_dung": "Ký hiệu nguồn: [BYT tr.X] = QĐ 3848, trang PDF X · [WHO 2025] = khuyến cáo WHO 2025 về Dengue không nặng · [CDC] = trang chăm sóc lâm sàng của CDC · [Suy ra] = mình tự suy luận, cần bạn duyệt. Không có liều nào lấy từ trí nhớ."
+ },
+ {
+  "muc": null,
+  "noi_dung": "Tuổi: trẻ em < 16 tuổi, thiếu niên 13–15 tuổi, người lớn ≥ 16 tuổi [BYT tr.41]. Giai đoạn: sốt ngày 1–3; nguy hiểm ngày 3–6 (thường ngày 4–5), 5–10% có sốc hoặc xuất huyết nặng; hồi phục từ ngày 7 [BYT tr.12]."
+ },
+ {
+  "muc": "Cập nhật 12/12/2026",
+  "noi_dung": "Bước 3 đã chốt: giữ các gợi ý phân biệt bệnh có nhãn [Suy ra] (thẻ PB-01 đến PB-10)."
+ },
+ {
+  "muc": "Dịch truyền",
+  "noi_dung": "Dịch dùng: Ringer lactat, Ringer acetat hoặc NaCl 0,9% [BYT tr.18]."
+ },
+ {
+  "muc": "Ngoài phạm vi",
+  "noi_dung": "Các bước tiếp theo khi sốc không cải thiện (cao phân tử, albumin, máu) thuộc tuyến tiếp nhận, không đưa vào bộ thẻ tuyến cơ sở [BYT tr.18–23]."
+ },
+ {
+  "muc": "Ghi chú so sánh",
+  "noi_dung": "CDC đưa thêm tăng huyết áp, loét dạ dày và thuốc chống đông vào nhóm cân nhắc nhập viện; QĐ 3848 không có các mục này trong NV-01, chỉ nhắc ở người cao tuổi [BYT tr.41]. Ngưỡng tuổi cao của BYT là ≥ 60, CDC là > 65."
+ },
+ {
+  "muc": "Cột (tab the)",
+  "noi_dung": "Ý nghĩa"
+ },
+ {
+  "muc": "ma_the",
+  "noi_dung": "Mã thẻ, khóa duy nhất"
+ },
+ {
+  "muc": "nhom / ten_nhom",
+  "noi_dung": "Tiền tố mã và tên nhóm"
+ },
+ {
+  "muc": "buoc / ten_buoc",
+  "noi_dung": "Bước trong quy trình 7 bước"
+ },
+ {
+  "muc": "muc_do",
+  "noi_dung": "Mục con ở Bước 6 (mức độ bệnh), để trống ở bước khác"
+ },
+ {
+  "muc": "doi_tuong",
+  "noi_dung": "Tất cả / Người lớn / Trẻ em / Nhũ nhi / Người cao tuổi / Có bệnh nền / Có thai / Đái tháo đường, đọc từ đầu câu NẾU; một thẻ có thể gắn nhiều nhóm, cách nhau bằng dấu chấm phẩy (M8)"
+ },
+ {
+  "muc": "neu / thi",
+  "noi_dung": "Điều kiện và việc cần làm, giữ nguyên chữ trong tài liệu"
+ },
+ {
+  "muc": "the_lien_quan",
+  "noi_dung": "Các mã thẻ khác được nhắc trong NẾU hoặc THÌ"
+ },
+ {
+  "muc": "nguon",
+  "noi_dung": "Trích dẫn gốc"
+ },
+ {
+  "muc": "nguon_loai",
+  "noi_dung": "BYT / WHO / CDC / Suy ra"
+ },
+ {
+  "muc": "trang_byt",
+  "noi_dung": "Trang PDF hoặc phụ lục (PL) của QĐ 3848"
+ },
+ {
+  "muc": "nhan_suy_ra",
+  "noi_dung": "[Suy ra] nếu nội dung do mình suy luận"
+ },
+ {
+  "muc": "quyet_dinh",
+  "noi_dung": "Mã quyết định đã chốt áp dụng cho thẻ (xem tab quyet_dinh)"
+ },
+ {
+  "muc": "trang_thai",
+  "noi_dung": "Tình trạng duyệt"
+ },
+ {
+  "muc": "W, H, A, IBW",
+  "noi_dung": "Biến trong công thức: cân nặng kg, chiều cao cm, tuổi năm, cân nặng lý tưởng kg"
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "sign_id": "I-HCT",
+  "ten": "Hct tăng dần ít nhất 2 lần xét nghiệm liên tiếp kèm tiểu cầu giảm",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "CL-05",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "I-AST",
+  "ten": "AST hoặc ALT (lấy giá trị cao hơn)",
+  "kieu": "so",
+  "don_vi": "U/L",
+  "the_nguon": "CL-07; CL-08",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "I-TRANDICH",
+  "ten": "Siêu âm hoặc X-quang thấy tràn dịch màng phổi, màng bụng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "CL-09",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "I-THAN",
+  "ten": "Tổn thương thận cấp",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-03",
+  "ghi_chu": "Tiêu chí vận hành chờ V14"
+ }
+]

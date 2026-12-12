@@ -1,0 +1,82 @@
+[
+ {
+  "ma": "M1",
+  "noi_dung": "M1 – Xuất huyết da ở người lớn: điều trị ngoại trú theo bảng phân độ [BYT tr.15]. Lời khuyên nhập viện ở Phụ lục 17 (xuất huyết da, sốt cao không giảm) [BYT tr.87] ghi thành \"nên cân nhắc\" ở CT-02, CT-03.",
+  "the_ap_dung": "CT-02, CT-03",
+  "ngay_chot": "11/12/2026",
+  "loai": "quyết định",
+  "nguoi_quyet": "Dinh Dung"
+ },
+ {
+  "ma": "M2",
+  "noi_dung": "M2 – Ngưỡng hạ sốt: paracetamol khi sốt ≥ 38,5°C cho cả người lớn và trẻ em [BYT tr.16]; không dùng mục tiêu 37,5–38°C của Phụ lục 16.",
+  "the_ap_dung": "DT-04",
+  "ngay_chot": "11/12/2026",
+  "loai": "quyết định",
+  "nguoi_quyet": "Dinh Dung"
+ },
+ {
+  "ma": "M3",
+  "noi_dung": "M3 – Hct và tiểu cầu: Hct tăng dần ít nhất 2 lần xét nghiệm liên tiếp kèm tiểu cầu giảm [BYT tr.15].",
+  "the_ap_dung": "CL-05",
+  "ngay_chot": "11/12/2026",
+  "loai": "quyết định",
+  "nguoi_quyet": "Dinh Dung"
+ },
+ {
+  "ma": "M4",
+  "noi_dung": "M4 – Bạch cầu: theo Phụ lục 2, bạch cầu bình thường hoặc giảm đều phù hợp; giảm bạch cầu không tính vào 2 dấu hiệu của NG-01.",
+  "the_ap_dung": "NG-01",
+  "ngay_chot": "11/12/2026",
+  "loai": "quyết định",
+  "nguoi_quyet": "Dinh Dung"
+ },
+ {
+  "ma": "M5",
+  "noi_dung": "M5 – PI: PI > 1,4 là bình thường, < 0,7 là sốc [BYT tr.73].",
+  "the_ap_dung": "KH-04, KH-05",
+  "ngay_chot": "11/12/2026",
+  "loai": "quyết định",
+  "nguoi_quyet": "Dinh Dung"
+ },
+ {
+  "ma": "M6",
+  "noi_dung": "M6 – Aspirin vì bệnh nền: ngưng ngay khi nghi SXHD [BYT tr.41]; người có stent hoặc bệnh mạch vành thì hội chẩn chuyên khoa.",
+  "the_ap_dung": "DT-05",
+  "ngay_chot": "11/12/2026",
+  "loai": "quyết định",
+  "nguoi_quyet": "Dinh Dung"
+ },
+ {
+  "ma": "B3",
+  "noi_dung": "Bước 3 – Phân biệt bệnh: giữ các gợi ý do mình suy ra, có nhãn [Suy ra]. Tên bệnh cần phân biệt theo [BYT tr.14].",
+  "the_ap_dung": "PB-01, PB-02, PB-03, PB-04, PB-05, PB-06, PB-07, PB-08, PB-09, PB-10",
+  "ngay_chot": "12/12/2026",
+  "loai": "quyết định",
+  "nguoi_quyet": "Dinh Dung"
+ },
+ {
+  "ma": "M7",
+  "noi_dung": "M7 – Trẻ nặng cân: liều paracetamol tính theo kg không vượt liều người lớn, tối đa 1.000 mg/lần và 4.000 mg/ngày [BYT tr.16]. QĐ 3848 không nêu trường hợp này; đây là quyết định của bạn.",
+  "the_ap_dung": "DT-04",
+  "ngay_chot": "12/12/2026",
+  "loai": "quyết định",
+  "nguoi_quyet": "Dinh Dung"
+ },
+ {
+  "ma": "M8",
+  "noi_dung": "M8 – Đối tượng của NV-03: gắn cả Người cao tuổi và Có bệnh nền, khớp với nội dung thẻ \"người cao tuổi hoặc có bệnh nền\" [BYT tr.47]. Chỉ đổi bộ lọc, không đổi nội dung thẻ.",
+  "the_ap_dung": "NV-03",
+  "ngay_chot": "12/12/2026",
+  "loai": "quyết định",
+  "nguoi_quyet": "Dinh Dung"
+ },
+ {
+  "ma": "M9",
+  "noi_dung": "M9 – Loại trừ sốc khi thiếu PI (V23): giữ đúng chữ thẻ. CRT ≤ 2 giây (KH-02) và hiệu áp > 20 mmHg chưa đủ để coi là không sốc khi chưa đo PI (KH-04); trang báo \"Chưa đủ dữ liệu để phân độ\". Không suy rộng từ NV-09 (\"CRT hoặc PI\" là thẻ theo dõi). Không đổi ngưỡng nào.",
+  "the_ap_dung": "KH-02; KH-04",
+  "ngay_chot": "12/12/2026",
+  "loai": "quyết định",
+  "nguoi_quyet": "Dinh Dung"
+ }
+]

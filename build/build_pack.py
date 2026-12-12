@@ -1,35 +1,28 @@
-# Phase 1 build step: Google Sheet export (xlsx) -> validated, versioned data pack.
-# Usage: python3 -I build_pack.py <sheet.xlsx> <sheet-modified-iso> <outdir>
-# Blocks (exit 1, no pack) on any validation error. Never changes clinical content.
-import sys, json, re, hashlib, datetime, os, openpyxl
-xlsx, modified, outdir = sys.argv[1:4]
-wb = openpyxl.load_workbook(xlsx, data_only=True)
+# Bước dựng gói Dengue: dữ liệu gốc trong repo (benh/dengue/nguon) -> gói đã kiểm tra, có phiên bản.
+# Cách dùng: python3 -I build_pack.py <benh/dengue/nguon | file.xlsx> <thời-điểm-sửa | auto> <outdir> [gói đang đăng]
+# - Nguồn là thư mục: đọc các file <tab>.json. Nguồn là .xlsx (kiểu cũ): đọc thẳng file Excel.
+# - "auto": lấy thời điểm sửa từ _meta.json; nếu nội dung khác gói đang đăng thì dùng thời điểm hiện tại.
+# - Nội dung không đổi so với gói đang đăng thì giữ nguyên phiên bản và giờ dựng (dựng lại không tạo khác biệt).
+# Có lỗi kiểm tra thì dừng (exit 1), không xuất gói. Không bao giờ sửa nội dung lâm sàng.
+import sys, json, re, hashlib, datetime, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from nguon_dengue import doc_thu_muc, doc_xlsx
+nguon_vao, modified, outdir = sys.argv[1:4]
+dang_dang = sys.argv[4] if len(sys.argv) > 4 else None
 EXCLUDE = {'so_sanh'}                       # decision 6: only QĐ 3848 goes into the pack
 ALLOWED_SRC = {'BYT', 'Suy ra'}
 EVIDENCE = ['Trích xuất trực tiếp từ guideline', 'Tổng hợp từ nhiều nguồn', 'Suy luận lâm sàng',
             'Chưa đủ bằng chứng', 'Chưa được thẩm định']
 DATE = re.compile(r'^\d{2}/\d{2}/\d{4}$')
-errors, warnings, typed_dates = [], [], []
-
-def tab(ws):
-    rows = list(ws.iter_rows(values_only=True))
-    if not rows: return []
-    hdr = rows[0]; res = []
-    for i, r in enumerate(rows[1:], start=2):
-        if all(v is None or v == '' for v in r): continue
-        d = {}
-        for k, v in zip(hdr, r):
-            if k is None: continue
-            if isinstance(v, float) and v.is_integer(): v = int(v)
-            if isinstance(v, (datetime.datetime, datetime.date)):
-                typed_dates.append(f'{ws.title}!{k} dòng {i}'); v = v.strftime('%d/%m/%Y')
-            d[k] = v
-        d['_row'] = i
-        res.append(d)
-    return res
+errors, warnings = [], []
+if os.path.isdir(nguon_vao):
+    T_all, nguon_meta = doc_thu_muc(nguon_vao); typed_dates = []
+    if modified == 'auto': modified = nguon_meta['sua_lan_cuoi']
+else:
+    T_all, typed_dates = doc_xlsx(nguon_vao); nguon_meta = None
+T = {t: [dict(d, _row=i) for i, d in enumerate(rows, start=2)] for t, rows in T_all.items() if t not in EXCLUDE}
 
 GROUPS = {'Tất cả','Người lớn','Trẻ em','Nhũ nhi','Người cao tuổi','Có bệnh nền','Có thai','Đái tháo đường'}
-T = {ws.title: tab(ws) for ws in wb if ws.title not in EXCLUDE}
 the = T['the']; codes = [c['ma_the'] for c in the]
 dec = {q['ma'] for q in T['quyet_dinh']}
 for c in the:
@@ -179,12 +172,18 @@ for d in T.get('Test_Cases', []):
     for k in RESULT_COLS: d.pop(k, None)
 content = json.dumps(T, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
 sha = hashlib.sha256(content.encode()).hexdigest()
-stamp = re.sub(r'\D', '', modified)[:12]
+cu = json.load(open(dang_dang, encoding='utf-8')).get('_pack') if dang_dang and os.path.exists(dang_dang) else None
 pack = dict(T)
-pack['_pack'] = {'disease_id': 'DEN', 'version': f'DEN-{stamp}-{sha[:8]}', 'sha256': sha,
-                 'sheet_modified': modified, 'built_at': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
-                 'file_id': '10y6qwDb1M9MNRZ8oG4NJ1fp51Zj1_PhHNvJYac0VhNM', 'warnings': warnings,
-                 'excluded_tabs': sorted(EXCLUDE)}
-pack['_meta'] = {'modified': modified, 'file_id': pack['_pack']['file_id']}   # v1 page compatibility
+if cu and cu.get('sha256') == sha:
+    pack['_pack'] = cu                       # nội dung không đổi: giữ phiên bản và giờ dựng cũ
+else:
+    if cu and os.path.isdir(nguon_vao) and nguon_meta and modified == nguon_meta['sua_lan_cuoi'] == cu.get('sheet_modified'):
+        modified = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')   # nội dung đã sửa trong repo
+    stamp = re.sub(r'\D', '', modified)[:12]
+    pack['_pack'] = {'disease_id': 'DEN', 'version': f'DEN-{stamp}-{sha[:8]}', 'sha256': sha,
+                     'sheet_modified': modified, 'built_at': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
+                     'file_id': '10y6qwDb1M9MNRZ8oG4NJ1fp51Zj1_PhHNvJYac0VhNM', 'warnings': warnings,
+                     'excluded_tabs': sorted(EXCLUDE)}
+pack['_meta'] = {'modified': pack['_pack']['sheet_modified'], 'file_id': pack['_pack']['file_id'], 'nguon': 'repo' if os.path.isdir(nguon_vao) else 'xlsx'}
 json.dump(pack, open(os.path.join(outdir, 'pack.json'), 'w'), ensure_ascii=False)
 print('pack', pack['_pack']['version'], 'cards', len(the), 'warnings', len(warnings))

@@ -1,0 +1,98 @@
+[
+ {
+  "sign_id": "E-CRT",
+  "ten": "Thời gian đổ đầy mao mạch (CRT)",
+  "kieu": "so",
+  "don_vi": "giây",
+  "the_nguon": "KH-02; KH-03",
+  "ghi_chu": "Từ trên 2 đến 3 giây chưa có ngưỡng (V03); đúng 3 giây chờ V04"
+ },
+ {
+  "sign_id": "E-PI",
+  "ten": "Chỉ số tưới máu (PI)",
+  "kieu": "so",
+  "don_vi": null,
+  "the_nguon": "KH-04; KH-05",
+  "ghi_chu": "Từ 0,7 đến 1,4 chưa có ngưỡng (V03)"
+ },
+ {
+  "sign_id": "E-HATT",
+  "ten": "HA tối đa (tâm thu)",
+  "kieu": "so",
+  "don_vi": "mmHg",
+  "the_nguon": "KH-07; KH-08",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "E-HATTR",
+  "ten": "HA tối thiểu (tâm trương)",
+  "kieu": "so",
+  "don_vi": "mmHg",
+  "the_nguon": "KH-07",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "E-HIEUAP",
+  "ten": "Hiệu áp (HA tối đa − tối thiểu)",
+  "kieu": "suy_ra",
+  "don_vi": "mmHg",
+  "the_nguon": "KH-07",
+  "ghi_chu": "Tính từ HA tối đa và tối thiểu"
+ },
+ {
+  "sign_id": "E-TUTHA",
+  "ten": "Tụt HA",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "KH-07; KH-08",
+  "ghi_chu": "Trẻ 1 đến dưới 16 tuổi: tự đánh Có khi HA tâm thu dưới ngưỡng KH-08; dưới 1 tuổi chờ V05"
+ },
+ {
+  "sign_id": "E-GAN",
+  "ten": "Gan > 2 cm dưới bờ sườn",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-02",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "E-TIEU",
+  "ten": "Tiểu < 0,5 ml/kg/giờ hoặc không tiểu > 6 giờ",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-02",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "E-SUYHH",
+  "ten": "Ứ dịch gây suy hô hấp",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-03",
+  "ghi_chu": "Tiêu chí vận hành chờ V14"
+ },
+ {
+  "sign_id": "E-TRIGIAC",
+  "ten": "Rối loạn tri giác",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-03",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "E-TIM",
+  "ten": "Viêm cơ tim, suy tim",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-03",
+  "ghi_chu": "Tiêu chí vận hành chờ V14"
+ },
+ {
+  "sign_id": "E-CHILANH",
+  "ten": "Chi lạnh",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-04",
+  "ghi_chu": null
+ }
+]

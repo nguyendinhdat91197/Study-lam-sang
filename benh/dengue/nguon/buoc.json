@@ -1,0 +1,37 @@
+[
+ {
+  "buoc": 1,
+  "ten_buoc": "Khi nào nghĩ đến Dengue",
+  "ghi_chu": null
+ },
+ {
+  "buoc": 2,
+  "ten_buoc": "Hỏi và khám thêm",
+  "ghi_chu": "Hỏi [BYT tr.72]: ngày bắt đầu sốt (để biết đang ngày mấy); xuất huyết (ban máu, bầm, nôn máu, đi ngoài ra máu); đau bụng, nôn; lừ đừ, bứt rứt; lượng dịch đã uống; lượng nước tiểu, lần tiểu gần nhất; bệnh nền (béo phì, tim bẩm sinh, thalassemia); dịch tễ; dị ứng, tiêm chủng. Người lớn hỏi thêm: thuốc đang dùng (NSAID, aspirin, clopidogrel, warfarin, ức chế men chuyển/chẹn thụ thể, metformin, ức chế SGLT2, chẹn beta), có thai, sống một mình, nhà xa cơ sở y tế [BYT tr.15–16, tr.41, tr.45–46].\nKhám [BYT tr.72–73]: cân nặng, chiều cao; mạch, HA, hiệu áp, nhiệt độ, nhịp thở, SpO2; độ ấm chi, CRT, PI; mất nước; tri giác AVPU; gan to dưới bờ sườn, đau vùng gan; xuất huyết da, niêm mạc; tràn dịch."
+ },
+ {
+  "buoc": 3,
+  "ten_buoc": "Phân biệt với bệnh giống Dengue",
+  "ghi_chu": "QĐ 3848 chỉ liệt kê tên bệnh cần phân biệt, không nêu cách phân biệt [BYT tr.14]. Cột \"Gợi ý\" dưới đây là mình suy ra, chưa có nguồn hướng dẫn, cần bạn duyệt trước khi đưa vào thẻ.\nĐã chốt 12/12/2026: giữ các gợi ý có nhãn [Suy ra]."
+ },
+ {
+  "buoc": 4,
+  "ten_buoc": "Cận lâm sàng và cách đọc",
+  "ghi_chu": null
+ },
+ {
+  "buoc": 5,
+  "ten_buoc": "Phân độ",
+  "ghi_chu": "Bệnh có thể chuyển từ nhẹ sang nặng, nên phân độ lại ở mỗi lần khám [BYT tr.15]."
+ },
+ {
+  "buoc": 6,
+  "ten_buoc": "Điều trị theo mức độ",
+  "ghi_chu": null
+ },
+ {
+  "buoc": 7,
+  "ten_buoc": "Khi nào đổi điều trị, nhập viện, chuyển tuyến",
+  "ghi_chu": null
+ }
+]

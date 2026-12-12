@@ -1,0 +1,178 @@
+[
+ {
+  "sign_id": "S-VUNGDICH",
+  "ten": "Sống hoặc đến vùng có dịch",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "NG-01",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-SOT7",
+  "ten": "Sốt ≤ 7 ngày",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "NG-01",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-NON",
+  "ten": "Buồn nôn/nôn",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "NG-01",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-BAN",
+  "ten": "Phát ban",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "NG-01",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-DAUCO",
+  "ten": "Đau cơ, đau khớp, nhức hai hố mắt",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "NG-01",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-XHDA",
+  "ten": "Xuất huyết da hoặc dây thắt (+)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "NG-01",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-LUDU",
+  "ten": "Vật vã, lừ đừ, li bì",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-02",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-DAUBUNG",
+  "ten": "Đau bụng nhiều, liên tục hoặc đau vùng gan",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-02",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-NONNHIEU",
+  "ten": "Nôn ≥ 3 lần/1 giờ hoặc ≥ 4 lần/6 giờ",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-02",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-XHNM",
+  "ten": "Xuất huyết niêm mạc (chân răng, mũi, nôn máu, phân đen hoặc có máu, âm đạo, tiểu máu)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-02",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-XHNANG",
+  "ten": "Xuất huyết nặng (chảy máu mũi phải nhét bấc, xuất huyết âm đạo nặng, xuất huyết tiêu hóa, nội tạng)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-03",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-MOTMINH",
+  "ten": "Sống một mình",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "NV-01",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-NHAXA",
+  "ten": "Nhà xa cơ sở y tế",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "NV-01",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-GIADINH",
+  "ten": "Gia đình không theo dõi sát được",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "NV-01",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-NHUNHI",
+  "ten": "Nhũ nhi (≤ 12 tháng)",
+  "kieu": "suy_ra",
+  "don_vi": null,
+  "the_nguon": "NV-01; NG-04",
+  "ghi_chu": "Suy từ tuổi ≤ 1 năm (NG-04)"
+ },
+ {
+  "sign_id": "S-BEOPHI",
+  "ten": "Thừa cân, béo phì",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "NV-01",
+  "ghi_chu": "Định nghĩa chờ xác minh V08"
+ },
+ {
+  "sign_id": "S-COTHAI",
+  "ten": "Có thai",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "NV-01; NV-02",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-TUOI60",
+  "ten": "≥ 60 tuổi",
+  "kieu": "suy_ra",
+  "don_vi": null,
+  "the_nguon": "NV-01; NV-03",
+  "ghi_chu": "Suy từ tuổi ≥ 60"
+ },
+ {
+  "sign_id": "S-BENHMAN",
+  "ten": "Bệnh mạn tính (thận, tim, gan, hen, COPD kém kiểm soát, đái tháo đường, thiếu máu tan máu)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "NV-01",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-UONG",
+  "ten": "Không uống được hoặc uống không đủ",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "NV-01",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-BENHNEN",
+  "ten": "Có bệnh nền",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "NV-03",
+  "ghi_chu": null
+ },
+ {
+  "sign_id": "S-CHENBETA",
+  "ten": "Đang dùng chẹn beta",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "CT-09",
+  "ghi_chu": null
+ }
+]

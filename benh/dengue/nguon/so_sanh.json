@@ -1,0 +1,44 @@
+[
+ {
+  "noi_dung": "Phân độ",
+  "qd_3848": "3 mức theo WHO 2009",
+  "who_2025": "Giữ 3 mức",
+  "cdc": "Giữ 3 mức"
+ },
+ {
+  "noi_dung": "Dịch uống",
+  "qd_3848": "Có công thức lượng theo cân nặng",
+  "who_2025": "Khuyến cáo bù dịch uống theo phác đồ (yếu, chứng cứ thấp), không có lượng cụ thể",
+  "cdc": "Uống nhiều nước"
+ },
+ {
+  "noi_dung": "Hạ sốt",
+  "qd_3848": "Chỉ paracetamol",
+  "who_2025": "Paracetamol; metamizole là lựa chọn thay thế",
+  "cdc": "Paracetamol"
+ },
+ {
+  "noi_dung": "NSAID",
+  "qd_3848": "Không dùng",
+  "who_2025": "Khuyến cáo mạnh không dùng",
+  "cdc": "Không dùng"
+ },
+ {
+  "noi_dung": "Corticoid",
+  "qd_3848": "Không dùng khi không biến chứng",
+  "who_2025": "Khuyến cáo không dùng",
+  "cdc": "–"
+ },
+ {
+  "noi_dung": "Nhập viện khi chưa có dấu hiệu cảnh báo",
+  "qd_3848": "Danh sách cố định (NV-01)",
+  "who_2025": "–",
+  "cdc": "Cân nhắc từng ca: tăng huyết áp, đái tháo đường, hen, bệnh thận hoặc gan mạn, loét dạ dày, BMI ≥ 30, dùng thuốc chống đông, < 1 tuổi hoặc > 65 tuổi, sống một mình, khó tiếp cận y tế; có thai thì điều trị nội trú"
+ },
+ {
+  "noi_dung": "Dặn dò thêm",
+  "qd_3848": "Không tiểu > 6 giờ",
+  "who_2025": "Báo nhân viên y tế nếu số lần tiểu lệch nhiều so với 4–6 lần/ngày",
+  "cdc": "Nằm màn, dùng thuốc chống muỗi"
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "case_id": "SIM-01",
+  "tieu_de": "Người lớn sốt ngày 3, diễn tiến qua 3 mốc",
+  "tuoi": 32,
+  "gioi": "Nữ",
+  "gioi_thieu": "Ca giả lập. Chị 32 tuổi, sống cùng gia đình gần trạm y tế, đến khám vì sốt.",
+  "nguoi_viet": "Claude (nháp)",
+  "nguoi_duyet": null,
+  "ngay_duyet": null,
+  "trang_thai": "Nháp chờ duyệt",
+  "ghi_chu": "Dùng thẻ NG-01, PD-01, DT-01, PD-02, NV-05, KH-03, PD-03, NV-10"
+ },
+ {
+  "case_id": "SIM-02",
+  "tieu_de": "Phụ nữ có thai sốt ngày 2",
+  "tuoi": 26,
+  "gioi": "Nữ",
+  "gioi_thieu": "Ca giả lập. Chị 26 tuổi, có thai, đến khám vì sốt.",
+  "nguoi_viet": "Claude (nháp)",
+  "nguoi_duyet": null,
+  "ngay_duyet": null,
+  "trang_thai": "Nháp chờ duyệt",
+  "ghi_chu": "Dùng thẻ NG-01, PD-01, NV-01, NV-02"
+ },
+ {
+  "case_id": "SIM-03",
+  "tieu_de": "Trẻ 7 tuổi có dấu hiệu cảnh báo",
+  "tuoi": 7,
+  "gioi": "Nam",
+  "gioi_thieu": "Ca giả lập. Bé trai 7 tuổi, mẹ đưa đến khám vì sốt.",
+  "nguoi_viet": "Claude (nháp)",
+  "nguoi_duyet": null,
+  "ngay_duyet": null,
+  "trang_thai": "Nháp chờ duyệt",
+  "ghi_chu": "Dùng thẻ PD-02, NV-05, KH-08, PD-03, NV-10"
+ }
+]

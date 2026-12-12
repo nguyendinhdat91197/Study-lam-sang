@@ -3,7 +3,7 @@
   "private": true,
   "description": "Thẻ lâm sàng Dengue theo QĐ 3848/QĐ-BYT: trang web tĩnh và bước đóng gói dữ liệu có kiểm thử",
   "scripts": {
-    "build": "sh build/build.sh"
+    "build": "sh build/dung.sh"
   },
   "devDependencies": {
     "jsdom": "^26.1.0"

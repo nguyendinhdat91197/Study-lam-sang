@@ -1,0 +1,47 @@
+[
+ {
+  "doi_tuong": "Trẻ < 10 kg",
+  "dieu_kien_can_nang": "W<10",
+  "luong_dich_ngay": "100 ml × cân nặng",
+  "cong_thuc_ml_ngay": "100*W",
+  "he_so_nhan": null,
+  "nguon": "[BYT tr.16]",
+  "trang_byt": "tr.16"
+ },
+ {
+  "doi_tuong": "Trẻ 10–20 kg",
+  "dieu_kien_can_nang": "10<=W<=20",
+  "luong_dich_ngay": "1000 ml + 50 ml × (cân nặng − 10)",
+  "cong_thuc_ml_ngay": "1000+50*(W-10)",
+  "he_so_nhan": null,
+  "nguon": "[BYT tr.16]",
+  "trang_byt": "tr.16"
+ },
+ {
+  "doi_tuong": "Trẻ > 20 kg",
+  "dieu_kien_can_nang": "W>20",
+  "luong_dich_ngay": "1500 ml + 20 ml × (cân nặng − 20)",
+  "cong_thuc_ml_ngay": "1500+20*(W-20)",
+  "he_so_nhan": null,
+  "nguon": "[BYT tr.16]",
+  "trang_byt": "tr.16"
+ },
+ {
+  "doi_tuong": "Người lớn",
+  "dieu_kien_can_nang": null,
+  "luong_dich_ngay": "Tối thiểu 2000–2500 ml/24 giờ",
+  "cong_thuc_ml_ngay": "min 2000; max 2500",
+  "he_so_nhan": null,
+  "nguon": "[BYT tr.16]",
+  "trang_byt": "tr.16"
+ },
+ {
+  "doi_tuong": "Có dấu hiệu cảnh báo, còn uống được",
+  "dieu_kien_can_nang": null,
+  "luong_dich_ngay": "Khoảng 1,5 lần mức trên",
+  "cong_thuc_ml_ngay": null,
+  "he_so_nhan": 1.5,
+  "nguon": "[BYT tr.17–18]",
+  "trang_byt": "tr.17–18"
+ }
+]

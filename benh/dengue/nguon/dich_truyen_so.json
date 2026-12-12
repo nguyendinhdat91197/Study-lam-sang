@@ -1,0 +1,122 @@
+[
+ {
+  "tinh_huong": "Có dấu hiệu cảnh báo, có chỉ định truyền",
+  "doi_tuong": "Người lớn",
+  "thu_tu": 1,
+  "toc_do_ml_kg": "6",
+  "don_vi": "ml/kg/giờ",
+  "thoi_gian_min": 1,
+  "thoi_gian_max": 2,
+  "don_vi_thoi_gian": "giờ",
+  "ghi_chu": "Theo dõi Hct mỗi 2–4 giờ",
+  "nguon": "[BYT tr.18–19]"
+ },
+ {
+  "tinh_huong": "Có dấu hiệu cảnh báo, có chỉ định truyền",
+  "doi_tuong": "Người lớn",
+  "thu_tu": 2,
+  "toc_do_ml_kg": "3",
+  "don_vi": "ml/kg/giờ",
+  "thoi_gian_min": 2,
+  "thoi_gian_max": 4,
+  "don_vi_thoi_gian": "giờ",
+  "ghi_chu": "Theo dõi Hct mỗi 2–4 giờ",
+  "nguon": "[BYT tr.18–19]"
+ },
+ {
+  "tinh_huong": "Có dấu hiệu cảnh báo, có chỉ định truyền",
+  "doi_tuong": "Trẻ em",
+  "thu_tu": 1,
+  "toc_do_ml_kg": "6–7",
+  "don_vi": "ml/kg/giờ",
+  "thoi_gian_min": 1,
+  "thoi_gian_max": 3,
+  "don_vi_thoi_gian": "giờ",
+  "ghi_chu": null,
+  "nguon": "[BYT tr.18–19]"
+ },
+ {
+  "tinh_huong": "Có dấu hiệu cảnh báo, có chỉ định truyền",
+  "doi_tuong": "Trẻ em",
+  "thu_tu": 2,
+  "toc_do_ml_kg": "5",
+  "don_vi": "ml/kg/giờ",
+  "thoi_gian_min": 2,
+  "thoi_gian_max": 4,
+  "don_vi_thoi_gian": "giờ",
+  "ghi_chu": null,
+  "nguon": "[BYT tr.18–19]"
+ },
+ {
+  "tinh_huong": "Có dấu hiệu cảnh báo, có chỉ định truyền",
+  "doi_tuong": "Trẻ em",
+  "thu_tu": 3,
+  "toc_do_ml_kg": "3",
+  "don_vi": "ml/kg/giờ",
+  "thoi_gian_min": 2,
+  "thoi_gian_max": 4,
+  "don_vi_thoi_gian": "giờ",
+  "ghi_chu": null,
+  "nguon": "[BYT tr.18–19]"
+ },
+ {
+  "tinh_huong": "Có dấu hiệu cảnh báo, có chỉ định truyền",
+  "doi_tuong": "Trẻ em",
+  "thu_tu": 4,
+  "toc_do_ml_kg": "1,5",
+  "don_vi": "ml/kg/giờ",
+  "thoi_gian_min": null,
+  "thoi_gian_max": null,
+  "don_vi_thoi_gian": null,
+  "ghi_chu": "Bước cuối, tài liệu không ghi thời gian",
+  "nguon": "[BYT tr.18–19]"
+ },
+ {
+  "tinh_huong": "Trẻ có dấu hiệu cảnh báo kèm chi mát, CRT ≥ 3 giây hoặc PI < 0,7, mạch nhanh, HA bình thường",
+  "doi_tuong": "Trẻ em",
+  "thu_tu": 1,
+  "toc_do_ml_kg": "10",
+  "don_vi": "ml/kg/giờ",
+  "thoi_gian_min": 1,
+  "thoi_gian_max": 1,
+  "don_vi_thoi_gian": "giờ",
+  "ghi_chu": "Đánh giá lại",
+  "nguon": "[BYT tr.18]"
+ },
+ {
+  "tinh_huong": "Sốc",
+  "doi_tuong": "Người lớn",
+  "thu_tu": 1,
+  "toc_do_ml_kg": "15",
+  "don_vi": "ml/kg/giờ",
+  "thoi_gian_min": null,
+  "thoi_gian_max": null,
+  "don_vi_thoi_gian": null,
+  "ghi_chu": "Ringer lactat hoặc NaCl 0,9%",
+  "nguon": "[BYT tr.19, tr.22]"
+ },
+ {
+  "tinh_huong": "Sốc",
+  "doi_tuong": "Trẻ em",
+  "thu_tu": 1,
+  "toc_do_ml_kg": "20",
+  "don_vi": "ml/kg/giờ",
+  "thoi_gian_min": null,
+  "thoi_gian_max": null,
+  "don_vi_thoi_gian": null,
+  "ghi_chu": null,
+  "nguon": "[BYT tr.19, tr.22]"
+ },
+ {
+  "tinh_huong": "Sốc – tụt HA nặng",
+  "doi_tuong": "Trẻ em",
+  "thu_tu": 1,
+  "toc_do_ml_kg": "20",
+  "don_vi": "ml/kg",
+  "thoi_gian_min": 30,
+  "thoi_gian_max": 30,
+  "don_vi_thoi_gian": "phút",
+  "ghi_chu": "20 ml/kg trong 30 phút",
+  "nguon": "[BYT tr.19, tr.22]"
+ }
+]

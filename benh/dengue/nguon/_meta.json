@@ -1,0 +1,30 @@
+{
+ "ghi_chu": "Dữ liệu gốc của bộ thẻ Dengue. Mỗi file là một tab của bảng thẻ cũ trên Google Sheets. Từ ngày nhập, repo là nguồn duy nhất.",
+ "nhap_tu": "Google Sheets \"Dengue – bảng thẻ lâm sàng (QĐ 3848/QĐ-BYT)\", file xuất Excel",
+ "file_id_sheets_cu": "10y6qwDb1M9MNRZ8oG4NJ1fp51Zj1_PhHNvJYac0VhNM",
+ "sua_lan_cuoi": "2026-12-12T14:07:51Z",
+ "ngay_nhap": "2026-12-12",
+ "o_kieu_ngay_da_doi_thanh_chu": [],
+ "thu_tu_tab": [
+  "gioi_thieu",
+  "the",
+  "buoc",
+  "thuoc",
+  "dich_uong",
+  "dich_truyen",
+  "dich_truyen_so",
+  "cong_thuc",
+  "so_sanh",
+  "quyet_dinh",
+  "nguon",
+  "Diseases",
+  "Guidelines",
+  "Test_Cases",
+  "Symptoms",
+  "Examination",
+  "Investigations",
+  "Decision_Rules",
+  "Clinical_Cases",
+  "Case_Steps"
+ ]
+}

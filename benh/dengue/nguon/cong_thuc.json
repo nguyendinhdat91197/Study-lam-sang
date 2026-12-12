@@ -1,0 +1,34 @@
+[
+ {
+  "ma": "CN-LT-NU",
+  "ten": "Cân nặng lý tưởng (nữ)",
+  "doi_tuong": "Người lớn",
+  "cong_thuc": "45.5+0.91*(H-152.4)",
+  "bien": "H = chiều cao (cm)",
+  "nguon": "[BYT Phụ lục 11]"
+ },
+ {
+  "ma": "CN-LT-NAM",
+  "ten": "Cân nặng lý tưởng (nam)",
+  "doi_tuong": "Người lớn",
+  "cong_thuc": "50+0.91*(H-152.4)",
+  "bien": "H = chiều cao (cm)",
+  "nguon": "[BYT Phụ lục 11]"
+ },
+ {
+  "ma": "CN-HC",
+  "ten": "Cân nặng hiệu chỉnh khi thừa cân, béo phì",
+  "doi_tuong": "Người lớn",
+  "cong_thuc": "IBW+0.4*(W-IBW)",
+  "bien": "W = cân nặng thực (kg); IBW = cân nặng lý tưởng",
+  "nguon": "[BYT Phụ lục 11]"
+ },
+ {
+  "ma": "HA-TT-TRE",
+  "ten": "Ngưỡng tụt HA nặng, trẻ < 10 tuổi (HA tâm thu)",
+  "doi_tuong": "Trẻ em",
+  "cong_thuc": "70+2*A",
+  "bien": "A = tuổi (năm); trẻ ≥ 10 tuổi: 90 mmHg",
+  "nguon": "[BYT tr.19]"
+ }
+]

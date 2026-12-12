@@ -359,7 +359,7 @@ if (BID !== 'dengue') {
   const m = D._meta, t = new Date(m.modified);
   const when = t.toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh',hour:'2-digit',minute:'2-digit',day:'2-digit',month:'2-digit',year:'numeric'});
   $('#meta').innerHTML = `Theo QĐ 3848/QĐ-BYT ngày 08/12/2026 · ${cards.length} thẻ · <a href="#tong">thông tin dữ liệu</a>`;
-  window.__metaFull = `Dữ liệu lấy từ <a href="https://docs.google.com/spreadsheets/d/${esc(m.file_id)}/edit">bảng Google Sheets</a>, bản lúc ${esc(when)}${D._pack ? ` · gói dữ liệu ${esc(D._pack.version)}${D._tests ? `, ${Object.values(D._tests.results).filter(x => x.status === 'Đạt').length}/${Object.keys(D._tests.results).length} test đạt` : ''}` : ''}`;
+  window.__metaFull = `${m.nguon === 'repo' ? 'Dữ liệu gốc nằm trong repo (benh/dengue/nguon), chuyển từ bảng Google Sheets ngày 12/12/2026' : `Dữ liệu lấy từ <a href="https://docs.google.com/spreadsheets/d/${esc(m.file_id)}/edit">bảng Google Sheets</a>`}, bản lúc ${esc(when)}${D._pack ? ` · gói dữ liệu ${esc(D._pack.version)}${D._tests ? `, ${Object.values(D._tests.results).filter(x => x.status === 'Đạt').length}/${Object.keys(D._tests.results).length} test đạt` : ''}` : ''}`;
 }
 
 // --- patient
