@@ -18,6 +18,8 @@ Công cụ tra cứu và học hướng dẫn chẩn đoán, điều trị sốt
 | `build/build.sh` | Chạy ba bước trên theo thứ tự. |
 | `build/cap-nhat-trang.sh` | Chạy `build.sh` rồi chép trang và gói mới ra gốc repo. |
 | `build/dung-lai-giao-dien.sh` | Dựng lại trang từ `data/pack.json` khi chỉ sửa giao diện (không cần file Excel), vẫn chạy toàn bộ ca kiểm thử. |
+| `benh/hen-gina-2025/` | Bộ thẻ hen phế quản theo GINA 2025 (nháp chờ duyệt, chưa hiển thị trên trang). Xem README trong thư mục. |
+| `build/kiem_tra_benh.py` | Kiểm tra gói thẻ của một bệnh; có file PDF nguồn thì so mọi con số với đúng trang đã ghi. |
 | `build/seeds/` | Dữ liệu đã dùng để tạo các tab quy tắc, ca kiểm thử và ca mô phỏng trong bảng thẻ. Chỉ để tham khảo, bước dựng trang không đọc các file này. |
 
 Dữ liệu gốc nằm ở bảng Google Sheets "Dengue – bảng thẻ lâm sàng (QĐ 3848/QĐ-BYT)" của chủ dự án (tab `the` là 72 thẻ, cùng các tab thuốc, dịch truyền, quyết định, quy tắc phân độ, ca kiểm thử…). Bảng để riêng tư, người khác cần được chia sẻ mới mở được.
