@@ -1,0 +1,146 @@
+{
+ "TC-CAL-01": {
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-CAL-02": {
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-CAL-03": {
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-CAL-04": {
+  "status": "Đạt",
+  "detail": "true,true,true,true"
+ },
+ "TC-CAL-05": {
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-CAL-06": {
+  "status": "Đạt",
+  "detail": "Cân nặng dùng để tính dịch truyềnCân nặng lý tưởng (nữ)52,4 kg Cân nặng hiệu chỉnh khi thừa cân, béo phì67,4 kg Người lớn thừa cân, béo phì: tính dịch truyền th"
+ },
+ "TC-CAL-07": {
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-CAL-07b": {
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-CAL-08": {
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-CAL-09": {
+  "status": "Chờ xác minh",
+  "detail": "Tuổi âm đã khóa; 0,5 tuổi chờ V05"
+ },
+ "TC-CAL-10": {
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-CAL-11": {
+  "status": "Chờ xác minh",
+  "detail": "Chờ V07; trang hiện ra 1.600 ml/giờ"
+ },
+ "TC-INP-01": {
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-FIL-01": {
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-FIL-02": {
+  "status": "Đạt",
+  "detail": "không chọn bệnh nền: ẩn; chọn: hiện"
+ },
+ "TC-FIL-03": {
+  "status": "Đạt",
+  "detail": "72"
+ },
+ "TC-UI-01": {
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-UI-02": {
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-DATA-01": {
+  "status": "Đạt",
+  "detail": "M2; M7"
+ },
+ "TC-DATA-02": {
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-DATA-03": {
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-DATA-04": {
+  "status": "Đạt",
+  "detail": "BYT,Suy ra"
+ },
+ "TC-DATA-05": {
+  "status": "Đạt",
+  "detail": "0 thẻ có cờ thẩm định"
+ },
+ "TC-UI-03": {
+  "status": "Đạt",
+  "detail": "Tài liệu gốcHướng dẫn chẩn đoán, điều trị sốt xuất huyết DengueBộ Y tế · 3848/QĐ"
+ },
+ "TC-RULE-01": {
+  "status": "Đạt",
+  "detail": "SXHD nặng; thẻ PD-03; xử trí NV-10; Có dấu hiệu sốc: Thời gian đổ đầy mao mạch (CRT) (KH-03)"
+ },
+ "TC-RULE-02": {
+  "status": "Đạt",
+  "detail": "Chưa đủ dữ liệu để phân độ; thẻ PD-01; xử trí –; cần khám thêm 24 mục"
+ },
+ "TC-RULE-03": {
+  "status": "Đạt",
+  "detail": "SXHD nặng; thẻ PD-03; xử trí NV-10"
+ },
+ "TC-RULE-04": {
+  "status": "Chờ xác minh",
+  "detail": "Chờ V04. Trang hiện ra: SXHD có dấu hiệu cảnh báo; thẻ PD-02; xử trí NV-05; Chưa loại trừ SXHD nặng: còn dấu hiệu của PD-03 chưa khai thác.; cần khám thêm 10 mục; chỉ báo PD-04"
+ },
+ "TC-RULE-05": {
+  "status": "Đạt",
+  "detail": "SXHD (chưa có dấu hiệu cảnh báo) → Nhập viện; thẻ PD-01; xử trí NV-01; song song NV-02"
+ },
+ "TC-RULE-06": {
+  "status": "Đạt",
+  "detail": "SXHD (chưa có dấu hiệu cảnh báo) → Ngoại trú; thẻ PD-01; xử trí DT-01,DT-07,DT-09"
+ },
+ "TC-RULE-07": {
+  "status": "Đạt",
+  "detail": "Chưa đủ dữ liệu để phân độ; thẻ PD-01; xử trí –; cần khám thêm 1 mục"
+ },
+ "TC-UI-04": {
+  "status": "Đạt",
+  "detail": "30 ô Có/Không; Phân độ hiện tạiChưa đủ dữ liệu để phân độThẻ: PD-01Còn thiế"
+ },
+ "TC-UI-05": {
+  "status": "Đạt",
+  "detail": "Phân độ hiện tạiSXHD nặngThẻ: PD-03Xử trí theo thẻNV-10 Cấp  | Có dấu hiệu sốc: Thời gian đổ đầy mao mạch (CRT) (KH-03)Phân độ hiện tạiSXHD nặn"
+ },
+ "TC-UI-06": {
+  "status": "Đạt",
+  "detail": "ca mới: true; nút xóa: true; lưu trữ: 0"
+ },
+ "TC-SIM-01": {
+  "status": "Đạt",
+  "detail": "6 mốc khớp"
+ },
+ "TC-UI-07": {
+  "status": "Đạt",
+  "detail": "chưa chọn không có nút sang mốc: true; hẹn giờ: false; tổng kết: true; làm lại: true"
+ }
+}

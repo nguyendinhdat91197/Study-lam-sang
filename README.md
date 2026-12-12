@@ -1,0 +1,62 @@
+# Thẻ lâm sàng Dengue (QĐ 3848/QĐ-BYT)
+
+Công cụ tra cứu và học hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue theo Quyết định 3848/QĐ-BYT của Bộ Y tế. Toàn bộ trang là một file HTML tĩnh đã gói sẵn dữ liệu, không cần máy chủ hay cơ sở dữ liệu.
+
+> **Lưu ý quan trọng:** công cụ chỉ dùng để học và tra cứu, chưa được thẩm định chuyên môn. Các mục V01–V22 trong tài liệu thiết kế vẫn chờ xác minh, và một số gợi ý có nhãn **[Suy ra]** là suy luận, không phải chữ trong hướng dẫn. Không dùng trang này thay cho phán đoán lâm sàng hay văn bản gốc của Bộ Y tế. Các ca mô phỏng đang ở trạng thái "Nháp chờ duyệt".
+
+## Cấu trúc thư mục
+
+| Đường dẫn | Nội dung |
+|---|---|
+| `index.html` | Trang web đang đăng (GitHub Pages đọc file này). Được sinh ra từ `build/template.html` cộng gói dữ liệu, đừng sửa tay. |
+| `data/pack.json` | Gói dữ liệu đã kiểm tra, sinh từ bảng thẻ Google Sheets. |
+| `data/results.json` | Kết quả chạy bộ ca kiểm thử (Test_Cases) trên gói hiện tại. |
+| `build/template.html` | Mã nguồn trang: giao diện, máy tính liều, bộ máy phân độ, Khám theo ca, Mô phỏng ca bệnh. **Sửa giao diện và logic ở đây.** |
+| `build/build_pack.py` | Đọc file Excel của bảng thẻ, kiểm tra dữ liệu (nguồn, mã thẻ, ngưỡng số phải có trong chữ thẻ…), chặn nếu có lỗi, xuất `pack.json`. |
+| `build/run_tests.js` | Chạy các ca kiểm thử trên trang bằng jsdom. |
+| `build/finalize.py` | Ghi kết quả kiểm thử vào gói và nhúng gói vào trang. |
+| `build/build.sh` | Chạy ba bước trên theo thứ tự. |
+| `build/cap-nhat-trang.sh` | Chạy `build.sh` rồi chép trang và gói mới ra gốc repo. |
+| `build/seeds/` | Dữ liệu đã dùng để tạo các tab quy tắc, ca kiểm thử và ca mô phỏng trong bảng thẻ. Chỉ để tham khảo, bước dựng trang không đọc các file này. |
+
+Dữ liệu gốc nằm ở bảng Google Sheets "Dengue – bảng thẻ lâm sàng (QĐ 3848/QĐ-BYT)" của chủ dự án (tab `the` là 72 thẻ, cùng các tab thuốc, dịch truyền, quyết định, quy tắc phân độ, ca kiểm thử…). Bảng để riêng tư, người khác cần được chia sẻ mới mở được.
+
+## Sửa nội dung thẻ hay sửa giao diện?
+
+- **Nội dung lâm sàng** (thẻ, liều, ngưỡng, quy tắc): sửa trong Google Sheets, rồi dựng lại trang như mục dưới. Không sửa thẳng `data/pack.json` hay `index.html`.
+- **Giao diện và logic**: sửa `build/template.html`, rồi dựng lại trang.
+
+## Dựng lại trang
+
+Cần Python 3 và Node.js 18 trở lên.
+
+```sh
+pip install -r requirements.txt
+npm install
+```
+
+1. Mở bảng thẻ trên Google Sheets, chọn **Tệp > Tải xuống > Microsoft Excel (.xlsx)**.
+2. Chạy lệnh, thay đường dẫn bằng file vừa tải:
+
+```sh
+sh build/cap-nhat-trang.sh ~/Downloads/bang-the.xlsx
+```
+
+Bước kiểm tra sẽ dừng và không ghi gì nếu dữ liệu có lỗi (ví dụ ngưỡng số không có trong chữ thẻ, mã thẻ liên quan không tồn tại, nguồn ngoài QĐ 3848). Khi chạy xong, lệnh in số ca kiểm thử Đạt và Chờ xác minh. Mở `index.html` bằng trình duyệt để xem lại, rồi commit và đẩy lên GitHub. GitHub Pages tự cập nhật sau khoảng một phút.
+
+Khi làm việc với Claude, Claude đọc bảng thẻ qua kết nối Google nên không cần tải file Excel. Ngoài Claude thì cần tải file như bước 1.
+
+## Mở và sửa trong Antigravity
+
+1. Trong Antigravity, mở Command Palette và chọn **Git: Clone**, dán địa chỉ repo này, đăng nhập GitHub khi được hỏi.
+2. Mở thư mục vừa tải về. Chạy `npm install` và `pip install -r requirements.txt` trong terminal tích hợp.
+3. Sửa `build/template.html` (hoặc dựng lại từ bảng thẻ), chạy `sh build/cap-nhat-trang.sh <file.xlsx>` để kiểm thử, rồi commit và push.
+
+Khi giao việc cho tác tử trong Antigravity, nên dặn: chỉ sửa `build/template.html` hoặc các file trong `build/`, luôn chạy lại bước dựng trang và giữ mọi ca kiểm thử Đạt, không tự thêm ngưỡng hay nội dung lâm sàng ngoài QĐ 3848.
+
+## Quy tắc nội dung
+
+- Chỉ dùng QĐ 3848/QĐ-BYT làm nguồn. Mỗi thẻ ghi trang tham chiếu.
+- Nội dung suy luận phải gắn nhãn [Suy ra].
+- Chỉ chủ dự án được đánh dấu một thẻ là "Đã thẩm định".
+- Tiến độ học của người dùng lưu trên máy của chính họ, trang không gửi dữ liệu đi đâu.

@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thẻ Dengue tuyến cơ sở</title>
+<meta name="claude:search" content="Công cụ tra thẻ lâm sàng sốt xuất huyết Dengue theo QĐ 3848/QĐ-BYT, đi qua 7 bước từ nhận diện đến chuyển tuyến. Người dùng nhập tuổi, cân nặng, chiều cao để lọc thẻ theo đối tượng và tính liều paracetamol, dịch uống, dịch truyền theo cân nặng. Trang trắng đen kiểu bảng giờ tàu, chữ Archivo, điểm nhấn đỏ. Giống sổ tay phác đồ, clinical decision card, máy tính liều.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f1f1f1);--mut:light-dark(#5f5f5f,#a8a8a8);--line:light-dark(#dedede,#2c2c2c);--soft:light-dark(#f4f4f4,#181818);--red:light-dark(#e4002b,#ff4a62);--redbg:light-dark(#fff0f2,#2a1015);--on:light-dark(#fff,#0e0e0e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{border-top:10px solid var(--red);padding-top:22px;padding-bottom:16px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.05;margin:0;font-weight:800;font-stretch:112%;letter-spacing:-.01em}
+.sub{color:var(--mut);margin:8px 0 0;font-size:15px}
+.sub a{color:inherit}
+.pt{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:18px;align-items:end}
+label{display:block;font-size:13px;color:var(--mut);font-weight:600}
+input,select{display:block;width:100%;margin-top:4px;font:inherit;font-size:16px;padding:10px 12px;min-height:44px;border:2px solid var(--ink);border-radius:0;background:var(--bg);color:var(--ink)}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+button{font:inherit;font-weight:700;min-height:44px;padding:8px 14px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer;border-radius:0}
+button[aria-pressed=true]{background:var(--ink);color:var(--on)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+.chips span{font-size:13px;color:var(--mut);font-weight:600;margin-right:4px}
+.chips button{min-height:40px;padding:6px 12px;font-size:14px;font-weight:600}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink)}
+nav.tabs .wrap{display:flex;gap:0;overflow-x:auto}
+nav.tabs a{flex:none;padding:14px 18px;font-weight:700;color:var(--ink);text-decoration:none;border-bottom:5px solid transparent}
+nav.tabs a[aria-current=page]{border-bottom-color:var(--red)}
+.rail{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-left:2px solid var(--ink);margin-top:22px}
+.rail button{border:0;border-right:2px solid var(--ink);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);text-align:left;padding:10px 10px 12px;display:flex;flex-direction:column;gap:4px;min-height:96px;font-weight:600;font-size:14px;line-height:1.25}
+.rail b{font-size:clamp(28px,4vw,46px);line-height:1;font-weight:800;font-stretch:112%}
+.rail small{font-size:12px;font-weight:600;opacity:.75}
+.rail button[aria-pressed=true]{background:var(--ink);color:var(--on)}
+.rail button[aria-pressed=true] b{color:var(--red)}
+@media(max-width:760px){.rail{grid-template-columns:repeat(7,minmax(64px,1fr));overflow-x:auto}.rail button span{display:none}.rail button{min-height:72px}}
+.find{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.find input{flex:1 1 260px}
+.note{background:var(--soft);border-left:6px solid var(--ink);padding:12px 16px;margin:18px 0 0;white-space:pre-line;font-size:15px}
+h2{font-size:clamp(24px,3.2vw,34px);line-height:1.1;margin:28px 0 6px;font-weight:800;font-stretch:112%}
+h3{font-size:19px;margin:26px 0 8px;padding-top:10px;border-top:4px solid var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:14px;margin-top:14px}
+.card{border:2px solid var(--ink);padding:14px 16px 12px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:120px}
+.card.inf{border-color:var(--red);background:var(--redbg)}
+.card.hit{box-shadow:0 0 0 5px var(--red)}
+.top{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+.code{font-size:22px;font-weight:800;font-stretch:112%}
+.tag{font-size:13px;font-weight:700;padding:2px 8px;border:1.5px solid var(--ink)}
+.tag.r{border-color:var(--red);color:var(--red)}
+.tag.f{background:var(--red);border-color:var(--red);color:#fff}
+.stp{font-size:13px;color:var(--mut)}
+.k{font-size:13px;font-weight:800;color:var(--mut);display:block}
+.k.t{color:var(--red)}
+.card p{margin:0}
+.src{border-top:1px solid var(--line);padding-top:8px;font-size:14px;color:var(--mut);display:flex;flex-wrap:wrap;gap:4px 14px}
+.src strong{color:var(--ink)}
+.lk{border:0;padding:0 2px;min-height:0;background:none;color:var(--red);font-weight:800;text-decoration:underline;font-size:inherit}
+details{font-size:14px}
+summary{cursor:pointer;font-weight:700;padding:4px 0}
+.empty{padding:24px;border:2px dashed var(--line);color:var(--mut);margin-top:14px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:18px}
+.calc{border:2px solid var(--ink);padding:16px;margin-top:14px}
+.calc h3{margin-top:0;border-top:0;padding-top:0}
+.big{font-size:clamp(28px,4.5vw,44px);font-weight:800;font-stretch:112%;line-height:1.05}
+.big small{font-size:16px;font-weight:600;color:var(--mut);font-stretch:100%}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:8px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row .v{font-weight:800}
+.warn{border:2px solid var(--red);color:var(--ink);background:var(--redbg);padding:10px 12px;margin-top:10px;font-size:15px}
+.mut{color:var(--mut);font-size:14px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{border-bottom:2px solid var(--ink);font-size:14px}
+footer{margin-top:40px;padding-top:16px;padding-bottom:40px;border-top:2px solid var(--ink);color:var(--mut);font-size:14px}
+.kgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(300px,1fr);gap:22px;margin-top:16px;align-items:start}
+.kside{order:2;position:sticky;top:64px;border:2px solid var(--ink);padding:14px 16px;max-height:calc(100vh - 80px);overflow:auto}
+.kmain{order:1}
+@media(max-width:860px){.kgrid{grid-template-columns:1fr}.kside{order:0;position:static;max-height:none}}
+.kq{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.kq > div:first-child{flex:1 1 260px}
+.kq input{max-width:160px;margin-top:0}
+.tri{display:flex;gap:0}
+.tri button{min-height:44px;padding:6px 10px;font-size:14px;margin-left:-2px}
+.tri button[data-x=chua][aria-pressed=true]{background:var(--soft);color:var(--ink)}
+.tri button[data-x=co][aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.kres{border-left:6px solid var(--ink);padding:4px 0 4px 12px;margin-top:10px}
+.kres.sev{border-left-color:var(--red)}
+.kres .big{font-size:clamp(22px,3vw,30px)}
+ul.kl{margin:6px 0;padding-left:18px}ul.kl li{margin:4px 0}
+.kside h3{font-size:16px;margin:16px 0 4px}
+.simopts{display:flex;flex-direction:column;gap:8px;margin:8px 0}
+.simopt{text-align:left;min-height:44px;padding:8px 12px}
+.simopt.ok{border-color:var(--ink);background:var(--soft)}
+.simopt.bad{border-color:var(--red);background:var(--redbg)}
+.simopt:disabled{opacity:1;cursor:default}
+.simfb{border-left:6px solid var(--ink);padding:4px 0 4px 12px;margin:10px 0}
+.simfb.bad{border-left-color:var(--red)}
+.simstep{border-top:1px solid var(--line);padding-top:12px;margin-top:16px}
+[hidden]{display:none!important}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Thẻ Dengue tuyến cơ sở</h1>
+  <p class="sub" id="meta">Theo QĐ 3848/QĐ-BYT ngày 08/12/2026.</p>
+  <div class="pt">
+    <div><label for="age">Tuổi (năm)</label><input id="age" type="number" inputmode="decimal" min="0" max="120" step="any" placeholder="vd 7"></div>
+    <div><label for="wt">Cân nặng (kg)</label><input id="wt" type="number" inputmode="decimal" min="0" max="300" step="any" placeholder="vd 22"></div>
+    <div><label for="ht">Chiều cao (cm)</label><input id="ht" type="number" inputmode="decimal" min="0" max="250" step="any" placeholder="người lớn"></div>
+    <div><label for="sex">Giới</label><select id="sex"><option value="">Chưa chọn</option><option value="nu">Nữ</option><option value="nam">Nam</option></select></div>
+    <div><button id="reset" type="button">Ca mới</button></div>
+  </div>
+  <div class="chips" id="who"><span>Đối tượng:</span></div>
+</div></header>
+
+<nav class="tabs" aria-label="Phân hệ"><div class="wrap band" style="padding-left:max(4vw,16px)">
+  <a href="#tong" id="t-tong">Tổng quan</a>
+  <a href="#the" id="t-the">Học guideline</a>
+  <a href="#kham" id="t-kham">Khám theo ca</a>
+  <a href="#lieu" id="t-lieu">Máy tính</a>
+  <a href="#mophong" id="t-mophong">Mô phỏng ca bệnh</a>
+  <a href="#kiemtra" id="t-kiemtra">Kiểm tra</a>
+  <a href="#ontap" id="t-ontap">Ôn tập</a>
+  <a href="#bang" id="t-bang">Nguồn tài liệu</a>
+</div></nav>
+
+<main class="band"><div class="wrap">
+  <section id="v-tong" hidden></section>
+  <section id="v-the">
+    <div class="rail" id="rail"></div>
+    <div class="find"><input id="q" type="search" placeholder="Tìm trong mọi thẻ: mã, triệu chứng, xử trí (gõ không dấu cũng được)" aria-label="Tìm thẻ"><button id="clr" type="button" hidden>Xóa tìm</button></div>
+    <div id="stepbox"></div>
+  </section>
+  <section id="v-kham" hidden></section>
+  <section id="v-lieu" hidden></section>
+  <section id="v-mophong" hidden></section>
+  <section id="v-kiemtra" hidden></section>
+  <section id="v-ontap" hidden></section>
+  <section id="v-bang" hidden></section>
+  <footer id="foot"></footer>
+</div></main>
+
+<script>
+// Bộ máy quy tắc (giai đoạn 2). Thuần dữ liệu: đọc Symptoms, Examination, Investigations, Decision_Rules trong gói.
+// Đầu vào: {tuoi: số năm, v: {mã dấu hiệu: true | false | số}}. Ô không có = chưa khai thác.
+// Không tự thêm ngưỡng: mọi ngưỡng số nằm trong Decision_Rules và đã được kiểm khi đóng gói.
+window.DengueRules = (() => {
+  const OP = {'>': (a, b) => a > b, '<': (a, b) => a < b, '≥': (a, b) => a >= b, '≤': (a, b) => a <= b};
+  const code1 = s => (String(s || '').match(/\b[A-Z]{2}-\d{2}\b/) || [null])[0];
+  function evaluate(D, inp = {}) {
+    const S = {}; for (const t of ['Symptoms', 'Examination', 'Investigations']) for (const s of (D[t] || [])) S[s.sign_id] = s;
+    const DR = D.Decision_Rules || []; const RID = new Set(DR.map(r => r.rule_id));
+    const v = {...(inp.v || {})}; const A = Number.isFinite(inp.tuoi) ? inp.tuoi : null; const notes = [];
+    // Dấu hiệu suy ra (ghi rõ trong bảng dấu hiệu, cột kiểu = suy_ra)
+    if (A !== null) { if (v['S-NHUNHI'] === undefined) v['S-NHUNHI'] = A <= 1; if (v['S-TUOI60'] === undefined) v['S-TUOI60'] = A >= 60; }
+    if (Number.isFinite(v['E-HATT']) && Number.isFinite(v['E-HATTR']) && v['E-HIEUAP'] === undefined) v['E-HIEUAP'] = v['E-HATT'] - v['E-HATTR'];
+    if (A !== null && Number.isFinite(v['E-HATT']) && v['E-TUTHA'] !== true) {
+      const f = (D.cong_thuc || []).find(c => c.ma === 'HA-TT-TRE');
+      if (A < 1) notes.push('Ngưỡng tụt HA dưới 1 tuổi chờ xác minh (V05): hãy tự đánh giá ô Tụt HA.');
+      else if (A < 16 && f) {
+        const m10 = String(f.bien || '').match(/≥\s*10 tuổi:\s*(\d+)/);
+        const lim = A < 10 ? (/^[\d+*\sA.]+$/.test(f.cong_thuc) ? Function('A', `return ${f.cong_thuc}`)(A) : NaN) : (m10 ? Number(m10[1]) : NaN);
+        if (Number.isFinite(lim) && v['E-HATT'] < lim) { v['E-TUTHA'] = true; notes.push(`HA tâm thu ${v['E-HATT']} mmHg dưới ngưỡng ${lim} mmHg của KH-08: tính là tụt HA.`); }
+      }
+    }
+    const atom = (r, x) => {
+      if (r.toan_tu === 'Có') return x === true ? true : x === false ? false : null;
+      if (typeof x !== 'number' || !Number.isFinite(x)) return null;
+      if (OP[r.toan_tu](x, r.nguong)) return true;
+      if (r.toan_tu_khong) return OP[r.toan_tu_khong](x, r.nguong_khong) ? false : null;
+      return false;
+    };
+    const memo = {};
+    function rule(id) {
+      if (memo[id]) return memo[id];
+      const rows = DR.filter(r => r.rule_id === id); if (!rows.length) return memo[id] = {id, value: null, rows: []};
+      const items = rows.map(r => {
+        if (RID.has(r.phan_tu)) { const sub = rule(r.phan_tu); return {r, x: sub.value, sub}; }
+        const raw = v[r.phan_tu]; const x = atom(r, raw);
+        const mid = x === null && typeof raw === 'number' && Number.isFinite(raw);
+        return {r, x, raw, mid};
+      });
+      const t = items.filter(i => i.x === true).length, n = items.filter(i => i.x === null).length;
+      const k = rows[0].kieu_nhom;
+      const value = k === 'ALL' ? (items.some(i => i.x === false) ? false : n ? null : true)
+        : k === 'ATLEAST2' ? (t >= 2 ? true : t + n < 2 ? false : null)
+        : (t ? true : n ? null : false);
+      return memo[id] = {id, value, ket_luan: rows[0].ket_luan, cach_dung: rows[0].cach_dung, the: rows[0].the_nguon, items};
+    }
+    const name = id => S[id] ? S[id].ten : id;
+    // Vì sao Có: các dấu hiệu lá đã có, kèm thẻ nguồn
+    const why = res => res.items.filter(i => i.x === true).flatMap(i => i.sub ? why(i.sub) : [{dau_hieu: i.r.phan_tu, ten: name(i.r.phan_tu), gia_tri: i.raw, the: code1(i.r.ghi_chu) || code1(res.the)}]);
+    // Còn thiếu: các dấu hiệu lá chưa khai thác hoặc nằm giữa hai ngưỡng
+    const missing = res => res.items.filter(i => i.x === null).flatMap(i => i.sub ? missing(i.sub) : [{dau_hieu: i.r.phan_tu, ten: name(i.r.phan_tu), ghi_chu: i.mid ? `giá trị ${String(i.raw).replace('.', ',')} nằm giữa hai ngưỡng. ${S[i.r.phan_tu]?.ghi_chu || ''}`.trim() : (S[i.r.phan_tu]?.ghi_chu || '')}]);
+    const uniq = a => a.filter((x, i) => a.findIndex(y => y.dau_hieu === x.dau_hieu) === i);
+    const R = id => rule(id);
+    const soc = R('R-SOC'), p3 = R('R-PD03'), p2 = R('R-PD02'), ng = R('R-NG01');
+    const child = A !== null ? A < 16 : null;
+    const out = {muc: '', the: [], xu_tri: [], ly_do: [], can_kham: [], canh_bao: [], song_song: [], chi_bao: [], ghi_chu: notes,
+      trang_thai: 'Kết quả theo quy tắc trong gói dữ liệu, chưa được thẩm định chuyên môn. Không thay đánh giá của bác sĩ.'};
+    if (p3.value === true) {
+      out.muc = 'SXHD nặng'; out.the.push('PD-03'); out.ly_do = why(p3);
+      if (soc.value === true) out.canh_bao.push('Có dấu hiệu sốc: ' + uniq(why(soc)).map(x => `${x.ten} (${x.the})`).join('; '));
+      out.xu_tri.push('NV-10');
+    } else if (p2.value === true) {
+      out.muc = 'SXHD có dấu hiệu cảnh báo'; out.the.push('PD-02'); out.ly_do = why(p2); out.xu_tri.push('NV-05');
+      if (p3.value === null) { out.canh_bao.push('Chưa loại trừ SXHD nặng: còn dấu hiệu của PD-03 chưa khai thác.'); out.can_kham = uniq(missing(p3)); }
+      if (child === true) { const p4 = R('R-PD04'); if (p4.value === true) out.chi_bao.push({the: 'PD-04', noi_dung: p4.ket_luan + '. Có: ' + uniq(why(p4)).map(x => x.ten).join('; ') + '. Cách kết hợp các dấu hiệu của PD-04 chờ xác minh (V22).'}); }
+    } else if (p2.value === null || p3.value === null) {
+      out.muc = 'Chưa đủ dữ liệu để phân độ'; out.the.push('PD-01');
+      out.can_kham = uniq([...missing(p3), ...missing(p2), ...(ng.value === null ? missing(ng) : [])]);
+    } else if (ng.value === false) {
+      out.muc = 'Chưa đủ tiêu chuẩn nghi SXHD theo NG-01'; out.the.push('NG-01');
+    } else if (ng.value === null) {
+      out.muc = 'Chưa đủ dữ liệu để phân độ'; out.the.push('NG-01', 'PD-01'); out.can_kham = uniq(missing(ng));
+    } else {
+      out.muc = 'SXHD (chưa có dấu hiệu cảnh báo)'; out.the.push('PD-01');
+      const nv = R('R-NV01');
+      if (nv.value === true) { out.noi = 'Nhập viện'; out.xu_tri.push('NV-01'); out.ly_do = why(nv); }
+      else if (nv.value === null) { out.noi = 'Chưa đủ dữ liệu để chọn nơi điều trị'; out.can_kham = uniq(missing(nv)); }
+      else { out.noi = 'Ngoại trú'; out.xu_tri.push('DT-01', 'DT-07', 'DT-09'); }
+    }
+    const par = [...new Set(DR.filter(r => r.cach_dung === 'song_song').map(r => r.rule_id))];
+    for (const id of par) { const x = R(id); if (x.value === true) out.song_song.push({the: code1(x.the), noi_dung: x.ket_luan}); }
+    out.song_song.sort((a, b) => (b.the === 'CT-09') - (a.the === 'CT-09'));   // CT-09 hiện trước (bước 0)
+    out.quy_tac = Object.fromEntries(Object.values(memo).map(x => [x.id, x.value]));
+    return out;
+  }
+  return {evaluate};
+})();
+</script>
+<script>
+{
+const D = /*__DATA__*/null;
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();
+const nf = (x, d=0) => Number.isFinite(x) ? x.toLocaleString('vi-VN',{maximumFractionDigits:d}) : '–';
+const num = v => { if (v === null || v === undefined || v === '') return NaN; return Number(String(v).replace(',', '.')); };
+
+const cards = D.the;
+const byCode = Object.fromEntries(cards.map(c => [c.ma_the, c]));
+const steps = D.buoc;
+const dec = Object.fromEntries(D.quyet_dinh.map(q => [q.ma, q]));
+const GROUPS = ['Người lớn','Trẻ em','Nhũ nhi','Người cao tuổi','Có bệnh nền','Có thai','Đái tháo đường'];
+const st = { step: 1, q: '', who: new Set(), hit: null };
+
+// --- meta
+{
+  const m = D._meta, t = new Date(m.modified);
+  const when = t.toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh',hour:'2-digit',minute:'2-digit',day:'2-digit',month:'2-digit',year:'numeric'});
+  $('#meta').innerHTML = `Theo QĐ 3848/QĐ-BYT ngày 08/12/2026 · ${cards.length} thẻ · dữ liệu lấy từ <a href="https://docs.google.com/spreadsheets/d/${esc(m.file_id)}/edit">bảng Google Sheets</a>, bản lúc ${esc(when)}${D._pack ? ` · gói dữ liệu ${esc(D._pack.version)}${D._tests ? `, ${Object.values(D._tests.results).filter(x => x.status === 'Đạt').length}/${Object.keys(D._tests.results).length} test đạt` : ''}` : ''}`;
+}
+
+// --- patient
+const P = () => ({ A: num($('#age').value), W: num($('#wt').value), H: num($('#ht').value), sex: $('#sex').value });
+// Giới hạn nhập liệu (trùng min/max của ô nhập), không phải ngưỡng lâm sàng
+const okA = a => Number.isFinite(a) && a >= 0 && a <= 120;
+function badInput(p){
+  const r = [];
+  if (Number.isFinite(p.A) && !okA(p.A)) r.push('tuổi phải từ 0 đến 120 năm');
+  if (Number.isFinite(p.W) && !(p.W > 0 && p.W <= 300)) r.push('cân nặng phải lớn hơn 0 và không quá 300 kg');
+  if (Number.isFinite(p.H) && !(p.H > 0 && p.H <= 250)) r.push('chiều cao phải lớn hơn 0 và không quá 250 cm');
+  return r;
+}
+const isChild = p => okA(p.A) ? p.A < 16 : null; // trẻ em < 16 tuổi [BYT tr.41]
+
+function whoChips(){
+  $('#who').innerHTML = '<span>Đối tượng:</span>' + GROUPS.map(g => `<button type="button" data-g="${esc(g)}" aria-pressed="${st.who.has(g)}">${esc(g)}</button>`).join('') + '<span class="mut" id="whohint"></span>';
+  $('#whohint').textContent = st.who.size ? 'Hiện thẻ "Tất cả" và thẻ của đối tượng đã chọn' : 'Chưa chọn: hiện mọi thẻ';
+}
+$('#who').addEventListener('click', e => {
+  const b = e.target.closest('button[data-g]'); if (!b) return;
+  const g = b.dataset.g; st.who.has(g) ? st.who.delete(g) : st.who.add(g);
+  whoChips(); renderCards();
+});
+function autoWho(){
+  const p = P();
+  if (!Number.isFinite(p.A)) return;
+  st.who.delete('Người lớn'); st.who.delete('Trẻ em'); st.who.delete('Người cao tuổi'); st.who.delete('Nhũ nhi');
+  if (!okA(p.A)) { whoChips(); return; }
+  st.who.add(p.A < 16 ? 'Trẻ em' : 'Người lớn');
+  if (p.A <= 1) st.who.add('Nhũ nhi'); // nhũ nhi ≤ 12 tháng (thẻ NG-04)
+  if (p.A >= 60) st.who.add('Người cao tuổi'); // ngưỡng tuổi cao BYT ≥ 60 (tab gioi_thieu)
+  whoChips();
+}
+
+// --- cards
+const linkCodes = s => esc(s).replace(/\b([A-Z]{2}-\d{2})\b/g, (m, c) => byCode[c] ? `<button type="button" class="lk" data-go="${c}">${c}</button>` : m);
+function cardHTML(c, showStep){
+  const inf = c.nhan_suy_ra || c.nguon_loai === 'Suy ra';
+  const d = c.quyet_dinh ? String(c.quyet_dinh).split(/[;,]\s*/).map(x => dec[x]).filter(Boolean) : [];
+  const rel = c.the_lien_quan ? String(c.the_lien_quan).split(/[;,]\s*/).filter(Boolean) : [];
+  return `<article class="card${inf?' inf':''}${st.hit===c.ma_the?' hit':''}" id="c-${esc(c.ma_the)}">
+    <div class="top"><span class="code">${esc(c.ma_the)}</span>
+      ${inf ? `<span class="tag f">${esc(c.nhan_suy_ra || '[Suy ra]')}</span>` : ''}
+      <span class="tag">${esc(c.doi_tuong || 'Tất cả')}</span>
+      ${showStep ? `<span class="stp">Bước ${esc(c.buoc)} · ${esc(c.ten_buoc)}</span>` : ''}</div>
+    <p><span class="k">NẾU</span>${linkCodes(c.neu)}</p>
+    <p><span class="k t">THÌ</span>${linkCodes(c.thi)}</p>
+    ${rel.length ? `<p class="mut">Thẻ liên quan: ${rel.map(r => byCode[r] ? `<button type="button" class="lk" data-go="${esc(r)}">${esc(r)}</button>` : esc(r)).join(' ')}</p>` : ''}
+    <div class="src"><span>Nguồn: <strong>${esc(c.nguon)}</strong></span>${c.trang_byt ? `<span>Trang BYT: <strong>${esc(c.trang_byt)}</strong></span>` : ''}<span>${esc(c.trang_thai)}</span></div>
+    ${inf ? `<p class="mut">Nội dung do mình suy luận, không có trong hướng dẫn của BYT; BYT chỉ nêu tên bệnh cần phân biệt [BYT tr.14].</p>` : ''}
+    ${d.map(q => `<details><summary>Quyết định ${esc(q.ma)} (chốt ${esc(q.ngay_chot)})</summary>${esc(q.noi_dung)}</details>`).join('')}
+  </article>`;
+}
+const whoOf = c => String(c.doi_tuong || 'Tất cả').split(/;\s*/).map(x => x.trim()).filter(Boolean);
+const fits = c => { const g = whoOf(c); return !st.who.size || g.includes('Tất cả') || g.some(x => st.who.has(x)); };
+function railHTML(){
+  $('#rail').innerHTML = steps.map(s => {
+    const n = cards.filter(c => c.buoc == s.buoc && fits(c)).length;
+    return `<button type="button" data-s="${esc(s.buoc)}" aria-pressed="${!st.q && st.step == s.buoc}"><b>${esc(s.buoc)}</b><span>${esc(s.ten_buoc)}</span><small>${n} thẻ</small></button>`;
+  }).join('');
+}
+$('#rail').addEventListener('click', e => { const b = e.target.closest('button[data-s]'); if (!b) return; st.step = +b.dataset.s; st.q = ''; $('#q').value=''; st.hit = null; renderCards(); });
+function renderCards(){
+  railHTML();
+  $('#clr').hidden = !st.q;
+  let html = '';
+  if (st.q) {
+    const terms = norm(st.q).split(/\s+/).filter(Boolean);
+    const list = cards.filter(c => fits(c) && terms.every(t => norm([c.ma_the,c.neu,c.thi,c.doi_tuong,c.ten_buoc,c.muc_do,c.nguon].join(' ')).includes(t)));
+    html = `<h2>${list.length} thẻ khớp "${esc(st.q)}"</h2>` + (list.length ? `<div class="cards">${list.map(c => cardHTML(c, true)).join('')}</div>` : `<div class="empty">Không thẻ nào khớp. Thử từ khác, hoặc bỏ bớt đối tượng đã chọn.</div>`);
+  } else {
+    const s = steps.find(x => x.buoc == st.step);
+    const list = cards.filter(c => c.buoc == st.step && fits(c));
+    html = `<h2>Bước ${esc(s.buoc)}. ${esc(s.ten_buoc)}</h2>` + (s.ghi_chu ? `<div class="note">${linkCodes(s.ghi_chu)}</div>` : '');
+    if (st.step == 6) {
+      const groups = [...new Set(list.map(c => c.muc_do))];
+      html += groups.map(g => `<h3>${esc(g)}</h3><div class="cards">${list.filter(c => c.muc_do === g).map(c => cardHTML(c)).join('')}</div>`).join('');
+    } else {
+      html += `<div class="cards">${list.map(c => cardHTML(c)).join('')}</div>`;
+    }
+    if (!list.length) html += `<div class="empty">Bước này không có thẻ cho đối tượng đã chọn.</div>`;
+    const hid = cards.filter(c => c.buoc == st.step).length - list.length;
+    if (hid > 0) html += `<p class="mut">Đang ẩn ${hid} thẻ của đối tượng khác.</p>`;
+  }
+  $('#stepbox').innerHTML = html;
+}
+function go(code){
+  const c = byCode[code]; if (!c) return;
+  location.hash = 'the';
+  if (!fits(c)) { st.who.clear(); whoChips(); }
+  st.q = ''; $('#q').value = ''; st.step = c.buoc; st.hit = code;
+  show('the'); renderCards();
+  requestAnimationFrame(() => document.getElementById('c-' + code)?.scrollIntoView({block:'start'}));
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) go(b.dataset.go); });
+let qt; $('#q').addEventListener('input', e => { clearTimeout(qt); qt = setTimeout(() => { st.q = e.target.value.trim(); st.hit = null; renderCards(); }, 120); });
+$('#clr').addEventListener('click', () => { st.q=''; $('#q').value=''; renderCards(); $('#q').focus(); });
+
+// --- formulas from the sheet (only digits, variables and arithmetic allowed)
+function evalF(expr, vars){
+  let e = String(expr).trim();
+  if (!/^[0-9WHAIB.+\-*/()<=>& ]+$/.test(e)) return NaN;
+  e = e.replace(/(\d+(?:\.\d+)?)\s*(<=|<)\s*W\s*(<=|<)\s*(\d+(?:\.\d+)?)/, '$1$2W&&W$3$4');
+  try { return Function('W','H','A','IBW', '"use strict";return (' + e + ')')(vars.W, vars.H, vars.A, vars.IBW); } catch { return NaN; }
+}
+const src = (s, p) => `<span class="mut">Nguồn: ${esc(s)}${p && !String(s).includes(String(p)) ? ' · trang ' + esc(p) : ''}</span>`;
+
+function renderLieu(){
+  const p = P(), child = isChild(p), W = p.W, hasW = Number.isFinite(W) && W > 0;
+  const errs = badInput(p);
+  if (errs.length) { $('#v-lieu').innerHTML = `<h2>Liều và dịch theo cân nặng</h2><div class="warn"><strong>Đã khóa mọi phép tính</strong> vì số nhập chưa hợp lệ: ${errs.map(esc).join('; ')}. Đây là giới hạn nhập liệu để chặn lỗi gõ, không phải ngưỡng lâm sàng. Sửa lại số ở trên để tính tiếp.</div>`; return; }
+  const para = D.thuoc.find(t => t.nl_lieu_min_mg != null || t.te_lieu_min_mg_kg != null);
+  let h = `<h2>Liều và dịch theo cân nặng</h2><p class="mut">Chỉ dùng số trong bảng thẻ. ${hasW ? `Đang tính cho cân nặng <strong>${nf(W,1)} kg</strong>${Number.isFinite(p.A) ? `, ${nf(p.A,1)} tuổi (${child ? 'trẻ em' : 'người lớn'})` : ', chưa nhập tuổi nên hiện cả người lớn và trẻ em'}.` : 'Nhập cân nặng ở trên để tính.'}</p>`;
+
+  // Paracetamol
+  h += `<div class="grid2"><div class="calc"><h3>${esc(para.thuoc)}</h3><p class="mut">${esc(para.ghi_chu)}</p>`;
+  if (child !== false) {
+    h += `<p><span class="k">Trẻ em</span>${esc(para.tre_em)}</p>`;
+    if (hasW) {
+      const rlo = W*para.te_lieu_min_mg_kg, rhi = W*para.te_lieu_max_mg_kg, rmx = W*para.te_toi_da_mg_kg_24h;
+      const cap1 = para.nl_lieu_max_mg, capD = para.nl_toi_da_mg_ngay;
+      const lo = Math.min(rlo, cap1), hi = Math.min(rhi, cap1), mx = Math.min(rmx, capD);
+      const capped = rhi > cap1 || rmx > capD;
+      h += `<div class="big">${nf(lo) === nf(hi) ? nf(hi) : nf(lo) + '–' + nf(hi)} <small>mg/lần${rhi > cap1 ? ' (đã giới hạn)' : ''}</small></div>
+        <div class="row"><span>Cách nhau</span><span class="v">${nf(para.khoang_cach_min_gio)}–${nf(para.khoang_cach_max_gio)} giờ</span></div>
+        <div class="row"><span>Tối đa trong 24 giờ</span><span class="v">${nf(mx)} mg${rmx > capD ? ' (đã giới hạn)' : ''}</span></div>
+        <div class="row"><span>Cách tính</span><span>${nf(W,1)} kg × ${nf(para.te_lieu_min_mg_kg)}–${nf(para.te_lieu_max_mg_kg)} mg/kg = ${nf(rlo)}–${nf(rhi)} mg/lần; ${nf(W,1)} × ${nf(para.te_toi_da_mg_kg_24h)} mg/kg = ${nf(rmx)} mg/24 giờ</span></div>`;
+      if (capped) h += `<div class="warn"><strong>Đã giới hạn ở liều người lớn</strong> trong bảng thuốc: ${nf(cap1)} mg/lần, ${nf(capD)} mg/ngày ${esc(para.nguon)}. Liều theo kg vượt mức này. Việc giới hạn là quyết định của bạn ngày 12/12/2026; QĐ 3848 không nêu cách xử lý trường hợp này.</div>`;
+    }
+  }
+  if (child !== true) {
+    h += `<p style="margin-top:12px"><span class="k">Người lớn</span>${esc(para.nguoi_lon)}</p>
+      <div class="row"><span>Mỗi lần</span><span class="v">${nf(para.nl_lieu_min_mg)}–${nf(para.nl_lieu_max_mg)} mg</span></div>
+      <div class="row"><span>Cách nhau</span><span class="v">${nf(para.khoang_cach_min_gio)}–${nf(para.khoang_cach_max_gio)} giờ</span></div>
+      <div class="row"><span>Tối đa mỗi ngày</span><span class="v">${nf(para.nl_toi_da_mg_ngay)} mg</span></div>`;
+  }
+  h += `<div class="row"><span>Dùng khi sốt</span><span class="v">≥ ${nf(para.nguong_sot_c,1)}°C</span></div>${src(para.nguon, para.trang_byt)}</div>`;
+
+  // Oral fluid
+  const ou = D.dich_uong, adultRow = ou.find(r => r.doi_tuong === 'Người lớn'), mult = ou.find(r => r.he_so_nhan);
+  h += `<div class="calc"><h3>Dịch uống mỗi ngày</h3>`;
+  let base = null;
+  if (child !== false) {
+    const band = hasW ? ou.find(r => r.dieu_kien_can_nang && evalF(r.dieu_kien_can_nang, {W}) === true) : null;
+    if (band) { base = evalF(band.cong_thuc_ml_ngay, {W}); h += `<span class="k">${esc(band.doi_tuong)}</span><div class="big">${nf(base)} <small>ml/24 giờ</small></div><div class="row"><span>Công thức</span><span>${esc(band.luong_dich_ngay)}</span></div>${src(band.nguon, band.trang_byt)}`; }
+    else h += ou.filter(r => r.dieu_kien_can_nang).map(r => `<div class="row"><span>${esc(r.doi_tuong)}</span><span>${esc(r.luong_dich_ngay)}</span></div>`).join('') + src(ou[0].nguon, ou[0].trang_byt);
+  }
+  if (child !== true && adultRow) {
+    const m = String(adultRow.cong_thuc_ml_ngay || '').match(/min\s*(\d+).*max\s*(\d+)/);
+    h += `<span class="k" style="margin-top:10px">Người lớn</span><div class="big">${m ? nf(+m[1]) + '–' + nf(+m[2]) : esc(adultRow.luong_dich_ngay)} <small>ml/24 giờ, tối thiểu</small></div>${src(adultRow.nguon, adultRow.trang_byt)}`;
+    if (m && child === false) base = [+m[1], +m[2]];
+  }
+  if (mult) {
+    let v = '';
+    if (Array.isArray(base)) v = `khoảng ${nf(base[0]*mult.he_so_nhan)}–${nf(base[1]*mult.he_so_nhan)} ml/24 giờ`;
+    else if (Number.isFinite(base)) v = `khoảng ${nf(base*mult.he_so_nhan)} ml/24 giờ`;
+    h += `<div class="warn"><strong>${esc(mult.doi_tuong)}:</strong> ${esc(mult.luong_dich_ngay)}${v ? ' → ' + v : ''}. ${src(mult.nguon, mult.trang_byt)}</div>`;
+  }
+  h += `</div></div>`;
+
+  // Weight for IV (adults: adjusted weight when overweight)
+  const cf = Object.fromEntries(D.cong_thuc.map(c => [c.ma, c]));
+  let IBW = NaN, ADJ = NaN;
+  let ibwBad = false;
+  if (Number.isFinite(p.H) && p.sex) {
+    IBW = evalF(cf[p.sex === 'nu' ? 'CN-LT-NU' : 'CN-LT-NAM'].cong_thuc, {H:p.H});
+    if (!(IBW > 0)) { ibwBad = true; IBW = NaN; }
+    else if (hasW && W > IBW) ADJ = evalF(cf['CN-HC'].cong_thuc, {W, IBW});
+  }
+  const ibwLabel = p.sex === 'nam' ? cf['CN-LT-NAM'].ten : p.sex === 'nu' ? cf['CN-LT-NU'].ten : 'Cân nặng lý tưởng';
+  const useAdj = $('#adj')?.checked && child !== true && Number.isFinite(ADJ);
+  const Wiv = useAdj ? ADJ : W;
+  h += `<div class="grid2"><div class="calc"><h3>Cân nặng dùng để tính dịch truyền</h3>`;
+  if (child !== true) {
+    h += `<div class="row"><span>${esc(ibwLabel)}</span><span class="v">${Number.isFinite(IBW) ? nf(IBW,1) + ' kg' : ibwBad ? 'không tính được' : 'cần chiều cao và giới'}</span></div>
+      <div class="row"><span>${esc(cf['CN-HC'].ten)}</span><span class="v">${Number.isFinite(ADJ) ? nf(ADJ,1) + ' kg' : Number.isFinite(IBW) && hasW ? 'không áp dụng' : ibwBad ? 'không tính được' : 'cần cân nặng, chiều cao, giới'}</span></div>
+      <label style="margin-top:10px;display:flex;gap:10px;align-items:center;font-size:15px;color:var(--ink)"><input id="adj" type="checkbox" style="width:22px;height:22px;min-height:0;margin:0" ${useAdj ? 'checked' : ''} ${Number.isFinite(ADJ) ? '' : 'disabled'}> Người lớn thừa cân, béo phì: tính dịch truyền theo cân nặng hiệu chỉnh</label>
+      ${ibwBad ? `<div class="warn">Chiều cao này cho cân nặng lý tưởng bằng hoặc dưới 0 kg, nên trang không tính và không dùng để tính dịch truyền. Khoảng chiều cao áp dụng được cho công thức đang chờ xác minh.</div>` : ''}
+      ${Number.isFinite(IBW) && hasW && W <= IBW ? `<div class="warn">Cân nặng thực không lớn hơn cân nặng lý tưởng, nên không dùng cân nặng hiệu chỉnh. Cân nặng hiệu chỉnh chỉ dùng khi cân nặng thực lớn hơn cân nặng lý tưởng.</div>` : ''}
+      <p class="mut">Công thức: ${D.cong_thuc.filter(c => c.doi_tuong === 'Người lớn').map(c => esc(c.ten) + ' = ' + esc(c.cong_thuc) + ' (' + esc(c.bien) + ')').join('; ')}. ${src(cf['CN-HC'].nguon)}</p>`;
+  }
+  if (child !== false) { const r = D.dich_truyen.find(x => /hiệu chỉnh/.test(x.tinh_huong)); if (r) h += `<p class="mut">Trẻ thừa cân, béo phì: ${esc(r.tre_em)} [BYT ${esc(r.trang_byt)}]. Trang này không tính cân nặng hiệu chỉnh cho trẻ.</p>`; }
+  h += `<div class="big">${Number.isFinite(Wiv) && Wiv > 0 ? nf(Wiv,1) : '–'} <small>kg đang dùng${useAdj ? ' (hiệu chỉnh)' : ''}</small></div></div>`;
+
+  // BP threshold for children
+  const ha = cf['HA-TT-TRE'];
+  if (ha && child !== false) {
+    const m = String(ha.bien).match(/≥\s*10\s*tuổi:\s*(\d+)/);
+    let v = '–';
+    if (Number.isFinite(p.A)) v = p.A < 10 ? nf(evalF(ha.cong_thuc, {A:p.A})) + ' mmHg' : (m ? m[1] + ' mmHg' : esc(ha.bien));
+    h += `<div class="calc"><h3>${esc(ha.ten)}</h3><div class="big">${v}</div><p class="mut">HA tâm thu &lt; ${esc(ha.cong_thuc)} (${esc(ha.bien)}). ${src(ha.nguon)}</p></div>`;
+  }
+  h += `</div>`;
+
+  // IV fluids
+  const rate = s => String(s).split(/[–-]/).map(num);
+  const groups = child === true ? ['Trẻ em'] : child === false ? ['Người lớn'] : ['Người lớn','Trẻ em'];
+  h += `<h3>Dịch truyền theo tình huống</h3><p class="mut">${esc((D.gioi_thieu.find(r => r.muc === 'Dịch truyền') || {}).noi_dung || '')}</p>`;
+  const sits = [...new Set(D.dich_truyen_so.map(r => r.tinh_huong))];
+  h += `<div class="grid2">` + groups.map(g => {
+    const rows = D.dich_truyen_so.filter(r => r.doi_tuong === g);
+    if (!rows.length) return '';
+    return `<div class="calc"><h3>${esc(g)}</h3>` + sits.filter(s => rows.some(r => r.tinh_huong === s)).map(s => {
+      const rs = rows.filter(r => r.tinh_huong === s).sort((a,b) => a.thu_tu - b.thu_tu);
+      return `<p style="margin:12px 0 4px"><strong>${esc(s)}</strong></p>` + rs.map(r => {
+        const rr = rate(r.toc_do_ml_kg), perH = /giờ/.test(r.don_vi);
+        const t = r.thoi_gian_min != null ? (r.thoi_gian_min === r.thoi_gian_max ? `${nf(r.thoi_gian_min)} ${esc(r.don_vi_thoi_gian)}` : `${nf(r.thoi_gian_min)}–${nf(r.thoi_gian_max)} ${esc(r.don_vi_thoi_gian)}`) : 'không ghi thời gian';
+        const calc = Number.isFinite(Wiv) && Wiv > 0 ? rr.map(x => nf(x*Wiv)).join('–') + (perH ? ' ml/giờ' : ' ml') : '';
+        return `<div class="row"><span>${esc(r.thu_tu)}. ${esc(r.toc_do_ml_kg)} ${esc(r.don_vi)} · ${t}${r.ghi_chu ? ' · ' + esc(r.ghi_chu) : ''}</span><span class="v">${calc}</span></div>`;
+      }).join('') + src(rs[0].nguon);
+    }).join('') + `</div>`;
+  }).join('') + `</div>`;
+  h += `<details style="margin-top:12px"><summary>Bảng dịch truyền nguyên văn</summary><div class="scroll"><table class="stack"><thead><tr><th>Tình huống</th><th>Người lớn</th><th>Trẻ em</th><th>Nguồn</th></tr></thead><tbody>${D.dich_truyen.map(r => `<tr><td>${esc(r.tinh_huong)}</td><td>${esc(r.nguoi_lon)}</td><td>${esc(r.tre_em)}</td><td>${esc(r.nguon)}</td></tr>`).join('')}</tbody></table></div></details>`;
+
+  // Other drugs
+  h += `<h3>Thuốc khác trong bảng</h3><div class="scroll"><table class="stack"><thead><tr><th>Thuốc</th><th>Người lớn</th><th>Trẻ em</th><th>Ghi chú</th><th>Nguồn</th><th>Tình trạng</th></tr></thead><tbody>${D.thuoc.filter(t => t !== para).map(t => `<tr><td><strong>${esc(t.thuoc)}</strong></td><td>${esc(t.nguoi_lon)}</td><td>${esc(t.tre_em)}</td><td>${esc(t.ghi_chu)}</td><td>${esc(t.nguon)}</td><td>${esc(t.trang_thai)}</td></tr>`).join('')}</tbody></table></div>`;
+  $('#v-lieu').innerHTML = h;
+}
+document.addEventListener('change', e => { if (e.target.id === 'adj') renderLieu(); });
+
+function renderBang(){
+  let h = `<h2>Quyết định đã chốt</h2><div class="cards">${D.quyet_dinh.map(q => `<article class="card"><div class="top"><span class="code">${esc(q.ma)}</span><span class="stp">chốt ${esc(q.ngay_chot)}</span></div><p>${esc(q.noi_dung)}</p><p class="mut">Áp dụng: ${linkCodes(q.the_ap_dung)}</p></article>`).join('')}</div>`;
+  if (D.so_sanh) h += `<h2>So sánh QĐ 3848, WHO 2025, CDC</h2><div class="scroll"><table class="stack"><thead><tr><th>Nội dung</th><th>QĐ 3848</th><th>WHO 2025</th><th>CDC</th></tr></thead><tbody>${D.so_sanh.map(r => `<tr><td><strong>${esc(r.noi_dung)}</strong></td><td>${esc(r.qd_3848)}</td><td>${esc(r.who_2025)}</td><td>${esc(r.cdc)}</td></tr>`).join('')}</tbody></table></div>`;
+  h += `<h2>Ghi chú chung</h2>${D.gioi_thieu.filter(r => r.noi_dung && !/^(ma_the|nhom|buoc|muc_do|doi_tuong|neu|the_lien|nguon|trang|nhan|quyet|W, H|Cột)/.test(r.muc || '')).map(r => `<p>${r.muc ? `<strong>${esc(r.muc)}:</strong> ` : ''}${esc(r.noi_dung)}</p>`).join('')}`;
+  if (D.Guidelines) h = `<h2>Tài liệu gốc</h2>${D.Guidelines.map(g => `<div class="row"><span><strong>${esc(g.ten_van_ban || g.guideline_id || '')}</strong></span><span>${esc([g.co_quan, g.so_quyet_dinh, g.ngay_ban_hanh && 'ngày ' + g.ngay_ban_hanh, g.tep_goc, g.con_hieu_luc && 'Hiệu lực: ' + g.con_hieu_luc].filter(Boolean).join(' · '))}</span></div>`).join('')}` + h;
+  if (D.Decision_Rules) {
+    const sg = {}; ['Symptoms','Examination','Investigations'].forEach(t => (D[t] || []).forEach(x => sg[x.sign_id] = x));
+    const groups = [...new Set(D.Decision_Rules.map(r => r.rule_id))];
+    const cond = r => { const n = esc(sg[r.phan_tu]?.ten || r.phan_tu); if (r.toan_tu === 'Có') return n; const f = x => esc(String(x).replace('.', ',')); return `${n} ${esc(r.toan_tu)} ${f(r.nguong)}${sg[r.phan_tu]?.don_vi ? ' ' + esc(sg[r.phan_tu].don_vi) : ''}${r.toan_tu_khong ? ` (không khi ${esc(r.toan_tu_khong)} ${f(r.nguong_khong)})` : ''}`; };
+    const KN = {ANY: 'có ít nhất 1 trong', ALL: 'có đủ tất cả', ATLEAST2: 'có ít nhất 2 trong'};
+    h += `<h2>Quy tắc phân độ</h2><p class="mut">Bộ máy quy tắc đọc các dòng dưới đây từ bảng Decision_Rules. Mỗi ngưỡng số đã được kiểm là có trong chữ của thẻ nguồn. Quy tắc chưa được thẩm định chuyên môn.</p><div class="cards">${groups.map(id => { const rs = D.Decision_Rules.filter(r => r.rule_id === id); return `<article class="card" id="rule-${esc(id)}"><div class="top"><span class="code">${esc(id)}</span><span class="stp">${linkCodes(rs[0].the_nguon)}</span></div><p><strong>${esc(rs[0].ket_luan)}</strong> khi ${KN[rs[0].kieu_nhom] || esc(rs[0].kieu_nhom)}:</p><ul>${rs.map(r => `<li>${groups.includes(r.phan_tu) ? `quy tắc ${esc(r.phan_tu)}` : cond(r)}${r.ghi_chu ? ` <span class="mut">(${linkCodes(r.ghi_chu)})</span>` : ''}</li>`).join('')}</ul></article>`; }).join('')}</div>`;
+  }
+  h += `<h2>Ký hiệu nguồn</h2>${D.nguon.map(n => `<div class="row"><span><strong>${esc(n.ma_nguon)}</strong></span><span>${esc(n.mo_ta)}</span></div>`).join('')}`;
+  $('#v-bang').innerHTML = h;
+}
+
+// --- routing
+function renderTong(){
+  const td = cards.filter(c => c.tham_dinh_nguoi).length, dc = cards.filter(c => c.doi_chieu_nguoi).length;
+  const res = D._tests ? Object.values(D._tests.results) : []; const cnt = s => res.filter(x => x.status === s).length;
+  $('#v-tong').innerHTML = `<h2>Tổng quan</h2>
+  <div class="warn"><strong>Hệ thống phục vụ học tập và hỗ trợ tra cứu.</strong> Không thay thế đánh giá của bác sĩ hoặc phác đồ chính thức đã được thẩm định.</div>
+  <p>Nguồn duy nhất: QĐ 3848/QĐ-BYT ngày 08/12/2026. ${cards.length} thẻ lâm sàng, ${(D.Decision_Rules || []).length} dòng quy tắc phân độ, ${['Symptoms','Examination','Investigations'].reduce((a, t) => a + (D[t] || []).length, 0)} dấu hiệu.</p>
+  <h2>Trạng thái nội dung</h2>
+  <div class="row"><span><strong>Đã chốt</strong></span><span>Bạn đã thống nhất nội dung thẻ.</span></div>
+  <div class="row"><span><strong>Đã đối chiếu nguồn</strong></span><span>Đã so từng chữ với trang PDF của QĐ 3848. Hiện có ${dc} thẻ.</span></div>
+  <div class="row"><span><strong>Đã thẩm định chuyên môn</strong></span><span>Chỉ bác sĩ thẩm định đánh dấu. Hiện có ${td} thẻ.</span></div>
+  <div class="row"><span><strong>Đã kiểm thử</strong></span><span>Có ca kiểm thử chạy đạt. Chạy đúng không có nghĩa là đã thẩm định.</span></div>
+  ${res.length ? `<p class="mut">Lần kiểm thử gần nhất: ${cnt('Đạt')} đạt, ${cnt('Chưa đạt')} chưa đạt, ${cnt('Chờ xác minh')} chờ xác minh, ${cnt('Chưa chạy')} chưa chạy.</p>` : ''}
+  <h2>Phân hệ</h2>
+  <div class="row"><span><a href="#the">Học guideline</a></span><span>Thẻ theo 7 bước, lọc theo đối tượng, tìm kiếm.</span></div>
+  <div class="row"><span><a href="#lieu">Máy tính</a></span><span>Liều thuốc và dịch theo cân nặng, có khóa khi thiếu hoặc sai số liệu.</span></div>
+  <div class="row"><span><a href="#bang">Nguồn tài liệu</a></span><span>Tài liệu gốc, quyết định đã chốt, quy tắc phân độ, ký hiệu nguồn.</span></div>
+  <div class="row"><span><a href="#kham">Khám theo ca</a></span><span>Nhập dấu hiệu của một ca giả định, trang phân độ theo quy tắc và chỉ ra ô còn thiếu.</span></div>
+  <div class="row"><span><a href="#mophong">Mô phỏng ca bệnh</a></span><span>Đi qua một ca giả lập theo từng mốc, chọn xử trí, xem đáp án theo thẻ và đối chiếu quy tắc.</span></div>
+  <div class="row"><span>Kiểm tra, Ôn tập</span><span>Làm ở các giai đoạn sau.</span></div>`;
+}
+// --- Khám theo ca (giai đoạn 3): ô nhập lấy từ bảng dấu hiệu, nhóm theo quy tắc; kết luận do DengueRules trả về
+const kham = { v: {} };   // chỉ giữ trong bộ nhớ, đóng trang là mất
+const KHAM_GROUPS = [
+  ['R-SOC', 'Bước 0. Sàng lọc sốc', 'Làm trước mọi bước khác.', ['S-CHENBETA']],
+  ['R-NG01', 'Bước 1. Có nghi SXHD không (NG-01)', '', []],
+  ['R-PD03', 'Bước 2. Dấu hiệu SXHD nặng (PD-03)', '', []],
+  ['R-PD02', 'Bước 3. Dấu hiệu cảnh báo (PD-02)', '', []],
+  ['R-PD04', 'Bước 4. Trẻ có dấu hiệu cảnh báo (PD-04)', 'Chỉ dùng cho trẻ em.', []],
+  ['R-NV01', 'Bước 5. Chọn nơi điều trị (NV-01)', 'Chỉ cần khi đã phân độ PD-01.', ['S-BENHNEN']],
+];
+function khamSigns(){
+  const S = {}; ['Symptoms','Examination','Investigations'].forEach(t => (D[t] || []).forEach(s => S[s.sign_id] = s));
+  const DR = D.Decision_Rules || [], RID = new Set(DR.map(r => r.rule_id)), seen = new Set();
+  const leaves = id => DR.filter(r => r.rule_id === id).flatMap(r => RID.has(r.phan_tu) ? (r.phan_tu === 'R-SOC' ? [] : leaves(r.phan_tu)) : [r.phan_tu]);
+  return KHAM_GROUPS.map(([rid, title, hint, extra]) => {
+    let ids = [...leaves(rid), ...extra].filter(id => S[id] && !seen.has(id));
+    if (rid === 'R-SOC') { const first = ['E-CRT', 'E-PI', 'E-HATT', 'E-HATTR', 'E-HIEUAP', 'E-TUTHA'].filter(id => S[id]); ids = [...first, ...ids.filter(id => !first.includes(id))]; }
+    ids = ids.filter(id => !seen.has(id)); ids.forEach(id => seen.add(id));
+    return {rid, title, hint, signs: ids.map(id => S[id])};
+  }).filter(g => g.signs.length);
+}
+function khamInput(s){
+  const id = esc(s.sign_id), val = kham.v[s.sign_id];
+  const note = s.ghi_chu ? `<span class="mut">${linkCodes(s.ghi_chu)}</span>` : '';
+  const src = `<span class="mut">${linkCodes(s.the_nguon)}</span>`;
+  if (s.kieu === 'suy_ra') {
+    let shown = 'tự tính';
+    if (s.sign_id === 'E-HIEUAP') { const a = kham.v['E-HATT'], b = kham.v['E-HATTR']; shown = Number.isFinite(a) && Number.isFinite(b) ? `${nf(a - b)} mmHg` : 'cần HA tối đa và tối thiểu'; }
+    if (s.sign_id === 'S-NHUNHI' || s.sign_id === 'S-TUOI60') { const A = num($('#age').value); shown = Number.isFinite(A) && A >= 0 && A < 130 ? ((s.sign_id === 'S-NHUNHI' ? A <= 1 : A >= 60) ? 'Có (theo tuổi)' : 'Không (theo tuổi)') : 'cần nhập tuổi ở trên'; }
+    return `<div class="kq" data-sign="${id}"><div><strong>${esc(s.ten)}</strong> ${src}<br>${note}</div><div class="v">${esc(shown)}</div></div>`;
+  }
+  if (s.kieu === 'so') return `<div class="kq" data-sign="${id}"><div><label for="k-${id}">${esc(s.ten)}${s.don_vi ? ` (${esc(s.don_vi)})` : ''}</label>${src} ${note}</div><input id="k-${id}" data-num="${id}" type="number" inputmode="decimal" step="any" min="0" placeholder="Chưa đo" value="${Number.isFinite(val) ? val : ''}"></div>`;
+  const b = (x, t) => `<button type="button" data-tri="${id}" data-x="${x}" aria-pressed="${(x === 'co' && val === true) || (x === 'khong' && val === false) || (x === 'chua' && val === undefined)}">${t}</button>`;
+  return `<div class="kq" data-sign="${id}"><div><strong id="kl-${id}">${esc(s.ten)}</strong> ${src}<br>${note}</div><div class="tri" role="group" aria-labelledby="kl-${id}">${b('co', 'Có')}${b('khong', 'Không')}${b('chua', 'Chưa khai thác')}</div></div>`;
+}
+function khamResult(){
+  const A = num($('#age').value);
+  const o = window.DengueRules.evaluate(D, {tuoi: Number.isFinite(A) && A >= 0 && A < 130 ? A : undefined, v: kham.v});
+  const cardLine = c => byCode[c] ? `<li><button type="button" class="lk" data-go="${esc(c)}">${esc(c)}</button> ${esc(byCode[c].thi)}</li>` : '';
+  const severe = /nặng/.test(o.muc), unsure = /Chưa đủ/.test(o.muc);
+  let h = '';
+  h += o.song_song.filter(x => x.the === 'CT-09').map(x => `<div class="warn"><strong>${esc(x.the)}:</strong> ${esc(x.noi_dung)}</div>`).join('');
+  h += o.canh_bao.map(x => `<div class="warn"><strong>${esc(x)}</strong></div>`).join('');
+  h += `<div class="kres${severe ? ' sev' : ''}"><span class="k">Phân độ hiện tại</span><div class="big">${esc(o.muc)}</div>${o.noi ? `<p><span class="k">Nơi điều trị</span><strong>${esc(o.noi)}</strong></p>` : ''}${o.the.length ? `<p class="mut">Thẻ: ${o.the.map(c => `<button type="button" class="lk" data-go="${esc(c)}">${esc(c)}</button>`).join(' ')}</p>` : ''}</div>`;
+  if (o.xu_tri.length) h += `<h3>Xử trí theo thẻ</h3><ul class="kl">${o.xu_tri.map(cardLine).join('')}</ul>`;
+  if (o.ly_do.length) h += `<h3>Vì sao</h3><ul class="kl">${o.ly_do.filter((x, i, a) => a.findIndex(y => y.dau_hieu === x.dau_hieu) === i).map(x => `<li>${esc(x.ten)}${typeof x.gia_tri === 'number' ? `: ${esc(String(x.gia_tri).replace('.', ','))}` : ''} ${x.the ? `<button type="button" class="lk" data-go="${esc(x.the)}">${esc(x.the)}</button>` : ''}</li>`).join('')}</ul>`;
+  o.chi_bao.forEach(x => h += `<div class="warn"><strong>Xem <button type="button" class="lk" data-go="${esc(x.the)}">${esc(x.the)}</button>:</strong> ${esc(x.noi_dung)}</div>`);
+  const others = o.song_song.filter(x => x.the !== 'CT-09');
+  if (others.length) h += `<h3>Thẻ cần xem cùng</h3><ul class="kl">${others.map(x => `<li><button type="button" class="lk" data-go="${esc(x.the)}">${esc(x.the)}</button> ${esc(x.noi_dung)}</li>`).join('')}</ul>`;
+  if (o.can_kham.length) h += `<h3>Còn thiếu để kết luận (${o.can_kham.length})</h3><ul class="kl">${o.can_kham.map(x => `<li><button type="button" class="lk" data-jump="${esc(x.dau_hieu)}">${esc(x.ten)}</button>${x.ghi_chu ? ` <span class="mut">${esc(x.ghi_chu)}</span>` : ''}</li>`).join('')}</ul>`;
+  o.ghi_chu.forEach(x => h += `<p class="mut">${esc(x)}</p>`);
+  h += `<p class="mut">${esc(o.trang_thai)} Kết quả không dùng xác suất phần trăm.${unsure ? ' Ô Chưa khai thác không được tính là Không.' : ''}</p>`;
+  $('#kres').innerHTML = h;
+}
+function renderKham(){
+  if (!$('#kres')) {
+    const G = khamSigns();
+    $('#v-kham').innerHTML = `<h2>Khám theo ca</h2><div class="note" style="white-space:normal"><strong>Ca giả định, không nhập thông tin định danh người bệnh.</strong> Dữ liệu chỉ nằm trong trang này và mất khi đóng trang. Tuổi lấy từ ô Tuổi ở trên.</div>
+    <div class="kgrid"><aside class="kside" aria-live="polite" aria-label="Kết luận"><div id="kres"></div></aside><div class="kmain">${G.map(g => `<section class="kg" aria-label="${esc(g.title)}"><h3>${esc(g.title)} <span class="stp">${linkCodes(((D.Decision_Rules || []).find(r => r.rule_id === g.rid) || {}).the_nguon || '')}</span></h3>${g.hint ? `<p class="mut">${esc(g.hint)}</p>` : ''}${g.signs.map(khamInput).join('')}</section>`).join('')}
+    <p><button type="button" id="knew">Bắt đầu ca mới</button></p></div></div>`;
+  } else {
+    const all = khamSigns().flatMap(g => g.signs); document.querySelectorAll('#v-kham .kq').forEach(el => { const s = all.find(x => x.sign_id === el.dataset.sign); if (s && s.kieu === 'suy_ra') el.outerHTML = khamInput(s); });
+  }
+  khamResult();
+}
+function khamReset(){ kham.v = {}; if ($('#kres')) { $('#v-kham').innerHTML = ''; } if (!$('#v-kham').hidden) renderKham(); }
+$('#v-kham').addEventListener('click', e => {
+  const t = e.target.closest('button[data-tri]');
+  if (t) { const id = t.dataset.tri, x = t.dataset.x; if (x === 'chua') delete kham.v[id]; else kham.v[id] = x === 'co';
+    t.parentElement.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === t))); renderKham(); return; }
+  const j = e.target.closest('button[data-jump]');
+  if (j) { const el = document.querySelector(`#v-kham .kq[data-sign="${CSS.escape(j.dataset.jump)}"]`); if (el) { if (el.scrollIntoView) el.scrollIntoView({block: 'center'}); (el.querySelector('button,input') || el).focus(); } return; }
+  if (e.target.closest('#knew')) khamReset();
+});
+$('#v-kham').addEventListener('input', e => {
+  const i = e.target.closest('input[data-num]'); if (!i) return;
+  const x = num(i.value); if (Number.isFinite(x) && x >= 0) kham.v[i.dataset.num] = x; else delete kham.v[i.dataset.num];
+  renderKham();
+});
+// --- Mô phỏng ca bệnh (giai đoạn 4): ca giả lập theo mốc; mốc sau chỉ mở khi người học bấm, không theo đồng hồ
+const sim = { id: null, moc: 0, chon: {} };   // chỉ giữ trong bộ nhớ
+const simCases = () => D.Clinical_Cases || [];
+const simSteps = id => (D.Case_Steps || []).filter(s => s.case_id === id).sort((a, b) => +a.moc - +b.moc);
+const splitCodes = t => String(t || '').split(';').map(x => x.trim()).filter(Boolean);
+function simValues(id, upto){
+  const S = {}; ['Symptoms','Examination','Investigations'].forEach(t => (D[t] || []).forEach(s => S[s.sign_id] = s));
+  const v = {};
+  for (const st of simSteps(id).slice(0, upto)) {
+    const toks = splitCodes(st.dau_hieu).map(t => t.split('=').map(x => x.trim()));
+    const here = new Set(toks.map(t => t[0]));
+    for (const [k, x] of toks) {
+      if (k === '*') { Object.values(S).filter(s => s.kieu === 'tri' && !(s.sign_id in v) && !here.has(s.sign_id)).forEach(s => v[s.sign_id] = false); continue; }
+      if (!S[k]) continue;
+      v[k] = S[k].kieu === 'so' ? num(x) : x === 'Có';
+    }
+  }
+  return v;
+}
+function simEval(c, upto){ return window.DengueRules.evaluate(D, {tuoi: num(c.tuoi), v: simValues(c.case_id, upto)}); }
+function simCardBox(code){
+  const c = byCode[code]; if (!c) return '';
+  return `<div class="card"><div class="top"><button type="button" class="lk code" data-go="${esc(code)}">${esc(code)}</button>${c.trang_byt ? `<span class="mut">BYT ${esc(/^tr/.test(String(c.trang_byt)) ? c.trang_byt : 'tr.' + c.trang_byt)}</span>` : ''}</div><p><strong>Nếu</strong> ${esc(c.neu)}</p><p><strong>Thì</strong> ${esc(c.thi)}</p></div>`;
+}
+function simDraftNote(c){ return c.trang_thai === 'Đã duyệt' ? `<span class="tag">Đáp án đã duyệt: ${esc(c.nguoi_duyet)}, ${esc(c.ngay_duyet)}</span>` : `<span class="tag r">Ca nháp, đáp án chưa được duyệt</span>`; }
+function renderMophong(){
+  const box = $('#v-mophong');
+  const head = `<h2>Mô phỏng ca bệnh</h2><div class="note" style="white-space:normal"><strong>Ca giả lập, không phải người bệnh thật.</strong> Mỗi mốc chỉ mở khi bạn đã chọn và bấm sang mốc sau; trang không tự chuyển mốc theo thời gian. Kết quả không lưu lại.</div>`;
+  if (!sim.id) {
+    box.innerHTML = head + `<div class="sims">${simCases().map(c => `<div class="card"><div class="top"><strong>${esc(c.tieu_de)}</strong>${simDraftNote(c)}</div><p class="mut">${esc(c.tuoi)} tuổi, ${esc(c.gioi || '')}. ${simSteps(c.case_id).length} mốc.</p><p><button type="button" data-sim="${esc(c.case_id)}">Bắt đầu ca</button></p></div>`).join('') || '<p class="empty">Chưa có ca nào trong gói dữ liệu.</p>'}</div>`;
+    return;
+  }
+  const c = simCases().find(x => x.case_id === sim.id), steps = simSteps(sim.id);
+  let h = head + `<p><button type="button" id="simback">← Danh sách ca</button></p><div class="card"><div class="top"><strong>${esc(c.tieu_de)}</strong>${simDraftNote(c)}</div><p>${esc(c.gioi_thieu)}</p><p class="mut">${esc(c.tuoi)} tuổi, ${esc(c.gioi || '')}</p></div>`;
+  steps.slice(0, sim.moc + 1).forEach((st, i) => {
+    const pick = sim.chon[i], ans = splitCodes(st.dap_an), done = pick !== undefined;
+    h += `<section class="simstep" aria-label="Mốc ${esc(st.moc)}"><h3>Mốc ${esc(st.moc)}. ${esc(st.tieu_de_moc)}</h3><p>${esc(st.dien_bien)}</p><p><strong>${esc(st.cau_hoi)}</strong></p><div class="simopts" role="group" aria-label="Lựa chọn mốc ${esc(st.moc)}">`;
+    h += splitCodes(st.lua_chon).map(code => {
+      const ok = ans.includes(code), me = pick === code;
+      const cls = done ? (ok ? ' ok' : me ? ' bad' : '') : '';
+      return `<button type="button" class="simopt${cls}" data-moc="${i}" data-pick="${esc(code)}" ${done ? 'disabled' : ''} aria-pressed="${me}"><span class="code">${esc(code)}</span> ${esc(byCode[code]?.thi || '')}${done && ok ? ' <strong>(đáp án)</strong>' : ''}${done && me && !ok ? ' <strong>(bạn chọn)</strong>' : ''}</button>`;
+    }).join('') + `</div>`;
+    if (done) {
+      const o = simEval(c, i + 1), right = ans.includes(pick);
+      h += `<div class="simfb ${right ? 'ok' : 'bad'}" role="status"><p><strong>${right ? 'Đúng theo thẻ.' : 'Chưa đúng theo thẻ.'}</strong> Đáp án: ${ans.map(a => `<button type="button" class="lk" data-go="${esc(a)}">${esc(a)}</button>`).join(', ')}.</p>${ans.map(simCardBox).join('')}
+        <p><span class="k">Đối chiếu quy tắc</span> Bộ máy quy tắc phân độ mốc này là <strong>${esc(o.muc)}</strong>${o.noi ? `, nơi điều trị <strong>${esc(o.noi)}</strong>` : ''}.${o.ly_do.length ? ' Căn cứ: ' + o.ly_do.filter((x, j, a) => a.findIndex(y => y.dau_hieu === x.dau_hieu) === j).map(x => esc(x.ten) + (x.the ? ` (${esc(x.the)})` : '')).join('; ') + '.' : ''}</p>
+        ${o.canh_bao.map(x => `<div class="warn">${esc(x)}</div>`).join('')}${o.ghi_chu.map(x => `<p class="mut">${esc(x)}</p>`).join('')}</div>`;
+      if (i === sim.moc) h += i + 1 < steps.length ? `<p><button type="button" id="simnext">Sang mốc ${esc(steps[i + 1].moc)}</button></p>` : '';
+    }
+  });
+  if (Object.keys(sim.chon).length === steps.length) {
+    const right = steps.filter((st, i) => splitCodes(st.dap_an).includes(sim.chon[i])).length;
+    h += `<div class="card"><strong>Hết ca: đúng ${right} trên ${steps.length} mốc.</strong><p class="mut">Kết quả theo thẻ và quy tắc trong gói dữ liệu, chưa được thẩm định chuyên môn. Không thay đánh giá của bác sĩ.</p></div>`;
+  }
+  h += `<p><button type="button" id="simredo">Làm lại ca này</button></p>`;
+  box.innerHTML = h;
+}
+$('#v-mophong').addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t) return;
+  if (t.dataset.sim) { sim.id = t.dataset.sim; sim.moc = 0; sim.chon = {}; renderMophong(); return; }
+  if (t.dataset.pick && !t.disabled) { const i = +t.dataset.moc; if (i === sim.moc && sim.chon[i] === undefined) { sim.chon[i] = t.dataset.pick; renderMophong(); const fb = $('#v-mophong .simfb:last-of-type'); if (fb) fb.focus?.(); } return; }
+  if (t.id === 'simnext') { if (sim.chon[sim.moc] !== undefined) { sim.moc++; renderMophong(); const last = [...document.querySelectorAll('#v-mophong .simstep')].pop(); if (last && last.scrollIntoView) last.scrollIntoView({block: 'start'}); } return; }
+  if (t.id === 'simredo') { sim.moc = 0; sim.chon = {}; renderMophong(); return; }
+  if (t.id === 'simback') { sim.id = null; sim.moc = 0; sim.chon = {}; renderMophong(); }
+});
+const SOON = {kiemtra: ['Kiểm tra', 'Phân hệ này làm ở giai đoạn sau.'], ontap: ['Ôn tập', 'Phân hệ này làm ở giai đoạn sau.']};
+for (const [k, [t, m]] of Object.entries(SOON)) $('#v-' + k).innerHTML = `<h2>${esc(t)}</h2><p class="mut">${esc(m)}</p>`;
+const VIEWS = ['tong','the','kham','lieu','mophong','kiemtra','ontap','bang'];
+function show(v){
+  VIEWS.forEach(x => { $('#v-' + x).hidden = x !== v; $('#t-' + x).toggleAttribute('aria-current', x === v); if (x === v) $('#t-' + x).setAttribute('aria-current','page'); });
+  if (v === 'lieu') renderLieu();
+  if (v === 'bang') renderBang();
+  if (v === 'tong') renderTong();
+  if (v === 'kham') renderKham();
+  if (v === 'mophong') renderMophong();
+}
+const route = () => show(VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'tong');
+window.addEventListener('hashchange', route);
+
+['age','wt','ht','sex'].forEach(id => $('#' + id).addEventListener('input', () => { if (id === 'age') { autoWho(); renderCards(); } if (!$('#v-lieu').hidden) renderLieu(); if (id === 'age' && !$('#v-kham').hidden) renderKham(); }));
+$('#reset').addEventListener('click', () => { ['age','wt','ht'].forEach(id => $('#' + id).value = ''); $('#sex').value = ''; st.who.clear(); st.q=''; $('#q').value=''; st.hit=null; st.step=1; whoChips(); renderCards(); khamReset(); if (!$('#v-lieu').hidden) renderLieu(); });
+
+$('#foot').innerHTML = `Công cụ hỗ trợ tra cứu, không thay quyết định lâm sàng. Mỗi thẻ ghi nguồn và trang PDF của QĐ 3848; thẻ có nhãn [Suy ra] là gợi ý do mình suy luận. Liều và dịch chỉ lấy từ bảng thẻ.`;
+whoChips(); renderCards(); route();
+window.__D = D; window.__evalF = evalF;
+}
+</script>
+</body>
+</html>
