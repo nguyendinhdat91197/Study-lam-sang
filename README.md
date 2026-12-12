@@ -23,6 +23,8 @@ Kiến trúc, mô hình dữ liệu và lộ trình: xem [`docs/KIEN-TRUC.md`](d
 | `build/build_pack.py` | Đọc `benh/dengue/nguon/`, kiểm tra dữ liệu (nguồn, mã thẻ, ngưỡng số phải có trong chữ thẻ…), chặn nếu có lỗi, xuất `pack.json`. |
 | `build/run_tests.js` | Chạy các ca kiểm thử trên trang bằng jsdom. |
 | `engine/` | Bộ máy quy tắc, tách khỏi giao diện: `rule.js` (lõi dùng chung), `danh_gia.js` (đánh giá theo bậc cho mọi bệnh), `dengue.js` (phân độ Dengue). Được nhúng vào trang khi dựng. |
+| `engine/lieu.js` | Bộ máy liều dùng chung: liều theo cân nặng có trần, bảng theo khoảng cân nặng, công thức. Không chứa con số lâm sàng nào. |
+| `thu-vien/biet_duoc.json` | Tên thương mại tham khảo (ngoài tài liệu nguồn), do chủ dự án cung cấp; mỗi dòng ghi nguồn và tình trạng đối chiếu. |
 | `engine/ca.js`, `engine/loi_vao.js` | Hồ sơ ca dùng chung (nhập một lần, giữ trong tab, không có trường định danh) và lối vào theo triệu chứng (tra khái niệm → thẻ, không chẩn đoán). |
 | `build/run_tests_ws.js` | Ca kiểm thử cho hồ sơ ca, ba chế độ và lối vào theo triệu chứng; kết quả ở `data/results_ws.json`. |
 | `build/run_tests_benh.js` | Chạy ca kiểm thử của các bệnh ngoài Dengue (`benh/<bệnh>/ca_kiem_thu.json`); kết quả ở `data/results_benh.json`. Có ca không đạt thì dừng dựng trang. |

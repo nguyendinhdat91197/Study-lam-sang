@@ -44,7 +44,8 @@ Kiểm tra mã không trùng, thẻ liên quan tồn tại, mỗi thẻ có tran
 | `dau_hieu.json` | Các ô nhập (Có / Không / Chưa khai thác, hoặc số đo), mỗi ô trỏ về thẻ nguồn. |
 | `quy_tac.json` | Quy tắc: đếm số mục kiểm soát (DG-01, DG-02, DG-03), dấu hiệu đe dọa tính mạng (KP-08), dấu hiệu kịch phát nặng (KP-07). Mọi ngưỡng số phải có trong chữ thẻ nguồn. |
 | `danh_gia.json` | Ba mục: mức kiểm soát triệu chứng, mức độ cơn kịch phát (mức nặng xét trước), và chọn phác đồ khởi trị. Mỗi mức có `xu_tri`: danh sách thẻ nguồn hiện sau kết luận. |
-| `ca_kiem_thu.json` | 36 ca kiểm thử (điển hình, ngưỡng biên, thiếu dữ liệu, ngoài phạm vi). `sh build/dung.sh` chạy lại tất cả. |
+| `lieu.json` | Mục liều cho tab Máy tính: prednisolone (KP-05, tính theo cân nặng, trần 40 mg), SABA trong cơn (KP-06), ICS-formoterol theo bậc (NL-18, TE-11). Mọi con số phải có trong chữ thẻ nguồn. |
+| `ca_kiem_thu.json` | 48 ca kiểm thử (điển hình, ngưỡng biên, thiếu dữ liệu, ngoài phạm vi). `sh build/dung.sh` chạy lại tất cả. |
 
 Ba điểm là giả định tạm của người soạn, chờ bác sĩ xác minh (đều hiện ghi chú trên trang):
 

@@ -1,7 +1,7 @@
 {
  "hen": {
-  "tong": 36,
-  "dat": 36,
+  "tong": 48,
+  "dat": 48,
   "ca": {
    "TC-HEN-KS-01": {
     "loai": "Điển hình",
@@ -254,6 +254,90 @@
     "status": "Đạt",
     "detail": "",
     "ket_qua": "Chưa chọn mô tả"
+   },
+   "TC-HEN-LIEU-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Trẻ 8 tuổi 15 kg: 15–30 mg/ngày, chưa chạm trần",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ em: tinh 15–30"
+   },
+   "TC-HEN-LIEU-02": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "20 kg: 2 mg/kg đúng bằng trần 40 mg, không tính là vượt",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ em: tinh 20–40"
+   },
+   "TC-HEN-LIEU-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "20,5 kg: vượt trần, cắt ở 40 mg và báo đã giới hạn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ em: tinh 20.5–40"
+   },
+   "TC-HEN-LIEU-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "45 kg: cả hai đầu đều chạm trần 40 mg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ em: tinh 40–40"
+   },
+   "TC-HEN-LIEU-05": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Trẻ 8 tuổi chưa có cân nặng: không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ em: can_can_nang"
+   },
+   "TC-HEN-LIEU-06": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 4 tuổi: ngoài phạm vi sổ tay, không tính",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-HEN-LIEU-07": {
+    "loai": "Điển hình",
+    "mo_ta": "Người lớn 30 tuổi: liều cố định, không nhân cân nặng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Người lớn: co_dinh"
+   },
+   "TC-HEN-LIEU-08": {
+    "loai": "Không điển hình",
+    "mo_ta": "15 tuổi: nguồn không nêu nhóm, hiện cả hai và ghi chú, không tự chọn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ em: tinh 40–40; Người lớn: co_dinh"
+   },
+   "TC-HEN-LIEU-09": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập tuổi: hiện cả hai nhóm",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ em: tinh 25–40; Người lớn: co_dinh"
+   },
+   "TC-HEN-LIEU-10": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "11,9 tuổi: chỉ nhóm trẻ em",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ em: tinh 30–40"
+   },
+   "TC-HEN-LIEU-11": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 18 tuổi: chỉ nhóm người lớn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Người lớn: co_dinh"
+   },
+   "TC-HEN-LIEU-12": {
+    "loai": "Không điển hình",
+    "mo_ta": "Cân nặng 0: coi như chưa có cân nặng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ em: can_can_nang"
    }
   }
  }

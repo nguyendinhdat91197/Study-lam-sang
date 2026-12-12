@@ -10,7 +10,7 @@ Tài liệu này ghi phương án kiến trúc, mô hình dữ liệu và lộ t
 | Knowledge Base (thẻ, bảng) | Dengue: `benh/dengue/nguon/*.json`. Bệnh khác: `benh/<thư mục>/the.json` | Có, cùng khuôn thẻ |
 | Thư viện dùng chung | `thu-vien/*.json`, chỉ mục `thu-vien/chi_muc.json` | Có (giai đoạn B) |
 | Rule Engine | `engine/rule.js` (lõi ba trạng thái, dùng chung), `engine/danh_gia.js` (đánh giá theo bậc cho mọi bệnh có `danh_gia.json`), `engine/dengue.js` (phân độ Dengue) | Có, dùng chung cho Dengue và Hen |
-| Drug / Safety Engine | Máy tính liều trong `build/template.html` | Còn viết riêng cho Dengue (giai đoạn C) |
+| Drug / Safety Engine | `engine/lieu.js`: phép tính liều dùng chung (theo cân nặng có trần, bảng theo khoảng cân nặng, công thức). Mục liều khai báo ở `benh/<bệnh>/lieu.json`; Dengue dùng các bảng `thuoc`, `dich_uong`, `cong_thuc` sẵn có | Có, dùng chung. Dịch truyền theo tình huống và cân nặng hiệu chỉnh của Dengue vẫn hiển thị riêng |
 | Patient State | `engine/ca.js`: hồ sơ ca dùng chung cho mọi tab và mọi bệnh; giữ trong phiên của tab trình duyệt (sessionStorage), đóng tab hoặc bấm Ca mới là mất; không có trường định danh; ba trạng thái Có / Không / Chưa khai thác | Có, dùng chung |
 | Learning Engine | Kiểm tra, Ôn tập, Mô phỏng ca | Có, dùng chung |
 | Review | Tab Duyệt thẻ, `duyet-gui/`, `build/ap_duyet.py`, GitHub Actions | Có cho bệnh ngoài Dengue |
@@ -94,6 +94,8 @@ Một lệnh dựng duy nhất: `sh build/dung.sh`.
 - **Chế độ Điều trị đang trống.** Chỉ hiện thẻ module 09–12 đã được bác sĩ thẩm định; hiện Dengue 0/18, Hen 0/55. Thẻ chưa thẩm định, máy tính liều và quy tắc đánh giá nằm ở chế độ Học tập và Chẩn đoán, có nhãn chỉ dùng để học.
 - **Chỉ mục triệu chứng lập theo từ khóa** (`build/thu_vien.py`), có thể sót thẻ hoặc gắn thừa; chưa qua thẩm định.
 - **Xử trí theo tình trạng (Hen) là ghép thẻ, không phải quy tắc mới.** `danh_gia.json` gắn mỗi mức với danh sách thẻ nguồn (`xu_tri`) và có kiểu `chon` để người dùng tự chọn mô tả của nguồn. Cách ghép do người soạn làm, chưa thẩm định; hiện ở chế độ Chẩn đoán với nhãn chỉ dùng để học.
+- **Tên thương mại nằm ngoài tài liệu nguồn.** `thu-vien/biet_duoc.json` chỉ chứa tên do chủ dự án cung cấp, mỗi dòng ghi nguồn và tình trạng đối chiếu. Trang luôn ghi "ngoài tài liệu nguồn" và nhắc rằng mức liều phụ thuộc hàm lượng, số nhát. Không tự thêm tên thuốc, hàm lượng hay tình trạng lưu hành.
+- **Liều prednisolone cho 12–17 tuổi (Hen):** sổ tay chỉ ghi Người lớn và Trẻ em. Trang hiện cả hai, không tự chọn; chờ bác sĩ xác minh.
 - **Lối vào theo triệu chứng** chỉ liệt kê được bệnh đã có trong hệ thống và bệnh mà nguồn tự nêu; không tự thêm chẩn đoán phân biệt.
 - **Sổ tay GINA là bản tóm tắt**: module 03, 04, 05 của hen mỏng vì nguồn nêu ít, không phải vì soạn thiếu. Bảng độ phủ ở Tổng quan ghi rõ.
 - **Dengue chưa có tab Duyệt thẻ**: trạng thái thẩm định Dengue hiện sửa trong `benh/dengue/nguon/the.json` (cột `tham_dinh_nguoi`, `tham_dinh_ngay`).

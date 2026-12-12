@@ -697,5 +697,243 @@
    "xu_tri": []
   },
   "mo_ta": "Trẻ 8 tuổi nhưng lựa chọn là thẻ người lớn: không nhận, không hiện phác đồ ngoài đối tượng"
+ },
+ {
+  "tc_id": "TC-HEN-LIEU-01",
+  "loai": "Điển hình",
+  "lieu": "L-PRED",
+  "tuoi": 8,
+  "can": 15,
+  "mong_doi": {
+   "ket": "ok",
+   "nhom": [
+    {
+     "doi_tuong": "Trẻ em",
+     "ket": "tinh",
+     "kq_min": 15,
+     "kq_max": 30,
+     "gioi_han": false
+    }
+   ]
+  },
+  "mo_ta": "Trẻ 8 tuổi 15 kg: 15–30 mg/ngày, chưa chạm trần"
+ },
+ {
+  "tc_id": "TC-HEN-LIEU-02",
+  "loai": "Ngưỡng biên",
+  "lieu": "L-PRED",
+  "tuoi": 8,
+  "can": 20,
+  "mong_doi": {
+   "ket": "ok",
+   "nhom": [
+    {
+     "doi_tuong": "Trẻ em",
+     "ket": "tinh",
+     "kq_min": 20,
+     "kq_max": 40,
+     "gioi_han": false
+    }
+   ]
+  },
+  "mo_ta": "20 kg: 2 mg/kg đúng bằng trần 40 mg, không tính là vượt"
+ },
+ {
+  "tc_id": "TC-HEN-LIEU-03",
+  "loai": "Ngưỡng biên",
+  "lieu": "L-PRED",
+  "tuoi": 8,
+  "can": 20.5,
+  "mong_doi": {
+   "ket": "ok",
+   "nhom": [
+    {
+     "doi_tuong": "Trẻ em",
+     "ket": "tinh",
+     "kq_min": 20.5,
+     "kq_max": 40,
+     "gioi_han": true
+    }
+   ]
+  },
+  "mo_ta": "20,5 kg: vượt trần, cắt ở 40 mg và báo đã giới hạn"
+ },
+ {
+  "tc_id": "TC-HEN-LIEU-04",
+  "loai": "Ngưỡng biên",
+  "lieu": "L-PRED",
+  "tuoi": 10,
+  "can": 45,
+  "mong_doi": {
+   "ket": "ok",
+   "nhom": [
+    {
+     "doi_tuong": "Trẻ em",
+     "ket": "tinh",
+     "kq_min": 40,
+     "kq_max": 40,
+     "gioi_han": true
+    }
+   ]
+  },
+  "mo_ta": "45 kg: cả hai đầu đều chạm trần 40 mg"
+ },
+ {
+  "tc_id": "TC-HEN-LIEU-05",
+  "loai": "Thiếu dữ liệu",
+  "lieu": "L-PRED",
+  "tuoi": 8,
+  "mong_doi": {
+   "ket": "ok",
+   "nhom": [
+    {
+     "doi_tuong": "Trẻ em",
+     "ket": "can_can_nang"
+    }
+   ]
+  },
+  "mo_ta": "Trẻ 8 tuổi chưa có cân nặng: không ra số"
+ },
+ {
+  "tc_id": "TC-HEN-LIEU-06",
+  "loai": "Ngoài phạm vi",
+  "lieu": "L-PRED",
+  "tuoi": 4,
+  "can": 16,
+  "mong_doi": {
+   "ket": "ngoai_pham_vi",
+   "nhom": []
+  },
+  "mo_ta": "Trẻ 4 tuổi: ngoài phạm vi sổ tay, không tính"
+ },
+ {
+  "tc_id": "TC-HEN-LIEU-07",
+  "loai": "Điển hình",
+  "lieu": "L-PRED",
+  "tuoi": 30,
+  "can": 70,
+  "mong_doi": {
+   "ket": "ok",
+   "nhom": [
+    {
+     "doi_tuong": "Người lớn",
+     "ket": "co_dinh",
+     "min": 40,
+     "max": 50
+    }
+   ]
+  },
+  "mo_ta": "Người lớn 30 tuổi: liều cố định, không nhân cân nặng"
+ },
+ {
+  "tc_id": "TC-HEN-LIEU-08",
+  "loai": "Không điển hình",
+  "lieu": "L-PRED",
+  "tuoi": 15,
+  "can": 60,
+  "mong_doi": {
+   "ket": "ok",
+   "ghi_chu": true,
+   "nhom": [
+    {
+     "doi_tuong": "Trẻ em",
+     "ket": "tinh",
+     "kq_min": 40,
+     "kq_max": 40,
+     "gioi_han": true
+    },
+    {
+     "doi_tuong": "Người lớn",
+     "ket": "co_dinh",
+     "min": 40,
+     "max": 50
+    }
+   ]
+  },
+  "mo_ta": "15 tuổi: nguồn không nêu nhóm, hiện cả hai và ghi chú, không tự chọn"
+ },
+ {
+  "tc_id": "TC-HEN-LIEU-09",
+  "loai": "Thiếu dữ liệu",
+  "lieu": "L-PRED",
+  "can": 25,
+  "mong_doi": {
+   "ket": "ok",
+   "ghi_chu": false,
+   "nhom": [
+    {
+     "doi_tuong": "Trẻ em",
+     "ket": "tinh",
+     "kq_min": 25,
+     "kq_max": 40,
+     "gioi_han": true
+    },
+    {
+     "doi_tuong": "Người lớn",
+     "ket": "co_dinh",
+     "min": 40,
+     "max": 50
+    }
+   ]
+  },
+  "mo_ta": "Chưa nhập tuổi: hiện cả hai nhóm"
+ },
+ {
+  "tc_id": "TC-HEN-LIEU-10",
+  "loai": "Ngưỡng biên",
+  "lieu": "L-PRED",
+  "tuoi": 11.9,
+  "can": 30,
+  "mong_doi": {
+   "ket": "ok",
+   "ghi_chu": false,
+   "nhom": [
+    {
+     "doi_tuong": "Trẻ em",
+     "ket": "tinh",
+     "kq_min": 30,
+     "kq_max": 40,
+     "gioi_han": true
+    }
+   ]
+  },
+  "mo_ta": "11,9 tuổi: chỉ nhóm trẻ em"
+ },
+ {
+  "tc_id": "TC-HEN-LIEU-11",
+  "loai": "Ngưỡng biên",
+  "lieu": "L-PRED",
+  "tuoi": 18,
+  "can": 60,
+  "mong_doi": {
+   "ket": "ok",
+   "ghi_chu": false,
+   "nhom": [
+    {
+     "doi_tuong": "Người lớn",
+     "ket": "co_dinh",
+     "min": 40,
+     "max": 50
+    }
+   ]
+  },
+  "mo_ta": "Đúng 18 tuổi: chỉ nhóm người lớn"
+ },
+ {
+  "tc_id": "TC-HEN-LIEU-12",
+  "loai": "Không điển hình",
+  "lieu": "L-PRED",
+  "tuoi": 8,
+  "can": 0,
+  "mong_doi": {
+   "ket": "ok",
+   "nhom": [
+    {
+     "doi_tuong": "Trẻ em",
+     "ket": "can_can_nang"
+    }
+   ]
+  },
+  "mo_ta": "Cân nặng 0: coi như chưa có cân nặng"
  }
 ]

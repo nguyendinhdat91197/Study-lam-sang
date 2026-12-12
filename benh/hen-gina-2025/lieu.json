@@ -1,0 +1,68 @@
+[
+ {
+  "ma": "L-PRED",
+  "ten": "Prednisolone đường uống trong cơn kịch phát",
+  "hoat_chat": "prednisolone",
+  "the_nguon": "KP-05",
+  "khi_khong_ro_nhom": "Thẻ nguồn chỉ ghi liều cho Người lớn và Trẻ em, không nêu riêng thanh thiếu niên 12–17 tuổi. Trang hiện cả hai và không tự chọn; chờ bác sĩ xác minh.",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 6–11 tuổi",
+    "nhan": "Trẻ em",
+    "kieu": "theo_can",
+    "the": "KP-05",
+    "min": 1,
+    "max": 2,
+    "don_vi": "mg/kg/ngày",
+    "don_vi_kq": "mg/ngày",
+    "tran": 40,
+    "tran_nguon": "Trần 40 mg có trong thẻ nguồn KP-05.",
+    "cach_dung": "buổi sáng trong 3–5 ngày"
+   },
+   {
+    "doi_tuong": "Người lớn",
+    "kieu": "co_dinh",
+    "the": "KP-05",
+    "min": 40,
+    "max": 50,
+    "don_vi": "mg/ngày",
+    "cach_dung": "buổi sáng trong 5–7 ngày"
+   }
+  ]
+ },
+ {
+  "ma": "L-SABA",
+  "ten": "SABA trong cơn kịch phát nhẹ hoặc trung bình",
+  "hoat_chat": "SABA",
+  "the_nguon": "KP-06",
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "co_dinh",
+    "the": "KP-06",
+    "min": 4,
+    "max": 10,
+    "don_vi": "nhát mỗi lần",
+    "cach_dung": "qua pMDI + buồng đệm, lặp lại mỗi 20 phút, tối đa 3 lần nếu cần"
+   }
+  ]
+ },
+ {
+  "ma": "L-ICSF",
+  "ten": "ICS-formoterol (chỉ AIR, hoặc MART) theo bậc",
+  "hoat_chat": "ICS-formoterol",
+  "the_nguon": "NL-18; TE-11",
+  "nhom": [
+   {
+    "doi_tuong": "Người lớn và thanh thiếu niên",
+    "kieu": "the",
+    "the": "NL-18"
+   },
+   {
+    "doi_tuong": "Trẻ 6–11 tuổi",
+    "kieu": "the",
+    "the": "TE-11"
+   }
+  ]
+ }
+]

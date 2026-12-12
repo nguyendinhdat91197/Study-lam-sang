@@ -1,0 +1,17 @@
+{
+ "_ghi_chu": "Tên thương mại tham khảo, nằm NGOÀI tài liệu hướng dẫn. Mỗi dòng phải ghi ai cung cấp và đã đối chiếu tờ hướng dẫn sử dụng chưa. Không phải khuyến nghị chọn hãng.",
+ "muc": [
+  {
+   "ten": "Symbicort",
+   "hoat_chat": "budesonide-formoterol",
+   "nhom_thuoc": "ICS-formoterol",
+   "tu_khoa": [
+    "budesonide-formoterol",
+    "ICS-formoterol"
+   ],
+   "nguon": "Chủ dự án cung cấp ngày 12/12/2026",
+   "trang_thai": "Chưa đối chiếu tờ hướng dẫn sử dụng",
+   "ghi_chu": "Mức liều thấp, trung bình hay cao phụ thuộc hàm lượng mỗi nhát và số nhát mỗi ngày, không phụ thuộc tên thuốc. Hàm lượng đang lưu hành cần đối chiếu tờ hướng dẫn sử dụng."
+  }
+ ]
+}

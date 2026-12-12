@@ -53,6 +53,14 @@ def khop(kw, s):
     return re.search(r'(?<!\w)' + re.escape(kw) + r'(?!\w)', s, co) is not None
 
 
+# Tên thương mại tham khảo (thu-vien/biet_duoc.json): nằm ngoài tài liệu hướng dẫn, mỗi dòng phải ghi ai cung cấp và đã đối chiếu chưa
+_bd = os.path.join(goc, 'thu-vien', 'biet_duoc.json')
+if os.path.exists(_bd):
+    _loi = []
+    for i, b in enumerate(json.load(open(_bd, encoding='utf-8')).get('muc', []), 1):
+        for k in ('ten', 'hoat_chat', 'tu_khoa', 'nguon', 'trang_thai'):
+            if not b.get(k): _loi.append(f'biet_duoc dòng {i}: thiếu {k}')
+    if _loi: sys.exit('\n'.join(_loi))
 chi_muc = {}
 for ma, e in tv.items():
     if e['loai'] == 'cong_thuc':

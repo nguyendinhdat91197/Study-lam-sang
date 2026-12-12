@@ -57,7 +57,7 @@
  "TC-WS-12": {
   "mo_ta": "Mỗi chế độ chỉ hiện tab của mình cộng Tổng quan",
   "status": "Đạt",
-  "detail": "tong,the,kiemtra,ontap,duyet,bang | tong,danhgia | tong,dieutri | tong,kham"
+  "detail": "tong,the,lieu,kiemtra,ontap,duyet,bang | tong,danhgia | tong,dieutri | tong,kham"
  },
  "TC-WS-13": {
   "mo_ta": "Chế độ Điều trị không hiện thẻ chưa thẩm định (Hen và Dengue)",

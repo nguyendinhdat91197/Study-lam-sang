@@ -110,9 +110,40 @@ if any(k in pack for k in ['dau_hieu', 'quy_tac', 'danh_gia', 'ca_kiem_thu']):
     ids = [t['tc_id'] for t in pack.get('ca_kiem_thu', [])]
     for t in pack.get('ca_kiem_thu', []):
         if ids.count(t['tc_id']) > 1: err.append(f'ca_kiem_thu {t["tc_id"]}: trùng mã')
+        if t.get('lieu'): continue
         if t.get('danh_gia') not in DG: err.append(f'ca_kiem_thu {t["tc_id"]}: đánh giá {t.get("danh_gia")} không có')
         for i in list(t.get('v', {})) + t.get('mong_doi', {}).get('thieu', []):
             if i not in S: err.append(f'ca_kiem_thu {t["tc_id"]}: dấu hiệu {i} không có')
+# Mục liều (lieu.json): mọi con số phải có trong chữ của thẻ nguồn; mục tính theo cân nặng phải có đủ bốn loại ca kiểm thử.
+if pack.get('lieu'):
+    chu_the = {c['ma_the']: c['neu'] + ' ' + c['thi'] for c in the}
+    nhom_tuoi = {r['nhom'] for r in (pack.get('cau_hinh') or {}).get('quy_tac_tuoi', [])} | {'Tất cả'}
+    co_so = lambda x, txt: re.search(r'(?<![\d,])' + re.escape(str(int(x)) if float(x).is_integer() else str(x).replace('.', ',')) + r'(?![\d,])', txt)
+    ma_lieu = [m.get('ma') for m in pack['lieu']]
+    for m in pack['lieu']:
+        w = f'lieu {m.get("ma")}'
+        if ma_lieu.count(m.get('ma')) > 1: err.append(f'{w}: trùng mã')
+        for k in ('ma', 'ten', 'the_nguon', 'nhom'):
+            if not m.get(k): err.append(f'{w}: thiếu {k}')
+        for g in m.get('nhom', []):
+            c = g.get('the')
+            if c not in chu_the: err.append(f'{w}: thẻ {c} không tồn tại'); continue
+            if c not in re.split(r';\s*', m.get('the_nguon', '')): err.append(f'{w}: thẻ {c} không nằm trong the_nguon')
+            if g.get('doi_tuong') not in nhom_tuoi: err.append(f'{w}: nhóm {g.get("doi_tuong")} không có trong cau_hinh.quy_tac_tuoi')
+            if g.get('kieu') not in ('theo_can', 'co_dinh', 'the'): err.append(f'{w}: kiểu {g.get("kieu")} không hợp lệ')
+            if g.get('kieu') in ('theo_can', 'co_dinh'):
+                for k in ('min', 'max') + (('tran',) if 'tran' in g else ()):
+                    if not isinstance(g.get(k), (int, float)): err.append(f'{w}: {k} phải là số')
+                    elif not co_so(g[k], chu_the[c]): err.append(f'{w}: số {g[k]} ({k}) không có trong chữ của thẻ {c}')
+                if not g.get('don_vi'): err.append(f'{w}: thiếu đơn vị')
+                if g.get('cach_dung') and g['cach_dung'] not in chu_the[c]: err.append(f'{w}: cách dùng "{g["cach_dung"]}" không phải chữ của thẻ {c}')
+                if 'tran' in g and not g.get('tran_nguon'): err.append(f'{w}: có trần liều thì phải ghi tran_nguon')
+        if any(g.get('kieu') == 'theo_can' for g in m.get('nhom', [])):
+            co = {t['loai'] for t in pack.get('ca_kiem_thu', []) if t.get('lieu') == m.get('ma')}
+            thieu = {'Điển hình', 'Ngưỡng biên', 'Thiếu dữ liệu', 'Ngoài phạm vi'} - co
+            if thieu: err.append(f'{w}: thiếu ca kiểm thử loại: {", ".join(sorted(thieu))}')
+    for t in pack.get('ca_kiem_thu', []):
+        if t.get('lieu') and t['lieu'] not in ma_lieu: err.append(f'ca_kiem_thu {t["tc_id"]}: mục liều {t["lieu"]} không có')
 if pdf:
     def page(i): return subprocess.run(['pdftotext', '-f', str(i), '-l', str(i), '-layout', pdf, '-'], capture_output=True, text=True, check=True).stdout
     def nz(s):

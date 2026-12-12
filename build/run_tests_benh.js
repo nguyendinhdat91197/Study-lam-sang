@@ -9,6 +9,21 @@ for (const [ma, P] of Object.entries(w.__BENH || {})) {
   if (!(P.ca_kiem_thu || []).length) continue;
   const R = out[ma] = {tong: 0, dat: 0, ca: {}};
   for (const tc of P.ca_kiem_thu) {
+    if (tc.lieu) {   // ca kiểm thử liều (engine/lieu.js)
+      const muc = (P.lieu || []).find(x => x.ma === tc.lieu), m = tc.mong_doi, sai = [];
+      const o = muc ? w.ClinicalDose.tinh(P, muc, {tuoi: tc.tuoi, can: tc.can}) : null;
+      if (!o) sai.push('không có mục liều ' + tc.lieu);
+      else {
+        if (o.ket !== m.ket) sai.push(`ket: ${o.ket}, mong đợi ${m.ket}`);
+        if (m.ghi_chu !== undefined && (o.ghi_chu.length > 0) !== m.ghi_chu) sai.push(`ghi chú: ${o.ghi_chu.length}`);
+        if (o.nhom.length !== m.nhom.length) sai.push(`số nhóm: ${o.nhom.map(g => g.doi_tuong).join(',') || '–'}`);
+        else m.nhom.forEach((e, i) => { for (const k of Object.keys(e)) if (o.nhom[i][k] !== e[k]) sai.push(`${e.doi_tuong}.${k}: ${o.nhom[i][k]}, mong đợi ${e[k]}`); });
+      }
+      R.tong++; if (!sai.length) R.dat++; else fail++;
+      R.ca[tc.tc_id] = {loai: tc.loai, mo_ta: tc.mo_ta, status: sai.length ? 'Chưa đạt' : 'Đạt', detail: sai.join('; '), ket_qua: o ? o.nhom.map(g => `${g.doi_tuong}: ${g.ket}${g.ket === 'tinh' ? ` ${g.kq_min}–${g.kq_max}` : ''}`).join('; ') : ''};
+      if (sai.length) console.error(`Chưa đạt ${ma} ${tc.tc_id}: ${sai.join('; ')}`);
+      continue;
+    }
     const dg = (P.danh_gia || []).find(x => x.ma === tc.danh_gia), m = tc.mong_doi, sai = [];
     const o = !dg ? null : dg.kieu === 'chon' ? w.ClinicalAssess.chon(P, dg, {tuoi: tc.tuoi, chon: tc.chon}) : w.ClinicalAssess.evaluate(P, dg, {tuoi: tc.tuoi, v: tc.v});
     if (!o) sai.push('không có đánh giá ' + tc.danh_gia);

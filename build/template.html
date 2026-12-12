@@ -252,6 +252,7 @@ const DENGUE = /*__DATA__*/null;
 const BENH = /*__BENH__*/{};
 // 12 module lâm sàng (schema/module.json), nhúng lúc dựng trang
 const MODULES = /*__MODULE__*/[];
+const BIETDUOC = /*__BIETDUOC__*/{muc: []};
 const THUVIEN = /*__THUVIEN__*/{};
 const modTen = Object.fromEntries(MODULES.map(m => [m.ma, m.ten]));
 const QB = new URLSearchParams(location.search).get('benh');
@@ -270,7 +271,7 @@ const CFG = BID === 'dengue' ? {
   foot: 'Công cụ hỗ trợ tra cứu, không thay quyết định lâm sàng. Mỗi thẻ ghi nguồn và trang PDF của QĐ 3848; thẻ có nhãn [Suy ra] là gợi ý do mình suy luận. Liều và dịch chỉ lấy từ bảng thẻ.'
 } : (ch => ({
   ten: D.benh.ten, tieu_de: ch.tieu_de, nhan_trang: ch.nhan_trang, ot_key: BID + '-ontap-v1',
-  views: ['tong','the',...((D.danh_gia || []).length ? ['danhgia'] : []),'dieutri','kiemtra','ontap','duyet','bang'], inputs: ['age'],
+  views: ['tong','the',...((D.danh_gia || []).length ? ['danhgia'] : []),'dieutri',...((D.lieu || []).length ? ['lieu'] : []),'kiemtra','ontap','duyet','bang'], inputs: ['age', ...((D.lieu || []).some(m => m.nhom.some(g => g.kieu === 'theo_can')) ? ['wt'] : [])],
   groups: ch.nhom_doi_tuong, auto: [...new Set(ch.quy_tac_tuoi.map(r => r.nhom))],
   // Mốc tuổi lấy từ cau_hinh.quy_tac_tuoi trong the.json, mỗi mốc ghi nguồn
   who: A => ch.quy_tac_tuoi.filter(r => (r.tu == null || A >= r.tu) && (r.duoi == null || A < r.duoi)).map(r => r.nhom),
@@ -365,6 +366,7 @@ function cardHTML(c, showStep){
     <p><span class="k t">THÌ</span>${linkCodes(c.thi)}</p>
     ${rel.length ? `<p class="mut">Thẻ liên quan: ${rel.map(r => byCode[r] ? `<button type="button" class="lk" data-go="${esc(r)}">${esc(r)}</button>` : esc(r)).join(' ')}</p>` : ''}
     <div class="src">${c.module && modTen[c.module] ? `<span>Module ${esc(c.module)} · ${esc(modTen[c.module])}</span>` : ''}<span>Nguồn: <strong>${esc(c.nguon)}</strong></span>${c.trang_byt ? `<span>${CFG.nhan_trang}: <strong>${esc(c.trang_byt)}</strong></span>` : ''}<span${c.trang_thai === 'Cần sửa' || c.trang_thai === 'Đề nghị bỏ' ? ' class="bad"' : ''}>${esc(c.trang_thai)}${c.tham_dinh_nguoi ? `${BID === 'dengue' ? ' · Đã thẩm định' : ''}: ${esc(c.tham_dinh_nguoi)}, ${esc(c.tham_dinh_ngay)}` : ''}${c.duyet_y_kien ? ` · Ý kiến bác sĩ: ${esc(c.duyet_y_kien)}` : ''}</span></div>
+    ${bietDuocHTML(c.neu + ' ' + c.thi)}
     ${c.ghi_chu_duyet ? `<p class="mut">Ghi chú duyệt: ${esc(c.ghi_chu_duyet)}</p>` : ''}
     ${inf ? `<p class="mut">Nội dung do mình suy luận, không có trong hướng dẫn của BYT; BYT chỉ nêu tên bệnh cần phân biệt [BYT tr.14].</p>` : ''}
     ${d.map(q => `<details><summary>Quyết định ${esc(q.ma)} (chốt ${esc(q.ngay_chot)})</summary>${esc(q.noi_dung)}</details>`).join('')}
@@ -423,15 +425,47 @@ let qt; $('#q').addEventListener('input', e => { clearTimeout(qt); qt = setTimeo
 $('#clr').addEventListener('click', () => { st.q=''; $('#q').value=''; renderCards(); $('#q').focus(); });
 
 // --- formulas from the sheet (only digits, variables and arithmetic allowed)
-function evalF(expr, vars){
-  let e = String(expr).trim();
-  if (!/^[0-9WHAIB.+\-*/()<=>& ]+$/.test(e)) return NaN;
-  e = e.replace(/(\d+(?:\.\d+)?)\s*(<=|<)\s*W\s*(<=|<)\s*(\d+(?:\.\d+)?)/, '$1$2W&&W$3$4');
-  try { return Function('W','H','A','IBW', '"use strict";return (' + e + ')')(vars.W, vars.H, vars.A, vars.IBW); } catch { return NaN; }
-}
+const evalF = window.ClinicalDose.congThuc;   // công thức trong bảng dữ liệu, tính ở engine/lieu.js
 const src = (s, p) => `<span class="mut">Nguồn: ${esc(s)}${p && !String(s).includes(String(p)) ? ' · trang ' + esc(p) : ''}</span>`;
 
+// --- Gợi ý tên thương mại (thu-vien/biet_duoc.json): nằm ngoài tài liệu hướng dẫn, chỉ để dễ nhận ra thuốc; không phải khuyến nghị chọn hãng
+const bietDuoc = text => BIETDUOC.muc.filter(b => b.tu_khoa.some(k => String(text).toLowerCase().includes(k.toLowerCase())));
+const bietDuocHTML = text => { const L = bietDuoc(text); return L.length ? `<p class="mut bd">Ví dụ tên thương mại (ngoài tài liệu nguồn): ${L.map(b => `<strong>${esc(b.ten)}</strong> (${esc(b.hoat_chat)}; ${esc(b.trang_thai.toLowerCase())})`).join('; ')}. Mức liều phụ thuộc hàm lượng và số nhát, không phụ thuộc tên thuốc.</p>` : ''; };
+// --- Máy tính liều dùng chung: mục liều khai báo ở benh/<bệnh>/lieu.json, phép tính ở engine/lieu.js
+function renderLieuBenh(){
+  const p = P(), errs = badInput(p), W = p.W, hasW = Number.isFinite(W) && W > 0;
+  if (errs.length) { $('#v-lieu').innerHTML = `<h2>Liều theo thẻ nguồn</h2><div class="warn"><strong>Đã khóa mọi phép tính</strong> vì số nhập chưa hợp lệ: ${errs.map(esc).join('; ')}. Đây là giới hạn nhập liệu để chặn lỗi gõ, không phải ngưỡng lâm sàng. Sửa lại số ở đầu trang.</div>`; return; }
+  const so = (a, b) => nf(a, 1) === nf(b, 1) ? nf(a, 1) : nf(a, 1) + '–' + nf(b, 1);
+  let h = `<h2>Liều theo thẻ nguồn</h2><div class="warn"><strong>Thẻ chưa được bác sĩ thẩm định: chỉ dùng để học, không dùng để kê đơn.</strong> Chỉ dùng số có trong thẻ. Trang không làm tròn theo dạng bào chế và không thay quyết định của bác sĩ.</div>
+  <p class="mut">${hasW ? `Đang tính cho cân nặng <strong>${nf(W, 1)} kg</strong>` : 'Chưa nhập cân nặng: liều theo kg chưa tính được'}${Number.isFinite(p.A) ? `, ${nf(p.A, 1)} tuổi` : '; chưa nhập tuổi nên hiện mọi nhóm đối tượng'}.</p><div class="grid2">`;
+  for (const m of D.lieu) {
+    const o = window.ClinicalDose.tinh(D, m, {tuoi: Number.isFinite(p.A) ? p.A : undefined, can: W});
+    h += `<div class="calc" data-lieu="${esc(m.ma)}"><h3>${esc(m.ten)}</h3><p class="mut">Thẻ nguồn: ${linkCodes(m.the_nguon)}</p>`;
+    if (o.ket === 'ngoai_pham_vi') h += `<div class="big">Ngoài phạm vi tài liệu</div>`;
+    for (const g of o.nhom) {
+      const c = byCode[g.the];
+      h += `<p style="margin-top:12px"><span class="k">${esc(g.doi_tuong)}</span></p>`;
+      if (g.kieu === 'the') { h += `<p><span class="mut">NẾU ${esc(c.neu)}</span></p><p><span class="k t">THÌ</span>${linkCodes(c.thi)}</p>${bietDuocHTML(c.neu + ' ' + c.thi)}`; continue; }
+      h += `<p class="mut">NẾU ${esc(c.neu)}</p>`;
+      if (g.ket === 'tinh') h += `<div class="big">${so(g.kq_min, g.kq_max)} <small>${esc(m.nhom.find(x => (x.nhan || x.doi_tuong) === g.doi_tuong).don_vi_kq || g.don_vi)}${g.gioi_han ? ' (đã giới hạn)' : ''}</small></div>
+        <div class="row"><span>Cách tính</span><span>${nf(g.can, 1)} kg × ${nf(g.min)}–${nf(g.max)} ${esc(g.don_vi)} = ${so(g.tho_min, g.tho_max)}</span></div>
+        ${g.gioi_han ? `<div class="warn"><strong>Đã giới hạn ở ${nf(g.tran)} mg.</strong> Liều theo kg vượt mức tối đa. ${esc(g.tran_nguon)}</div>` : ''}`;
+      else if (g.ket === 'can_can_nang') h += `<div class="big">– <small>cần nhập cân nặng</small></div><div class="row"><span>Theo thẻ</span><span class="v">${nf(g.min)}–${nf(g.max)} ${esc(g.don_vi)}${Number.isFinite(g.tran) ? `, tối đa ${nf(g.tran)} mg` : ''}</span></div>`;
+      else h += `<div class="big">${nf(g.min)}–${nf(g.max)} <small>${esc(g.don_vi)}</small></div>`;
+      if (g.cach_dung) h += `<div class="row"><span>Cách dùng</span><span>${esc(g.cach_dung)}</span></div>`;
+    }
+    o.ghi_chu.forEach(x => h += `<p class="mut">${esc(x)}</p>`);
+    h += `${o.nhom.some(g => g.kieu === 'the') ? '' : bietDuocHTML(m.hoat_chat || '')}</div>`;
+  }
+  h += `</div>`;
+  const L = D.lieu_ics;
+  if (L) { const N = Number.isFinite(p.A) ? CFG.who(p.A) : null, G = [...new Set(L.dong.map(r => r.doi_tuong))].filter(g => !N || N.includes(g));
+    h += `<h3>Liều ICS hằng ngày: thấp, trung bình, cao</h3><p class="mut">${esc(L.nguon)}. Đơn vị: ${esc(L.don_vi)}. ${esc(L.ghi_chu)}</p>` + G.map(g => `<h4>${esc(g)}</h4><div class="scroll"><table class="stack"><thead><tr><th>Thuốc (dụng cụ)</th><th>Thấp</th><th>Trung bình</th><th>Cao</th></tr></thead><tbody>${L.dong.filter(r => r.doi_tuong === g).map(r => `<tr><td><strong>${esc(r.thuoc)}</strong></td><td>${esc(r.thap)}</td><td>${esc(r.trung_binh)}</td><td>${esc(r.cao)}</td></tr>`).join('')}</tbody></table></div>`).join(''); }
+  if (BIETDUOC.muc.length) h += `<h3>Gợi ý tên thương mại</h3><p class="mut">${esc(BIETDUOC._ghi_chu || '')}</p>${BIETDUOC.muc.map(b => `<div class="row"><span><strong>${esc(b.ten)}</strong><br><span class="mut">${esc(b.hoat_chat)} · ${esc(b.nhom_thuoc || '')}</span></span><span>${esc(b.ghi_chu || '')}<br><span class="mut">${esc(b.nguon)} · ${esc(b.trang_thai)}</span></span></div>`).join('')}`;
+  $('#v-lieu').innerHTML = h;
+}
 function renderLieu(){
+  if (BID !== 'dengue') return renderLieuBenh();
   const p = P(), child = isChild(p), W = p.W, hasW = Number.isFinite(W) && W > 0;
   const errs = badInput(p);
   if (errs.length) { $('#v-lieu').innerHTML = `<h2>Liều và dịch theo cân nặng</h2><div class="warn"><strong>Đã khóa mọi phép tính</strong> vì số nhập chưa hợp lệ: ${errs.map(esc).join('; ')}. Đây là giới hạn nhập liệu để chặn lỗi gõ, không phải ngưỡng lâm sàng. Sửa lại số ở trên để tính tiếp.</div>`; return; }
@@ -443,9 +477,9 @@ function renderLieu(){
   if (child !== false) {
     h += `<p><span class="k">Trẻ em</span>${esc(para.tre_em)}</p>`;
     if (hasW) {
-      const rlo = W*para.te_lieu_min_mg_kg, rhi = W*para.te_lieu_max_mg_kg, rmx = W*para.te_toi_da_mg_kg_24h;
       const cap1 = para.nl_lieu_max_mg, capD = para.nl_toi_da_mg_ngay;
-      const lo = Math.min(rlo, cap1), hi = Math.min(rhi, cap1), mx = Math.min(rmx, capD);
+      const L1 = window.ClinicalDose.theoCan(W, para.te_lieu_min_mg_kg, para.te_lieu_max_mg_kg, cap1), LD = window.ClinicalDose.theoCan(W, para.te_toi_da_mg_kg_24h, para.te_toi_da_mg_kg_24h, capD);
+      const rlo = L1.tho_min, rhi = L1.tho_max, rmx = LD.tho_max, lo = L1.min, hi = L1.max, mx = LD.max;
       const capped = rhi > cap1 || rmx > capD;
       h += `<div class="big">${nf(lo) === nf(hi) ? nf(hi) : nf(lo) + '–' + nf(hi)} <small>mg/lần${rhi > cap1 ? ' (đã giới hạn)' : ''}</small></div>
         <div class="row"><span>Cách nhau</span><span class="v">${nf(para.khoang_cach_min_gio)}–${nf(para.khoang_cach_max_gio)} giờ</span></div>
@@ -467,8 +501,8 @@ function renderLieu(){
   h += `<div class="calc"><h3>Dịch uống mỗi ngày</h3>`;
   let base = null;
   if (child !== false) {
-    const band = hasW ? ou.find(r => r.dieu_kien_can_nang && evalF(r.dieu_kien_can_nang, {W}) === true) : null;
-    if (band) { base = evalF(band.cong_thuc_ml_ngay, {W}); h += `<span class="k">${esc(band.doi_tuong)}</span><div class="big">${nf(base)} <small>ml/24 giờ</small></div><div class="row"><span>Công thức</span><span>${esc(band.luong_dich_ngay)}</span></div>${src(band.nguon, band.trang_byt)}`; }
+    const kqb = hasW ? window.ClinicalDose.theoBang(ou, W, 'dieu_kien_can_nang', 'cong_thuc_ml_ngay') : null, band = kqb && kqb.dong;
+    if (band) { base = kqb.gia_tri; h += `<span class="k">${esc(band.doi_tuong)}</span><div class="big">${nf(base)} <small>ml/24 giờ</small></div><div class="row"><span>Công thức</span><span>${esc(band.luong_dich_ngay)}</span></div>${src(band.nguon, band.trang_byt)}`; }
     else h += ou.filter(r => r.dieu_kien_can_nang).map(r => `<div class="row"><span>${esc(r.doi_tuong)}</span><span>${esc(r.luong_dich_ngay)}</span></div>`).join('') + src(ou[0].nguon, ou[0].trang_byt);
   }
   if (child !== true && adultRow) {
@@ -564,7 +598,7 @@ function renderBang(){
 // --- routing
 // --- Tổng quan, Nguồn tài liệu và trang chọn bệnh cho các bệnh ngoài Dengue
 const MODS = {the: ['Học guideline', `Thẻ theo ${steps.length} bước, lọc theo đối tượng, tìm kiếm.`], kham: ['Khám theo ca', 'Nhập dấu hiệu của một ca giả định, trang phân độ theo quy tắc và chỉ ra ô còn thiếu.'],
-  lieu: ['Máy tính', 'Liều thuốc và dịch theo cân nặng, có khóa khi thiếu hoặc sai số liệu.'], mophong: ['Mô phỏng ca bệnh', 'Đi qua một ca giả lập theo từng mốc, chọn xử trí, xem đáp án theo thẻ.'],
+  lieu: ['Máy tính', BID === 'dengue' ? 'Liều thuốc và dịch theo cân nặng, có khóa khi thiếu hoặc sai số liệu.' : 'Liều theo thẻ nguồn: tính theo cân nặng khi nguồn cho liều theo kg, có khóa khi thiếu hoặc sai số liệu.'], mophong: ['Mô phỏng ca bệnh', 'Đi qua một ca giả lập theo từng mốc, chọn xử trí, xem đáp án theo thẻ.'],
   kiemtra: ['Kiểm tra', 'Trắc nghiệm sinh từ thẻ: đọc NẾU, chọn THÌ đúng; xem lại câu sai kèm nguồn.'], ontap: ['Ôn tập', 'Thẻ ghi nhớ lặp lại ngắt quãng; tiến độ lưu trên máy người học.'],
   danhgia: ['Đánh giá ca', 'Nhập dấu hiệu của một ca giả định; trang đối chiếu quy tắc của nguồn, chỉ ra mức độ, ô còn thiếu và thẻ liên quan.'],
   dieutri: ['Thẻ điều trị', 'Chỉ hiện thẻ xử trí, thuốc, theo dõi đã được bác sĩ thẩm định.'],
