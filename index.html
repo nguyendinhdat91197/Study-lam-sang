@@ -219,15 +219,59 @@ button:disabled{opacity:.45;cursor:default}
 </div></main>
 
 <script>
-// Bộ máy quy tắc (giai đoạn 2). Thuần dữ liệu: đọc Symptoms, Examination, Investigations, Decision_Rules trong gói.
+// Lõi bộ máy quy tắc, dùng chung cho mọi bệnh. Thuần dữ liệu, không chứa ngưỡng hay tên bệnh.
+// Đầu vào: bảng dấu hiệu {mã: dòng}, bảng quy tắc (mỗi dòng một phần tử của một nhóm), giá trị v {mã dấu hiệu: true | false | số}.
+// Ba trạng thái: true (Có), false (Không), null (chưa đủ dữ liệu). Ô không có giá trị KHÔNG bao giờ được tính là Không.
+// Kiểu nhóm: ANY (≥ 1), ALL (tất cả), ATLEAST2 (≥ 2), DEM (số phần tử Có nằm trong [dem_tu, dem_den]).
+window.ClinicalRules = (() => {
+  const OP = {'>': (a, b) => a > b, '<': (a, b) => a < b, '≥': (a, b) => a >= b, '≤': (a, b) => a <= b};
+  const code1 = s => (String(s || '').match(/\b[A-Z]{2}-\d{2}\b/) || [null])[0];
+  const uniq = a => a.filter((x, i) => a.findIndex(y => y.dau_hieu === x.dau_hieu) === i);
+  function make(S, DR, v) {
+    const RID = new Set(DR.map(r => r.rule_id));
+    const atom = (r, x) => {
+      if (r.toan_tu === 'Có') return x === true ? true : x === false ? false : null;
+      if (typeof x !== 'number' || !Number.isFinite(x)) return null;
+      if (OP[r.toan_tu](x, r.nguong)) return true;
+      if (r.toan_tu_khong) return OP[r.toan_tu_khong](x, r.nguong_khong) ? false : null;
+      return false;
+    };
+    const memo = {};
+    function rule(id) {
+      if (memo[id]) return memo[id];
+      const rows = DR.filter(r => r.rule_id === id); if (!rows.length) return memo[id] = {id, value: null, rows: [], items: []};
+      const items = rows.map(r => {
+        if (RID.has(r.phan_tu)) { const sub = rule(r.phan_tu); return {r, x: sub.value, sub}; }
+        const raw = v[r.phan_tu]; const x = atom(r, raw);
+        const mid = x === null && typeof raw === 'number' && Number.isFinite(raw);
+        return {r, x, raw, mid};
+      });
+      const t = items.filter(i => i.x === true).length, n = items.filter(i => i.x === null).length;
+      const k = rows[0].kieu_nhom, lo = Number(rows[0].dem_tu), hi = Number(rows[0].dem_den);
+      const value = k === 'ALL' ? (items.some(i => i.x === false) ? false : n ? null : true)
+        : k === 'ATLEAST2' ? (t >= 2 ? true : t + n < 2 ? false : null)
+        : k === 'DEM' ? (t >= lo && t + n <= hi ? true : t > hi || t + n < lo ? false : null)
+        : (t ? true : n ? null : false);
+      return memo[id] = {id, value, ket_luan: rows[0].ket_luan, cach_dung: rows[0].cach_dung, the: rows[0].the_nguon, items};
+    }
+    const name = id => S[id] ? S[id].ten : id;
+    // Vì sao Có: các dấu hiệu lá đã có, kèm thẻ nguồn
+    const why = res => res.items.filter(i => i.x === true).flatMap(i => i.sub ? why(i.sub) : [{dau_hieu: i.r.phan_tu, ten: name(i.r.phan_tu), gia_tri: i.raw, the: code1(i.r.ghi_chu) || code1(res.the)}]);
+    // Còn thiếu: các dấu hiệu lá chưa khai thác hoặc nằm giữa hai ngưỡng
+    const missing = res => res.items.filter(i => i.x === null).flatMap(i => i.sub ? missing(i.sub) : [{dau_hieu: i.r.phan_tu, ten: name(i.r.phan_tu), ghi_chu: i.mid ? `giá trị ${String(i.raw).replace('.', ',')} nằm giữa hai ngưỡng. ${S[i.r.phan_tu]?.ghi_chu || ''}`.trim() : (S[i.r.phan_tu]?.ghi_chu || '')}]);
+    return {rule, why, missing, memo};
+  }
+  return {make, uniq, code1};
+})();
+
+// Phân độ Dengue: phần riêng của bệnh (dấu hiệu tự tính, trình tự kết luận). Lõi đánh giá quy tắc ở engine/rule.js.
 // Đầu vào: {tuoi: số năm, v: {mã dấu hiệu: true | false | số}}. Ô không có = chưa khai thác.
 // Không tự thêm ngưỡng: mọi ngưỡng số nằm trong Decision_Rules và đã được kiểm khi đóng gói.
 window.DengueRules = (() => {
-  const OP = {'>': (a, b) => a > b, '<': (a, b) => a < b, '≥': (a, b) => a >= b, '≤': (a, b) => a <= b};
-  const code1 = s => (String(s || '').match(/\b[A-Z]{2}-\d{2}\b/) || [null])[0];
+  const {uniq, code1} = window.ClinicalRules;
   function evaluate(D, inp = {}) {
     const S = {}; for (const t of ['Symptoms', 'Examination', 'Investigations']) for (const s of (D[t] || [])) S[s.sign_id] = s;
-    const DR = D.Decision_Rules || []; const RID = new Set(DR.map(r => r.rule_id));
+    const DR = D.Decision_Rules || [];
     const v = {...(inp.v || {})}; const A = Number.isFinite(inp.tuoi) ? inp.tuoi : null; const notes = [];
     // Dấu hiệu suy ra (ghi rõ trong bảng dấu hiệu, cột kiểu = suy_ra)
     if (A !== null) { if (v['S-NHUNHI'] === undefined) v['S-NHUNHI'] = A <= 1; if (v['S-TUOI60'] === undefined) v['S-TUOI60'] = A >= 60; }
@@ -241,36 +285,7 @@ window.DengueRules = (() => {
         if (Number.isFinite(lim) && v['E-HATT'] < lim) { v['E-TUTHA'] = true; notes.push(`HA tâm thu ${v['E-HATT']} mmHg dưới ngưỡng ${lim} mmHg của KH-08: tính là tụt HA.`); }
       }
     }
-    const atom = (r, x) => {
-      if (r.toan_tu === 'Có') return x === true ? true : x === false ? false : null;
-      if (typeof x !== 'number' || !Number.isFinite(x)) return null;
-      if (OP[r.toan_tu](x, r.nguong)) return true;
-      if (r.toan_tu_khong) return OP[r.toan_tu_khong](x, r.nguong_khong) ? false : null;
-      return false;
-    };
-    const memo = {};
-    function rule(id) {
-      if (memo[id]) return memo[id];
-      const rows = DR.filter(r => r.rule_id === id); if (!rows.length) return memo[id] = {id, value: null, rows: []};
-      const items = rows.map(r => {
-        if (RID.has(r.phan_tu)) { const sub = rule(r.phan_tu); return {r, x: sub.value, sub}; }
-        const raw = v[r.phan_tu]; const x = atom(r, raw);
-        const mid = x === null && typeof raw === 'number' && Number.isFinite(raw);
-        return {r, x, raw, mid};
-      });
-      const t = items.filter(i => i.x === true).length, n = items.filter(i => i.x === null).length;
-      const k = rows[0].kieu_nhom;
-      const value = k === 'ALL' ? (items.some(i => i.x === false) ? false : n ? null : true)
-        : k === 'ATLEAST2' ? (t >= 2 ? true : t + n < 2 ? false : null)
-        : (t ? true : n ? null : false);
-      return memo[id] = {id, value, ket_luan: rows[0].ket_luan, cach_dung: rows[0].cach_dung, the: rows[0].the_nguon, items};
-    }
-    const name = id => S[id] ? S[id].ten : id;
-    // Vì sao Có: các dấu hiệu lá đã có, kèm thẻ nguồn
-    const why = res => res.items.filter(i => i.x === true).flatMap(i => i.sub ? why(i.sub) : [{dau_hieu: i.r.phan_tu, ten: name(i.r.phan_tu), gia_tri: i.raw, the: code1(i.r.ghi_chu) || code1(res.the)}]);
-    // Còn thiếu: các dấu hiệu lá chưa khai thác hoặc nằm giữa hai ngưỡng
-    const missing = res => res.items.filter(i => i.x === null).flatMap(i => i.sub ? missing(i.sub) : [{dau_hieu: i.r.phan_tu, ten: name(i.r.phan_tu), ghi_chu: i.mid ? `giá trị ${String(i.raw).replace('.', ',')} nằm giữa hai ngưỡng. ${S[i.r.phan_tu]?.ghi_chu || ''}`.trim() : (S[i.r.phan_tu]?.ghi_chu || '')}]);
-    const uniq = a => a.filter((x, i) => a.findIndex(y => y.dau_hieu === x.dau_hieu) === i);
+    const {rule, why, missing, memo} = window.ClinicalRules.make(S, DR, v);
     const R = id => rule(id);
     const soc = R('R-SOC'), p3 = R('R-PD03'), p2 = R('R-PD02'), ng = R('R-NG01');
     const child = A !== null ? A < 16 : null;
@@ -306,6 +321,7 @@ window.DengueRules = (() => {
   }
   return {evaluate};
 })();
+
 </script>
 <script>
 {
