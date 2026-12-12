@@ -1,0 +1,94 @@
+[
+ {
+  "ma": "KS",
+  "ten": "Mức kiểm soát triệu chứng hen",
+  "mo_ta": "Hỏi về 4 tuần qua, ở người đã được chẩn đoán hen.",
+  "the_nguon": "DG-01; DG-02; DG-03",
+  "nhom_nhap": [
+   {
+    "ten": "Trong 4 tuần qua, người bệnh có",
+    "dau_hieu": [
+     "H-BANNGAY",
+     "H-BANDEM",
+     "H-CATCON",
+     "H-HANCHE"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-KS-KHONG",
+    "ten": "Không kiểm soát",
+    "the": "DG-03",
+    "xem_tiep": [
+     "DG-12",
+     "DG-04"
+    ]
+   },
+   {
+    "rule_id": "R-KS-MOTPHAN",
+    "ten": "Kiểm soát một phần",
+    "the": "DG-02",
+    "xem_tiep": [
+     "DG-04"
+    ]
+   },
+   {
+    "rule_id": "R-KS-TOT",
+    "ten": "Kiểm soát triệu chứng tốt",
+    "the": "DG-01",
+    "xem_tiep": [
+     "DG-04"
+    ]
+   }
+  ]
+ },
+ {
+  "ma": "KP",
+  "ten": "Mức độ cơn kịch phát hen",
+  "mo_ta": "Dùng khi triệu chứng và chức năng phổi xấu đi cấp hoặc bán cấp so với thường ngày (KP-01). Đánh giá ban đầu theo KP-09.",
+  "the_nguon": "KP-06; KP-07; KP-08",
+  "nhom_nhap": [
+   {
+    "ten": "Dấu hiệu đe dọa tính mạng (KP-08)",
+    "dau_hieu": [
+     "K-LOMO",
+     "K-NGUCIM"
+    ]
+   },
+   {
+    "ten": "Dấu hiệu mức nặng (KP-07)",
+    "dau_hieu": [
+     "K-TUNGTU",
+     "K-CUI",
+     "K-KICHDONG",
+     "K-COKEO",
+     "K-NHIPTHO",
+     "K-NHIPTIM",
+     "K-SPO2",
+     "K-PEF"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-KP-DEDOA",
+    "ten": "Đe dọa tính mạng",
+    "the": "KP-08",
+    "khan": true
+   },
+   {
+    "rule_id": "R-KP-NANG",
+    "ten": "Kịch phát nặng",
+    "the": "KP-07",
+    "khan": true,
+    "ghi_chu": "Nguồn liệt kê các dấu hiệu mức nặng nhưng không nêu cần một hay nhiều dấu hiệu. Trang tạm tính có từ 1 dấu hiệu là nặng (nghiêng về an toàn); cách kết hợp chờ bác sĩ xác minh."
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "Không có dấu hiệu mức nặng hoặc đe dọa tính mạng trong các ô đã nhập",
+   "the": "KP-06",
+   "ghi_chu": "Đây là kết luận loại trừ, không phải tiêu chuẩn của nguồn. Đối chiếu mô tả mức nhẹ hoặc trung bình ở KP-06 trước khi xử trí tại chăm sóc ban đầu."
+  }
+ }
+]

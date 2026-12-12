@@ -49,7 +49,12 @@
     "nguon": "Bảng 1 [GINA tr.11]"
    }
   ],
-  "chan_trang": "Công cụ hỗ trợ học tập và tra cứu, không thay quyết định lâm sàng. Thẻ tóm tắt từ Sổ tay GINA 2025 bản tiếng Việt, ghi trang PDF. Toàn văn báo cáo GINA 2025: ginasthma.org/reports."
+  "chan_trang": "Công cụ hỗ trợ học tập và tra cứu, không thay quyết định lâm sàng. Thẻ tóm tắt từ Sổ tay GINA 2025 bản tiếng Việt, ghi trang PDF. Toàn văn báo cáo GINA 2025: ginasthma.org/reports.",
+  "pham_vi_tuoi": {
+   "tu": 6,
+   "nguon": "[GINA tr.20]",
+   "thong_bao": "Sổ tay chỉ áp dụng cho người lớn, thanh thiếu niên và trẻ 6–11 tuổi; trẻ ≤ 5 tuổi xem báo cáo GINA 2025 toàn văn [GINA tr.20]."
+  }
  },
  "buoc": [
   {

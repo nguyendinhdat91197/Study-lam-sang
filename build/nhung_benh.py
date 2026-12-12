@@ -4,13 +4,13 @@ Thay chỗ giữ /*__BENH__*/{} bằng {mã bệnh: bộ thẻ}. Sửa tại ch�
 Cách dùng: python3 build/nhung_benh.py <trang.html> [<trang2.html> ...]"""
 import glob, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from benh_chung import ma_noi_dung
+from benh_chung import doc_goi, ma_noi_dung
 
 goc = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'benh')
 benh = {}
 for f in sorted(glob.glob(os.path.join(goc, '*', 'the.json'))):
     if os.path.basename(os.path.dirname(f)).startswith('_'): continue   # benh/_mau: thư mục mẫu, không đưa lên trang
-    p = json.load(open(f, encoding='utf-8'))
+    p = doc_goi(f)
     for c in p['the']: c['ma_noi_dung'] = ma_noi_dung(c)
     benh[p['benh']['ma']] = p
 js = json.dumps(benh, ensure_ascii=False).replace('</', '<\\/')

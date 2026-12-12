@@ -9,7 +9,7 @@ Tài liệu này ghi phương án kiến trúc, mô hình dữ liệu và lộ t
 | Evidence (nguồn bằng chứng) | `benh/<bệnh>/` mục `_nguon`; Dengue: `benh/dengue/nguon/Guidelines.json`, `nguon.json` | Có |
 | Knowledge Base (thẻ, bảng) | Dengue: `benh/dengue/nguon/*.json`. Bệnh khác: `benh/<thư mục>/the.json` | Có, cùng khuôn thẻ |
 | Thư viện dùng chung | `thu-vien/*.json`, chỉ mục `thu-vien/chi_muc.json` | Có (giai đoạn B) |
-| Rule Engine | `DengueRules` trong `build/template.html`, quy tắc ở `Decision_Rules.json` | Chạy theo dữ liệu nhưng còn gắn với Dengue (giai đoạn C) |
+| Rule Engine | `engine/rule.js` (lõi ba trạng thái, dùng chung), `engine/danh_gia.js` (đánh giá theo bậc cho mọi bệnh có `danh_gia.json`), `engine/dengue.js` (phân độ Dengue) | Có, dùng chung cho Dengue và Hen |
 | Drug / Safety Engine | Máy tính liều trong `build/template.html` | Còn viết riêng cho Dengue (giai đoạn C) |
 | Patient State | Trong bộ nhớ trang, đóng trang là mất; ba trạng thái Có / Không / Chưa khai thác | Có ở Dengue (giai đoạn D: dùng chung) |
 | Learning Engine | Kiểm tra, Ôn tập, Mô phỏng ca | Có, dùng chung |
@@ -81,7 +81,7 @@ Một lệnh dựng duy nhất: `sh build/dung.sh`.
 |---|---|---|
 | A. Nền dữ liệu | Dengue về repo; khuôn CDU; 12 module; kiểm tra chung | Xong |
 | B. Thư viện chung | Khái niệm dùng chung, chỉ mục, liên kết bảng dấu hiệu Dengue | Xong |
-| C. Bộ máy tổng quát | Tách Rule/Drug/Safety engine khỏi giao diện, dùng cho nhiều bệnh; quy tắc hen đầu tiên (mức kiểm soát, mức độ cơn kịch phát) kèm ca kiểm thử | Chưa làm |
+| C. Bộ máy tổng quát | Tách Rule engine khỏi giao diện, dùng cho nhiều bệnh; quy tắc hen đầu tiên (mức kiểm soát, mức độ cơn kịch phát) kèm 23 ca kiểm thử; màn hình Đánh giá ca | Xong phần quy tắc. Máy tính liều (Drug/Safety engine) vẫn riêng cho Dengue |
 | D. Clinical Workspace | Nhập bệnh nhân một lần; ba chế độ Học tập / Chẩn đoán / Điều trị; lối vào theo triệu chứng và theo bệnh | Chưa làm |
 | E. Skill `/them-benh` v2 | Quy trình 12 bước đầy đủ, báo cáo độ phủ và nghiệm thu | Một phần (đã có module và thư viện) |
 
@@ -89,6 +89,7 @@ Một lệnh dựng duy nhất: `sh build/dung.sh`.
 
 - **Chưa có thẩm định chuyên môn.** Module, liên kết thư viện và mọi chữ thẻ đều do người soạn làm. Chốt chặn: nhãn "chưa thẩm định" trên trang, tab Duyệt thẻ, dấu vân tay chữ thẻ.
 - **Gán module là phán đoán sắp xếp.** Một thẻ có thể thuộc hai module (vd dấu hiệu sốc vừa là khám, vừa là sàng lọc nguy hiểm); hiện mỗi thẻ một module chính.
+- **Quy tắc Hen có ba giả định tạm của người soạn, chờ bác sĩ xác minh:** (1) kịch phát nặng tính từ 1 dấu hiệu vì nguồn chỉ liệt kê, không nêu cách kết hợp; (2) mục "dùng thuốc cắt cơn >2 lần/tuần" chưa xử lý riêng trường hợp nguồn loại trừ; (3) "nhẹ hoặc trung bình" là kết luận loại trừ khi mọi dấu hiệu nặng đều Không, không phải tiêu chuẩn riêng của nguồn. Cả ba hiện trên trang dưới dạng ghi chú.
 - **Lối vào theo triệu chứng** chỉ liệt kê được bệnh đã có trong hệ thống và bệnh mà nguồn tự nêu; không tự thêm chẩn đoán phân biệt.
 - **Sổ tay GINA là bản tóm tắt**: module 03, 04, 05 của hen mỏng vì nguồn nêu ít, không phải vì soạn thiếu. Bảng độ phủ ở Tổng quan ghi rõ.
 - **Dengue chưa có tab Duyệt thẻ**: trạng thái thẩm định Dengue hiện sửa trong `benh/dengue/nguon/the.json` (cột `tham_dinh_nguoi`, `tham_dinh_ngay`).

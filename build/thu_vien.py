@@ -9,6 +9,8 @@ Kiểm tra:
 - công thức trỏ tới định nghĩa có thật trong bệnh.
 """
 import glob, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from benh_chung import doc_goi
 goc = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 doc = lambda *p: json.load(open(os.path.join(goc, *p), encoding='utf-8'))
 TIEN_TO = {'trieu_chung': 'TC.', 'boi_canh': 'BC.', 'dau_hieu': 'DH.', 'xet_nghiem': 'XN.', 'chan_doan_hinh_anh': 'HA.',
@@ -36,8 +38,12 @@ for t in ['dich_uong', 'dich_truyen']:
 ct_den = {r['ma'] for r in den('cong_thuc')}
 for f in sorted(glob.glob(os.path.join(goc, 'benh', '*', 'the.json'))):
     if os.path.basename(os.path.dirname(f)).startswith('_'): continue
-    p = json.load(open(f, encoding='utf-8')); m = p['benh']['ma']
+    p = doc_goi(f); m = p['benh']['ma']
     van[m] = {c['ma_the']: f"{c['neu']} {c['thi']}" for c in p['the']}
+    for r in p.get('dau_hieu', []):
+        van[m][r['sign_id']] = r['ten']
+        for k in filter(None, re.split(r';\s*', r.get('khai_niem') or '')):
+            if k not in tv: loi.append(f'{m} dau_hieu {r["sign_id"]}: khai_niem {k} không có trong thư viện')
     for r in (p.get('lieu_ics') or {}).get('dong', []): van[m]['lieu_ics:' + r['thuoc']] = r['thuoc']
 
 

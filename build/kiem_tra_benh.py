@@ -7,8 +7,8 @@
 # Thẻ "Đã thẩm định" mà chữ đã đổi sau khi duyệt bị báo lỗi: cần đưa về "Nháp chờ duyệt" và duyệt lại.
 import json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from benh_chung import TRANG_THAI, kiem_cdu, ma_noi_dung, trang
-pack = json.load(open(sys.argv[1], encoding='utf-8')); pdf = sys.argv[2] if len(sys.argv) > 2 else None
+from benh_chung import TRANG_THAI, doc_goi, kiem_cdu, ma_noi_dung, trang
+pack = doc_goi(sys.argv[1]); pdf = sys.argv[2] if len(sys.argv) > 2 else None
 err = []
 for k in ['_nguon', 'benh', 'cau_hinh', 'buoc', 'the']:
     if k not in pack: err.append(f'Thiếu mục {k}')
@@ -37,6 +37,66 @@ for c in the:
     if len(c['neu'].strip()) < 5 or len(c['thi'].strip()) < 5: err.append(f'{k}: NẾU hoặc THÌ quá ngắn')
     for r in filter(None, re.split(r'[;,]\s*', c.get('the_lien_quan') or '')):
         if r not in codes: err.append(f'{k}: thẻ liên quan {r} không tồn tại')
+# --- Phần đánh giá theo quy tắc (tùy chọn): dau_hieu, quy_tac, danh_gia, ca_kiem_thu
+if any(k in pack for k in ['dau_hieu', 'quy_tac', 'danh_gia', 'ca_kiem_thu']):
+    refs = lambda v: [x.strip() for x in re.split(r'[;,]', str(v or '')) if x.strip()]
+    chu = {c['ma_the']: c['neu'] + ' ' + c['thi'] for c in the}
+    S = {}
+    for s_ in pack.get('dau_hieu', []):
+        i = s_.get('sign_id')
+        if not i or not s_.get('ten'): err.append(f'dau_hieu {i}: thiếu sign_id hoặc ten')
+        if i in S: err.append(f'dau_hieu {i}: trùng mã')
+        if s_.get('kieu') not in ('tri', 'so'): err.append(f'dau_hieu {i}: kiểu phải là tri hoặc so')
+        if not refs(s_.get('the_nguon')): err.append(f'dau_hieu {i}: thiếu thẻ nguồn')
+        for c in refs(s_.get('the_nguon')):
+            if c not in codes: err.append(f'dau_hieu {i}: thẻ nguồn {c} không tồn tại')
+        S[i] = s_
+    QT = pack.get('quy_tac', []); rid = {r.get('rule_id') for r in QT}
+    for n, r in enumerate(QT, 1):
+        w = f'quy_tac dòng {n} ({r.get("rule_id")})'
+        if r.get('kieu_nhom') not in ('ANY', 'ALL', 'ATLEAST2', 'DEM'): err.append(f'{w}: kiểu nhóm không hợp lệ')
+        if r.get('phan_tu') not in S and r.get('phan_tu') not in rid: err.append(f'{w}: phần tử {r.get("phan_tu")} không có trong dau_hieu hay quy_tac')
+        srcs = refs(r.get('the_nguon'))
+        if not srcs: err.append(f'{w}: thiếu thẻ nguồn')
+        for c in srcs:
+            if c not in codes: err.append(f'{w}: thẻ nguồn {c} không tồn tại')
+        txt = ' '.join(chu.get(c, '') for c in srcs + refs(S.get(r.get('phan_tu'), {}).get('the_nguon')))
+        for op_k, th_k in (('toan_tu', 'nguong'), ('toan_tu_khong', 'nguong_khong')):
+            op, th = r.get(op_k), r.get(th_k)
+            if op in ('>', '<', '≥', '≤'):
+                if not isinstance(th, (int, float)): err.append(f'{w}: {th_k} phải là số'); continue
+                if S.get(r.get('phan_tu'), {}).get('kieu') != 'so': err.append(f'{w}: dấu hiệu Có/Không không so số được')
+                sv = str(int(th)) if float(th).is_integer() else str(th).replace('.', ',')
+                if not re.search(r'(?<![\d,])' + re.escape(sv) + r'(?![\d,])', txt): err.append(f'{w}: ngưỡng {sv} không có trong chữ của thẻ nguồn')
+            elif op not in ('Có', None): err.append(f'{w}: toán tử {op} không hợp lệ')
+        if r.get('kieu_nhom') == 'DEM':
+            lo, hi = r.get('dem_tu'), r.get('dem_den')
+            if not (isinstance(lo, int) and isinstance(hi, int) and 0 <= lo <= hi): err.append(f'{w}: dem_tu, dem_den phải là số nguyên, dem_tu ≤ dem_den')
+            elif not (f'{lo}–{hi}' in txt or (lo == hi == 0 and 'không có mục nào' in txt.lower())): err.append(f'{w}: khoảng đếm {lo}–{hi} không có trong chữ của thẻ nguồn')
+    DG = {d['ma']: d for d in pack.get('danh_gia', [])}
+    for d in DG.values():
+        w = f'danh_gia {d["ma"]}'
+        for g in d.get('nhom_nhap', []):
+            for i in g['dau_hieu']:
+                if i not in S: err.append(f'{w}: dấu hiệu {i} không có')
+        la = {r['phan_tu'] for m in d['muc'] for r in QT if r['rule_id'] == m['rule_id']}
+        thieu_o = la - {i for g in d.get('nhom_nhap', []) for i in g['dau_hieu']} - rid
+        if thieu_o: err.append(f'{w}: quy tắc dùng dấu hiệu không có ô nhập: {", ".join(sorted(thieu_o))}')
+        for m in d['muc'] + ([d['khi_khong_muc']] if d.get('khi_khong_muc') else []):
+            if 'rule_id' in m and m['rule_id'] not in rid: err.append(f'{w}: quy tắc {m["rule_id"]} không có')
+            for c in [m.get('the')] + m.get('xem_tiep', []):
+                if c and c not in codes: err.append(f'{w}: thẻ {c} không tồn tại')
+    if 'danh_gia' in pack and not (pack.get('cau_hinh') or {}).get('pham_vi_tuoi', {}).get('nguon'): err.append('cau_hinh.pham_vi_tuoi (kèm nguồn) là bắt buộc khi có danh_gia')
+    CAN_LOAI = {'Điển hình', 'Ngưỡng biên', 'Thiếu dữ liệu', 'Ngoài phạm vi'}
+    for ma in DG:
+        co = {t['loai'] for t in pack.get('ca_kiem_thu', []) if t.get('danh_gia') == ma}
+        if CAN_LOAI - co: err.append(f'danh_gia {ma}: thiếu ca kiểm thử loại: {", ".join(sorted(CAN_LOAI - co))}')
+    ids = [t['tc_id'] for t in pack.get('ca_kiem_thu', [])]
+    for t in pack.get('ca_kiem_thu', []):
+        if ids.count(t['tc_id']) > 1: err.append(f'ca_kiem_thu {t["tc_id"]}: trùng mã')
+        if t.get('danh_gia') not in DG: err.append(f'ca_kiem_thu {t["tc_id"]}: đánh giá {t.get("danh_gia")} không có')
+        for i in list(t.get('v', {})) + t.get('mong_doi', {}).get('thieu', []):
+            if i not in S: err.append(f'ca_kiem_thu {t["tc_id"]}: dấu hiệu {i} không có')
 if pdf:
     def page(i): return subprocess.run(['pdftotext', '-f', str(i), '-l', str(i), '-layout', pdf, '-'], capture_output=True, text=True, check=True).stdout
     def nz(s):

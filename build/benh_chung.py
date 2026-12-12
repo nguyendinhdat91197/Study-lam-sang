@@ -20,10 +20,22 @@ def doc(duong_dan):
     return json.load(open(duong_dan, encoding='utf-8'))
 
 
+PHU = ['dau_hieu', 'quy_tac', 'danh_gia', 'ca_kiem_thu']   # file tùy chọn cạnh the.json, cho phần đánh giá theo quy tắc
+
+
+def doc_goi(duong_the_json):
+    """Đọc the.json rồi gộp các file tùy chọn cùng thư mục (dau_hieu.json, quy_tac.json, danh_gia.json, ca_kiem_thu.json)."""
+    goi = doc(duong_the_json); tm = os.path.dirname(duong_the_json)
+    for k in PHU:
+        f = os.path.join(tm, k + '.json')
+        if os.path.exists(f): goi[k] = doc(f)
+    return goi
+
+
 def ghi(goi, duong_json, duong_csv):
     """Ghi the.json và xuất lại the.csv (mở bằng Excel, có BOM)."""
     with open(duong_json, 'w', encoding='utf-8') as f:
-        json.dump(goi, f, ensure_ascii=False, indent=1)
+        json.dump({k: v for k, v in goi.items() if k not in PHU}, f, ensure_ascii=False, indent=1)
         f.write('\n')
     out = io.StringIO()
     w = csv.writer(out, lineterminator='\n')

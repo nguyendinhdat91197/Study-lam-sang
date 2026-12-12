@@ -1,0 +1,16 @@
+[
+ {"sign_id": "H-BANNGAY", "ten": "Triệu chứng ban ngày >2 lần/tuần", "kieu": "tri", "don_vi": null, "the_nguon": "DG-01", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "H-BANDEM", "ten": "Thức giấc ban đêm do hen", "kieu": "tri", "don_vi": null, "the_nguon": "DG-01", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "H-CATCON", "ten": "Cần thuốc cắt cơn SABA >2 lần/tuần", "kieu": "tri", "don_vi": null, "the_nguon": "DG-01", "ghi_chu": "Mục này không áp dụng cho bệnh nhân dùng ICS-formoterol làm thuốc cắt cơn; không tính SABA dùng trước khi tập thể dục (DG-03). Cách đếm khi mục không áp dụng: nguồn không nêu, chờ bác sĩ xác minh; để Chưa khai thác thì kết quả có thể là Chưa đủ dữ liệu.", "khai_niem": "NT.SABA"},
+ {"sign_id": "H-HANCHE", "ten": "Hạn chế hoạt động do hen", "kieu": "tri", "don_vi": null, "the_nguon": "DG-01", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "K-LOMO", "ten": "Lơ mơ, lú lẫn", "kieu": "tri", "don_vi": null, "the_nguon": "KP-08", "ghi_chu": null, "khai_niem": "TC.RL-Y-THUC"},
+ {"sign_id": "K-NGUCIM", "ten": "Lồng ngực im lặng", "kieu": "tri", "don_vi": null, "the_nguon": "KP-08", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "K-TUNGTU", "ten": "Chỉ nói được từng từ", "kieu": "tri", "don_vi": null, "the_nguon": "KP-07", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "K-CUI", "ten": "Ngồi cúi người về phía trước", "kieu": "tri", "don_vi": null, "the_nguon": "KP-07", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "K-KICHDONG", "ten": "Kích động", "kieu": "tri", "don_vi": null, "the_nguon": "KP-07", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "K-COKEO", "ten": "Co kéo cơ hô hấp phụ", "kieu": "tri", "don_vi": null, "the_nguon": "KP-07", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "K-NHIPTHO", "ten": "Nhịp thở", "kieu": "so", "don_vi": "lần/phút", "the_nguon": "KP-07", "ghi_chu": null, "khai_niem": "DH.NHIP-THO"},
+ {"sign_id": "K-NHIPTIM", "ten": "Nhịp tim", "kieu": "so", "don_vi": "lần/phút", "the_nguon": "KP-07", "ghi_chu": null, "khai_niem": "DH.MACH"},
+ {"sign_id": "K-SPO2", "ten": "SpO2 khí phòng", "kieu": "so", "don_vi": "%", "the_nguon": "KP-07", "ghi_chu": null, "khai_niem": "DH.SPO2"},
+ {"sign_id": "K-PEF", "ten": "PEF so với dự đoán hoặc tốt nhất cá nhân", "kieu": "so", "don_vi": "%", "the_nguon": "KP-07", "ghi_chu": null, "khai_niem": "XN.PEF"}
+]

@@ -1,0 +1,169 @@
+{
+ "hen": {
+  "tong": 23,
+  "dat": 23,
+  "ca": {
+   "TC-HEN-KS-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Không mục nào",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Kiểm soát triệu chứng tốt"
+   },
+   "TC-HEN-KS-02": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 1 mục",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Kiểm soát một phần"
+   },
+   "TC-HEN-KS-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 2 mục",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Kiểm soát một phần"
+   },
+   "TC-HEN-KS-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 3 mục",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không kiểm soát"
+   },
+   "TC-HEN-KS-05": {
+    "loai": "Điển hình",
+    "mo_ta": "Trẻ 9 tuổi, cả 4 mục",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không kiểm soát"
+   },
+   "TC-HEN-KS-06": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "1 mục Có, 3 mục chưa hỏi: không được kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-HEN-KS-07": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "3 mục Có, mục SABA chưa rõ: vẫn đủ kết luận Không kiểm soát",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không kiểm soát"
+   },
+   "TC-HEN-KS-08": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Mục SABA không áp dụng nên để trống: không tự tính là Không",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-HEN-KS-09": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập gì",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-HEN-KS-10": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 4 tuổi: sổ tay không áp dụng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-HEN-KP-01": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Chỉ biết lơ mơ, mọi ô khác chưa nhập: phải báo ngay",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Đe dọa tính mạng"
+   },
+   "TC-HEN-KP-02": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Lồng ngực im lặng dù chỉ số khác chưa tới mức nặng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Đe dọa tính mạng"
+   },
+   "TC-HEN-KP-03": {
+    "loai": "Điển hình",
+    "mo_ta": "",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Kịch phát nặng"
+   },
+   "TC-HEN-KP-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng tại ngưỡng, chưa vượt: nhịp thở 30, nhịp tim 120, SpO2 90, PEF 51",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không có dấu hiệu mức nặng hoặc đe dọa tính mạng trong các ô đã nhập"
+   },
+   "TC-HEN-KP-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Nhịp thở 31",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Kịch phát nặng"
+   },
+   "TC-HEN-KP-06": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Nhịp tim 121",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Kịch phát nặng"
+   },
+   "TC-HEN-KP-07": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "SpO2 89",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Kịch phát nặng"
+   },
+   "TC-HEN-KP-08": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "PEF đúng 50 (nguồn ghi ≤50)",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Kịch phát nặng"
+   },
+   "TC-HEN-KP-09": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Không đo được PEF: không được kết luận là không nặng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-HEN-KP-10": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Có co kéo, chưa khám tri giác và nghe phổi: báo nặng và nhắc chưa loại trừ đe dọa tính mạng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Kịch phát nặng"
+   },
+   "TC-HEN-KP-11": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập gì",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-HEN-KP-12": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 3 tuổi",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-HEN-KP-13": {
+    "loai": "Không điển hình",
+    "mo_ta": "Chỉ số bình thường nhưng kích động: vẫn báo theo quy tắc tạm ≥ 1 dấu hiệu",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Kịch phát nặng"
+   }
+  }
+ }
+}

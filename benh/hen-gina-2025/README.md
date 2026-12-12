@@ -36,3 +36,20 @@ python3 -I build/kiem_tra_benh.py benh/hen-gina-2025/the.json đường/dẫn/GI
 ```
 
 Kiểm tra mã không trùng, thẻ liên quan tồn tại, mỗi thẻ có trang nguồn; có file PDF thì mọi con số trong thẻ phải có trong chữ của đúng trang đã ghi. Lần chạy gần nhất: Đạt, 100 thẻ.
+
+## Quy tắc đánh giá (tab Đánh giá ca)
+
+| File | Nội dung |
+|---|---|
+| `dau_hieu.json` | Các ô nhập (Có / Không / Chưa khai thác, hoặc số đo), mỗi ô trỏ về thẻ nguồn. |
+| `quy_tac.json` | Quy tắc: đếm số mục kiểm soát (DG-01, DG-02, DG-03), dấu hiệu đe dọa tính mạng (KP-08), dấu hiệu kịch phát nặng (KP-07). Mọi ngưỡng số phải có trong chữ thẻ nguồn. |
+| `danh_gia.json` | Hai đánh giá: mức kiểm soát triệu chứng, mức độ cơn kịch phát. Mức nặng xét trước. |
+| `ca_kiem_thu.json` | 23 ca kiểm thử (điển hình, ngưỡng biên, thiếu dữ liệu, ngoài phạm vi). `sh build/dung.sh` chạy lại tất cả. |
+
+Ba điểm là giả định tạm của người soạn, chờ bác sĩ xác minh (đều hiện ghi chú trên trang):
+
+1. Kịch phát nặng: tính từ 1 dấu hiệu, vì sổ tay liệt kê dấu hiệu mà không nêu cần một hay nhiều.
+2. Mục "dùng thuốc cắt cơn >2 lần/tuần": chưa xử lý riêng các trường hợp nguồn loại trừ.
+3. "Nhẹ hoặc trung bình" (KP-06) là kết luận loại trừ khi mọi dấu hiệu nặng đều Không.
+
+Ô chưa khai thác không được tính là Không. Tuổi dưới 6 thì không kết luận (ngoài phạm vi sổ tay).

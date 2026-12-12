@@ -22,6 +22,8 @@ Kiến trúc, mô hình dữ liệu và lộ trình: xem [`docs/KIEN-TRUC.md`](d
 | `build/thu_vien.py` | Kiểm tra thư viện dùng chung và lập `thu-vien/chi_muc.json`. |
 | `build/build_pack.py` | Đọc `benh/dengue/nguon/`, kiểm tra dữ liệu (nguồn, mã thẻ, ngưỡng số phải có trong chữ thẻ…), chặn nếu có lỗi, xuất `pack.json`. |
 | `build/run_tests.js` | Chạy các ca kiểm thử trên trang bằng jsdom. |
+| `engine/` | Bộ máy quy tắc, tách khỏi giao diện: `rule.js` (lõi dùng chung), `danh_gia.js` (đánh giá theo bậc cho mọi bệnh), `dengue.js` (phân độ Dengue). Được nhúng vào trang khi dựng. |
+| `build/run_tests_benh.js` | Chạy ca kiểm thử của các bệnh ngoài Dengue (`benh/<bệnh>/ca_kiem_thu.json`); kết quả ở `data/results_benh.json`. Có ca không đạt thì dừng dựng trang. |
 | `build/finalize.py` | Ghi kết quả kiểm thử vào gói và nhúng gói vào trang. |
 | `build/cap-nhat-trang.sh`, `build/nhap_xlsx.py` | Nhập một file Excel của bảng thẻ Dengue vào repo (ghi đè `benh/dengue/nguon/`) rồi dựng lại. Chỉ dùng khi có bản Excel mới hơn repo. |
 | `build/dung-lai-giao-dien.sh` | Tên cũ của `build/dung.sh`, giữ để hướng dẫn cũ vẫn chạy. |
