@@ -23,7 +23,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "01"
  },
  {
   "ma_the": "NG-02",
@@ -49,7 +50,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "01"
  },
  {
   "ma_the": "NG-03",
@@ -75,7 +77,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "02"
  },
  {
   "ma_the": "NG-04",
@@ -101,7 +104,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "01"
  },
  {
   "ma_the": "NG-05",
@@ -127,7 +131,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "01"
  },
  {
   "ma_the": "NG-06",
@@ -153,7 +158,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "01"
  },
  {
   "ma_the": "KH-01",
@@ -179,7 +185,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "04"
  },
  {
   "ma_the": "KH-02",
@@ -205,7 +212,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "04"
  },
  {
   "ma_the": "KH-03",
@@ -231,7 +239,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "02"
  },
  {
   "ma_the": "KH-04",
@@ -257,7 +266,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "04"
  },
  {
   "ma_the": "KH-05",
@@ -283,7 +293,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "02"
  },
  {
   "ma_the": "KH-06",
@@ -309,7 +320,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "04"
  },
  {
   "ma_the": "KH-07",
@@ -335,7 +347,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "02"
  },
  {
   "ma_the": "KH-08",
@@ -361,7 +374,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "02"
  },
  {
   "ma_the": "PB-01",
@@ -387,7 +401,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "05"
  },
  {
   "ma_the": "PB-02",
@@ -413,7 +428,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "05"
  },
  {
   "ma_the": "PB-03",
@@ -439,7 +455,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "05"
  },
  {
   "ma_the": "PB-04",
@@ -465,7 +482,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "05"
  },
  {
   "ma_the": "PB-05",
@@ -491,7 +509,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "05"
  },
  {
   "ma_the": "PB-06",
@@ -517,7 +536,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "05"
  },
  {
   "ma_the": "PB-07",
@@ -543,7 +563,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "05"
  },
  {
   "ma_the": "PB-08",
@@ -569,7 +590,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "05"
  },
  {
   "ma_the": "PB-09",
@@ -595,7 +617,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "05"
  },
  {
   "ma_the": "PB-10",
@@ -621,7 +644,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "05"
  },
  {
   "ma_the": "PB-11",
@@ -647,7 +671,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "05"
  },
  {
   "ma_the": "CL-01",
@@ -673,7 +698,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "06"
  },
  {
   "ma_the": "CL-02",
@@ -699,7 +725,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "06"
  },
  {
   "ma_the": "CL-03",
@@ -725,7 +752,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "06"
  },
  {
   "ma_the": "CL-04",
@@ -751,7 +779,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "07"
  },
  {
   "ma_the": "CL-05",
@@ -777,7 +806,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "06"
  },
  {
   "ma_the": "CL-06",
@@ -803,7 +833,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "06"
  },
  {
   "ma_the": "CL-07",
@@ -829,7 +860,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "06"
  },
  {
   "ma_the": "CL-08",
@@ -855,7 +887,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "06"
  },
  {
   "ma_the": "CL-09",
@@ -881,7 +914,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "06"
  },
  {
   "ma_the": "CL-10",
@@ -907,7 +941,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "06"
  },
  {
   "ma_the": "CL-11",
@@ -933,7 +968,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "06"
  },
  {
   "ma_the": "CL-12",
@@ -959,7 +995,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "06"
  },
  {
   "ma_the": "CL-13",
@@ -985,7 +1022,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "06"
  },
  {
   "ma_the": "PD-01",
@@ -1011,7 +1049,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "08"
  },
  {
   "ma_the": "PD-02",
@@ -1037,7 +1076,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "08"
  },
  {
   "ma_the": "PD-03",
@@ -1063,7 +1103,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "08"
  },
  {
   "ma_the": "PD-04",
@@ -1089,7 +1130,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "02"
  },
  {
   "ma_the": "DT-01",
@@ -1115,7 +1157,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "08"
  },
  {
   "ma_the": "DT-02",
@@ -1141,7 +1184,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "09"
  },
  {
   "ma_the": "DT-03",
@@ -1167,7 +1211,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "09"
  },
  {
   "ma_the": "DT-04",
@@ -1193,7 +1238,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "10"
  },
  {
   "ma_the": "DT-05",
@@ -1219,7 +1265,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "10"
  },
  {
   "ma_the": "DT-06",
@@ -1245,7 +1292,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "09"
  },
  {
   "ma_the": "DT-07",
@@ -1271,7 +1319,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "11"
  },
  {
   "ma_the": "DT-08",
@@ -1297,7 +1346,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "11"
  },
  {
   "ma_the": "DT-09",
@@ -1323,7 +1373,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "12"
  },
  {
   "ma_the": "NV-01",
@@ -1349,7 +1400,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "08"
  },
  {
   "ma_the": "NV-02",
@@ -1375,7 +1427,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "08"
  },
  {
   "ma_the": "NV-03",
@@ -1401,7 +1454,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "08"
  },
  {
   "ma_the": "NV-05",
@@ -1427,7 +1481,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "08"
  },
  {
   "ma_the": "NV-06",
@@ -1453,7 +1508,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "09"
  },
  {
   "ma_the": "NV-07",
@@ -1479,7 +1535,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "09"
  },
  {
   "ma_the": "NV-08",
@@ -1505,7 +1562,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "09"
  },
  {
   "ma_the": "NV-09",
@@ -1531,7 +1589,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "11"
  },
  {
   "ma_the": "NV-10",
@@ -1557,7 +1616,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "09"
  },
  {
   "ma_the": "NV-11",
@@ -1583,7 +1643,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "10"
  },
  {
   "ma_the": "NV-12",
@@ -1609,7 +1670,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "10"
  },
  {
   "ma_the": "NV-04",
@@ -1635,7 +1697,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "11"
  },
  {
   "ma_the": "CT-01",
@@ -1661,7 +1724,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "11"
  },
  {
   "ma_the": "CT-02",
@@ -1687,7 +1751,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "08"
  },
  {
   "ma_the": "CT-03",
@@ -1713,7 +1778,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "08"
  },
  {
   "ma_the": "CT-04",
@@ -1739,7 +1805,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "02"
  },
  {
   "ma_the": "CT-05",
@@ -1765,7 +1832,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "08"
  },
  {
   "ma_the": "CT-06",
@@ -1791,7 +1859,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "08"
  },
  {
   "ma_the": "CT-07",
@@ -1817,7 +1886,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "08"
  },
  {
   "ma_the": "CT-08",
@@ -1843,7 +1913,8 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "10"
  },
  {
   "ma_the": "CT-09",
@@ -1869,6 +1940,7 @@
   "doi_chieu_nguoi": null,
   "doi_chieu_ngay": null,
   "tham_dinh_nguoi": null,
-  "tham_dinh_ngay": null
+  "tham_dinh_ngay": null,
+  "module": "02"
  }
 ]

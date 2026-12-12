@@ -312,6 +312,9 @@ window.DengueRules = (() => {
 const DENGUE = /*__DATA__*/null;
 // Các bệnh khác: benh/<thư mục>/the.json, nhúng lúc dựng trang (build/nhung_benh.py). Chọn bằng ?benh=<mã>.
 const BENH = /*__BENH__*/{};
+// 12 module lâm sàng (schema/module.json), nhúng lúc dựng trang
+const MODULES = /*__MODULE__*/[];
+const modTen = Object.fromEntries(MODULES.map(m => [m.ma, m.ten]));
 const QB = new URLSearchParams(location.search).get('benh');
 const BID = QB && BENH[QB] ? QB : 'dengue';
 const HOME = !QB && !location.hash.slice(1) && Object.keys(BENH).length > 0;   // link gốc không kèm gì: trang chọn bệnh
@@ -408,7 +411,7 @@ function cardHTML(c, showStep){
     <p><span class="k">NẾU</span>${linkCodes(c.neu)}</p>
     <p><span class="k t">THÌ</span>${linkCodes(c.thi)}</p>
     ${rel.length ? `<p class="mut">Thẻ liên quan: ${rel.map(r => byCode[r] ? `<button type="button" class="lk" data-go="${esc(r)}">${esc(r)}</button>` : esc(r)).join(' ')}</p>` : ''}
-    <div class="src"><span>Nguồn: <strong>${esc(c.nguon)}</strong></span>${c.trang_byt ? `<span>${CFG.nhan_trang}: <strong>${esc(c.trang_byt)}</strong></span>` : ''}<span${c.trang_thai === 'Cần sửa' || c.trang_thai === 'Đề nghị bỏ' ? ' class="bad"' : ''}>${esc(c.trang_thai)}${c.tham_dinh_nguoi ? `: ${esc(c.tham_dinh_nguoi)}, ${esc(c.tham_dinh_ngay)}` : ''}</span></div>
+    <div class="src">${c.module && modTen[c.module] ? `<span>Module ${esc(c.module)} · ${esc(modTen[c.module])}</span>` : ''}<span>Nguồn: <strong>${esc(c.nguon)}</strong></span>${c.trang_byt ? `<span>${CFG.nhan_trang}: <strong>${esc(c.trang_byt)}</strong></span>` : ''}<span${c.trang_thai === 'Cần sửa' || c.trang_thai === 'Đề nghị bỏ' ? ' class="bad"' : ''}>${esc(c.trang_thai)}${c.tham_dinh_nguoi ? `: ${esc(c.tham_dinh_nguoi)}, ${esc(c.tham_dinh_ngay)}` : ''}</span></div>
     ${c.ghi_chu_duyet ? `<p class="mut">Ghi chú duyệt: ${esc(c.ghi_chu_duyet)}</p>` : ''}
     ${inf ? `<p class="mut">Nội dung do mình suy luận, không có trong hướng dẫn của BYT; BYT chỉ nêu tên bệnh cần phân biệt [BYT tr.14].</p>` : ''}
     ${d.map(q => `<details><summary>Quyết định ${esc(q.ma)} (chốt ${esc(q.ngay_chot)})</summary>${esc(q.noi_dung)}</details>`).join('')}
@@ -613,12 +616,15 @@ const MODS = {the: ['Học guideline', `Thẻ theo ${steps.length} bước, lọ
   duyet: ['Duyệt thẻ', 'Dành cho bác sĩ thẩm định: ghi Đồng ý, Cần sửa hoặc Bỏ cho từng thẻ, rồi xuất file kết quả.'],
   bang: ['Nguồn tài liệu', BID === 'dengue' ? 'Tài liệu gốc, quyết định đã chốt, quy tắc phân độ, ký hiệu nguồn.' : 'Tài liệu gốc, quy ước trang, bảng liều tham khảo.']};
 const modTiles = () => CFG.views.filter(v => v !== 'tong').map(v => `<a class="mod" href="#${v}"><b>${esc(MODS[v][0])}</b><span>${esc(MODS[v][1])}</span><i aria-hidden="true">→</i></a>`).join('');
+// Độ phủ theo 12 module lâm sàng: module không có thẻ được ghi rõ, không tự bổ sung nội dung
+const doPhu = () => MODULES.length ? `<h2>Độ phủ theo 12 module lâm sàng</h2>${MODULES.map(m => { const n = cards.filter(c => c.module === m.ma).length; return `<div class="row"><span><strong>${esc(m.ma)}. ${esc(m.ten)}</strong></span><span>${n ? n + ' thẻ' : 'Chưa có thẻ (nguồn không nêu hoặc chưa soạn)'}</span></div>`; }).join('')}<p class="mut">Module do người soạn gán để sắp xếp, chưa qua thẩm định; không làm thay đổi chữ thẻ.</p>` : '';
 function renderTongBenh(){
   const mat = cards.filter(c => c.doi_chieu_mat).length, n = t => cards.filter(c => c.trang_thai === t).length, td = n('Đã thẩm định');
   $('#v-tong').innerHTML = `<h2>Tổng quan</h2>
   <div class="warn"><strong>${td === cards.length ? 'Toàn bộ thẻ đã được thẩm định chuyên môn.' : `${cards.length - td}/${cards.length} thẻ chưa thẩm định chuyên môn.`}</strong> Hệ thống phục vụ học tập và hỗ trợ tra cứu, không thay thế đánh giá của bác sĩ hoặc phác đồ chính thức.</div>
   <p>Nguồn: ${esc(D._nguon.ten)}, ${esc(D._nguon.to_chuc)}. ${cards.length} thẻ lâm sàng. Phạm vi: ${esc(D.benh.pham_vi)}.</p>
   <h2>Nội dung theo bước</h2>${steps.map(b => `<div class="row"><span><strong>Bước ${esc(b.buoc)}. ${esc(b.ten_buoc)}</strong></span><span>${cards.filter(c => c.buoc == b.buoc).length} thẻ</span></div>`).join('')}
+  ${doPhu()}
   <h2>Trạng thái nội dung</h2>
   ${TT.map(t => `<div class="row"><span><strong>${t}</strong></span><span>${n(t)} thẻ</span></div>`).join('')}
   <div class="row"><span><strong>Đã so số liệu với nguồn</strong></span><span>Khi soạn, mọi con số trong thẻ được máy so với chữ của đúng trang PDF đã ghi; ${mat} thẻ có số nằm trong hình được đối chiếu bằng mắt.</span></div>
@@ -647,6 +653,7 @@ function renderTong(){
   $('#v-tong').innerHTML = `<h2>Tổng quan</h2>
   <div class="warn"><strong>Hệ thống phục vụ học tập và hỗ trợ tra cứu.</strong> Không thay thế đánh giá của bác sĩ hoặc phác đồ chính thức đã được thẩm định.</div>
   <p>Nguồn duy nhất: QĐ 3848/QĐ-BYT ngày 08/12/2026. ${cards.length} thẻ lâm sàng, ${(D.Decision_Rules || []).length} dòng quy tắc phân độ, ${['Symptoms','Examination','Investigations'].reduce((a, t) => a + (D[t] || []).length, 0)} dấu hiệu.</p>
+  ${doPhu()}
   <h2>Trạng thái nội dung</h2>
   <div class="row"><span><strong>Đã chốt</strong></span><span>Bạn đã thống nhất nội dung thẻ.</span></div>
   <div class="row"><span><strong>Đã đối chiếu nguồn</strong></span><span>Đã so từng chữ với trang PDF của QĐ 3848. Hiện có ${dc} thẻ.</span></div>

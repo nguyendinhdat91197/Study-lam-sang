@@ -1,0 +1,14 @@
+[
+ {"ma": "01", "ten": "Nhận diện bệnh", "che_do": "Chẩn đoán", "tra_loi": "Bệnh nhân đang gặp vấn đề gì? Khi nào nghĩ đến bệnh này?"},
+ {"ma": "02", "ten": "Sàng lọc nguy hiểm", "che_do": "Chẩn đoán", "tra_loi": "Có tình trạng nguy hiểm cần xử trí ngay không?"},
+ {"ma": "03", "ten": "Khai thác bệnh sử", "che_do": "Chẩn đoán", "tra_loi": "Cần hỏi thêm những gì, vì sao?"},
+ {"ma": "04", "ten": "Khám lâm sàng", "che_do": "Chẩn đoán", "tra_loi": "Cần khám những gì, dấu hiệu nói lên điều gì?"},
+ {"ma": "05", "ten": "Chẩn đoán phân biệt", "che_do": "Chẩn đoán", "tra_loi": "Những chẩn đoán nào cần nghĩ đến, dữ kiện nào ủng hộ hoặc chống lại?"},
+ {"ma": "06", "ten": "Cận lâm sàng", "che_do": "Chẩn đoán", "tra_loi": "Cần chỉ định xét nghiệm nào, đọc kết quả ra sao?"},
+ {"ma": "07", "ten": "Chẩn đoán", "che_do": "Chẩn đoán", "tra_loi": "Đã đủ tiêu chuẩn chẩn đoán chưa?"},
+ {"ma": "08", "ten": "Phân tầng", "che_do": "Chẩn đoán", "tra_loi": "Mức độ, nguy cơ, nhóm đặc biệt, nơi điều trị?"},
+ {"ma": "09", "ten": "Điều trị", "che_do": "Điều trị", "tra_loi": "Cần điều trị như thế nào?"},
+ {"ma": "10", "ten": "Thuốc và tính liều", "che_do": "Điều trị", "tra_loi": "Thuốc nào, liều bao nhiêu, an toàn không?"},
+ {"ma": "11", "ten": "Theo dõi và đánh giá lại", "che_do": "Điều trị", "tra_loi": "Cần theo dõi gì, khi nào đổi điều trị?"},
+ {"ma": "12", "ten": "Kết thúc đợt điều trị", "che_do": "Điều trị", "tra_loi": "Khi nào xuất viện, dặn dò và tái khám ra sao?"}
+]

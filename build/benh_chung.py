@@ -1,7 +1,7 @@
 """Hàm dùng chung cho các bộ thẻ benh/<thư mục>/the.json."""
-import csv, hashlib, io, json
+import csv, hashlib, io, json, os, re
 
-COT_CSV = ['ma_the', 'buoc', 'ten_buoc', 'doi_tuong', 'neu', 'thi', 'the_lien_quan', 'nguon', 'trang', 'nguon_loai',
+COT_CSV = ['ma_the', 'buoc', 'ten_buoc', 'module', 'doi_tuong', 'neu', 'thi', 'the_lien_quan', 'nguon', 'trang', 'nguon_loai',
            'trang_thai', 'doi_chieu_mat', 'tham_dinh_nguoi', 'tham_dinh_ngay', 'ghi_chu_duyet']
 TRANG_THAI = ['Nháp chờ duyệt', 'Đã thẩm định', 'Cần sửa', 'Đề nghị bỏ']
 
@@ -31,3 +31,25 @@ def ghi(goi, duong_json, duong_csv):
     for c in goi['the']:
         w.writerow([trang(c) if k == 'trang' else c.get(k, '') for k in COT_CSV])
     open(duong_csv, 'w', encoding='utf-8-sig', newline='').write(out.getvalue())
+
+
+_GOC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+CDU = json.load(open(os.path.join(_GOC, 'schema', 'cdu.schema.json'), encoding='utf-8'))
+
+
+def kiem_cdu(c, trang_truong='trang'):
+    """Đối chiếu một thẻ với schema/cdu.schema.json. Trả về danh sách lỗi (rỗng là đạt).
+    trang_truong: tên trường chứa trang nguồn của bệnh đó (Dengue dùng trang_byt)."""
+    loi, c = [], {**c, 'trang': c.get(trang_truong) if trang_truong != 'trang' else trang(c)}
+    for k in CDU['required']:
+        if c.get(k) in (None, ''): loi.append(f'thiếu {k}')
+    for k, quy in CDU['properties'].items():
+        v = c.get(k)
+        if v in (None, ''): continue
+        if quy['type'] == 'string':
+            v = str(v)
+            if 'enum' in quy and v not in quy['enum']: loi.append(f'{k} "{v}" không thuộc: {", ".join(quy["enum"])}')
+            if 'pattern' in quy and not re.search(quy['pattern'], v): loi.append(f'{k} "{v}" sai dạng')
+            if len(v.strip()) < quy.get('minLength', 0): loi.append(f'{k} quá ngắn')
+        elif quy['type'] == 'integer' and not isinstance(v, int): loi.append(f'{k} phải là số nguyên')
+    return loi

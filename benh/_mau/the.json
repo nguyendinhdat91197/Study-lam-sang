@@ -60,7 +60,8 @@
    "trang": "tr.10",
    "nguon_loai": "NHAN",
    "trang_thai": "Nháp chờ duyệt",
-   "doi_chieu_mat": ""
+   "doi_chieu_mat": "",
+   "module": "07"
   },
   {
    "ma_the": "DT-01",
@@ -74,7 +75,8 @@
    "trang": "tr.12",
    "nguon_loai": "NHAN",
    "trang_thai": "Nháp chờ duyệt",
-   "doi_chieu_mat": "<Để trống nếu máy so được số; ghi 'Hình N (tr.X): ...' nếu số nằm trong hình>"
+   "doi_chieu_mat": "<Để trống nếu máy so được số; ghi 'Hình N (tr.X): ...' nếu số nằm trong hình>",
+   "module": "09"
   }
  ]
 }

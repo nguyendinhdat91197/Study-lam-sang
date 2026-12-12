@@ -14,9 +14,10 @@ for f in sorted(glob.glob(os.path.join(goc, '*', 'the.json'))):
     for c in p['the']: c['ma_noi_dung'] = ma_noi_dung(c)
     benh[p['benh']['ma']] = p
 js = json.dumps(benh, ensure_ascii=False).replace('</', '<\\/')
+mod = json.dumps(json.load(open(os.path.join(goc, '..', 'schema', 'module.json'), encoding='utf-8')), ensure_ascii=False)
 for h in sys.argv[1:]:
     s = open(h, encoding='utf-8').read()
     if s.count('/*__BENH__*/{}') != 1:
         sys.exit(f'{h}: không thấy đúng một chỗ giữ /*__BENH__*/{{}}')
-    open(h, 'w', encoding='utf-8').write(s.replace('/*__BENH__*/{}', '/*__BENH__*/' + js))
+    open(h, 'w', encoding='utf-8').write(s.replace('/*__BENH__*/{}', '/*__BENH__*/' + js).replace('/*__MODULE__*/[]', '/*__MODULE__*/' + mod))
     print(f'{h}: nhúng {len(benh)} bệnh ({", ".join(benh)})')

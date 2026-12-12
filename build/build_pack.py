@@ -7,6 +7,7 @@
 import sys, json, re, hashlib, datetime, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from nguon_dengue import doc_thu_muc, doc_xlsx
+from benh_chung import kiem_cdu
 nguon_vao, modified, outdir = sys.argv[1:4]
 dang_dang = sys.argv[4] if len(sys.argv) > 4 else None
 EXCLUDE = {'so_sanh'}                       # decision 6: only QĐ 3848 goes into the pack
@@ -27,6 +28,7 @@ the = T['the']; codes = [c['ma_the'] for c in the]
 dec = {q['ma'] for q in T['quyet_dinh']}
 for c in the:
     r = f"the dòng {c['_row']} ({c.get('ma_the')})"
+    for e in kiem_cdu(c, 'trang_byt'): errors.append(f'{r}: {e} (schema/cdu.schema.json)')
     for k in ('ma_the', 'neu', 'thi', 'nguon', 'nguon_loai', 'buoc', 'doi_tuong'):
         if not c.get(k): errors.append(f'{r}: thiếu {k}')
     bad_who = [g.strip() for g in str(c.get('doi_tuong') or '').split(';') if g.strip() and g.strip() not in GROUPS]

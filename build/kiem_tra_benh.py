@@ -7,7 +7,7 @@
 # Thẻ "Đã thẩm định" mà chữ đã đổi sau khi duyệt bị báo lỗi: cần đưa về "Nháp chờ duyệt" và duyệt lại.
 import json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from benh_chung import TRANG_THAI, ma_noi_dung, trang
+from benh_chung import TRANG_THAI, kiem_cdu, ma_noi_dung, trang
 pack = json.load(open(sys.argv[1], encoding='utf-8')); pdf = sys.argv[2] if len(sys.argv) > 2 else None
 err = []
 for k in ['_nguon', 'benh', 'cau_hinh', 'buoc', 'the']:
@@ -26,6 +26,7 @@ the = pack.get('the', []); codes = [c['ma_the'] for c in the]; steps = {b['buoc'
 for c in {x for x in codes if codes.count(x) > 1}: err.append(f'Mã thẻ trùng: {c}')
 for c in the:
     k = c['ma_the']
+    for e in kiem_cdu(c): err.append(f'{k}: {e} (schema/cdu.schema.json)')
     if c['buoc'] not in steps: err.append(f'{k}: bước {c["buoc"]} không có trong danh sách bước')
     if not re.search(r'tr\.\d+', trang(c)): err.append(f'{k}: thiếu trang nguồn (trường trang, dạng tr.12)')
     if c.get('doi_tuong', 'Tất cả') not in ['Tất cả', *ch.get('nhom_doi_tuong', [])]: err.append(f'{k}: đối tượng "{c.get("doi_tuong")}" không có trong nhom_doi_tuong')

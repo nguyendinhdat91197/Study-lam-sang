@@ -101,7 +101,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.10"
+   "trang": "tr.10",
+   "module": "01"
   },
   {
    "ma_the": "CD-02",
@@ -115,7 +116,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.11"
+   "trang": "tr.11",
+   "module": "01"
   },
   {
    "ma_the": "CD-03",
@@ -129,7 +131,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.11"
+   "trang": "tr.11",
+   "module": "07"
   },
   {
    "ma_the": "CD-04",
@@ -143,7 +146,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.11"
+   "trang": "tr.11",
+   "module": "07"
   },
   {
    "ma_the": "CD-05",
@@ -157,7 +161,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.11"
+   "trang": "tr.11",
+   "module": "07"
   },
   {
    "ma_the": "CD-06",
@@ -171,7 +176,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.11"
+   "trang": "tr.11",
+   "module": "07"
   },
   {
    "ma_the": "CD-07",
@@ -185,7 +191,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.11; tr.13"
+   "trang": "tr.11; tr.13",
+   "module": "07"
   },
   {
    "ma_the": "CD-08",
@@ -199,7 +206,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.11"
+   "trang": "tr.11",
+   "module": "07"
   },
   {
    "ma_the": "CD-09",
@@ -213,7 +221,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.11; tr.12"
+   "trang": "tr.11; tr.12",
+   "module": "07"
   },
   {
    "ma_the": "CD-10",
@@ -227,7 +236,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.12"
+   "trang": "tr.12",
+   "module": "07"
   },
   {
    "ma_the": "CD-11",
@@ -241,7 +251,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.12"
+   "trang": "tr.12",
+   "module": "06"
   },
   {
    "ma_the": "CD-12",
@@ -255,7 +266,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.12"
+   "trang": "tr.12",
+   "module": "07"
   },
   {
    "ma_the": "CD-13",
@@ -269,7 +281,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.12"
+   "trang": "tr.12",
+   "module": "07"
   },
   {
    "ma_the": "CD-14",
@@ -283,7 +296,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.12; tr.13"
+   "trang": "tr.12; tr.13",
+   "module": "01"
   },
   {
    "ma_the": "CD-15",
@@ -297,7 +311,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.13"
+   "trang": "tr.13",
+   "module": "03"
   },
   {
    "ma_the": "CD-16",
@@ -311,7 +326,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.13"
+   "trang": "tr.13",
+   "module": "05"
   },
   {
    "ma_the": "CD-17",
@@ -325,7 +341,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.13"
+   "trang": "tr.13",
+   "module": "05"
   },
   {
    "ma_the": "CD-18",
@@ -339,7 +356,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.14"
+   "trang": "tr.14",
+   "module": "09"
   },
   {
    "ma_the": "CD-19",
@@ -353,7 +371,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.14"
+   "trang": "tr.14",
+   "module": "06"
   },
   {
    "ma_the": "DG-01",
@@ -367,7 +386,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.16"
+   "trang": "tr.16",
+   "module": "08"
   },
   {
    "ma_the": "DG-02",
@@ -381,7 +401,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.16"
+   "trang": "tr.16",
+   "module": "08"
   },
   {
    "ma_the": "DG-03",
@@ -395,7 +416,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.16"
+   "trang": "tr.16",
+   "module": "08"
   },
   {
    "ma_the": "DG-04",
@@ -409,7 +431,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.16"
+   "trang": "tr.16",
+   "module": "08"
   },
   {
    "ma_the": "DG-05",
@@ -423,7 +446,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.16"
+   "trang": "tr.16",
+   "module": "08"
   },
   {
    "ma_the": "DG-06",
@@ -437,7 +461,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.16; tr.17"
+   "trang": "tr.16; tr.17",
+   "module": "08"
   },
   {
    "ma_the": "DG-07",
@@ -451,7 +476,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.15"
+   "trang": "tr.15",
+   "module": "06"
   },
   {
    "ma_the": "DG-08",
@@ -465,7 +491,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.15"
+   "trang": "tr.15",
+   "module": "11"
   },
   {
    "ma_the": "DG-09",
@@ -479,7 +506,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.17"
+   "trang": "tr.17",
+   "module": "08"
   },
   {
    "ma_the": "DG-10",
@@ -493,7 +521,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.17"
+   "trang": "tr.17",
+   "module": "08"
   },
   {
    "ma_the": "DG-11",
@@ -507,7 +536,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.17"
+   "trang": "tr.17",
+   "module": "08"
   },
   {
    "ma_the": "DG-12",
@@ -521,7 +551,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.17; tr.18"
+   "trang": "tr.17; tr.18",
+   "module": "11"
   },
   {
    "ma_the": "NT-01",
@@ -535,7 +566,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.8; tr.19"
+   "trang": "tr.8; tr.19",
+   "module": "09"
   },
   {
    "ma_the": "NT-02",
@@ -549,7 +581,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.19"
+   "trang": "tr.19",
+   "module": "09"
   },
   {
    "ma_the": "NT-03",
@@ -563,7 +596,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.19"
+   "trang": "tr.19",
+   "module": "09"
   },
   {
    "ma_the": "NT-04",
@@ -577,7 +611,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.20"
+   "trang": "tr.20",
+   "module": "09"
   },
   {
    "ma_the": "NT-05",
@@ -591,7 +626,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.22"
+   "trang": "tr.22",
+   "module": "11"
   },
   {
    "ma_the": "NT-06",
@@ -605,7 +641,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.22"
+   "trang": "tr.22",
+   "module": "11"
   },
   {
    "ma_the": "NT-07",
@@ -619,7 +656,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.22"
+   "trang": "tr.22",
+   "module": "08"
   },
   {
    "ma_the": "NT-08",
@@ -633,7 +671,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.22"
+   "trang": "tr.22",
+   "module": "11"
   },
   {
    "ma_the": "NT-09",
@@ -647,7 +686,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.23"
+   "trang": "tr.23",
+   "module": "12"
   },
   {
    "ma_the": "NT-10",
@@ -661,7 +701,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.23; tr.24"
+   "trang": "tr.23; tr.24",
+   "module": "09"
   },
   {
    "ma_the": "NT-11",
@@ -675,7 +716,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.24"
+   "trang": "tr.24",
+   "module": "03"
   },
   {
    "ma_the": "NT-12",
@@ -689,7 +731,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.25; tr.26"
+   "trang": "tr.25; tr.26",
+   "module": "12"
   },
   {
    "ma_the": "NL-01",
@@ -703,7 +746,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.26"
+   "trang": "tr.26",
+   "module": "09"
   },
   {
    "ma_the": "NL-02",
@@ -717,7 +761,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.26; tr.27"
+   "trang": "tr.26; tr.27",
+   "module": "09"
   },
   {
    "ma_the": "NL-03",
@@ -731,7 +776,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.27"
+   "trang": "tr.27",
+   "module": "09"
   },
   {
    "ma_the": "NL-04",
@@ -745,7 +791,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.27"
+   "trang": "tr.27",
+   "module": "09"
   },
   {
    "ma_the": "NL-05",
@@ -759,7 +806,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.27"
+   "trang": "tr.27",
+   "module": "09"
   },
   {
    "ma_the": "NL-06",
@@ -773,7 +821,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.27"
+   "trang": "tr.27",
+   "module": "09"
   },
   {
    "ma_the": "NL-07",
@@ -787,7 +836,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "Hình 5 (tr.28): anti-IgE, anti-IL5/5R, anti-IL4Rα, anti-TSLP",
-   "trang": "tr.28; tr.30"
+   "trang": "tr.28; tr.30",
+   "module": "09"
   },
   {
    "ma_the": "NL-08",
@@ -801,7 +851,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.28; tr.31"
+   "trang": "tr.28; tr.31",
+   "module": "09"
   },
   {
    "ma_the": "NL-09",
@@ -815,7 +866,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.30"
+   "trang": "tr.30",
+   "module": "09"
   },
   {
    "ma_the": "NL-10",
@@ -829,7 +881,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.30"
+   "trang": "tr.30",
+   "module": "09"
   },
   {
    "ma_the": "NL-11",
@@ -843,7 +896,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.31; tr.32"
+   "trang": "tr.31; tr.32",
+   "module": "09"
   },
   {
    "ma_the": "NL-12",
@@ -857,7 +911,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.32; tr.40"
+   "trang": "tr.32; tr.40",
+   "module": "09"
   },
   {
    "ma_the": "NL-13",
@@ -871,7 +926,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.32"
+   "trang": "tr.32",
+   "module": "09"
   },
   {
    "ma_the": "NL-14",
@@ -885,7 +941,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.32"
+   "trang": "tr.32",
+   "module": "09"
   },
   {
    "ma_the": "NL-15",
@@ -899,7 +956,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.32"
+   "trang": "tr.32",
+   "module": "09"
   },
   {
    "ma_the": "NL-16",
@@ -913,7 +971,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.32; tr.33"
+   "trang": "tr.32; tr.33",
+   "module": "11"
   },
   {
    "ma_the": "NL-17",
@@ -927,7 +986,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.33"
+   "trang": "tr.33",
+   "module": "11"
   },
   {
    "ma_the": "NL-18",
@@ -941,7 +1001,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.52"
+   "trang": "tr.52",
+   "module": "10"
   },
   {
    "ma_the": "NL-19",
@@ -955,7 +1016,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.34"
+   "trang": "tr.34",
+   "module": "09"
   },
   {
    "ma_the": "TE-01",
@@ -969,7 +1031,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.34"
+   "trang": "tr.34",
+   "module": "09"
   },
   {
    "ma_the": "TE-02",
@@ -983,7 +1046,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.34"
+   "trang": "tr.34",
+   "module": "09"
   },
   {
    "ma_the": "TE-03",
@@ -997,7 +1061,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.34"
+   "trang": "tr.34",
+   "module": "09"
   },
   {
    "ma_the": "TE-04",
@@ -1011,7 +1076,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.34"
+   "trang": "tr.34",
+   "module": "09"
   },
   {
    "ma_the": "TE-05",
@@ -1025,7 +1091,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.34"
+   "trang": "tr.34",
+   "module": "09"
   },
   {
    "ma_the": "TE-06",
@@ -1039,7 +1106,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.34"
+   "trang": "tr.34",
+   "module": "09"
   },
   {
    "ma_the": "TE-07",
@@ -1053,7 +1121,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.35; tr.36"
+   "trang": "tr.35; tr.36",
+   "module": "09"
   },
   {
    "ma_the": "TE-08",
@@ -1067,7 +1136,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.35"
+   "trang": "tr.35",
+   "module": "09"
   },
   {
    "ma_the": "TE-09",
@@ -1081,7 +1151,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.36"
+   "trang": "tr.36",
+   "module": "11"
   },
   {
    "ma_the": "TE-10",
@@ -1095,7 +1166,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.36; tr.37"
+   "trang": "tr.36; tr.37",
+   "module": "11"
   },
   {
    "ma_the": "TE-11",
@@ -1109,7 +1181,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.52"
+   "trang": "tr.52",
+   "module": "10"
   },
   {
    "ma_the": "TE-12",
@@ -1123,7 +1196,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.37"
+   "trang": "tr.37",
+   "module": "11"
   },
   {
    "ma_the": "TE-13",
@@ -1137,7 +1211,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.37"
+   "trang": "tr.37",
+   "module": "09"
   },
   {
    "ma_the": "DB-01",
@@ -1151,7 +1226,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.13; tr.38"
+   "trang": "tr.13; tr.38",
+   "module": "08"
   },
   {
    "ma_the": "DB-02",
@@ -1165,7 +1241,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.38"
+   "trang": "tr.38",
+   "module": "08"
   },
   {
    "ma_the": "DB-03",
@@ -1179,7 +1256,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.38"
+   "trang": "tr.38",
+   "module": "08"
   },
   {
    "ma_the": "DB-04",
@@ -1193,7 +1271,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.38"
+   "trang": "tr.38",
+   "module": "08"
   },
   {
    "ma_the": "DB-05",
@@ -1207,7 +1286,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.38"
+   "trang": "tr.38",
+   "module": "08"
   },
   {
    "ma_the": "DB-06",
@@ -1221,7 +1301,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.38"
+   "trang": "tr.38",
+   "module": "08"
   },
   {
    "ma_the": "DB-07",
@@ -1235,7 +1316,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.38; tr.39"
+   "trang": "tr.38; tr.39",
+   "module": "08"
   },
   {
    "ma_the": "DB-08",
@@ -1249,7 +1331,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.39"
+   "trang": "tr.39",
+   "module": "08"
   },
   {
    "ma_the": "DB-09",
@@ -1263,7 +1346,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.39"
+   "trang": "tr.39",
+   "module": "08"
   },
   {
    "ma_the": "DB-10",
@@ -1277,7 +1361,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.39"
+   "trang": "tr.39",
+   "module": "08"
   },
   {
    "ma_the": "KP-01",
@@ -1291,7 +1376,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.40"
+   "trang": "tr.40",
+   "module": "08"
   },
   {
    "ma_the": "KP-02",
@@ -1305,7 +1391,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.40; tr.52"
+   "trang": "tr.40; tr.52",
+   "module": "09"
   },
   {
    "ma_the": "KP-03",
@@ -1319,7 +1406,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.40"
+   "trang": "tr.40",
+   "module": "09"
   },
   {
    "ma_the": "KP-04",
@@ -1333,7 +1421,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.41"
+   "trang": "tr.41",
+   "module": "09"
   },
   {
    "ma_the": "KP-05",
@@ -1347,7 +1436,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "tr.41: \"Trẻ em: prednisolone 1–2 mg/kg/ngày, tối đa 40 mg\" (chữ chìm chen giữa dòng)",
-   "trang": "tr.41"
+   "trang": "tr.41",
+   "module": "10"
   },
   {
    "ma_the": "KP-06",
@@ -1361,7 +1451,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "Hình 9 (tr.43): mức nhẹ/trung bình, SABA 4–10 nhát mỗi 20 phút tối đa 3 lần, prednisolone, oxy mục tiêu",
-   "trang": "tr.43"
+   "trang": "tr.43",
+   "module": "09"
   },
   {
    "ma_the": "KP-07",
@@ -1375,7 +1466,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "Hình 9 (tr.43): mức nặng: nhịp thở >30, mạch >120, SpO2 <90%, PEF ≤50%",
-   "trang": "tr.42; tr.43"
+   "trang": "tr.42; tr.43",
+   "module": "02"
   },
   {
    "ma_the": "KP-08",
@@ -1389,7 +1481,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.42; tr.43"
+   "trang": "tr.42; tr.43",
+   "module": "02"
   },
   {
    "ma_the": "KP-09",
@@ -1403,7 +1496,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.41"
+   "trang": "tr.41",
+   "module": "04"
   },
   {
    "ma_the": "KP-10",
@@ -1417,7 +1511,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.42"
+   "trang": "tr.42",
+   "module": "06"
   },
   {
    "ma_the": "KP-11",
@@ -1431,7 +1526,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.42"
+   "trang": "tr.42",
+   "module": "11"
   },
   {
    "ma_the": "KP-12",
@@ -1445,7 +1541,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "Hình 9 (tr.43): tiêu chí cho xuất viện: PEF >60–80%, SpO2 >94%",
-   "trang": "tr.43"
+   "trang": "tr.43",
+   "module": "12"
   },
   {
    "ma_the": "KP-13",
@@ -1459,7 +1556,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.42; tr.43"
+   "trang": "tr.42; tr.43",
+   "module": "12"
   },
   {
    "ma_the": "KP-14",
@@ -1473,7 +1571,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.43"
+   "trang": "tr.43",
+   "module": "12"
   },
   {
    "ma_the": "KP-15",
@@ -1487,7 +1586,8 @@
    "nguon_loai": "GINA",
    "trang_thai": "Nháp chờ duyệt",
    "doi_chieu_mat": "",
-   "trang": "tr.44"
+   "trang": "tr.44",
+   "module": "12"
   }
  ],
  "lieu_ics": {
