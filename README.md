@@ -1,23 +1,30 @@
-# Thẻ lâm sàng Dengue (QĐ 3848/QĐ-BYT)
+# Thẻ lâm sàng theo bệnh (Clinical Operating System)
 
-Công cụ tra cứu và học hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue theo Quyết định 3848/QĐ-BYT của Bộ Y tế. Toàn bộ trang là một file HTML tĩnh đã gói sẵn dữ liệu, không cần máy chủ hay cơ sở dữ liệu.
+Công cụ học và tra cứu hướng dẫn chẩn đoán, điều trị theo từng bệnh, mỗi thẻ ghi rõ trang tài liệu nguồn. Hiện có: sốt xuất huyết Dengue (QĐ 3848/QĐ-BYT) và hen phế quản (Sổ tay GINA 2025). Toàn bộ trang là một file HTML tĩnh đã gói sẵn dữ liệu, không cần máy chủ hay cơ sở dữ liệu. Mọi dữ liệu gốc nằm trong repo này.
 
-> **Lưu ý quan trọng:** công cụ chỉ dùng để học và tra cứu, chưa được thẩm định chuyên môn. Các mục V01–V22 trong tài liệu thiết kế vẫn chờ xác minh, và một số gợi ý có nhãn **[Suy ra]** là suy luận, không phải chữ trong hướng dẫn. Không dùng trang này thay cho phán đoán lâm sàng hay văn bản gốc của Bộ Y tế. Các ca mô phỏng đang ở trạng thái "Nháp chờ duyệt".
+Kiến trúc, mô hình dữ liệu và lộ trình: xem [`docs/KIEN-TRUC.md`](docs/KIEN-TRUC.md).
+
+> **Lưu ý quan trọng:** công cụ chỉ dùng để học và tra cứu, **chưa được thẩm định chuyên môn**. Với Dengue, các mục V01–V22 trong tài liệu thiết kế vẫn chờ xác minh, và một số gợi ý có nhãn **[Suy ra]** là suy luận, không phải chữ trong hướng dẫn. Không dùng trang này thay cho phán đoán lâm sàng hay văn bản gốc. Các ca mô phỏng đang ở trạng thái "Nháp chờ duyệt".
 
 ## Cấu trúc thư mục
 
 | Đường dẫn | Nội dung |
 |---|---|
 | `index.html` | Trang web đang đăng (GitHub Pages đọc file này). Được sinh ra từ `build/template.html` cộng gói dữ liệu, đừng sửa tay. |
-| `data/pack.json` | Gói dữ liệu đã kiểm tra, sinh từ bảng thẻ Google Sheets. |
+| `benh/dengue/nguon/` | **Dữ liệu gốc Dengue** (72 thẻ, thuốc, dịch, quy tắc phân độ, ca kiểm thử, ca mô phỏng), mỗi tab cũ của Google Sheets là một file JSON. Sửa nội dung Dengue ở đây. |
+| `data/pack.json` | Gói Dengue đã kiểm tra, sinh tự động từ `benh/dengue/nguon/`. Không sửa tay. |
+| `thu-vien/` | Thư viện khái niệm dùng chung (triệu chứng, dấu hiệu, xét nghiệm, thuốc…) và chỉ mục khái niệm → thẻ. |
+| `schema/` | Khuôn thẻ chung (Clinical Decision Unit) và 12 module lâm sàng. |
+| `docs/KIEN-TRUC.md` | Kiến trúc, mô hình dữ liệu, lộ trình, rủi ro, tiêu chí nghiệm thu. |
 | `data/results.json` | Kết quả chạy bộ ca kiểm thử (Test_Cases) trên gói hiện tại. |
 | `build/template.html` | Mã nguồn trang: giao diện, máy tính liều, bộ máy phân độ, Khám theo ca, Mô phỏng ca bệnh. **Sửa giao diện và logic ở đây.** |
-| `build/build_pack.py` | Đọc file Excel của bảng thẻ, kiểm tra dữ liệu (nguồn, mã thẻ, ngưỡng số phải có trong chữ thẻ…), chặn nếu có lỗi, xuất `pack.json`. |
+| `build/dung.sh` | **Lệnh dựng duy nhất**: kiểm tra dữ liệu, thư viện, chạy kiểm thử, sinh `index.html`. |
+| `build/thu_vien.py` | Kiểm tra thư viện dùng chung và lập `thu-vien/chi_muc.json`. |
+| `build/build_pack.py` | Đọc `benh/dengue/nguon/`, kiểm tra dữ liệu (nguồn, mã thẻ, ngưỡng số phải có trong chữ thẻ…), chặn nếu có lỗi, xuất `pack.json`. |
 | `build/run_tests.js` | Chạy các ca kiểm thử trên trang bằng jsdom. |
 | `build/finalize.py` | Ghi kết quả kiểm thử vào gói và nhúng gói vào trang. |
-| `build/build.sh` | Chạy ba bước trên theo thứ tự. |
-| `build/cap-nhat-trang.sh` | Chạy `build.sh` rồi chép trang và gói mới ra gốc repo. |
-| `build/dung-lai-giao-dien.sh` | Dựng lại trang từ `data/pack.json` khi chỉ sửa giao diện (không cần file Excel), vẫn chạy toàn bộ ca kiểm thử. |
+| `build/cap-nhat-trang.sh`, `build/nhap_xlsx.py` | Nhập một file Excel của bảng thẻ Dengue vào repo (ghi đè `benh/dengue/nguon/`) rồi dựng lại. Chỉ dùng khi có bản Excel mới hơn repo. |
+| `build/dung-lai-giao-dien.sh` | Tên cũ của `build/dung.sh`, giữ để hướng dẫn cũ vẫn chạy. |
 | `benh/hen-gina-2025/` | Bộ thẻ hen phế quản theo GINA 2025 (nháp chờ duyệt), xem tại `?benh=hen`. Xem README trong thư mục. |
 | `benh/_mau/` | Khuôn cho bệnh mới: `the.json` mẫu và hướng dẫn từng mục. Trang không hiển thị thư mục bắt đầu bằng `_`. |
 | `build/nhung_benh.py` | Nhúng mọi bộ thẻ `benh/*/the.json` vào trang khi dựng, gắn dấu vân tay chữ thẻ để tab Duyệt thẻ dùng. |
@@ -30,14 +37,13 @@ Công cụ tra cứu và học hướng dẫn chẩn đoán, điều trị sốt
 | `build/kiem_tra_benh.py` | Kiểm tra gói thẻ của một bệnh; có file PDF nguồn thì so mọi con số với đúng trang đã ghi. |
 | `build/seeds/` | Dữ liệu đã dùng để tạo các tab quy tắc, ca kiểm thử và ca mô phỏng trong bảng thẻ. Chỉ để tham khảo, bước dựng trang không đọc các file này. |
 
-Dữ liệu gốc nằm ở bảng Google Sheets "Dengue – bảng thẻ lâm sàng (QĐ 3848/QĐ-BYT)" của chủ dự án (tab `the` là 72 thẻ, cùng các tab thuốc, dịch truyền, quyết định, quy tắc phân độ, ca kiểm thử…). Bảng để riêng tư, người khác cần được chia sẻ mới mở được.
-
 ## Sửa nội dung thẻ hay sửa giao diện?
 
-- **Nội dung lâm sàng** (thẻ, liều, ngưỡng, quy tắc): sửa trong Google Sheets, rồi dựng lại trang như mục dưới. Không sửa thẳng `data/pack.json` hay `index.html`.
+- **Nội dung Dengue** (thẻ, liều, ngưỡng, quy tắc): sửa file trong `benh/dengue/nguon/`, rồi chạy `sh build/dung.sh`. Bảng Google Sheets cũ không còn là nguồn; đừng sửa ở đó.
+- **Nội dung bệnh khác**: sửa `benh/<thư mục>/the.json`. Thẻ đã thẩm định mà đổi chữ thì phải duyệt lại.
 - **Nhiều bệnh**: trang chủ (`index.html`, không có `?benh`) là ô chọn bệnh. Mỗi bệnh có link riêng: `?benh=dengue#tong`, `?benh=hen#tong`. Link cũ dạng `#the`, `#kham`… vẫn mở Dengue. Bệnh ngoài Dengue dùng chung Học guideline, Kiểm tra, Ôn tập, Nguồn tài liệu; Khám theo ca, Máy tính, Mô phỏng hiện chỉ có ở Dengue. Tiến độ Ôn tập lưu riêng từng bệnh.
 - **Thêm bệnh mới**: xem `benh/_mau/README.md`, hoặc trong Claude Code gõ `/them-benh` kèm file PDF.
-- **Giao diện và logic**: sửa `build/template.html`, rồi dựng lại trang. Nếu không đổi nội dung thẻ, chạy `sh build/dung-lai-giao-dien.sh` là đủ.
+- **Giao diện và logic**: sửa `build/template.html`, rồi dựng lại trang. Nếu không đổi nội dung thẻ, chạy `sh build/dung.sh` là đủ.
 
 ## Duyệt thẻ (bệnh ngoài Dengue)
 
@@ -47,7 +53,7 @@ Dữ liệu gốc nằm ở bảng Google Sheets "Dengue – bảng thẻ lâm s
    ```sh
    python3 -I build/ap_duyet.py benh/hen-gina-2025 duyet-hen-2026-12-12.csv
    python3 -I build/ap_duyet.py benh/hen-gina-2025 duyet-hen-2026-12-12.csv --ghi
-   sh build/dung-lai-giao-dien.sh
+   sh build/dung.sh
    ```
 4. Đồng ý → "Đã thẩm định" (ghi người, ngày). Cần sửa → "Cần sửa" kèm ghi chú, chữ thẻ không tự đổi. Bỏ → "Đề nghị bỏ", thẻ vẫn giữ để chủ dự án quyết định.
 5. Chốt an toàn: ý kiến ghi trên chữ thẻ cũ bị bỏ qua; thẻ đã thẩm định mà chữ bị sửa sau đó thì `kiem_tra_benh.py` báo lỗi, phải duyệt lại.
@@ -72,26 +78,18 @@ Cần Python 3 và Node.js 18 trở lên.
 ```sh
 pip install -r requirements.txt
 npm install
+sh build/dung.sh
 ```
 
-1. Mở bảng thẻ trên Google Sheets, chọn **Tệp > Tải xuống > Microsoft Excel (.xlsx)**.
-2. Chạy lệnh, thay đường dẫn bằng file vừa tải:
-
-```sh
-sh build/cap-nhat-trang.sh ~/Downloads/bang-the.xlsx
-```
-
-Bước kiểm tra sẽ dừng và không ghi gì nếu dữ liệu có lỗi (ví dụ ngưỡng số không có trong chữ thẻ, mã thẻ liên quan không tồn tại, nguồn ngoài QĐ 3848). Khi chạy xong, lệnh in số ca kiểm thử Đạt và Chờ xác minh. Mở `index.html` bằng trình duyệt để xem lại, rồi commit và đẩy lên GitHub. GitHub Pages tự cập nhật sau khoảng một phút.
-
-Khi làm việc với Claude, Claude đọc bảng thẻ qua kết nối Google nên không cần tải file Excel. Ngoài Claude thì cần tải file như bước 1.
+Lệnh dừng và không ghi gì nếu dữ liệu có lỗi (ví dụ ngưỡng số không có trong chữ thẻ, mã thẻ liên quan không tồn tại, thẻ sai khuôn, khái niệm thư viện không thẻ nào dùng). Khi chạy xong, lệnh in số ca kiểm thử Đạt và Chờ xác minh. Mở `index.html` bằng trình duyệt để xem lại, rồi commit và đẩy lên GitHub. GitHub Pages tự cập nhật sau khoảng một phút. Dựng lại khi không đổi gì cho ra file y hệt.
 
 ## Mở và sửa trong Antigravity
 
 1. Trong Antigravity, mở Command Palette và chọn **Git: Clone**, dán địa chỉ repo này, đăng nhập GitHub khi được hỏi.
 2. Mở thư mục vừa tải về. Chạy `npm install` và `pip install -r requirements.txt` trong terminal tích hợp.
-3. Sửa `build/template.html` (hoặc dựng lại từ bảng thẻ), chạy `sh build/cap-nhat-trang.sh <file.xlsx>` để kiểm thử, rồi commit và push.
+3. Sửa `build/template.html` hoặc dữ liệu trong `benh/`, chạy `sh build/dung.sh` để kiểm thử, rồi commit và push.
 
-Khi giao việc cho tác tử trong Antigravity, nên dặn: chỉ sửa `build/template.html` hoặc các file trong `build/`, luôn chạy lại bước dựng trang và giữ mọi ca kiểm thử Đạt, không tự thêm ngưỡng hay nội dung lâm sàng ngoài QĐ 3848.
+Khi giao việc cho tác tử trong Antigravity, nên dặn: luôn chạy `sh build/dung.sh` và giữ mọi ca kiểm thử Đạt, không tự thêm ngưỡng hay nội dung lâm sàng ngoài tài liệu nguồn của từng bệnh, không tự đánh dấu thẻ là đã thẩm định.
 
 ## Quy tắc nội dung
 

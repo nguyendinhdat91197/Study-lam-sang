@@ -1,0 +1,9 @@
+[
+ {"ma": "BC.DICH-TE", "ten": "Dịch tễ (sống hoặc đến vùng có dịch, có người xung quanh mắc)", "tu_khoa": ["vùng có dịch", "mùa dịch", "hàng xóm mắc"]},
+ {"ma": "BC.CO-THAI", "ten": "Có thai", "tu_khoa": ["có thai", "mang thai"]},
+ {"ma": "BC.BEO-PHI", "ten": "Thừa cân, béo phì", "tu_khoa": ["béo phì"]},
+ {"ma": "BC.NHU-NHI", "ten": "Nhũ nhi", "tu_khoa": ["nhũ nhi"]},
+ {"ma": "BC.CAO-TUOI", "ten": "Người cao tuổi", "tu_khoa": ["người cao tuổi", "≥ 60 tuổi"]},
+ {"ma": "BC.BENH-NEN", "ten": "Bệnh nền, bệnh mạn tính, bệnh đồng mắc", "tu_khoa": ["bệnh nền", "bệnh mạn tính", "bệnh kèm", "đồng mắc"]},
+ {"ma": "BC.HOAN-CANH", "ten": "Hoàn cảnh theo dõi tại nhà (sống một mình, nhà xa cơ sở y tế, gia đình không theo dõi sát được)", "tu_khoa": ["sống một mình", "nhà xa cơ sở y tế", "gia đình không theo dõi"]}
+]

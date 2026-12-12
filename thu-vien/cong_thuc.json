@@ -1,0 +1,6 @@
+[
+ {"ma": "CT.CAN-NANG-LY-TUONG-NU", "ten": "Cân nặng lý tưởng (nữ)", "dinh_nghia_tai": "dengue:cong_thuc:CN-LT-NU"},
+ {"ma": "CT.CAN-NANG-LY-TUONG-NAM", "ten": "Cân nặng lý tưởng (nam)", "dinh_nghia_tai": "dengue:cong_thuc:CN-LT-NAM"},
+ {"ma": "CT.CAN-NANG-HIEU-CHINH", "ten": "Cân nặng hiệu chỉnh khi thừa cân, béo phì", "dinh_nghia_tai": "dengue:cong_thuc:CN-HC"},
+ {"ma": "CT.NGUONG-TUT-HA-TRE", "ten": "Ngưỡng tụt HA nặng ở trẻ < 10 tuổi (HA tâm thu)", "dinh_nghia_tai": "dengue:cong_thuc:HA-TT-TRE"}
+]

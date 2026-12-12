@@ -5,7 +5,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "CL-05",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "XN.HCT; XN.TIEU-CAU"
  },
  {
   "sign_id": "I-AST",
@@ -13,7 +14,8 @@
   "kieu": "so",
   "don_vi": "U/L",
   "the_nguon": "CL-07; CL-08",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "XN.AST-ALT"
  },
  {
   "sign_id": "I-TRANDICH",
@@ -21,7 +23,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "CL-09",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "HA.SIEU-AM; HA.XQUANG"
  },
  {
   "sign_id": "I-THAN",
@@ -29,6 +32,7 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "PD-03",
-  "ghi_chu": "Tiêu chí vận hành chờ V14"
+  "ghi_chu": "Tiêu chí vận hành chờ V14",
+  "khai_niem": null
  }
 ]

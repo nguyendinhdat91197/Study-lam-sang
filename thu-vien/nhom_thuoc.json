@@ -1,0 +1,12 @@
+[
+ {"ma": "NT.NSAID", "ten": "Thuốc kháng viêm không steroid (NSAID)", "tu_khoa": ["NSAID"]},
+ {"ma": "NT.CORTICOID", "ten": "Corticoid (corticosteroid)", "tu_khoa": ["corticoid", "corticosteroid"]},
+ {"ma": "NT.CHEN-BETA", "ten": "Thuốc chẹn beta", "tu_khoa": ["chẹn beta"]},
+ {"ma": "NT.SGLT2", "ten": "Thuốc ức chế SGLT2", "tu_khoa": ["SGLT2"]},
+ {"ma": "NT.ICS", "ten": "Corticosteroid dạng hít (ICS)", "tu_khoa": ["ICS"]},
+ {"ma": "NT.SABA", "ten": "Thuốc giãn phế quản beta-2 tác dụng ngắn (SABA)", "tu_khoa": ["SABA"]},
+ {"ma": "NT.LABA", "ten": "Thuốc giãn phế quản beta-2 tác dụng dài (LABA)", "tu_khoa": ["LABA"]},
+ {"ma": "NT.LAMA", "ten": "Thuốc kháng muscarinic tác dụng dài (LAMA)", "tu_khoa": ["LAMA"]},
+ {"ma": "NT.LTRA", "ten": "Thuốc đối kháng thụ thể leukotriene (LTRA)", "tu_khoa": ["LTRA"]},
+ {"ma": "NT.OCS", "ten": "Corticosteroid đường uống (OCS)", "tu_khoa": ["OCS", "corticosteroid đường uống"]}
+]

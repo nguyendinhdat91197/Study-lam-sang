@@ -179,7 +179,7 @@ pack = dict(T)
 if cu and cu.get('sha256') == sha:
     pack['_pack'] = cu                       # nội dung không đổi: giữ phiên bản và giờ dựng cũ
 else:
-    if cu and os.path.isdir(nguon_vao) and nguon_meta and modified == nguon_meta['sua_lan_cuoi'] == cu.get('sheet_modified'):
+    if cu and os.path.isdir(nguon_vao):
         modified = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')   # nội dung đã sửa trong repo
     stamp = re.sub(r'\D', '', modified)[:12]
     pack['_pack'] = {'disease_id': 'DEN', 'version': f'DEN-{stamp}-{sha[:8]}', 'sha256': sha,

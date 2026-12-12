@@ -1,0 +1,1162 @@
+{
+ "TC.SOT": {
+  "ten": "Sốt",
+  "loai": "trieu_chung",
+  "dung_trong": {
+   "dengue": [
+    "NG-01",
+    "NG-02",
+    "NG-03",
+    "NG-04",
+    "NG-05",
+    "PB-01",
+    "PB-03",
+    "PB-05",
+    "PB-07",
+    "DT-04",
+    "DT-05",
+    "DT-08",
+    "NV-04",
+    "CT-02",
+    "S-SOT7",
+    "thuoc:Paracetamol đơn chất"
+   ]
+  }
+ },
+ "TC.NON": {
+  "ten": "Buồn nôn, nôn",
+  "loai": "trieu_chung",
+  "dung_trong": {
+   "dengue": [
+    "NG-01",
+    "NG-03",
+    "PD-02",
+    "DT-03",
+    "NV-08",
+    "NV-04",
+    "CT-04",
+    "S-NON",
+    "S-NONNHIEU",
+    "S-XHNM"
+   ]
+  }
+ },
+ "TC.PHAT-BAN": {
+  "ten": "Phát ban",
+  "loai": "trieu_chung",
+  "dung_trong": {
+   "dengue": [
+    "NG-01",
+    "PB-01",
+    "PB-03",
+    "PB-08",
+    "S-BAN"
+   ]
+  }
+ },
+ "TC.DAU-CO-KHOP": {
+  "ten": "Đau cơ, đau khớp",
+  "loai": "trieu_chung",
+  "dung_trong": {
+   "dengue": [
+    "NG-01",
+    "PB-02",
+    "S-DAUCO"
+   ]
+  }
+ },
+ "TC.XUAT-HUYET": {
+  "ten": "Xuất huyết (da, niêm mạc, nội tạng)",
+  "loai": "trieu_chung",
+  "dung_trong": {
+   "dengue": [
+    "NG-01",
+    "NG-02",
+    "PD-02",
+    "PD-03",
+    "DT-03",
+    "DT-06",
+    "NV-04",
+    "CT-03",
+    "CT-04",
+    "S-XHDA",
+    "S-XHNM",
+    "S-XHNANG",
+    "thuoc:Aspirin, ibuprofen, diclofenac và NSAID khác"
+   ]
+  }
+ },
+ "TC.RL-Y-THUC": {
+  "ten": "Thay đổi ý thức (vật vã, lừ đừ, li bì, lơ mơ, lú lẫn)",
+  "loai": "trieu_chung",
+  "dung_trong": {
+   "dengue": [
+    "PD-02",
+    "PD-04",
+    "NV-04",
+    "S-LUDU"
+   ],
+   "hen": [
+    "KP-08"
+   ]
+  }
+ },
+ "TC.DAU-BUNG": {
+  "ten": "Đau bụng",
+  "loai": "trieu_chung",
+  "dung_trong": {
+   "dengue": [
+    "NG-03",
+    "PB-10",
+    "PD-02",
+    "NV-04",
+    "S-DAUBUNG"
+   ]
+  }
+ },
+ "TC.UONG-KEM": {
+  "ten": "Không uống được hoặc uống không đủ",
+  "loai": "trieu_chung",
+  "dung_trong": {
+   "dengue": [
+    "NV-01",
+    "NV-07",
+    "NV-08",
+    "S-UONG"
+   ]
+  }
+ },
+ "TC.KHO-KHE": {
+  "ten": "Khò khè",
+  "loai": "trieu_chung",
+  "dung_trong": {
+   "hen": [
+    "CD-01"
+   ]
+  }
+ },
+ "TC.KHO-THO": {
+  "ten": "Khó thở",
+  "loai": "trieu_chung",
+  "dung_trong": {
+   "hen": [
+    "CD-01",
+    "CD-16",
+    "KP-09"
+   ]
+  }
+ },
+ "TC.NANG-NGUC": {
+  "ten": "Nặng ngực",
+  "loai": "trieu_chung",
+  "dung_trong": {
+   "hen": [
+    "CD-01"
+   ]
+  }
+ },
+ "TC.HO": {
+  "ten": "Ho",
+  "loai": "trieu_chung",
+  "dung_trong": {
+   "dengue": [
+    "PB-01"
+   ],
+   "hen": [
+    "CD-01",
+    "CD-14",
+    "DG-05",
+    "DB-10"
+   ]
+  }
+ },
+ "BC.DICH-TE": {
+  "ten": "Dịch tễ (sống hoặc đến vùng có dịch, có người xung quanh mắc)",
+  "loai": "boi_canh",
+  "dung_trong": {
+   "dengue": [
+    "NG-01",
+    "NG-04",
+    "NG-05",
+    "NG-06",
+    "S-VUNGDICH"
+   ]
+  }
+ },
+ "BC.CO-THAI": {
+  "ten": "Có thai",
+  "loai": "boi_canh",
+  "dung_trong": {
+   "dengue": [
+    "PB-03",
+    "PB-11",
+    "CL-11",
+    "NV-01",
+    "NV-02",
+    "S-COTHAI"
+   ],
+   "hen": [
+    "CD-07",
+    "DG-04",
+    "NL-17",
+    "DB-01"
+   ]
+  }
+ },
+ "BC.BEO-PHI": {
+  "ten": "Thừa cân, béo phì",
+  "loai": "boi_canh",
+  "dung_trong": {
+   "dengue": [
+    "NV-01",
+    "NV-12",
+    "S-BEOPHI",
+    "dich_truyen:4"
+   ],
+   "hen": [
+    "DG-04",
+    "DG-08",
+    "DB-04"
+   ]
+  }
+ },
+ "BC.NHU-NHI": {
+  "ten": "Nhũ nhi",
+  "loai": "boi_canh",
+  "dung_trong": {
+   "dengue": [
+    "NG-04",
+    "CL-10",
+    "NV-01",
+    "S-NHUNHI"
+   ],
+   "hen": [
+    "DG-05"
+   ]
+  }
+ },
+ "BC.CAO-TUOI": {
+  "ten": "Người cao tuổi",
+  "loai": "boi_canh",
+  "dung_trong": {
+   "dengue": [
+    "NG-05",
+    "DT-05",
+    "NV-01",
+    "NV-03",
+    "S-TUOI60"
+   ],
+   "hen": [
+    "CD-16",
+    "DB-06"
+   ]
+  }
+ },
+ "BC.BENH-NEN": {
+  "ten": "Bệnh nền, bệnh mạn tính, bệnh đồng mắc",
+  "loai": "boi_canh",
+  "dung_trong": {
+   "dengue": [
+    "NV-01",
+    "NV-03",
+    "S-BENHMAN",
+    "S-BENHNEN",
+    "thuoc:Aspirin, clopidogrel đang dùng vì bệnh nền"
+   ],
+   "hen": [
+    "CD-16",
+    "CD-18",
+    "DG-04",
+    "DG-08",
+    "DG-09",
+    "DG-12",
+    "NT-07",
+    "NL-16"
+   ]
+  }
+ },
+ "BC.HOAN-CANH": {
+  "ten": "Hoàn cảnh theo dõi tại nhà (sống một mình, nhà xa cơ sở y tế, gia đình không theo dõi sát được)",
+  "loai": "boi_canh",
+  "dung_trong": {
+   "dengue": [
+    "NV-01",
+    "S-MOTMINH",
+    "S-NHAXA",
+    "S-GIADINH"
+   ]
+  }
+ },
+ "DH.CRT": {
+  "ten": "Thời gian đổ đầy mao mạch (CRT)",
+  "loai": "dau_hieu",
+  "dung_trong": {
+   "dengue": [
+    "KH-02",
+    "KH-03",
+    "PD-04",
+    "NV-09",
+    "CT-07",
+    "E-CRT",
+    "dich_truyen:2"
+   ]
+  }
+ },
+ "DH.PI": {
+  "ten": "Chỉ số tưới máu (PI)",
+  "loai": "dau_hieu",
+  "dung_trong": {
+   "dengue": [
+    "KH-04",
+    "KH-05",
+    "KH-06",
+    "PD-04",
+    "NV-09",
+    "CT-07",
+    "E-PI",
+    "dich_truyen:2"
+   ]
+  }
+ },
+ "DH.HA-TAM-THU": {
+  "ten": "Huyết áp tâm thu (HA tối đa)",
+  "loai": "dau_hieu",
+  "dung_trong": {
+   "dengue": [
+    "KH-01",
+    "KH-07",
+    "KH-08",
+    "E-HATT",
+    "E-HIEUAP"
+   ]
+  }
+ },
+ "DH.HA-TAM-TRUONG": {
+  "ten": "Huyết áp tâm trương (HA tối thiểu)",
+  "loai": "dau_hieu",
+  "dung_trong": {
+   "dengue": [
+    "KH-01",
+    "KH-07",
+    "E-HATTR",
+    "E-HIEUAP"
+   ]
+  }
+ },
+ "DH.HIEU-AP": {
+  "ten": "Hiệu áp",
+  "loai": "dau_hieu",
+  "dung_trong": {
+   "dengue": [
+    "KH-07",
+    "PD-04",
+    "E-HIEUAP"
+   ]
+  }
+ },
+ "DH.TUT-HA": {
+  "ten": "Tụt huyết áp",
+  "loai": "dau_hieu",
+  "dung_trong": {
+   "dengue": [
+    "KH-07",
+    "dich_truyen:3"
+   ]
+  }
+ },
+ "DH.GAN-TO": {
+  "ten": "Gan to",
+  "loai": "dau_hieu",
+  "dung_trong": {
+   "dengue": [
+    "E-GAN"
+   ]
+  }
+ },
+ "DH.NUOC-TIEU": {
+  "ten": "Lượng nước tiểu",
+  "loai": "dau_hieu",
+  "dung_trong": {
+   "dengue": [
+    "PD-02",
+    "NV-09",
+    "NV-04",
+    "CT-07",
+    "E-TIEU"
+   ]
+  }
+ },
+ "DH.SUY-HO-HAP": {
+  "ten": "Suy hô hấp",
+  "loai": "dau_hieu",
+  "dung_trong": {
+   "dengue": [
+    "PD-03",
+    "E-SUYHH"
+   ]
+  }
+ },
+ "DH.TRI-GIAC": {
+  "ten": "Tri giác",
+  "loai": "dau_hieu",
+  "dung_trong": {
+   "dengue": [
+    "PD-03",
+    "E-TRIGIAC"
+   ]
+  }
+ },
+ "DH.SUY-TIM": {
+  "ten": "Viêm cơ tim, suy tim",
+  "loai": "dau_hieu",
+  "dung_trong": {
+   "dengue": [
+    "PD-03",
+    "E-TIM"
+   ],
+   "hen": [
+    "CD-16",
+    "KP-09"
+   ]
+  }
+ },
+ "DH.CHI-LANH": {
+  "ten": "Độ ấm chi (chi lạnh, chi mát)",
+  "loai": "dau_hieu",
+  "dung_trong": {
+   "dengue": [
+    "PD-04",
+    "NV-09",
+    "CT-07",
+    "E-CHILANH",
+    "dich_truyen:2"
+   ]
+  }
+ },
+ "DH.NHIP-THO": {
+  "ten": "Nhịp thở",
+  "loai": "dau_hieu",
+  "dung_trong": {
+   "dengue": [
+    "CT-07"
+   ],
+   "hen": [
+    "KP-06",
+    "KP-07",
+    "KP-09"
+   ]
+  }
+ },
+ "DH.MACH": {
+  "ten": "Mạch",
+  "loai": "dau_hieu",
+  "dung_trong": {
+   "dengue": [
+    "NV-09",
+    "CT-07",
+    "CT-09",
+    "dich_truyen:2"
+   ],
+   "hen": [
+    "KP-09"
+   ]
+  }
+ },
+ "DH.SPO2": {
+  "ten": "Độ bão hòa oxy (SpO2)",
+  "loai": "dau_hieu",
+  "dung_trong": {
+   "dengue": [
+    "NV-10",
+    "CT-07"
+   ],
+   "hen": [
+    "KP-06",
+    "KP-07",
+    "KP-11",
+    "KP-12"
+   ]
+  }
+ },
+ "XN.CONG-THUC-MAU": {
+  "ten": "Công thức máu",
+  "loai": "xet_nghiem",
+  "dung_trong": {
+   "dengue": [
+    "CL-01"
+   ]
+  }
+ },
+ "XN.HCT": {
+  "ten": "Hematocrit (Hct)",
+  "loai": "xet_nghiem",
+  "dung_trong": {
+   "dengue": [
+    "CL-05",
+    "CL-06",
+    "CL-10",
+    "CL-11",
+    "CL-12",
+    "NV-07",
+    "NV-08",
+    "NV-09",
+    "CT-07",
+    "I-HCT",
+    "dich_truyen:1"
+   ]
+  }
+ },
+ "XN.TIEU-CAU": {
+  "ten": "Tiểu cầu",
+  "loai": "xet_nghiem",
+  "dung_trong": {
+   "dengue": [
+    "CL-05",
+    "CL-06",
+    "CL-11",
+    "I-HCT"
+   ]
+  }
+ },
+ "XN.AST-ALT": {
+  "ten": "Men gan AST, ALT",
+  "loai": "xet_nghiem",
+  "dung_trong": {
+   "dengue": [
+    "CL-01",
+    "CL-07",
+    "CL-08",
+    "PD-03",
+    "I-AST"
+   ]
+  }
+ },
+ "XN.CREATININ": {
+  "ten": "Creatinin",
+  "loai": "xet_nghiem",
+  "dung_trong": {
+   "dengue": [
+    "CL-01"
+   ]
+  }
+ },
+ "XN.DUONG-HUYET": {
+  "ten": "Đường huyết",
+  "loai": "xet_nghiem",
+  "dung_trong": {
+   "dengue": [
+    "CL-01"
+   ]
+  }
+ },
+ "XN.NS1": {
+  "ten": "Kháng nguyên NS1",
+  "loai": "xet_nghiem",
+  "dung_trong": {
+   "dengue": [
+    "CL-02",
+    "CL-03",
+    "CL-04"
+   ]
+  }
+ },
+ "XN.IGM-IGG": {
+  "ten": "Kháng thể IgM, IgG",
+  "loai": "xet_nghiem",
+  "dung_trong": {
+   "dengue": [
+    "CL-03",
+    "CL-04"
+   ]
+  }
+ },
+ "XN.RT-PCR": {
+  "ten": "RT-PCR",
+  "loai": "xet_nghiem",
+  "dung_trong": {
+   "dengue": [
+    "CL-04"
+   ]
+  }
+ },
+ "XN.HO-HAP-KY": {
+  "ten": "Hô hấp ký (FEV1, FVC)",
+  "loai": "xet_nghiem",
+  "dung_trong": {
+   "hen": [
+    "CD-03",
+    "CD-04",
+    "CD-06",
+    "CD-07",
+    "CD-08",
+    "CD-09",
+    "CD-19",
+    "DG-04",
+    "DG-05",
+    "NL-13",
+    "TE-13",
+    "DB-10",
+    "KP-05"
+   ]
+  }
+ },
+ "XN.PEF": {
+  "ten": "Lưu lượng đỉnh thở ra (PEF)",
+  "loai": "xet_nghiem",
+  "dung_trong": {
+   "hen": [
+    "CD-03",
+    "CD-04",
+    "CD-05",
+    "CD-06",
+    "CD-08",
+    "CD-09",
+    "CD-19",
+    "NT-09",
+    "KP-05",
+    "KP-06",
+    "KP-07",
+    "KP-09",
+    "KP-12"
+   ]
+  }
+ },
+ "XN.FENO": {
+  "ten": "Nồng độ NO khí thở ra (FeNO)",
+  "loai": "xet_nghiem",
+  "dung_trong": {
+   "hen": [
+    "CD-09",
+    "NT-08",
+    "NT-11"
+   ]
+  }
+ },
+ "XN.TEST-KICH-THICH-PQ": {
+  "ten": "Test kích thích phế quản",
+  "loai": "xet_nghiem",
+  "dung_trong": {
+   "hen": [
+    "CD-07",
+    "CD-14",
+    "DB-01"
+   ]
+  }
+ },
+ "HA.SIEU-AM": {
+  "ten": "Siêu âm",
+  "loai": "chan_doan_hinh_anh",
+  "dung_trong": {
+   "dengue": [
+    "CL-09",
+    "CL-13",
+    "I-TRANDICH"
+   ]
+  }
+ },
+ "HA.XQUANG": {
+  "ten": "X-quang",
+  "loai": "chan_doan_hinh_anh",
+  "dung_trong": {
+   "dengue": [
+    "CL-09",
+    "CL-13",
+    "I-TRANDICH"
+   ],
+   "hen": [
+    "KP-10"
+   ]
+  }
+ },
+ "T.PARACETAMOL": {
+  "ten": "Paracetamol",
+  "loai": "thuoc",
+  "dung_trong": {
+   "dengue": [
+    "DT-04",
+    "DT-05",
+    "thuoc:Paracetamol đơn chất",
+    "thuoc:Paracetamol: thận trọng"
+   ]
+  }
+ },
+ "T.ASPIRIN": {
+  "ten": "Aspirin",
+  "loai": "thuoc",
+  "dung_trong": {
+   "dengue": [
+    "DT-05",
+    "thuoc:Aspirin, ibuprofen, diclofenac và NSAID khác",
+    "thuoc:Aspirin, clopidogrel đang dùng vì bệnh nền"
+   ],
+   "hen": [
+    "NT-10",
+    "DB-07"
+   ]
+  }
+ },
+ "T.IBUPROFEN": {
+  "ten": "Ibuprofen",
+  "loai": "thuoc",
+  "dung_trong": {
+   "dengue": [
+    "thuoc:Aspirin, ibuprofen, diclofenac và NSAID khác"
+   ]
+  }
+ },
+ "T.DICLOFENAC": {
+  "ten": "Diclofenac",
+  "loai": "thuoc",
+  "dung_trong": {
+   "dengue": [
+    "thuoc:Aspirin, ibuprofen, diclofenac và NSAID khác"
+   ]
+  }
+ },
+ "T.CLOPIDOGREL": {
+  "ten": "Clopidogrel",
+  "loai": "thuoc",
+  "dung_trong": {
+   "dengue": [
+    "DT-05",
+    "thuoc:Aspirin, clopidogrel đang dùng vì bệnh nền"
+   ]
+  }
+ },
+ "T.METAMIZOLE": {
+  "ten": "Metamizole",
+  "loai": "thuoc",
+  "dung_trong": {
+   "dengue": [
+    "thuoc:Metamizole"
+   ]
+  }
+ },
+ "T.METFORMIN": {
+  "ten": "Metformin",
+  "loai": "thuoc",
+  "dung_trong": {
+   "dengue": [
+    "CT-08",
+    "thuoc:Metformin, ức chế SGLT2"
+   ]
+  }
+ },
+ "T.INSULIN": {
+  "ten": "Insulin",
+  "loai": "thuoc",
+  "dung_trong": {
+   "dengue": [
+    "CT-08",
+    "thuoc:Metformin, ức chế SGLT2"
+   ]
+  }
+ },
+ "T.ORESOL": {
+  "ten": "Oresol (dung dịch bù nước đường uống)",
+  "loai": "thuoc",
+  "dung_trong": {
+   "dengue": [
+    "DT-02"
+   ]
+  }
+ },
+ "T.RINGER-LACTAT": {
+  "ten": "Ringer lactat",
+  "loai": "thuoc",
+  "dung_trong": {
+   "dengue": [
+    "dich_truyen:3"
+   ]
+  }
+ },
+ "T.NACL-09": {
+  "ten": "Natri clorid 0,9%",
+  "loai": "thuoc",
+  "dung_trong": {
+   "dengue": [
+    "dich_truyen:3"
+   ]
+  }
+ },
+ "T.OXY": {
+  "ten": "Oxy",
+  "loai": "thuoc",
+  "dung_trong": {
+   "dengue": [
+    "NV-10"
+   ],
+   "hen": [
+    "KP-06",
+    "KP-07",
+    "KP-08",
+    "KP-09"
+   ]
+  }
+ },
+ "T.BUDESONIDE": {
+  "ten": "Budesonide",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hen": [
+    "NL-18",
+    "TE-11",
+    "KP-03",
+    "lieu_ics:Budesonide (DPI hoặc pMDI)",
+    "lieu_ics:Budesonide (DPI)",
+    "lieu_ics:Budesonide (nebules)"
+   ]
+  }
+ },
+ "T.BECLOMETASONE": {
+  "ten": "Beclometasone dipropionate",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hen": [
+    "NL-18",
+    "lieu_ics:Beclometasone dipropionate (pMDI)",
+    "lieu_ics:Beclometasone dipropionate (DPI hoặc pMDI, hạt siêu mịn)",
+    "lieu_ics:Beclometasone dipropionate (pMDI, hạt siêu mịn)"
+   ]
+  }
+ },
+ "T.CICLESONIDE": {
+  "ten": "Ciclesonide",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hen": [
+    "lieu_ics:Ciclesonide (pMDI, hạt siêu mịn)"
+   ]
+  }
+ },
+ "T.FLUTICASONE-FUROATE": {
+  "ten": "Fluticasone furoate",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hen": [
+    "lieu_ics:Fluticasone furoate (DPI)"
+   ]
+  }
+ },
+ "T.FLUTICASONE-PROPIONATE": {
+  "ten": "Fluticasone propionate",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hen": [
+    "lieu_ics:Fluticasone propionate (DPI)",
+    "lieu_ics:Fluticasone propionate (pMDI)"
+   ]
+  }
+ },
+ "T.MOMETASONE": {
+  "ten": "Mometasone furoate",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hen": [
+    "lieu_ics:Mometasone furoate (DPI)",
+    "lieu_ics:Mometasone furoate (pMDI)"
+   ]
+  }
+ },
+ "T.FORMOTEROL": {
+  "ten": "Formoterol",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hen": [
+    "DG-03",
+    "DG-11",
+    "NT-02",
+    "NL-01",
+    "NL-02",
+    "NL-03",
+    "NL-04",
+    "NL-05",
+    "NL-06",
+    "NL-07",
+    "NL-09",
+    "NL-10",
+    "NL-11",
+    "NL-12",
+    "NL-18",
+    "TE-04",
+    "TE-05",
+    "TE-06",
+    "TE-07",
+    "TE-11",
+    "KP-02",
+    "KP-13"
+   ]
+  }
+ },
+ "T.SALBUTAMOL": {
+  "ten": "Salbutamol",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hen": [
+    "NL-19",
+    "KP-03"
+   ]
+  }
+ },
+ "T.IPRATROPIUM": {
+  "ten": "Ipratropium bromide",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hen": [
+    "KP-07",
+    "KP-08"
+   ]
+  }
+ },
+ "T.PREDNISOLONE": {
+  "ten": "Prednisolone",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hen": [
+    "KP-05",
+    "KP-06",
+    "KP-13"
+   ]
+  }
+ },
+ "NT.NSAID": {
+  "ten": "Thuốc kháng viêm không steroid (NSAID)",
+  "loai": "nhom_thuoc",
+  "dung_trong": {
+   "dengue": [
+    "DT-05",
+    "thuoc:Aspirin, ibuprofen, diclofenac và NSAID khác"
+   ],
+   "hen": [
+    "NT-10",
+    "DB-07"
+   ]
+  }
+ },
+ "NT.CORTICOID": {
+  "ten": "Corticoid (corticosteroid)",
+  "loai": "nhom_thuoc",
+  "dung_trong": {
+   "dengue": [
+    "thuoc:Corticoid"
+   ],
+   "hen": [
+    "DG-06",
+    "NT-12",
+    "NL-19",
+    "DB-03",
+    "KP-05",
+    "KP-07",
+    "KP-08"
+   ]
+  }
+ },
+ "NT.CHEN-BETA": {
+  "ten": "Thuốc chẹn beta",
+  "loai": "nhom_thuoc",
+  "dung_trong": {
+   "dengue": [
+    "CT-09",
+    "S-CHENBETA"
+   ]
+  }
+ },
+ "NT.SGLT2": {
+  "ten": "Thuốc ức chế SGLT2",
+  "loai": "nhom_thuoc",
+  "dung_trong": {
+   "dengue": [
+    "CT-08",
+    "thuoc:Metformin, ức chế SGLT2"
+   ]
+  }
+ },
+ "NT.ICS": {
+  "ten": "Corticosteroid dạng hít (ICS)",
+  "loai": "nhom_thuoc",
+  "dung_trong": {
+   "hen": [
+    "CD-01",
+    "CD-06",
+    "CD-11",
+    "CD-12",
+    "CD-13",
+    "CD-14",
+    "CD-18",
+    "DG-03",
+    "DG-04",
+    "DG-05",
+    "DG-06",
+    "DG-07",
+    "DG-09",
+    "DG-10",
+    "DG-11",
+    "NT-01",
+    "NT-02",
+    "NT-04",
+    "NT-09",
+    "NL-01",
+    "NL-02",
+    "NL-03",
+    "NL-04",
+    "NL-05",
+    "NL-06",
+    "NL-07",
+    "NL-08",
+    "NL-09",
+    "NL-10",
+    "NL-11",
+    "NL-12",
+    "NL-13",
+    "NL-14",
+    "NL-15",
+    "NL-16",
+    "NL-17",
+    "NL-18",
+    "TE-01",
+    "TE-02",
+    "TE-03",
+    "TE-04",
+    "TE-05",
+    "TE-06",
+    "TE-07",
+    "TE-08",
+    "TE-11",
+    "DB-01",
+    "DB-02",
+    "DB-09",
+    "DB-10",
+    "KP-02",
+    "KP-03",
+    "KP-04",
+    "KP-13",
+    "KP-15"
+   ]
+  }
+ },
+ "NT.SABA": {
+  "ten": "Thuốc giãn phế quản beta-2 tác dụng ngắn (SABA)",
+  "loai": "nhom_thuoc",
+  "dung_trong": {
+   "hen": [
+    "CD-11",
+    "DG-01",
+    "DG-03",
+    "DG-04",
+    "DG-11",
+    "NT-02",
+    "NT-03",
+    "NT-07",
+    "NL-01",
+    "NL-02",
+    "NL-03",
+    "NL-04",
+    "NL-05",
+    "NL-06",
+    "NL-08",
+    "NL-09",
+    "NL-11",
+    "NL-12",
+    "TE-01",
+    "TE-02",
+    "TE-03",
+    "TE-04",
+    "TE-05",
+    "TE-06",
+    "TE-07",
+    "TE-08",
+    "KP-03",
+    "KP-04",
+    "KP-06",
+    "KP-07",
+    "KP-08",
+    "KP-12",
+    "KP-13"
+   ]
+  }
+ },
+ "NT.LABA": {
+  "ten": "Thuốc giãn phế quản beta-2 tác dụng dài (LABA)",
+  "loai": "nhom_thuoc",
+  "dung_trong": {
+   "hen": [
+    "CD-11",
+    "DG-09",
+    "DG-10",
+    "NL-05",
+    "NL-06",
+    "NL-08",
+    "NL-10",
+    "NL-12",
+    "NL-14",
+    "NL-16",
+    "TE-04",
+    "TE-05",
+    "TE-06",
+    "TE-07",
+    "KP-13",
+    "KP-15"
+   ]
+  }
+ },
+ "NT.LAMA": {
+  "ten": "Thuốc kháng muscarinic tác dụng dài (LAMA)",
+  "loai": "nhom_thuoc",
+  "dung_trong": {
+   "hen": [
+    "CD-11",
+    "NL-07",
+    "NL-08",
+    "NL-14",
+    "NL-16"
+   ]
+  }
+ },
+ "NT.LTRA": {
+  "ten": "Thuốc đối kháng thụ thể leukotriene (LTRA)",
+  "loai": "nhom_thuoc",
+  "dung_trong": {
+   "hen": [
+    "NL-15",
+    "TE-08"
+   ]
+  }
+ },
+ "NT.OCS": {
+  "ten": "Corticosteroid đường uống (OCS)",
+  "loai": "nhom_thuoc",
+  "dung_trong": {
+   "hen": [
+    "DG-06",
+    "DG-09",
+    "NT-07",
+    "NT-12",
+    "NL-16",
+    "NL-19",
+    "TE-08",
+    "DB-09",
+    "KP-05"
+   ]
+  }
+ },
+ "CT.CAN-NANG-LY-TUONG-NU": {
+  "ten": "Cân nặng lý tưởng (nữ)",
+  "loai": "cong_thuc",
+  "dinh_nghia_tai": "dengue:cong_thuc:CN-LT-NU"
+ },
+ "CT.CAN-NANG-LY-TUONG-NAM": {
+  "ten": "Cân nặng lý tưởng (nam)",
+  "loai": "cong_thuc",
+  "dinh_nghia_tai": "dengue:cong_thuc:CN-LT-NAM"
+ },
+ "CT.CAN-NANG-HIEU-CHINH": {
+  "ten": "Cân nặng hiệu chỉnh khi thừa cân, béo phì",
+  "loai": "cong_thuc",
+  "dinh_nghia_tai": "dengue:cong_thuc:CN-HC"
+ },
+ "CT.NGUONG-TUT-HA-TRE": {
+  "ten": "Ngưỡng tụt HA nặng ở trẻ < 10 tuổi (HA tâm thu)",
+  "loai": "cong_thuc",
+  "dinh_nghia_tai": "dengue:cong_thuc:HA-TT-TRE"
+ }
+}

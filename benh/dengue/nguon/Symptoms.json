@@ -5,7 +5,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "NG-01",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "BC.DICH-TE"
  },
  {
   "sign_id": "S-SOT7",
@@ -13,7 +14,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "NG-01",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "TC.SOT"
  },
  {
   "sign_id": "S-NON",
@@ -21,7 +23,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "NG-01",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "TC.NON"
  },
  {
   "sign_id": "S-BAN",
@@ -29,7 +32,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "NG-01",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "TC.PHAT-BAN"
  },
  {
   "sign_id": "S-DAUCO",
@@ -37,7 +41,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "NG-01",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "TC.DAU-CO-KHOP"
  },
  {
   "sign_id": "S-XHDA",
@@ -45,7 +50,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "NG-01",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "TC.XUAT-HUYET"
  },
  {
   "sign_id": "S-LUDU",
@@ -53,7 +59,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "PD-02",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "TC.RL-Y-THUC"
  },
  {
   "sign_id": "S-DAUBUNG",
@@ -61,7 +68,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "PD-02",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "TC.DAU-BUNG"
  },
  {
   "sign_id": "S-NONNHIEU",
@@ -69,7 +77,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "PD-02",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "TC.NON"
  },
  {
   "sign_id": "S-XHNM",
@@ -77,7 +86,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "PD-02",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "TC.XUAT-HUYET"
  },
  {
   "sign_id": "S-XHNANG",
@@ -85,7 +95,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "PD-03",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "TC.XUAT-HUYET"
  },
  {
   "sign_id": "S-MOTMINH",
@@ -93,7 +104,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "NV-01",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "BC.HOAN-CANH"
  },
  {
   "sign_id": "S-NHAXA",
@@ -101,7 +113,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "NV-01",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "BC.HOAN-CANH"
  },
  {
   "sign_id": "S-GIADINH",
@@ -109,7 +122,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "NV-01",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "BC.HOAN-CANH"
  },
  {
   "sign_id": "S-NHUNHI",
@@ -117,7 +131,8 @@
   "kieu": "suy_ra",
   "don_vi": null,
   "the_nguon": "NV-01; NG-04",
-  "ghi_chu": "Suy từ tuổi ≤ 1 năm (NG-04)"
+  "ghi_chu": "Suy từ tuổi ≤ 1 năm (NG-04)",
+  "khai_niem": "BC.NHU-NHI"
  },
  {
   "sign_id": "S-BEOPHI",
@@ -125,7 +140,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "NV-01",
-  "ghi_chu": "Định nghĩa chờ xác minh V08"
+  "ghi_chu": "Định nghĩa chờ xác minh V08",
+  "khai_niem": "BC.BEO-PHI"
  },
  {
   "sign_id": "S-COTHAI",
@@ -133,7 +149,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "NV-01; NV-02",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "BC.CO-THAI"
  },
  {
   "sign_id": "S-TUOI60",
@@ -141,7 +158,8 @@
   "kieu": "suy_ra",
   "don_vi": null,
   "the_nguon": "NV-01; NV-03",
-  "ghi_chu": "Suy từ tuổi ≥ 60"
+  "ghi_chu": "Suy từ tuổi ≥ 60",
+  "khai_niem": "BC.CAO-TUOI"
  },
  {
   "sign_id": "S-BENHMAN",
@@ -149,7 +167,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "NV-01",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "BC.BENH-NEN"
  },
  {
   "sign_id": "S-UONG",
@@ -157,7 +176,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "NV-01",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "TC.UONG-KEM"
  },
  {
   "sign_id": "S-BENHNEN",
@@ -165,7 +185,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "NV-03",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "BC.BENH-NEN"
  },
  {
   "sign_id": "S-CHENBETA",
@@ -173,6 +194,7 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "CT-09",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "NT.CHEN-BETA"
  }
 ]

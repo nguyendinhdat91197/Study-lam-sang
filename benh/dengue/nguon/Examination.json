@@ -5,7 +5,8 @@
   "kieu": "so",
   "don_vi": "giây",
   "the_nguon": "KH-02; KH-03",
-  "ghi_chu": "Từ trên 2 đến 3 giây chưa có ngưỡng (V03); đúng 3 giây chờ V04"
+  "ghi_chu": "Từ trên 2 đến 3 giây chưa có ngưỡng (V03); đúng 3 giây chờ V04",
+  "khai_niem": "DH.CRT"
  },
  {
   "sign_id": "E-PI",
@@ -13,7 +14,8 @@
   "kieu": "so",
   "don_vi": null,
   "the_nguon": "KH-04; KH-05",
-  "ghi_chu": "Từ 0,7 đến 1,4 chưa có ngưỡng (V03)"
+  "ghi_chu": "Từ 0,7 đến 1,4 chưa có ngưỡng (V03)",
+  "khai_niem": "DH.PI"
  },
  {
   "sign_id": "E-HATT",
@@ -21,7 +23,8 @@
   "kieu": "so",
   "don_vi": "mmHg",
   "the_nguon": "KH-07; KH-08",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "DH.HA-TAM-THU"
  },
  {
   "sign_id": "E-HATTR",
@@ -29,7 +32,8 @@
   "kieu": "so",
   "don_vi": "mmHg",
   "the_nguon": "KH-07",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "DH.HA-TAM-TRUONG"
  },
  {
   "sign_id": "E-HIEUAP",
@@ -37,7 +41,8 @@
   "kieu": "suy_ra",
   "don_vi": "mmHg",
   "the_nguon": "KH-07",
-  "ghi_chu": "Tính từ HA tối đa và tối thiểu"
+  "ghi_chu": "Tính từ HA tối đa và tối thiểu",
+  "khai_niem": "DH.HIEU-AP"
  },
  {
   "sign_id": "E-TUTHA",
@@ -45,7 +50,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "KH-07; KH-08",
-  "ghi_chu": "Trẻ 1 đến dưới 16 tuổi: tự đánh Có khi HA tâm thu dưới ngưỡng KH-08; dưới 1 tuổi chờ V05"
+  "ghi_chu": "Trẻ 1 đến dưới 16 tuổi: tự đánh Có khi HA tâm thu dưới ngưỡng KH-08; dưới 1 tuổi chờ V05",
+  "khai_niem": "DH.TUT-HA"
  },
  {
   "sign_id": "E-GAN",
@@ -53,7 +59,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "PD-02",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "DH.GAN-TO"
  },
  {
   "sign_id": "E-TIEU",
@@ -61,7 +68,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "PD-02",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "DH.NUOC-TIEU"
  },
  {
   "sign_id": "E-SUYHH",
@@ -69,7 +77,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "PD-03",
-  "ghi_chu": "Tiêu chí vận hành chờ V14"
+  "ghi_chu": "Tiêu chí vận hành chờ V14",
+  "khai_niem": "DH.SUY-HO-HAP"
  },
  {
   "sign_id": "E-TRIGIAC",
@@ -77,7 +86,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "PD-03",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "DH.TRI-GIAC"
  },
  {
   "sign_id": "E-TIM",
@@ -85,7 +95,8 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "PD-03",
-  "ghi_chu": "Tiêu chí vận hành chờ V14"
+  "ghi_chu": "Tiêu chí vận hành chờ V14",
+  "khai_niem": "DH.SUY-TIM"
  },
  {
   "sign_id": "E-CHILANH",
@@ -93,6 +104,7 @@
   "kieu": "tri",
   "don_vi": null,
   "the_nguon": "PD-04",
-  "ghi_chu": null
+  "ghi_chu": null,
+  "khai_niem": "DH.CHI-LANH"
  }
 ]

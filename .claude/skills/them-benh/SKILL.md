@@ -1,36 +1,49 @@
 ---
 name: them-benh
-description: Thêm bộ thẻ lâm sàng cho một bệnh mới từ file PDF hướng dẫn (guideline) vào dự án thẻ lâm sàng. Dùng khi người dùng đưa PDF hướng dẫn và muốn tạo thẻ NẾU → THÌ cho bệnh đó, hoặc gõ /them-benh.
+description: Thêm một bệnh mới vào hệ thống thẻ lâm sàng (Clinical Operating System) từ file PDF hướng dẫn (guideline). Dùng khi người dùng đưa PDF hướng dẫn và muốn tạo bộ thẻ (Clinical Decision Unit) cho bệnh đó, hoặc gõ /them-benh.
 ---
 
 # Thêm bệnh mới từ PDF hướng dẫn
 
-Mục tiêu: tạo `benh/<thư-mục>/the.json` đúng khuôn `benh/_mau/`, mọi con số khớp đúng trang PDF, đẩy lên nhánh riêng để chủ dự án duyệt.
+Mục tiêu: biến guideline thành các đơn vị quyết định lâm sàng có nguồn, sắp theo quy trình thực hành (không tóm tắt tuần tự theo chương), dùng lại thư viện chung, đẩy lên nhánh riêng ở trạng thái chờ thẩm định.
 
-## Trước khi làm
-- Hỏi lại nếu thiếu: file PDF, tên bệnh, phạm vi (đối tượng nào), muốn giữ sát bản dịch hay rút gọn.
-- Đọc `benh/_mau/README.md` và xem `benh/hen-gina-2025/the.json` làm ví dụ hoàn chỉnh.
-- **Không bao giờ** commit file PDF. Không thêm nội dung ngoài tài liệu.
+Đọc trước: `docs/KIEN-TRUC.md`, `schema/cdu.schema.json`, `schema/module.json`, `benh/_mau/README.md`. Ví dụ hoàn chỉnh: `benh/hen-gina-2025/the.json`.
 
-## Các bước
-1. **Trích chữ từng trang**: `pdftotext -f N -l N -layout file.pdf pN.txt` cho mọi trang, lưu ở thư mục nháp (scratchpad), không lưu trong repo. Trang có hình (bảng ngang, lưu đồ): xem ảnh trang (`pdftoppm -png -r 80 -f N -l N`) để đọc số.
-2. **Lập dàn bước** (5–8 bước, theo trình tự lâm sàng của tài liệu: chẩn đoán, đánh giá, điều trị theo nhóm, tình huống đặc biệt, cấp cứu). Mỗi bước có tiền tố mã 2 chữ (CD, DG, DT…).
-3. **Soạn thẻ** NẾU → THÌ:
-   - Chép sát câu chữ tài liệu, chỉ rút gọn. Giữ nguyên mọi con số, đơn vị, ký hiệu ≥ ≤.
-   - `nguon` = `[NHÃN tr.X]`, `trang` = `tr.X` với X là **trang PDF** (không phải số in ở chân trang).
-   - `doi_tuong` = `Tất cả` hoặc một nhóm trong `cau_hinh.nhom_doi_tuong`. Không tự đặt mốc tuổi: mốc nào trong `quy_tac_tuoi` cũng phải ghi nguồn trang.
+## Giới hạn tuyệt đối
+- Không commit file PDF. Không thêm tiêu chuẩn, ngưỡng, thang điểm, xác suất, liều thuốc ngoài tài liệu.
+- Không đặt mốc tuổi nếu nguồn không nêu; mốc nào cũng ghi trang.
+- Không tự ghi `Đã thẩm định`. Trạng thái đó chỉ do `build/ap_duyet.py` ghi từ ý kiến bác sĩ.
+- Module nào nguồn không nêu thì để trống và báo cáo, không tự viết cho đủ 12 module.
+- Chỉ đưa vào `main` khi chủ dự án đồng ý.
+
+## 12 bước
+
+1. **Kiểm tra nguồn.** Tên, tổ chức, năm, phiên bản, phạm vi, đối tượng áp dụng; ghi vào `_nguon` và `benh`. Thiếu thông tin thì hỏi chủ dự án (file PDF, tên bệnh, phạm vi, giữ sát bản dịch hay rút gọn).
+2. **Phân tích theo 12 module.** Trích chữ từng trang (`pdftotext -f N -l N -layout`, lưu ở thư mục nháp ngoài repo); trang có hình thì xem ảnh trang (`pdftoppm -png -r 80`). Lập bảng: module → các mục, bảng, hình, trang của nguồn. Ghi rõ module nào nguồn không nêu.
+3. **Dùng lại thư viện.** Mở `thu-vien/chi_muc.json`: thuốc, xét nghiệm, triệu chứng, dấu hiệu nào đã có mã thì dùng lại; chỉ thêm khái niệm mới khi có thẻ dùng tới. Không đưa ngưỡng hay liều vào thư viện.
+4. **Bản đồ kiến thức.** Lập 5–8 bước học theo trình tự lâm sàng (mỗi bước một tiền tố mã 2 chữ) và cấu hình bệnh (`cau_hinh`: nhóm đối tượng, quy tắc tuổi có nguồn).
+5. **Trích Clinical Decision Unit.** Mỗi thẻ theo `schema/cdu.schema.json`:
+   - `neu` (IF), `thi` (THEN) chép sát tài liệu, giữ nguyên số, đơn vị, ký hiệu ≥ ≤.
+   - `tru_khi` (EXCEPT), `vi_sao` (BECAUSE), `theo_doi` (MONITOR), `buoc_tiep` (NEXT): chỉ điền khi nguồn nêu rõ.
+   - `module` 01–12; `loai` (Định hướng / Tiêu chuẩn / Quy tắc bắt buộc / Thông tin) nếu phân biệt được chắc chắn từ câu chữ của nguồn, không chắc thì để trống.
+   - `nguon` = `[NHÃN tr.X]`, `trang` = `tr.X` (X là trang PDF, không phải số in ở chân trang).
    - `trang_thai` = `Nháp chờ duyệt`.
-   - `the_lien_quan`: mã thẻ khác, cách nhau bằng `; `.
-4. **Kiểm tra máy**: `python3 -I build/kiem_tra_benh.py benh/<thư-mục>/the.json <file.pdf>`. Sửa đến khi `Đạt`. Với số máy không đọc được (nằm trong hình, bị chữ chìm chen giữa), đối chiếu bằng mắt với ảnh trang rồi ghi vào `doi_chieu_mat`. Không ghi `doi_chieu_mat` để né lỗi khi chưa thực sự nhìn trang.
-5. **Xuất CSV**: chạy trong Python `from benh_chung import doc, ghi` (thư mục `build/`) rồi `ghi(goi, '.../the.json', '.../the.csv')`.
-6. **Dựng trang**: `sh build/dung-lai-giao-dien.sh`. Kiểm thử Dengue phải giữ nguyên kết quả cũ.
-7. **Xem trên trình duyệt** (Playwright): `index.html` (trang chủ có ô bệnh mới), `index.html?benh=<mã>#tong`, `#the`, `#kiemtra`, `#ontap`, `#duyet`, `#bang`, cả cỡ máy tính và điện thoại; không có lỗi trang.
-8. **Báo cáo và chờ duyệt**: thêm dòng vào bảng trong `README.md` gốc, viết `benh/<thư-mục>/README.md` (theo mẫu của hen). Commit lên nhánh `claude/them-<mã>`, đẩy lên, gửi ảnh chụp, liệt kê chỗ nào em tự diễn đạt hoặc chưa chắc. **Chỉ đưa vào `main` khi chủ dự án đồng ý.**
+   - Không nhầm mức độ bệnh, mức độ đợt cấp và mức độ kiểm soát: mỗi loại là thẻ riêng.
+6. **Cây quyết định và luồng xử trí.** Nối thẻ bằng `the_lien_quan` / `buoc_tiep` theo trình tự: nhận diện → sàng lọc nguy hiểm → chẩn đoán → phân tầng → điều trị → theo dõi → kết thúc. Thẻ cấp cứu (module 02) không được phụ thuộc dữ liệu không thiết yếu.
+7. **Liên kết triệu chứng, xét nghiệm, thuốc.** Chạy `python3 -I build/thu_vien.py`; xem chỉ mục có nối bệnh mới với các khái niệm chung không.
+8. **Giao diện.** Bệnh mới tự có: Tổng quan (kèm bảng độ phủ 12 module), Học guideline, Kiểm tra, Ôn tập, Duyệt thẻ, Nguồn. Bảng riêng của bệnh (như bảng liều) cần thêm phần hiển thị trong `build/template.html`; hỏi chủ dự án trước.
+9. **Ca kiểm thử và mô phỏng.** Soạn danh sách ca cần có: điển hình, không điển hình, cấp cứu, có bệnh đồng mắc, thiếu dữ liệu, ngoài phạm vi guideline. (Bộ máy chạy ca cho bệnh ngoài Dengue thuộc giai đoạn C; trước đó ghi danh sách ca vào README của bệnh.)
+10. **Kiểm tra.** `python3 -I build/kiem_tra_benh.py benh/<thư-mục>/the.json <file.pdf>` đến khi `Đạt`. Số máy không đọc được (trong hình, bị chữ chìm chen): đối chiếu bằng mắt với ảnh trang rồi ghi `doi_chieu_mat`; không ghi để né lỗi. Rà đơn vị, điều kiện biên (≥ so với >), ngoại lệ, thẻ mâu thuẫn nhau.
+11. **Chuyển sang chờ thẩm định.** `sh build/dung.sh` (kiểm thử Dengue phải giữ nguyên). Xem trên trình duyệt (Playwright) trang chủ, `?benh=<mã>#tong`, `#the`, `#kiemtra`, `#ontap`, `#duyet`, `#bang`, cỡ máy tính và điện thoại, không lỗi trang. Viết `benh/<thư-mục>/README.md`, thêm dòng vào README gốc. Commit lên nhánh `claude/them-<mã>`, đẩy lên.
+12. **Báo cáo nghiệm thu, không tự kích hoạt.** Gửi chủ dự án: ảnh chụp; bảng độ phủ 12 module (module trống và lý do); số thẻ đối chiếu bằng mắt; chỗ nào tự diễn đạt hoặc chưa chắc; danh sách ca kiểm thử còn thiếu. Hỗ trợ thực hành chỉ bật sau khi bác sĩ duyệt.
 
 ## Sau khi bác sĩ duyệt
-Bác sĩ dùng tab **Duyệt thẻ** trên trang, xuất file `duyet-<mã>-<ngày>.csv`. Áp vào dữ liệu:
+Bác sĩ dùng tab **Duyệt thẻ** (gửi thẳng lên GitHub, tự áp) hoặc xuất file rồi áp tay:
 ```sh
 python3 -I build/ap_duyet.py benh/<thư-mục> duyet-<mã>-<ngày>.csv        # xem trước
 python3 -I build/ap_duyet.py benh/<thư-mục> duyet-<mã>-<ngày>.csv --ghi  # ghi
 ```
 Thẻ `Cần sửa`: sửa chữ theo ghi chú (vẫn bám tài liệu), đưa `trang_thai` về `Nháp chờ duyệt`, xóa `ghi_chu_duyet`, để bác sĩ duyệt lại. Thẻ `Đề nghị bỏ`: hỏi chủ dự án trước khi xóa.
+
+## Khi guideline có bản mới
+Không âm thầm sửa thẻ. So bản mới với bản cũ, liệt kê thẻ bị ảnh hưởng, sửa trên nhánh riêng (thẻ đổi chữ tự mất trạng thái thẩm định), chạy lại toàn bộ kiểm tra, báo chủ dự án danh sách thay đổi.

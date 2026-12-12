@@ -1,0 +1,14 @@
+[
+ {"ma": "TC.SOT", "ten": "Sốt", "tu_khoa": ["sốt"]},
+ {"ma": "TC.NON", "ten": "Buồn nôn, nôn", "tu_khoa": ["nôn"]},
+ {"ma": "TC.PHAT-BAN", "ten": "Phát ban", "tu_khoa": ["phát ban", "ban mọc", "ban kèm", "ban hoại tử"]},
+ {"ma": "TC.DAU-CO-KHOP", "ten": "Đau cơ, đau khớp", "tu_khoa": ["đau cơ", "đau khớp", "sưng khớp"]},
+ {"ma": "TC.XUAT-HUYET", "ten": "Xuất huyết (da, niêm mạc, nội tạng)", "tu_khoa": ["xuất huyết", "chảy máu", "nôn máu", "tiểu máu"]},
+ {"ma": "TC.RL-Y-THUC", "ten": "Thay đổi ý thức (vật vã, lừ đừ, li bì, lơ mơ, lú lẫn)", "tu_khoa": ["lừ đừ", "li bì", "vật vã", "lơ mơ", "lú lẫn"]},
+ {"ma": "TC.DAU-BUNG", "ten": "Đau bụng", "tu_khoa": ["đau bụng"]},
+ {"ma": "TC.UONG-KEM", "ten": "Không uống được hoặc uống không đủ", "tu_khoa": ["không uống được", "uống không đủ"]},
+ {"ma": "TC.KHO-KHE", "ten": "Khò khè", "tu_khoa": ["khò khè"]},
+ {"ma": "TC.KHO-THO", "ten": "Khó thở", "tu_khoa": ["khó thở"]},
+ {"ma": "TC.NANG-NGUC", "ten": "Nặng ngực", "tu_khoa": ["nặng ngực"]},
+ {"ma": "TC.HO", "ten": "Ho", "tu_khoa": ["ho"]}
+]

@@ -1,0 +1,15 @@
+[
+ {"ma": "XN.CONG-THUC-MAU", "ten": "Công thức máu", "tu_khoa": ["công thức máu"]},
+ {"ma": "XN.HCT", "ten": "Hematocrit (Hct)", "tu_khoa": ["Hct"]},
+ {"ma": "XN.TIEU-CAU", "ten": "Tiểu cầu", "tu_khoa": ["tiểu cầu"]},
+ {"ma": "XN.AST-ALT", "ten": "Men gan AST, ALT", "tu_khoa": ["AST", "ALT"]},
+ {"ma": "XN.CREATININ", "ten": "Creatinin", "tu_khoa": ["creatinin"]},
+ {"ma": "XN.DUONG-HUYET", "ten": "Đường huyết", "tu_khoa": ["đường huyết"]},
+ {"ma": "XN.NS1", "ten": "Kháng nguyên NS1", "tu_khoa": ["NS1"]},
+ {"ma": "XN.IGM-IGG", "ten": "Kháng thể IgM, IgG", "tu_khoa": ["IgM", "IgG"]},
+ {"ma": "XN.RT-PCR", "ten": "RT-PCR", "tu_khoa": ["RT-PCR"]},
+ {"ma": "XN.HO-HAP-KY", "ten": "Hô hấp ký (FEV1, FVC)", "tu_khoa": ["hô hấp ký", "FEV1"]},
+ {"ma": "XN.PEF", "ten": "Lưu lượng đỉnh thở ra (PEF)", "tu_khoa": ["PEF"]},
+ {"ma": "XN.FENO", "ten": "Nồng độ NO khí thở ra (FeNO)", "tu_khoa": ["FeNO"]},
+ {"ma": "XN.TEST-KICH-THICH-PQ", "ten": "Test kích thích phế quản", "tu_khoa": ["test kích thích phế quản"]}
+]

@@ -1,0 +1,102 @@
+# Kiến trúc Clinical Operating System
+
+Tài liệu này ghi phương án kiến trúc, mô hình dữ liệu và lộ trình chuyển đổi của hệ thống thẻ lâm sàng. Nguyên tắc gốc: không xây lại từ đầu, không xóa dữ liệu gốc, không đánh dấu "đã thẩm định" khi chưa có bác sĩ xác nhận, không tự bổ sung nội dung chuyên môn ngoài tài liệu nguồn.
+
+## 1. Các lớp và nơi chứa
+
+| Lớp | Nơi chứa hiện nay | Trạng thái |
+|---|---|---|
+| Evidence (nguồn bằng chứng) | `benh/<bệnh>/` mục `_nguon`; Dengue: `benh/dengue/nguon/Guidelines.json`, `nguon.json` | Có |
+| Knowledge Base (thẻ, bảng) | Dengue: `benh/dengue/nguon/*.json`. Bệnh khác: `benh/<thư mục>/the.json` | Có, cùng khuôn thẻ |
+| Thư viện dùng chung | `thu-vien/*.json`, chỉ mục `thu-vien/chi_muc.json` | Có (giai đoạn B) |
+| Rule Engine | `DengueRules` trong `build/template.html`, quy tắc ở `Decision_Rules.json` | Chạy theo dữ liệu nhưng còn gắn với Dengue (giai đoạn C) |
+| Drug / Safety Engine | Máy tính liều trong `build/template.html` | Còn viết riêng cho Dengue (giai đoạn C) |
+| Patient State | Trong bộ nhớ trang, đóng trang là mất; ba trạng thái Có / Không / Chưa khai thác | Có ở Dengue (giai đoạn D: dùng chung) |
+| Learning Engine | Kiểm tra, Ôn tập, Mô phỏng ca | Có, dùng chung |
+| Review | Tab Duyệt thẻ, `duyet-gui/`, `build/ap_duyet.py`, GitHub Actions | Có cho bệnh ngoài Dengue |
+| Presentation | `build/template.html` → `index.html` | Một file; tách dần |
+
+## 2. Thẻ = Clinical Decision Unit
+
+Khuôn chung: `schema/cdu.schema.json`. Mọi thẻ của mọi bệnh phải qua khuôn này khi dựng trang.
+
+| Logic | Trường | Bắt buộc |
+|---|---|---|
+| Áp dụng cho ai | `doi_tuong` | Có |
+| IF | `neu` | Có |
+| AND | `va` | Không |
+| EXCEPT | `tru_khi` | Không |
+| THEN | `thi` | Có |
+| BECAUSE | `vi_sao` | Không |
+| MONITOR | `theo_doi` | Không |
+| NEXT | `buoc_tiep`, `the_lien_quan` | Không |
+| SOURCE | `nguon`, `trang` (Dengue: `trang_byt`) | Có |
+| REVIEW | `trang_thai` (+ người, ngày duyệt) | Có |
+| Module | `module` (01–12, `schema/module.json`) | Có |
+| Loại | `loai`: Định hướng / Tiêu chuẩn / Quy tắc bắt buộc / Thông tin | Không (điền dần, cần bác sĩ xác nhận) |
+
+Trường tùy chọn chỉ điền khi tài liệu nguồn có nêu. Thẻ hiện có chủ yếu mới có IF/THEN/SOURCE; phần EXCEPT, BECAUSE, MONITOR đang nằm lẫn trong chữ THÌ và sẽ được tách dần, mỗi lần tách là một lần đổi chữ nên phải duyệt lại.
+
+`module` do người soạn gán để sắp xếp và đo độ phủ; chưa qua thẩm định; không thuộc dấu vân tay chữ thẻ.
+
+### Trạng thái thẩm định
+
+| Chuẩn | Bệnh trong `benh/*/the.json` | Dengue |
+|---|---|---|
+| Draft | `Cần sửa` (bác sĩ trả lại) | thẻ chưa chốt |
+| Pending Review | `Nháp chờ duyệt` | `Đã chốt…` nhưng chưa có `tham_dinh_nguoi` |
+| Approved | `Đã thẩm định` (có người, ngày, dấu vân tay chữ thẻ) | có `tham_dinh_nguoi` và `tham_dinh_ngay` |
+| Deprecated | `Đề nghị bỏ` (chờ chủ dự án quyết) | chưa dùng |
+| Conflict | chưa dùng | chưa dùng |
+
+Hiện chưa có thẻ nào ở mức Approved. Vì vậy mọi tính năng hỗ trợ chẩn đoán, điều trị đều mang nhãn "chưa thẩm định, chỉ để học".
+
+## 3. Thư viện dùng chung
+
+`thu-vien/` chỉ giữ **mã và tên khái niệm**: triệu chứng (TC.), bối cảnh và yếu tố nguy cơ (BC.), dấu hiệu khám (DH.), xét nghiệm (XN.), chẩn đoán hình ảnh (HA.), thuốc theo hoạt chất (T.), nhóm thuốc (NT.), công thức (CT.), thang điểm (TD., chưa có vì hai nguồn hiện tại không dùng thang điểm).
+
+- Ngưỡng, liều, cách diễn giải **không** nằm trong thư viện; chúng nằm ở thẻ và bảng của từng bệnh, kèm trang nguồn. Một hoạt chất có một mã, nhưng mỗi bệnh có phác đồ liều riêng.
+- `build/thu_vien.py` quét mọi bệnh, ghi `chi_muc.json` (khái niệm → thẻ dùng nó) và báo lỗi khi có khái niệm không thẻ nào dùng. Thư viện không được chứa khái niệm "để sẵn".
+- Bảng dấu hiệu Dengue có cột `khai_niem` trỏ về thư viện. Đây là cầu nối cho lối vào theo triệu chứng (giai đoạn D).
+
+## 4. Cấu trúc thư mục
+
+```
+benh/dengue/nguon/     Dữ liệu gốc Dengue (20 tab cũ của Google Sheets, mỗi tab một file JSON)
+benh/hen-gina-2025/    Bộ thẻ hen (the.json là gốc; the.csv xuất tự động)
+benh/_mau/             Khuôn bệnh mới
+thu-vien/              Thư viện khái niệm dùng chung + chi_muc.json
+schema/                Khuôn thẻ (CDU) và 12 module
+build/                 Kiểm tra dữ liệu, dựng trang, kiểm thử, áp kết quả duyệt
+duyet-gui/             Hộp thư ý kiến duyệt gửi từ trang
+data/                  Gói Dengue đã kiểm tra và kết quả kiểm thử (sinh tự động)
+index.html             Trang đang đăng (sinh tự động)
+```
+
+Một lệnh dựng duy nhất: `sh build/dung.sh`.
+
+## 5. Lộ trình
+
+| Giai đoạn | Nội dung | Trạng thái |
+|---|---|---|
+| A. Nền dữ liệu | Dengue về repo; khuôn CDU; 12 module; kiểm tra chung | Xong |
+| B. Thư viện chung | Khái niệm dùng chung, chỉ mục, liên kết bảng dấu hiệu Dengue | Xong |
+| C. Bộ máy tổng quát | Tách Rule/Drug/Safety engine khỏi giao diện, dùng cho nhiều bệnh; quy tắc hen đầu tiên (mức kiểm soát, mức độ cơn kịch phát) kèm ca kiểm thử | Chưa làm |
+| D. Clinical Workspace | Nhập bệnh nhân một lần; ba chế độ Học tập / Chẩn đoán / Điều trị; lối vào theo triệu chứng và theo bệnh | Chưa làm |
+| E. Skill `/them-benh` v2 | Quy trình 12 bước đầy đủ, báo cáo độ phủ và nghiệm thu | Một phần (đã có module và thư viện) |
+
+## 6. Rủi ro đã biết
+
+- **Chưa có thẩm định chuyên môn.** Module, liên kết thư viện và mọi chữ thẻ đều do người soạn làm. Chốt chặn: nhãn "chưa thẩm định" trên trang, tab Duyệt thẻ, dấu vân tay chữ thẻ.
+- **Gán module là phán đoán sắp xếp.** Một thẻ có thể thuộc hai module (vd dấu hiệu sốc vừa là khám, vừa là sàng lọc nguy hiểm); hiện mỗi thẻ một module chính.
+- **Lối vào theo triệu chứng** chỉ liệt kê được bệnh đã có trong hệ thống và bệnh mà nguồn tự nêu; không tự thêm chẩn đoán phân biệt.
+- **Sổ tay GINA là bản tóm tắt**: module 03, 04, 05 của hen mỏng vì nguồn nêu ít, không phải vì soạn thiếu. Bảng độ phủ ở Tổng quan ghi rõ.
+- **Dengue chưa có tab Duyệt thẻ**: trạng thái thẩm định Dengue hiện sửa trong `benh/dengue/nguon/the.json` (cột `tham_dinh_nguoi`, `tham_dinh_ngay`).
+
+## 7. Tiêu chí nghiệm thu chung cho mọi thay đổi
+
+- `sh build/dung.sh` chạy hết, không lỗi kiểm tra dữ liệu.
+- Ca kiểm thử Dengue không giảm số ca Đạt (hiện 33 Đạt, 3 Chờ xác minh do chờ bác sĩ xác minh).
+- `kiem_tra_benh.py` đạt cho mọi bệnh; có PDF thì mọi con số khớp trang nguồn.
+- Không thẻ nào đổi chữ ngoài chủ ý (dấu vân tay giữ nguyên).
+- Dựng lại lần hai không tạo khác biệt.

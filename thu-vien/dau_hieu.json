@@ -1,0 +1,17 @@
+[
+ {"ma": "DH.CRT", "ten": "Thời gian đổ đầy mao mạch (CRT)", "tu_khoa": ["CRT"]},
+ {"ma": "DH.PI", "ten": "Chỉ số tưới máu (PI)", "tu_khoa": ["PI"]},
+ {"ma": "DH.HA-TAM-THU", "ten": "Huyết áp tâm thu (HA tối đa)", "tu_khoa": ["HA tâm thu", "HA tối đa"]},
+ {"ma": "DH.HA-TAM-TRUONG", "ten": "Huyết áp tâm trương (HA tối thiểu)", "tu_khoa": ["HA tối thiểu", "và tối thiểu", "− tối thiểu"]},
+ {"ma": "DH.HIEU-AP", "ten": "Hiệu áp", "tu_khoa": ["hiệu áp"]},
+ {"ma": "DH.TUT-HA", "ten": "Tụt huyết áp", "tu_khoa": ["tụt HA"]},
+ {"ma": "DH.GAN-TO", "ten": "Gan to", "tu_khoa": ["gan to", "Gan >"]},
+ {"ma": "DH.NUOC-TIEU", "ten": "Lượng nước tiểu", "tu_khoa": ["nước tiểu", "không tiểu", "Tiểu <"]},
+ {"ma": "DH.SUY-HO-HAP", "ten": "Suy hô hấp", "tu_khoa": ["suy hô hấp"]},
+ {"ma": "DH.TRI-GIAC", "ten": "Tri giác", "tu_khoa": ["tri giác"]},
+ {"ma": "DH.SUY-TIM", "ten": "Viêm cơ tim, suy tim", "tu_khoa": ["suy tim", "viêm cơ tim"]},
+ {"ma": "DH.CHI-LANH", "ten": "Độ ấm chi (chi lạnh, chi mát)", "tu_khoa": ["chi lạnh", "chi mát", "độ ấm chi"]},
+ {"ma": "DH.NHIP-THO", "ten": "Nhịp thở", "tu_khoa": ["nhịp thở"]},
+ {"ma": "DH.MACH", "ten": "Mạch", "tu_khoa": ["re:(?<!tim )(?<!động )(?<!Động )(?<!tĩnh )(?<!mao )mạch(?! vành| máu)"]},
+ {"ma": "DH.SPO2", "ten": "Độ bão hòa oxy (SpO2)", "tu_khoa": ["SpO2"]}
+]
