@@ -18,7 +18,8 @@ Công cụ tra cứu và học hướng dẫn chẩn đoán, điều trị sốt
 | `build/build.sh` | Chạy ba bước trên theo thứ tự. |
 | `build/cap-nhat-trang.sh` | Chạy `build.sh` rồi chép trang và gói mới ra gốc repo. |
 | `build/dung-lai-giao-dien.sh` | Dựng lại trang từ `data/pack.json` khi chỉ sửa giao diện (không cần file Excel), vẫn chạy toàn bộ ca kiểm thử. |
-| `benh/hen-gina-2025/` | Bộ thẻ hen phế quản theo GINA 2025 (nháp chờ duyệt, chưa hiển thị trên trang). Xem README trong thư mục. |
+| `benh/hen-gina-2025/` | Bộ thẻ hen phế quản theo GINA 2025 (nháp chờ duyệt), xem tại `?benh=hen`. Xem README trong thư mục. |
+| `build/nhung_benh.py` | Nhúng mọi bộ thẻ `benh/*/the.json` vào trang khi dựng. Thêm bệnh mới: tạo thư mục `benh/<tên>/the.json` rồi dựng lại. |
 | `build/kiem_tra_benh.py` | Kiểm tra gói thẻ của một bệnh; có file PDF nguồn thì so mọi con số với đúng trang đã ghi. |
 | `build/seeds/` | Dữ liệu đã dùng để tạo các tab quy tắc, ca kiểm thử và ca mô phỏng trong bảng thẻ. Chỉ để tham khảo, bước dựng trang không đọc các file này. |
 
@@ -27,6 +28,7 @@ Dữ liệu gốc nằm ở bảng Google Sheets "Dengue – bảng thẻ lâm s
 ## Sửa nội dung thẻ hay sửa giao diện?
 
 - **Nội dung lâm sàng** (thẻ, liều, ngưỡng, quy tắc): sửa trong Google Sheets, rồi dựng lại trang như mục dưới. Không sửa thẳng `data/pack.json` hay `index.html`.
+- **Nhiều bệnh**: trang chủ (`index.html`, không có `?benh`) là ô chọn bệnh. Mỗi bệnh có link riêng: `?benh=dengue#tong`, `?benh=hen#tong`. Link cũ dạng `#the`, `#kham`… vẫn mở Dengue. Bệnh ngoài Dengue dùng chung Học guideline, Kiểm tra, Ôn tập, Nguồn tài liệu; Khám theo ca, Máy tính, Mô phỏng hiện chỉ có ở Dengue. Tiến độ Ôn tập lưu riêng từng bệnh.
 - **Giao diện và logic**: sửa `build/template.html`, rồi dựng lại trang. Nếu không đổi nội dung thẻ, chạy `sh build/dung-lai-giao-dien.sh` là đủ.
 
 ## Dựng lại trang
