@@ -93,6 +93,7 @@ Một lệnh dựng duy nhất: `sh build/dung.sh`.
 - **Dùng chung dấu hiệu giữa các bệnh rất hẹp, có chủ ý.** Chỉ số đo thô cùng mã khái niệm và cùng đơn vị mới dùng chung. Dấu hiệu Có/Không không dùng chung vì mỗi tài liệu định nghĩa một kiểu (vd "lơ mơ, lú lẫn" của Hen khác "vật vã, lừ đừ, li bì" của Dengue). Hiện Dengue và Hen chưa có số đo nào trùng, nên thực tế chỉ tuổi, cân nặng, chiều cao, giới đi theo khi đổi bệnh.
 - **Chế độ Điều trị đang trống.** Chỉ hiện thẻ module 09–12 đã được bác sĩ thẩm định; hiện Dengue 0/18, Hen 0/55. Thẻ chưa thẩm định, máy tính liều và quy tắc đánh giá nằm ở chế độ Học tập và Chẩn đoán, có nhãn chỉ dùng để học.
 - **Chỉ mục triệu chứng lập theo từ khóa** (`build/thu_vien.py`), có thể sót thẻ hoặc gắn thừa; chưa qua thẩm định.
+- **Xử trí theo tình trạng (Hen) là ghép thẻ, không phải quy tắc mới.** `danh_gia.json` gắn mỗi mức với danh sách thẻ nguồn (`xu_tri`) và có kiểu `chon` để người dùng tự chọn mô tả của nguồn. Cách ghép do người soạn làm, chưa thẩm định; hiện ở chế độ Chẩn đoán với nhãn chỉ dùng để học.
 - **Lối vào theo triệu chứng** chỉ liệt kê được bệnh đã có trong hệ thống và bệnh mà nguồn tự nêu; không tự thêm chẩn đoán phân biệt.
 - **Sổ tay GINA là bản tóm tắt**: module 03, 04, 05 của hen mỏng vì nguồn nêu ít, không phải vì soạn thiếu. Bảng độ phủ ở Tổng quan ghi rõ.
 - **Dengue chưa có tab Duyệt thẻ**: trạng thái thẩm định Dengue hiện sửa trong `benh/dengue/nguon/the.json` (cột `tham_dinh_nguoi`, `tham_dinh_ngay`).

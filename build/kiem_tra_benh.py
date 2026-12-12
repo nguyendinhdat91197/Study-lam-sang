@@ -76,6 +76,21 @@ if any(k in pack for k in ['dau_hieu', 'quy_tac', 'danh_gia', 'ca_kiem_thu']):
     DG = {d['ma']: d for d in pack.get('danh_gia', [])}
     for d in DG.values():
         w = f'danh_gia {d["ma"]}'
+        def kt_xu_tri(ds, cho):
+            for g in ds or []:
+                if not g.get('ten') or not g.get('the'): err.append(f'{w} {cho}: nhóm xử trí thiếu tên hoặc thẻ')
+                for c in g.get('the', []):
+                    if c not in codes: err.append(f'{w} {cho}: thẻ xử trí {c} không tồn tại')
+        if d.get('kieu') == 'chon':
+            nhom_tuoi = {r['nhom'] for r in (pack.get('cau_hinh') or {}).get('quy_tac_tuoi', [])}
+            dt = {c['ma_the']: c.get('doi_tuong') for c in the}
+            for g in d.get('nhom', []):
+                if g.get('doi_tuong') not in nhom_tuoi: err.append(f'{w}: nhóm {g.get("doi_tuong")} không có trong cau_hinh.quy_tac_tuoi')
+                for c in g.get('lua_chon', []):
+                    if c not in codes: err.append(f'{w}: lựa chọn {c} không tồn tại')
+                    elif dt[c] != g.get('doi_tuong'): err.append(f'{w}: lựa chọn {c} có đối tượng "{dt[c]}", khác nhóm "{g.get("doi_tuong")}"')
+                kt_xu_tri(g.get('xu_tri'), g.get('doi_tuong'))
+            continue
         for g in d.get('nhom_nhap', []):
             for i in g['dau_hieu']:
                 if i not in S: err.append(f'{w}: dấu hiệu {i} không có')
@@ -86,6 +101,7 @@ if any(k in pack for k in ['dau_hieu', 'quy_tac', 'danh_gia', 'ca_kiem_thu']):
             if 'rule_id' in m and m['rule_id'] not in rid: err.append(f'{w}: quy tắc {m["rule_id"]} không có')
             for c in [m.get('the')] + m.get('xem_tiep', []):
                 if c and c not in codes: err.append(f'{w}: thẻ {c} không tồn tại')
+            kt_xu_tri(m.get('xu_tri'), m.get('ten', ''))
     if 'danh_gia' in pack and not (pack.get('cau_hinh') or {}).get('pham_vi_tuoi', {}).get('nguon'): err.append('cau_hinh.pham_vi_tuoi (kèm nguồn) là bắt buộc khi có danh_gia')
     CAN_LOAI = {'Điển hình', 'Ngưỡng biên', 'Thiếu dữ liệu', 'Ngoài phạm vi'}
     for ma in DG:

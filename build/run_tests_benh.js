@@ -10,14 +10,16 @@ for (const [ma, P] of Object.entries(w.__BENH || {})) {
   const R = out[ma] = {tong: 0, dat: 0, ca: {}};
   for (const tc of P.ca_kiem_thu) {
     const dg = (P.danh_gia || []).find(x => x.ma === tc.danh_gia), m = tc.mong_doi, sai = [];
-    const o = dg ? w.ClinicalAssess.evaluate(P, dg, {tuoi: tc.tuoi, v: tc.v}) : null;
+    const o = !dg ? null : dg.kieu === 'chon' ? w.ClinicalAssess.chon(P, dg, {tuoi: tc.tuoi, chon: tc.chon}) : w.ClinicalAssess.evaluate(P, dg, {tuoi: tc.tuoi, v: tc.v});
     if (!o) sai.push('không có đánh giá ' + tc.danh_gia);
     else {
       if (o.ket !== m.ket) sai.push(`ket: ${o.ket}, mong đợi ${m.ket}`);
       if (m.the !== undefined && o.the.join(',') !== String(m.the || '')) sai.push(`thẻ: ${o.the.join(',') || '–'}, mong đợi ${m.the || '–'}`);
+      if (m.xu_tri !== undefined) { const a = o.xu_tri.flatMap(g => g.the).join(','), b = m.xu_tri.join(','); if (a !== b) sai.push(`xử trí: ${a || '–'}, mong đợi ${b || '–'}`); }
+      if (m.lua_chon !== undefined && o.lua_chon.join(',') !== m.lua_chon.join(',')) sai.push(`lựa chọn: ${o.lua_chon.join(',') || '–'}`);
       if (m.khan !== undefined && o.khan !== m.khan) sai.push(`khẩn: ${o.khan}`);
-      if (m.canh_bao !== undefined && (o.canh_bao.length > 0) !== m.canh_bao) sai.push(`cảnh báo chưa loại trừ: ${o.canh_bao.length > 0 ? 'có' : 'không'}, mong đợi ${m.canh_bao ? 'có' : 'không'}`);
-      if (m.thieu !== undefined) { const a = o.can_kham.map(x => x.dau_hieu).sort().join(','), b = [...m.thieu].sort().join(','); if (a !== b) sai.push(`còn thiếu: ${a || '–'}, mong đợi ${b || '–'}`); }
+      if (m.canh_bao !== undefined && ((o.canh_bao || []).length > 0) !== m.canh_bao) sai.push(`cảnh báo chưa loại trừ: ${o.canh_bao.length > 0 ? 'có' : 'không'}, mong đợi ${m.canh_bao ? 'có' : 'không'}`);
+      if (m.thieu !== undefined) { const a = (o.can_kham || []).map(x => x.dau_hieu).sort().join(','), b = [...m.thieu].sort().join(','); if (a !== b) sai.push(`còn thiếu: ${a || '–'}, mong đợi ${b || '–'}`); }
     }
     R.tong++; if (!sai.length) R.dat++; else fail++;
     R.ca[tc.tc_id] = {loai: tc.loai, mo_ta: tc.mo_ta, status: sai.length ? 'Chưa đạt' : 'Đạt', detail: sai.join('; '), ket_qua: o ? o.muc : ''};

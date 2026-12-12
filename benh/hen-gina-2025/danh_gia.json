@@ -23,7 +23,40 @@
     "xem_tiep": [
      "DG-12",
      "DG-04"
-    ]
+    ],
+    "xu_tri": [
+     {
+      "ten": "Trước khi tăng bậc",
+      "the": [
+       "DG-12",
+       "DG-08"
+      ]
+     },
+     {
+      "ten": "Nếu đã dùng ICS liều trung bình hoặc cao mà vẫn không kiểm soát",
+      "the": [
+       "DG-09",
+       "DG-10",
+       "NL-16",
+       "TE-10"
+      ]
+     },
+     {
+      "ten": "Các bậc điều trị để đối chiếu",
+      "the": [
+       "NL-07",
+       "NL-08",
+       "TE-07"
+      ]
+     },
+     {
+      "ten": "Rà yếu tố nguy cơ kịch phát",
+      "the": [
+       "DG-04"
+      ]
+     }
+    ],
+    "ghi_chu": "Người bệnh chưa điều trị: dùng mục Chọn phác đồ khởi trị bên dưới."
    },
    {
     "rule_id": "R-KS-MOTPHAN",
@@ -31,7 +64,30 @@
     "the": "DG-02",
     "xem_tiep": [
      "DG-04"
-    ]
+    ],
+    "xu_tri": [
+     {
+      "ten": "Việc cần làm ở mỗi lần khám",
+      "the": [
+       "DG-08"
+      ]
+     },
+     {
+      "ten": "Rà yếu tố nguy cơ kịch phát",
+      "the": [
+       "DG-04"
+      ]
+     },
+     {
+      "ten": "Các bậc điều trị để đối chiếu",
+      "the": [
+       "NL-07",
+       "NL-08",
+       "TE-07"
+      ]
+     }
+    ],
+    "ghi_chu": "Sổ tay không nêu xử trí riêng cho mức kiểm soát một phần. Trang không tự suy ra nên tăng hay giữ bậc; chờ bác sĩ xác minh."
    },
    {
     "rule_id": "R-KS-TOT",
@@ -39,6 +95,28 @@
     "the": "DG-01",
     "xem_tiep": [
      "DG-04"
+    ],
+    "xu_tri": [
+     {
+      "ten": "Nếu kiểm soát tốt được duy trì 2–3 tháng",
+      "the": [
+       "NT-06",
+       "NL-17",
+       "TE-12"
+      ]
+     },
+     {
+      "ten": "Việc cần làm ở mỗi lần khám",
+      "the": [
+       "DG-08"
+      ]
+     },
+     {
+      "ten": "Rà yếu tố nguy cơ kịch phát",
+      "the": [
+       "DG-04"
+      ]
+     }
     ]
    }
   ]
@@ -75,20 +153,143 @@
     "rule_id": "R-KP-DEDOA",
     "ten": "Đe dọa tính mạng",
     "the": "KP-08",
-    "khan": true
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Lưu ý và theo dõi trong khi xử trí",
+      "the": [
+       "KP-10",
+       "KP-11"
+      ]
+     }
+    ]
    },
    {
     "rule_id": "R-KP-NANG",
     "ten": "Kịch phát nặng",
     "the": "KP-07",
     "khan": true,
-    "ghi_chu": "Nguồn liệt kê các dấu hiệu mức nặng nhưng không nêu cần một hay nhiều dấu hiệu. Trang tạm tính có từ 1 dấu hiệu là nặng (nghiêng về an toàn); cách kết hợp chờ bác sĩ xác minh."
+    "ghi_chu": "Nguồn liệt kê các dấu hiệu mức nặng nhưng không nêu cần một hay nhiều dấu hiệu. Trang tạm tính có từ 1 dấu hiệu là nặng (nghiêng về an toàn); cách kết hợp chờ bác sĩ xác minh.",
+    "xu_tri": [
+     {
+      "ten": "Lưu ý và theo dõi trong khi xử trí",
+      "the": [
+       "KP-10",
+       "KP-11"
+      ]
+     }
+    ]
    }
   ],
   "khi_khong_muc": {
    "ten": "Không có dấu hiệu mức nặng hoặc đe dọa tính mạng trong các ô đã nhập",
    "the": "KP-06",
-   "ghi_chu": "Đây là kết luận loại trừ, không phải tiêu chuẩn của nguồn. Đối chiếu mô tả mức nhẹ hoặc trung bình ở KP-06 trước khi xử trí tại chăm sóc ban đầu."
+   "ghi_chu": "Đây là kết luận loại trừ, không phải tiêu chuẩn của nguồn. Đối chiếu mô tả mức nhẹ hoặc trung bình ở KP-06 trước khi xử trí tại chăm sóc ban đầu.",
+   "xu_tri": [
+    {
+     "ten": "Khi nào thêm corticosteroid đường uống",
+     "the": [
+      "KP-05"
+     ]
+    },
+    {
+     "ten": "Lưu ý và theo dõi",
+     "the": [
+      "KP-10",
+      "KP-11"
+     ]
+    },
+    {
+     "ten": "Khi cải thiện: xuất viện và tái khám",
+     "the": [
+      "KP-12",
+      "KP-13",
+      "KP-14",
+      "KP-15"
+     ]
+    }
+   ]
   }
+ },
+ {
+  "ma": "KT",
+  "kieu": "chon",
+  "ten": "Chọn phác đồ khởi trị",
+  "mo_ta": "Dùng khi bắt đầu điều trị cho người đã được chẩn đoán hen (NL-01, TE-01). Chọn mô tả khớp nhất với người bệnh; chữ mô tả lấy nguyên từ thẻ nguồn. Cần nhập tuổi ở trên.",
+  "the_nguon": "NL-03; NL-04; NL-05; NL-06; TE-02; TE-03; TE-04; TE-05; TE-06",
+  "ghi_chu": "Các mô tả của nguồn có chỗ chồng lấn (vd thức giấc do hen ít nhất 1 lần mỗi tuần xuất hiện ở hai mức). Trang không tự chọn thay; người dùng chọn mô tả khớp nhất, chờ bác sĩ xác minh cách phân định.",
+  "nhom": [
+   {
+    "doi_tuong": "Người lớn và thanh thiếu niên",
+    "lua_chon": [
+     "NL-03",
+     "NL-04",
+     "NL-05",
+     "NL-06"
+    ],
+    "xu_tri": [
+     {
+      "ten": "Nguyên tắc khi bắt đầu",
+      "the": [
+       "NL-01"
+      ]
+     },
+     {
+      "ten": "Chọn phương thức",
+      "the": [
+       "NL-02",
+       "NL-11",
+       "NL-12"
+      ]
+     },
+     {
+      "ten": "Các bậc và liều ICS-formoterol",
+      "the": [
+       "NL-07",
+       "NL-08",
+       "NL-18"
+      ]
+     },
+     {
+      "ten": "Mọi người bệnh hen",
+      "the": [
+       "NT-12"
+      ]
+     }
+    ]
+   },
+   {
+    "doi_tuong": "Trẻ 6–11 tuổi",
+    "lua_chon": [
+     "TE-02",
+     "TE-03",
+     "TE-04",
+     "TE-05",
+     "TE-06"
+    ],
+    "xu_tri": [
+     {
+      "ten": "Nguyên tắc khi bắt đầu",
+      "the": [
+       "TE-01"
+      ]
+     },
+     {
+      "ten": "Các bậc và liều ICS-formoterol",
+      "the": [
+       "TE-07",
+       "TE-08",
+       "TE-11"
+      ]
+     },
+     {
+      "ten": "Mọi người bệnh hen",
+      "the": [
+       "NT-12"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]

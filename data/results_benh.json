@@ -1,7 +1,7 @@
 {
  "hen": {
-  "tong": 23,
-  "dat": 23,
+  "tong": 36,
+  "dat": 36,
   "ca": {
    "TC-HEN-KS-01": {
     "loai": "Điển hình",
@@ -163,6 +163,97 @@
     "status": "Đạt",
     "detail": "",
     "ket_qua": "Kịch phát nặng"
+   },
+   "TC-HEN-XT-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Người lớn không kiểm soát: xử trí chỉ gồm thẻ của người lớn và thẻ Tất cả",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không kiểm soát"
+   },
+   "TC-HEN-XT-02": {
+    "loai": "Điển hình",
+    "mo_ta": "Trẻ 8 tuổi không kiểm soát: không hiện thẻ của người lớn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không kiểm soát"
+   },
+   "TC-HEN-XT-03": {
+    "loai": "Điển hình",
+    "mo_ta": "Kiểm soát tốt: thẻ giảm bậc của người lớn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Kiểm soát triệu chứng tốt"
+   },
+   "TC-HEN-XT-04": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa đủ dữ liệu thì không hiện xử trí",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-HEN-XT-05": {
+    "loai": "Điển hình",
+    "mo_ta": "Không có dấu hiệu nặng: xử trí theo KP-06 và các thẻ theo dõi",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không có dấu hiệu mức nặng hoặc đe dọa tính mạng trong các ô đã nhập"
+   },
+   "TC-HEN-XT-06": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 4 tuổi: không kết luận, không hiện xử trí",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-HEN-KT-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Người lớn chọn mô tả NL-05",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Theo mô tả đã chọn"
+   },
+   "TC-HEN-KT-02": {
+    "loai": "Điển hình",
+    "mo_ta": "Trẻ 8 tuổi chọn mô tả TE-03",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Theo mô tả đã chọn"
+   },
+   "TC-HEN-KT-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 12 tuổi: nhóm người lớn và thanh thiếu niên",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa chọn mô tả"
+   },
+   "TC-HEN-KT-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Dưới 12 tuổi: nhóm trẻ 6–11 tuổi",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa chọn mô tả"
+   },
+   "TC-HEN-KT-05": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập tuổi: không đưa lựa chọn, không hiện phác đồ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Cần nhập tuổi để biết dùng bảng của nhóm nào"
+   },
+   "TC-HEN-KT-06": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 4 tuổi: ngoài phạm vi sổ tay",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-HEN-KT-07": {
+    "loai": "Không điển hình",
+    "mo_ta": "Trẻ 8 tuổi nhưng lựa chọn là thẻ người lớn: không nhận, không hiện phác đồ ngoài đối tượng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa chọn mô tả"
    }
   }
  }

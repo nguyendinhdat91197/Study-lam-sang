@@ -43,8 +43,8 @@ Kiểm tra mã không trùng, thẻ liên quan tồn tại, mỗi thẻ có tran
 |---|---|
 | `dau_hieu.json` | Các ô nhập (Có / Không / Chưa khai thác, hoặc số đo), mỗi ô trỏ về thẻ nguồn. |
 | `quy_tac.json` | Quy tắc: đếm số mục kiểm soát (DG-01, DG-02, DG-03), dấu hiệu đe dọa tính mạng (KP-08), dấu hiệu kịch phát nặng (KP-07). Mọi ngưỡng số phải có trong chữ thẻ nguồn. |
-| `danh_gia.json` | Hai đánh giá: mức kiểm soát triệu chứng, mức độ cơn kịch phát. Mức nặng xét trước. |
-| `ca_kiem_thu.json` | 23 ca kiểm thử (điển hình, ngưỡng biên, thiếu dữ liệu, ngoài phạm vi). `sh build/dung.sh` chạy lại tất cả. |
+| `danh_gia.json` | Ba mục: mức kiểm soát triệu chứng, mức độ cơn kịch phát (mức nặng xét trước), và chọn phác đồ khởi trị. Mỗi mức có `xu_tri`: danh sách thẻ nguồn hiện sau kết luận. |
+| `ca_kiem_thu.json` | 36 ca kiểm thử (điển hình, ngưỡng biên, thiếu dữ liệu, ngoài phạm vi). `sh build/dung.sh` chạy lại tất cả. |
 
 Ba điểm là giả định tạm của người soạn, chờ bác sĩ xác minh (đều hiện ghi chú trên trang):
 
@@ -53,3 +53,10 @@ Ba điểm là giả định tạm của người soạn, chờ bác sĩ xác mi
 3. "Nhẹ hoặc trung bình" (KP-06) là kết luận loại trừ khi mọi dấu hiệu nặng đều Không.
 
 Ô chưa khai thác không được tính là Không. Tuổi dưới 6 thì không kết luận (ngoài phạm vi sổ tay).
+
+### Xử trí theo tình trạng và chọn phác đồ
+
+- Sau mỗi kết luận, trang hiện "Xử trí theo thẻ nguồn": chép nguyên chữ THÌ của các thẻ liên quan, bỏ thẻ ngoài nhóm tuổi đã nhập. Không tạo khuyến cáo mới.
+- "Chọn phác đồ khởi trị": theo tuổi, trang đưa đúng các mô tả của nguồn (NL-03 đến NL-06, hoặc TE-02 đến TE-06); người dùng chọn mô tả khớp nhất. Trang không tự phân loại vì các mô tả của nguồn chồng lấn nhau.
+- Việc ghép thẻ nào vào tình trạng nào là sắp xếp của người soạn, chờ bác sĩ xác minh. Riêng mức "kiểm soát một phần": sổ tay không nêu xử trí riêng, trang ghi rõ điều đó và không suy ra tăng hay giữ bậc.
+- Toàn bộ thẻ chưa thẩm định nên phần này nằm ở chế độ Chẩn đoán với nhãn "chỉ dùng để học"; chế độ Điều trị vẫn chỉ hiện thẻ đã thẩm định.

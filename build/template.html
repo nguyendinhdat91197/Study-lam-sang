@@ -65,6 +65,11 @@ h3{font-size:19px;margin:26px 0 8px;padding-top:10px;border-top:4px solid var(--
 .dv textarea{display:block;width:100%;min-height:60px;margin-top:8px;font:inherit;font-size:16px;padding:8px 10px;border:2px solid var(--ink);border-radius:0;background:var(--bg);color:var(--ink);box-sizing:border-box}
 .dg{border-top:2px solid var(--ink);padding-top:6px;margin-top:22px}
 .dg h4{margin:16px 0 2px;font-size:15px}
+.xt{border-left:3px solid var(--ink);padding:2px 0 2px 12px;margin:10px 0}
+.xt p{margin:4px 0}
+.dgr h5{margin:18px 0 4px;font-size:15px}
+.chonl{display:flex;flex-direction:column;gap:8px;margin:8px 0 14px}
+.chonl button{text-align:left;padding:10px 14px;font-weight:400;line-height:1.45;min-height:44px}
 .dgr{border:2px solid var(--ink);padding:10px 14px;margin-top:14px}
 .dvbar{display:flex;gap:8px;flex-wrap:wrap;align-items:end;margin:12px 0}
 .dvbar>div{flex:1 1 180px}
@@ -797,6 +802,27 @@ function dgInput(s){
   const b = (x, t) => `<button type="button" data-tri="${id}" data-x="${x}" aria-pressed="${(x === 'co' && val === true) || (x === 'khong' && val === false) || (x === 'chua' && val === undefined)}">${t}</button>`;
   return `<div class="kq" data-sign="${id}"><div><strong id="gl-${id}">${esc(s.ten)}</strong> ${src}<br>${note}</div><div class="tri" role="group" aria-labelledby="gl-${id}">${b('co', 'Có')}${b('khong', 'Không')}${b('chua', 'Chưa khai thác')}</div></div>`;
 }
+// Xử trí theo tình trạng: chép nguyên chữ thẻ nguồn, xếp theo nhóm. Không tạo khuyến cáo mới.
+const dgGo = c => `<button type="button" class="lk" data-go="${esc(c)}">${esc(c)}</button>`;
+function dgXuTri(X){
+  return `<h4>Xử trí theo thẻ nguồn</h4><p class="mut">Chữ lấy nguyên từ thẻ, chưa được bác sĩ thẩm định: chỉ dùng để học, không dùng để kê đơn.</p>` + X.map(g => `<h5>${esc(g.ten)}</h5>${g.the.map(c => `<div class="xt"><p>${dgGo(c)} <span class="tag">${esc(byCode[c].doi_tuong || 'Tất cả')}</span> <span class="mut">NẾU ${esc(byCode[c].neu)}</span></p><p><span class="k t">THÌ</span>${linkCodes(byCode[c].thi)}</p></div>`).join('')}`).join('');
+}
+const dgTuoi = () => { const A = num($('#age').value); return Number.isFinite(A) && A >= 0 && A < 130 ? A : undefined; };
+let dgChon = {};
+function dgChonResult(dg){
+  const o = window.ClinicalAssess.chon(D, dg, {tuoi: dgTuoi(), chon: dgChon[dg.ma]});
+  let h = '';
+  if (o.ket === 'can_tuoi' || o.ket === 'ngoai_pham_vi') h = `<div class="kres"><span class="k">Chưa chọn được</span><div class="big">${esc(o.muc)}</div></div>`;
+  else {
+    h = `<h4>Nhóm theo tuổi đã nhập: ${esc(o.nhom)}. Chọn mô tả khớp nhất</h4><div class="chonl" role="group" aria-label="Mô tả của nguồn">${o.lua_chon.map(c => `<button type="button" data-chon="${esc(dg.ma)}" data-c="${esc(c)}" aria-pressed="${o.the[0] === c}"><strong>${esc(c)}</strong> ${esc(byCode[c].neu)}</button>`).join('')}</div>`;
+    if (o.ket === 'chon') { const c = byCode[o.the[0]];
+      h += `<div class="kres"><span class="k">Phác đồ theo mô tả đã chọn</span><p class="mut">Thẻ: ${dgGo(c.ma_the)} · ${esc(c.nguon)}</p></div><p><span class="k t">THÌ</span>${linkCodes(c.thi)}</p>` + dgXuTri(o.xu_tri); }
+  }
+  o.ghi_chu.forEach(x => h += `<p class="mut">${esc(x)}</p>`);
+  h += `<p class="mut">${esc(o.trang_thai)}</p>`;
+  $('#dgr-' + dg.ma).innerHTML = h;
+}
+const dgRun = dg => dg.kieu === 'chon' ? dgChonResult(dg) : dgResult(dg);
 function dgResult(dg){
   const A = num($('#age').value);
   const o = window.ClinicalAssess.evaluate(D, dg, {tuoi: Number.isFinite(A) && A >= 0 && A < 130 ? A : undefined, v: dgv});
@@ -806,7 +832,8 @@ function dgResult(dg){
   o.the.filter(c => byCode[c]).forEach(c => h += `<p><span class="k t">THÌ</span>${linkCodes(byCode[c].thi)}</p>`);
   if (o.ly_do.length) h += `<h4>Vì sao</h4><ul class="kl">${o.ly_do.map(x => `<li>${esc(x.ten)}${typeof x.gia_tri === 'number' ? `: ${esc(String(x.gia_tri).replace('.', ','))}` : ''} ${x.the ? go(x.the) : ''}</li>`).join('')}</ul>`;
   if (o.can_kham.length) h += `<h4>Còn thiếu để kết luận (${o.can_kham.length})</h4><ul class="kl">${o.can_kham.map(x => `<li><button type="button" class="lk" data-jump="${esc(x.dau_hieu)}">${esc(x.ten)}</button></li>`).join('')}</ul>`;
-  if (o.xem_tiep.length) h += `<h4>Thẻ nên xem tiếp</h4><ul class="kl">${o.xem_tiep.filter(c => byCode[c]).map(c => `<li>${go(c)} ${esc(byCode[c].neu)}</li>`).join('')}</ul>`;
+  if (o.xu_tri.length) h += dgXuTri(o.xu_tri);
+  else if (o.xem_tiep.length) h += `<h4>Thẻ nên xem tiếp</h4><ul class="kl">${o.xem_tiep.filter(c => byCode[c]).map(c => `<li>${go(c)} ${esc(byCode[c].neu)}</li>`).join('')}</ul>`;
   o.ghi_chu.forEach(x => h += `<p class="mut">${esc(x)}</p>`);
   h += `<p class="mut">${esc(o.trang_thai)} Kết quả không dùng xác suất phần trăm.${o.ket === 'chua_du' ? ' Ô Chưa khai thác không được tính là Không.' : ''}</p>`;
   $('#dgr-' + dg.ma).innerHTML = h;
@@ -815,13 +842,15 @@ function renderDanhgia(){
   const L = D.danh_gia || [];
   if (!$('#dgr-' + (L[0] || {}).ma)) $('#v-danhgia').innerHTML = `<h2>Đánh giá ca</h2><div class="note" style="white-space:normal"><strong>Ca giả định, không nhập thông tin định danh người bệnh.</strong> Dữ liệu ca giữ trong tab này khi đổi bệnh, đóng tab hoặc bấm Ca mới là mất. Tuổi lấy từ ô Tuổi ở trên. Quy tắc chưa được thẩm định chuyên môn: chỉ dùng để học.</div>
     ${L.map(dg => `<section class="kg dg" aria-label="${esc(dg.ten)}"><h3>${esc(dg.ten)} <span class="stp">${linkCodes(dg.the_nguon)}</span></h3><p class="mut">${linkCodes(dg.mo_ta)}</p>
-      ${dg.nhom_nhap.map(g => `<h4>${linkCodes(g.ten)}</h4>${g.dau_hieu.map(i => dgInput(dgSign(i))).join('')}`).join('')}
+      ${(dg.nhom_nhap || []).map(g => `<h4>${linkCodes(g.ten)}</h4>${g.dau_hieu.map(i => dgInput(dgSign(i))).join('')}`).join('')}
       <div class="dgr" id="dgr-${esc(dg.ma)}" aria-live="polite"></div></section>`).join('')}
     <p><button type="button" id="dgnew">Bắt đầu ca mới</button></p>`;
-  L.forEach(dgResult);
+  L.forEach(dgRun);
 }
 $('#v-danhgia').addEventListener('click', e => {
   if (e.target.closest('#dgnew')) { khamReset(); $('#v-danhgia').innerHTML = ''; renderDanhgia(); return; }
+  const ch = e.target.closest('button[data-chon]');
+  if (ch) { dgChon[ch.dataset.chon] = dgChon[ch.dataset.chon] === ch.dataset.c ? undefined : ch.dataset.c; const dg = (D.danh_gia || []).find(x => x.ma === ch.dataset.chon); dgRun(dg); document.querySelector(`#dgr-${dg.ma} button[data-c="${ch.dataset.c}"]`)?.focus(); return; }
   const j = e.target.closest('button[data-jump]');
   if (j) { const el = document.querySelector(`#v-danhgia [data-sign="${j.dataset.jump}"]`); if (el) { el.scrollIntoView({block: 'center'}); (el.querySelector('input,button') || el).focus(); } return; }
   const t = e.target.closest('button[data-tri]'); if (!t) return;
@@ -829,13 +858,13 @@ $('#v-danhgia').addEventListener('click', e => {
   if (x === 'chua') delete dgv[id]; else dgv[id] = x === 'co';
   caSet(id, dgv[id]);
   t.parentNode.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === t)));
-  (D.danh_gia || []).forEach(dgResult);
+  (D.danh_gia || []).forEach(dgRun);
 });
 $('#v-danhgia').addEventListener('input', e => {
   const i = e.target.closest('input[data-num]'); if (!i) return;
   const x = num(i.value); if (Number.isFinite(x) && x >= 0) dgv[i.dataset.num] = x; else delete dgv[i.dataset.num];
   caSet(i.dataset.num, dgv[i.dataset.num]);
-  (D.danh_gia || []).forEach(dgResult);
+  (D.danh_gia || []).forEach(dgRun);
 });
 
 // --- Khám theo ca (giai đoạn 3): ô nhập lấy từ bảng dấu hiệu, nhóm theo quy tắc; kết luận do DengueRules trả về
@@ -908,7 +937,7 @@ function renderKham(){
   }
   khamResult();
 }
-function khamReset(){ kham.v = {}; dgv = {}; caMo.san.length = 0; ca.v = {}; ca.so = {}; CA.ghi(ca); caInfo(); $('#v-danhgia').innerHTML = ''; if (!$('#v-danhgia').hidden) renderDanhgia(); if ($('#kres')) { $('#v-kham').innerHTML = ''; } if (!$('#v-kham').hidden) renderKham(); }
+function khamReset(){ kham.v = {}; dgv = {}; dgChon = {}; caMo.san.length = 0; ca.v = {}; ca.so = {}; CA.ghi(ca); caInfo(); $('#v-danhgia').innerHTML = ''; if (!$('#v-danhgia').hidden) renderDanhgia(); if ($('#kres')) { $('#v-kham').innerHTML = ''; } if (!$('#v-kham').hidden) renderKham(); }
 $('#v-kham').addEventListener('click', e => {
   const t = e.target.closest('button[data-tri]');
   if (t) { const id = t.dataset.tri, x = t.dataset.x; if (x === 'chua') delete kham.v[id]; else kham.v[id] = x === 'co'; caSet(id, kham.v[id]);
