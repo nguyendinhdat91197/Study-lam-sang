@@ -1,0 +1,37 @@
+# Áp ý kiến duyệt thẻ do bác sĩ gửi từ tab "Duyệt thẻ" (file duyet-gui/*.csv),
+# kiểm tra lại bộ thẻ, dựng lại trang (chạy toàn bộ ca kiểm thử), rồi commit lên main.
+# Chữ thẻ không bao giờ bị đổi ở bước này; chỉ trạng thái và người, ngày duyệt.
+name: Áp ý kiến duyệt thẻ
+on:
+  push:
+    branches: [main]
+    paths: ['duyet-gui/*.csv']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ap-duyet
+  cancel-in-progress: false
+jobs:
+  ap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Cài thư viện kiểm thử
+        run: npm ci
+      - name: Áp các file trong hộp thư duyet-gui
+        run: python3 -I build/ap_hop_thu.py
+      - name: Dựng lại trang và chạy kiểm thử
+        run: sh build/dung-lai-giao-dien.sh
+      - name: Commit kết quả
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A benh duyet-gui index.html data
+          if git diff --cached --quiet; then echo "Không có gì thay đổi"; exit 0; fi
+          git commit -m "Áp ý kiến duyệt thẻ từ hộp thư duyet-gui"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1

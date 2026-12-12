@@ -22,6 +22,9 @@ Công cụ tra cứu và học hướng dẫn chẩn đoán, điều trị sốt
 | `benh/_mau/` | Khuôn cho bệnh mới: `the.json` mẫu và hướng dẫn từng mục. Trang không hiển thị thư mục bắt đầu bằng `_`. |
 | `build/nhung_benh.py` | Nhúng mọi bộ thẻ `benh/*/the.json` vào trang khi dựng, gắn dấu vân tay chữ thẻ để tab Duyệt thẻ dùng. |
 | `build/ap_duyet.py` | Áp file kết quả duyệt (xuất từ tab Duyệt thẻ) vào `the.json`, `the.csv`, ghi `lich_su_duyet.csv`. |
+| `build/ap_hop_thu.py` | Áp mọi file trong hộp thư `duyet-gui/` (do tab Duyệt thẻ gửi lên), chuyển file đã xử lý sang `duyet-gui/da-ap/` hoặc `duyet-gui/loi/`. |
+| `.github/workflows/ap-duyet.yml` | GitHub Actions: có file mới trong `duyet-gui/` thì tự áp, kiểm tra, dựng lại trang và commit. |
+| `duyet-gui/` | Hộp thư ý kiến duyệt gửi từ trang, kèm kết quả xử lý từng file. |
 | `build/benh_chung.py` | Hàm dùng chung: dấu vân tay thẻ, ghi `the.json` và xuất `the.csv`. |
 | `.claude/skills/them-benh/` | Skill cho Claude Code: gõ `/them-benh` kèm PDF hướng dẫn để soạn bộ thẻ bệnh mới đúng quy trình. |
 | `build/kiem_tra_benh.py` | Kiểm tra gói thẻ của một bệnh; có file PDF nguồn thì so mọi con số với đúng trang đã ghi. |
@@ -38,9 +41,9 @@ Dữ liệu gốc nằm ở bảng Google Sheets "Dengue – bảng thẻ lâm s
 
 ## Duyệt thẻ (bệnh ngoài Dengue)
 
-1. Bác sĩ thẩm định mở tab **Duyệt thẻ** của bệnh (vd `?benh=hen#duyet`), nhập họ tên, chọn **Đồng ý**, **Cần sửa** hoặc **Bỏ** cho từng thẻ. Cần sửa và Bỏ bắt buộc ghi chú. Ý kiến lưu trên trình duyệt của máy đó.
-2. Bấm **Xuất file kết quả**, gửi file `duyet-<mã>-<ngày>.csv` cho chủ dự án.
-3. Áp vào dữ liệu (xem trước rồi mới ghi):
+1. Bác sĩ thẩm định mở tab **Duyệt thẻ** của bệnh (vd `?benh=hen#duyet`), nhập họ tên, chọn **Đồng ý**, **Cần sửa** hoặc **Bỏ** cho từng thẻ. Cần sửa và Bỏ bắt buộc ghi chú. Ý kiến lưu tạm trên trình duyệt của máy đó.
+2. Bấm **Gửi lên GitHub**: ý kiến mới (chưa gửi) được lưu thành một file trong `duyet-gui/`. GitHub Actions tự áp vào dữ liệu, chạy kiểm thử, dựng lại trang; sau khoảng 2–5 phút trang hiện trạng thái mới. Kết quả từng lần gửi xem ở `duyet-gui/da-ap/*.txt`; lần chạy lỗi hiện dấu ✗ đỏ ở tab **Actions** của repo.
+3. Không có tài khoản GitHub thì bấm **Xuất file kết quả**, gửi file `duyet-<mã>-<ngày>.csv` cho chủ dự án, rồi áp tay (xem trước rồi mới ghi):
    ```sh
    python3 -I build/ap_duyet.py benh/hen-gina-2025 duyet-hen-2026-12-12.csv
    python3 -I build/ap_duyet.py benh/hen-gina-2025 duyet-hen-2026-12-12.csv --ghi
@@ -48,6 +51,19 @@ Dữ liệu gốc nằm ở bảng Google Sheets "Dengue – bảng thẻ lâm s
    ```
 4. Đồng ý → "Đã thẩm định" (ghi người, ngày). Cần sửa → "Cần sửa" kèm ghi chú, chữ thẻ không tự đổi. Bỏ → "Đề nghị bỏ", thẻ vẫn giữ để chủ dự án quyết định.
 5. Chốt an toàn: ý kiến ghi trên chữ thẻ cũ bị bỏ qua; thẻ đã thẩm định mà chữ bị sửa sau đó thì `kiem_tra_benh.py` báo lỗi, phải duyệt lại.
+
+### Cấp quyền gửi cho một bác sĩ (làm một lần)
+
+Chủ dự án:
+1. Repo trên GitHub → **Settings** → **Collaborators** → **Add people**, nhập tài khoản GitHub của bác sĩ. Bác sĩ bấm chấp nhận lời mời trong email.
+2. Lần đầu: **Settings** → **Actions** → **General** → mục *Workflow permissions* chọn **Read and write permissions** → **Save** (để quy trình tự động được commit kết quả).
+
+Bác sĩ:
+1. GitHub → ảnh đại diện → **Settings** → **Developer settings** → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**.
+2. *Resource owner*: chủ repo; *Repository access*: **Only select repositories**, chọn repo này; *Permissions* → *Repository permissions* → **Contents: Read and write**. Đặt hạn dùng (vd 90 ngày), bấm **Generate token**, chép mã.
+3. Trên tab Duyệt thẻ, mở **Cài đặt gửi GitHub**, dán mã, bấm **Lưu và kiểm tra mã**. Mã chỉ lưu trên trình duyệt máy đó; dùng máy chung thì bấm **Quên mã** khi xong.
+
+Thu hồi quyền: xóa bác sĩ khỏi Collaborators, hoặc bác sĩ xóa token.
 
 ## Dựng lại trang
 
