@@ -53,6 +53,11 @@ const set = (id, mo_ta, ok, detail = '') => { R[id] = {mo_ta, status: ok ? 'Đ�
   const dung = p => p.d.querySelectorAll('#v-dieutri .card').length <= td(p) && [...p.d.querySelectorAll('#v-dieutri .card .code')].every(x => { const t = p.w.__D.the.find(y => y.ma_the === x.textContent); return t.trang_thai === 'Đã thẩm định' || (t.tham_dinh_nguoi && t.tham_dinh_ngay); });
   set('TC-WS-13', 'Chế độ Điều trị không hiện thẻ chưa thẩm định (Hen và Dengue)', dung(c) && dung(dd) && /thẻ điều trị đã được bác sĩ thẩm định/.test(c.txt('#v-dieutri')), `Hen ${c.d.querySelectorAll('#v-dieutri .card').length} thẻ hiện, ${td(c)} đã thẩm định; Dengue ${dd.d.querySelectorAll('#v-dieutri .card').length} hiện, ${td(dd)} đã thẩm định`);
 }
+{ // Duyệt thẻ có ở mọi bệnh
+  const d = mo('#duyet'), h = mo('?benh=hen#duyet');
+  const du = p => p.w.__D.the.every(c => /^[0-9a-f]{10}$/.test(c.ma_noi_dung || ''));
+  set('TC-WS-18', 'Dengue và Hen đều có tab Duyệt thẻ; mọi thẻ có dấu vân tay chữ thẻ', !d.d.getElementById('t-duyet').hidden && d.d.querySelectorAll('#v-duyet .dv').length > 0 && du(d) && h.d.querySelectorAll('#v-duyet .dv').length > 0 && du(h), `Dengue ${d.w.__D.the.length} thẻ, Hen ${h.w.__D.the.length} thẻ`);
+}
 { // Lối vào theo triệu chứng
   const h = mo(''); const w = h.w, E = w.ClinicalEntry;
   const B = {dengue: w.__D.the, ...Object.fromEntries(Object.entries(w.__BENH).map(([k, p]) => [k, p.the]))};

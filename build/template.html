@@ -263,7 +263,7 @@ const D = BID === 'dengue' ? DENGUE : adapt(BENH[BID]);
 // Cấu hình từng bệnh: tab hiện, ô nhập, nhóm đối tượng, nhóm tự chọn theo tuổi (chỉ dùng mốc tuổi có trong nguồn)
 const CFG = BID === 'dengue' ? {
   ten: 'Sốt xuất huyết Dengue', tieu_de: 'Thẻ Dengue tuyến cơ sở', nhan_trang: 'Trang BYT', ot_key: 'dengue-ontap-v1',
-  views: ['tong','the','kham','dieutri','lieu','mophong','kiemtra','ontap','bang'], inputs: ['age','wt','ht','sex'],
+  views: ['tong','the','kham','dieutri','lieu','mophong','kiemtra','ontap','duyet','bang'], inputs: ['age','wt','ht','sex'],
   groups: ['Người lớn','Trẻ em','Nhũ nhi','Người cao tuổi','Có bệnh nền','Có thai','Đái tháo đường'],
   auto: ['Người lớn','Trẻ em','Nhũ nhi','Người cao tuổi'],
   who: A => [A < 16 ? 'Trẻ em' : 'Người lớn', ...(A <= 1 ? ['Nhũ nhi'] : []), ...(A >= 60 ? ['Người cao tuổi'] : [])], // trẻ em < 16 tuổi [BYT tr.41]; nhũ nhi ≤ 12 tháng (NG-04); tuổi cao ≥ 60 (gioi_thieu)
@@ -278,7 +278,7 @@ const CFG = BID === 'dengue' ? {
 }))(D.cau_hinh);
 const TT = ['Đã thẩm định', 'Nháp chờ duyệt', 'Cần sửa', 'Đề nghị bỏ'];
 const tomTat = list => TT.map(t => [t, list.filter(c => c.trang_thai === t).length]).filter(x => x[1]).map(([t, n]) => `${n} ${t.toLowerCase()}`).join(' · ');
-const BENH_LIST = [{ma: 'dengue', ten: 'Sốt xuất huyết Dengue', nguon: 'QĐ 3848/QĐ-BYT', so: DENGUE.the.length, trang_thai: 'Đã chốt nội dung, chưa thẩm định'},
+const BENH_LIST = [{ma: 'dengue', ten: 'Sốt xuất huyết Dengue', nguon: 'QĐ 3848/QĐ-BYT', so: DENGUE.the.length, trang_thai: (n => n ? `Đã chốt nội dung, ${n}/${DENGUE.the.length} thẻ đã thẩm định` : 'Đã chốt nội dung, chưa thẩm định')(DENGUE.the.filter(c => c.tham_dinh_nguoi).length)},
   ...Object.values(BENH).map(p => ({ma: p.benh.ma, ten: p.benh.ten, nguon: p.cau_hinh.nguon_ngan, so: p.the.length, trang_thai: tomTat(p.the), pham_vi: p.benh.pham_vi}))];
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -364,7 +364,7 @@ function cardHTML(c, showStep){
     <p><span class="k">NẾU</span>${linkCodes(c.neu)}</p>
     <p><span class="k t">THÌ</span>${linkCodes(c.thi)}</p>
     ${rel.length ? `<p class="mut">Thẻ liên quan: ${rel.map(r => byCode[r] ? `<button type="button" class="lk" data-go="${esc(r)}">${esc(r)}</button>` : esc(r)).join(' ')}</p>` : ''}
-    <div class="src">${c.module && modTen[c.module] ? `<span>Module ${esc(c.module)} · ${esc(modTen[c.module])}</span>` : ''}<span>Nguồn: <strong>${esc(c.nguon)}</strong></span>${c.trang_byt ? `<span>${CFG.nhan_trang}: <strong>${esc(c.trang_byt)}</strong></span>` : ''}<span${c.trang_thai === 'Cần sửa' || c.trang_thai === 'Đề nghị bỏ' ? ' class="bad"' : ''}>${esc(c.trang_thai)}${c.tham_dinh_nguoi ? `: ${esc(c.tham_dinh_nguoi)}, ${esc(c.tham_dinh_ngay)}` : ''}</span></div>
+    <div class="src">${c.module && modTen[c.module] ? `<span>Module ${esc(c.module)} · ${esc(modTen[c.module])}</span>` : ''}<span>Nguồn: <strong>${esc(c.nguon)}</strong></span>${c.trang_byt ? `<span>${CFG.nhan_trang}: <strong>${esc(c.trang_byt)}</strong></span>` : ''}<span${c.trang_thai === 'Cần sửa' || c.trang_thai === 'Đề nghị bỏ' ? ' class="bad"' : ''}>${esc(c.trang_thai)}${c.tham_dinh_nguoi ? `${BID === 'dengue' ? ' · Đã thẩm định' : ''}: ${esc(c.tham_dinh_nguoi)}, ${esc(c.tham_dinh_ngay)}` : ''}${c.duyet_y_kien ? ` · Ý kiến bác sĩ: ${esc(c.duyet_y_kien)}` : ''}</span></div>
     ${c.ghi_chu_duyet ? `<p class="mut">Ghi chú duyệt: ${esc(c.ghi_chu_duyet)}</p>` : ''}
     ${inf ? `<p class="mut">Nội dung do mình suy luận, không có trong hướng dẫn của BYT; BYT chỉ nêu tên bệnh cần phân biệt [BYT tr.14].</p>` : ''}
     ${d.map(q => `<details><summary>Quyết định ${esc(q.ma)} (chốt ${esc(q.ngay_chot)})</summary>${esc(q.noi_dung)}</details>`).join('')}
@@ -655,7 +655,7 @@ function renderTong(){
   <h2>Trạng thái nội dung</h2>
   <div class="row"><span><strong>Đã chốt</strong></span><span>Bạn đã thống nhất nội dung thẻ.</span></div>
   <div class="row"><span><strong>Đã đối chiếu nguồn</strong></span><span>Đã so từng chữ với trang PDF của QĐ 3848. Hiện có ${dc} thẻ.</span></div>
-  <div class="row"><span><strong>Đã thẩm định chuyên môn</strong></span><span>Chỉ bác sĩ thẩm định đánh dấu. Hiện có ${td} thẻ.</span></div>
+  <div class="row"><span><strong>Đã thẩm định chuyên môn</strong></span><span>Bác sĩ thẩm định ghi ở tab <a href="#duyet">Duyệt thẻ</a>. Hiện có ${td}/${cards.length} thẻ${(n => n ? `; ${n} thẻ bác sĩ đề nghị sửa hoặc bỏ` : '')(cards.filter(c => c.duyet_y_kien).length)}.</span></div>
   <div class="row"><span><strong>Đã kiểm thử</strong></span><span>Có ca kiểm thử chạy đạt. Chạy đúng không có nghĩa là đã thẩm định.</span></div>
   <p class="mut">${window.__metaFull || ''}</p>
   ${res.length ? `<p class="mut">Lần kiểm thử gần nhất: ${cnt('Đạt')} đạt, ${cnt('Chưa đạt')} chưa đạt, ${cnt('Chờ xác minh')} chờ xác minh, ${cnt('Chưa chạy')} chưa chạy.</p>` : ''}
@@ -674,7 +674,7 @@ const dvValid = (c, y) => y && y.h === c.ma_noi_dung;   // ý kiến ghi trên c
 function dvItem(c, y){
   const old = y && !dvValid(c, y);
   return `<div class="dv${y && !old ? ' ok' : ''}" data-dv="${esc(c.ma_the)}">
-    <div class="top"><span class="code">${esc(c.ma_the)}</span><span class="tag">${esc(c.doi_tuong || 'Tất cả')}</span><span class="mut">${esc(c.nguon)} · ${esc(c.trang_thai)}</span></div>
+    <div class="top"><span class="code">${esc(c.ma_the)}</span><span class="tag">${esc(c.doi_tuong || 'Tất cả')}</span><span class="mut">${esc(c.nguon)} · ${esc(c.trang_thai)}${BID === 'dengue' ? (c.tham_dinh_nguoi ? ` · Đã thẩm định: ${esc(c.tham_dinh_nguoi)}, ${esc(c.tham_dinh_ngay)}` : c.duyet_y_kien ? ` · Ý kiến bác sĩ: ${esc(c.duyet_y_kien)}` : ' · Chưa thẩm định') : ''}</span></div>
     <p><span class="k">NẾU</span>${esc(c.neu)}</p><p><span class="k t">THÌ</span>${esc(c.thi)}</p>
     ${!old && y?.gui ? `<p class="mut">Đã gửi lên GitHub ngày ${esc(y.gui)}. Đổi ý kiến thì bấm gửi lại.</p>` : ''}
     ${old ? `<p class="bad">Chữ thẻ đã đổi sau khi ghi ý kiến "${esc(y.qd)}". Đọc lại và chọn lại.</p>` : ''}

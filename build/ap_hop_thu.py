@@ -15,6 +15,7 @@ goc = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 hop = os.path.join(goc, 'duyet-gui')
 thu_muc_benh = {doc(f)['benh']['ma']: os.path.dirname(f) for f in glob.glob(os.path.join(goc, 'benh', '*', 'the.json'))
                 if not os.path.basename(os.path.dirname(f)).startswith('_')}
+if os.path.exists(os.path.join(goc, 'benh', 'dengue', 'nguon', 'the.json')): thu_muc_benh['dengue'] = os.path.join(goc, 'benh', 'dengue')
 files = sorted(glob.glob(os.path.join(hop, '*.csv')))
 if not files: print('Hộp thư trống.'); sys.exit(0)
 doi = set()
@@ -34,6 +35,7 @@ for f in files:
     open(os.path.join(dich, ten[:-4] + '.txt'), 'w', encoding='utf-8').write('\n'.join(bc) + '\n')
     print(ten + ':\n' + '\n'.join(bc))
 for tm in sorted(doi):
+    if os.path.basename(tm) == 'dengue': continue   # Dengue được kiểm tra ở bước dựng trang (build/build_pack.py trong build/dung.sh)
     r = subprocess.run([sys.executable, '-I', os.path.join(goc, 'build', 'kiem_tra_benh.py'), os.path.join(tm, 'the.json')], capture_output=True, text=True)
     print(r.stdout.strip())
     if r.returncode: sys.exit(f'Bộ thẻ {tm} không qua kiểm tra sau khi áp, dừng lại.')

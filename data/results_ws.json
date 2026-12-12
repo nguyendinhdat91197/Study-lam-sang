@@ -64,6 +64,11 @@
   "status": "Đạt",
   "detail": "Hen 0 thẻ hiện, 0 đã thẩm định; Dengue 0 hiện, 0 đã thẩm định"
  },
+ "TC-WS-18": {
+  "mo_ta": "Dengue và Hen đều có tab Duyệt thẻ; mọi thẻ có dấu vân tay chữ thẻ",
+  "status": "Đạt",
+  "detail": "Dengue 72 thẻ, Hen 100 thẻ"
+ },
  "TC-WS-14": {
   "mo_ta": "Mọi kết quả của lối vào triệu chứng dẫn tới thẻ có thật",
   "status": "Đạt",

@@ -7,7 +7,7 @@
 import sys, json, re, hashlib, datetime, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from nguon_dengue import doc_thu_muc, doc_xlsx
-from benh_chung import kiem_cdu
+from benh_chung import kiem_cdu, ma_noi_dung
 nguon_vao, modified, outdir = sys.argv[1:4]
 dang_dang = sys.argv[4] if len(sys.argv) > 4 else None
 EXCLUDE = {'so_sanh'}                       # decision 6: only QĐ 3848 goes into the pack
@@ -49,6 +49,13 @@ for c in the:
     for k in ('chot_ngay', 'doi_chieu_ngay', 'tham_dinh_ngay'):
         if c.get(k) and not DATE.match(str(c[k])): errors.append(f'{r}: {k} "{c[k]}" không đúng dạng dd/mm/yyyy')
     if str(c.get('trang_thai', '')).startswith('Đã chốt') and not c.get('chot_ngay'): errors.append(f'{r}: Đã chốt nhưng thiếu chot_ngay')
+    # Duyệt thẻ: dấu vân tay chữ thẻ (đối tượng, NẾU, THÌ). Chữ thẻ đổi sau khi bác sĩ thẩm định thì phải duyệt lại.
+    if c.get('neu') and c.get('thi'):
+        c['ma_noi_dung'] = ma_noi_dung(c)
+        if c.get('tham_dinh_ma') and c['tham_dinh_ma'] != c['ma_noi_dung']: errors.append(f'{r}: chữ thẻ đã đổi sau khi thẩm định; xóa tham_dinh_nguoi, tham_dinh_ngay, tham_dinh_ma rồi gửi duyệt lại')
+        if c.get('tham_dinh_ma') and not c.get('tham_dinh_nguoi'): errors.append(f'{r}: có tham_dinh_ma nhưng thiếu người thẩm định')
+    if c.get('duyet_y_kien') not in (None, 'Cần sửa', 'Đề nghị bỏ'): errors.append(f'{r}: duyet_y_kien phải là Cần sửa hoặc Đề nghị bỏ')
+    if c.get('duyet_y_kien') and c.get('tham_dinh_nguoi'): errors.append(f'{r}: thẻ vừa có ý kiến {c["duyet_y_kien"]} vừa ghi đã thẩm định')
 dupe = {x for x in codes if codes.count(x) > 1}
 if dupe: errors.append('mã thẻ trùng: ' + ', '.join(sorted(dupe)))
 for q in T['quyet_dinh']:

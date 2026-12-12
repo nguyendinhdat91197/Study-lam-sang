@@ -10,8 +10,11 @@ Quy tắc:
 - Bỏ      -> trạng thái "Đề nghị bỏ", giữ thẻ trong dữ liệu; chủ dự án quyết định xóa hay không.
 - Ý kiến ghi trên chữ thẻ cũ (thẻ đã đổi sau khi duyệt) bị bỏ qua và liệt kê ra để duyệt lại.
 - Chữ thẻ không bao giờ bị script này thay đổi.
+
+Riêng Dengue (benh/dengue, dữ liệu ở nguon/the.json): cột trang_thai "Đã chốt" là việc chốt nội dung của chủ dự án nên giữ nguyên.
+Đồng ý ghi tham_dinh_nguoi, tham_dinh_ngay (dd/mm/yyyy), tham_dinh_ma. Cần sửa hoặc Bỏ ghi duyet_y_kien và ghi_chu_duyet, xóa dấu thẩm định cũ.
 """
-import csv, os, sys
+import csv, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from benh_chung import doc, ghi, ma_noi_dung
 
@@ -32,7 +35,8 @@ def doc_csv(file_csv):
 
 def ap(thu_muc, file_csv, ghi_that=False):
     """Áp một file duyệt. Trả về (các dòng báo cáo, số ý kiến áp được). Lỗi cả file thì báo FileSai."""
-    goi = doc(os.path.join(thu_muc, 'the.json'))
+    f_dengue = os.path.join(thu_muc, 'nguon', 'the.json'); dengue = os.path.exists(f_dengue)
+    goi = {'benh': {'ma': 'dengue', 'ten': 'Sốt xuất huyết Dengue'}, 'the': doc(f_dengue)} if dengue else doc(os.path.join(thu_muc, 'the.json'))
     the = {c['ma_the']: c for c in goi['the']}
     dong = doc_csv(file_csv)
     benh = {r['ma_benh'] for r in dong}
@@ -46,6 +50,19 @@ def ap(thu_muc, file_csv, ghi_that=False):
         if not r['nguoi_duyet'].strip() or not r['ngay_duyet'].strip(): bo_qua.append(f'{k}: thiếu người hoặc ngày duyệt'); continue
         if r['ma_noi_dung'] != ma_noi_dung(c): bo_qua.append(f'{k}: chữ thẻ đã đổi sau khi duyệt, cần duyệt lại'); continue
         if qd != 'Đồng ý' and not r['ghi_chu'].strip(): bo_qua.append(f'{k}: "{qd}" cần có ghi chú lý do'); continue
+        if dengue:
+            m = re.fullmatch(r'(\d{4})-(\d{2})-(\d{2})', r['ngay_duyet'].strip())
+            if not m: bo_qua.append(f'{k}: ngày duyệt "{r["ngay_duyet"]}" không đúng dạng năm-tháng-ngày'); continue
+            ngay = f'{m[3]}/{m[2]}/{m[1]}'
+            cu = 'Đã thẩm định' if c.get('tham_dinh_nguoi') else (c.get('duyet_y_kien') or 'Chưa thẩm định')
+            if qd == 'Đồng ý':
+                c.update(tham_dinh_nguoi=r['nguoi_duyet'].strip(), tham_dinh_ngay=ngay, tham_dinh_ma=ma_noi_dung(c), ghi_chu_duyet=r['ghi_chu'].strip() or None, duyet_y_kien=None)
+            else:
+                c.update(tham_dinh_nguoi=None, tham_dinh_ngay=None, duyet_y_kien=MAP[qd], ghi_chu_duyet=f'{r["ghi_chu"].strip()} ({r["nguoi_duyet"].strip()}, {ngay})')
+                c.pop('tham_dinh_ma', None)
+            dem[MAP[qd]] = dem.get(MAP[qd], 0) + 1
+            ls_ap.append([r['ngay_duyet'], r['nguoi_duyet'], k, cu, MAP[qd], r['ghi_chu'], r['ma_noi_dung']])
+            continue
         cu = c.get('trang_thai')
         c['trang_thai'] = MAP[qd]
         if qd == 'Đồng ý':
@@ -58,13 +75,15 @@ def ap(thu_muc, file_csv, ghi_that=False):
     bc = [f'Bệnh: {goi["benh"]["ten"]}. Dòng trong file: {len(dong)}. Áp được: {len(ls_ap)} ({", ".join(f"{v} {k}" for k, v in dem.items()) or "0"}). Bỏ qua: {len(bo_qua)}.']
     bc += [f'  Bỏ qua {x}' for x in bo_qua]
     if ghi_that and ls_ap:
-        ghi(goi, os.path.join(thu_muc, 'the.json'), os.path.join(thu_muc, 'the.csv'))
+        if dengue:
+            with open(f_dengue, 'w', encoding='utf-8') as f: json.dump(goi['the'], f, ensure_ascii=False, indent=1); f.write('\n')
+        else: ghi(goi, os.path.join(thu_muc, 'the.json'), os.path.join(thu_muc, 'the.csv'))
         ls = os.path.join(thu_muc, 'lich_su_duyet.csv'); moi = not os.path.exists(ls)
         with open(ls, 'a', encoding='utf-8-sig' if moi else 'utf-8', newline='') as f:
             w = csv.writer(f, lineterminator='\n')
             if moi: w.writerow(['ngay_duyet', 'nguoi_duyet', 'ma_the', 'trang_thai_cu', 'trang_thai_moi', 'ghi_chu', 'ma_noi_dung'])
             w.writerows(ls_ap)
-        bc.append(f'Đã ghi the.json, the.csv và thêm {len(ls_ap)} dòng vào lich_su_duyet.csv.')
+        bc.append(f'Đã ghi {"nguon/the.json" if dengue else "the.json, the.csv"} và thêm {len(ls_ap)} dòng vào lich_su_duyet.csv.')
     return bc, len(ls_ap)
 
 

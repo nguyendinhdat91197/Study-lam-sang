@@ -14,3 +14,13 @@
 | `_meta.json` | Nguồn gốc và thứ tự tab |
 
 Sau khi sửa: `sh build/dung.sh`. Bước kiểm tra dừng lại nếu có lỗi (mã thẻ trùng, ngưỡng số không có trong chữ thẻ nguồn, thẻ liên quan không tồn tại, thẻ sai khuôn…).
+
+## Duyệt thẻ
+
+Tab Duyệt thẻ của Dengue dùng chung luồng với các bệnh khác (xuất file hoặc gửi lên GitHub, `build/ap_duyet.py benh/dengue <file.csv> --ghi`).
+
+- Cột `trang_thai` ("Đã chốt") là việc chốt nội dung của chủ dự án, không bị đổi khi bác sĩ duyệt.
+- Đồng ý: ghi `tham_dinh_nguoi`, `tham_dinh_ngay`, `tham_dinh_ma` (dấu vân tay chữ thẻ lúc duyệt).
+- Cần sửa hoặc Bỏ: ghi `duyet_y_kien` và `ghi_chu_duyet`; chữ thẻ giữ nguyên, chủ dự án quyết định sửa.
+- Sửa chữ thẻ đã thẩm định thì lệnh dựng trang dừng, cho tới khi xóa dấu thẩm định và gửi duyệt lại.
+- Lịch sử nằm ở `lich_su_duyet.csv` trong thư mục này.

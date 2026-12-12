@@ -49,7 +49,7 @@ Kiến trúc, mô hình dữ liệu và lộ trình: xem [`docs/KIEN-TRUC.md`](d
 - **Thêm bệnh mới**: xem `benh/_mau/README.md`, hoặc trong Claude Code gõ `/them-benh` kèm file PDF.
 - **Giao diện và logic**: sửa `build/template.html`, rồi dựng lại trang. Nếu không đổi nội dung thẻ, chạy `sh build/dung.sh` là đủ.
 
-## Duyệt thẻ (bệnh ngoài Dengue)
+## Duyệt thẻ (mọi bệnh, gồm cả Dengue)
 
 1. Bác sĩ thẩm định mở tab **Duyệt thẻ** của bệnh (vd `?benh=hen#duyet`), nhập họ tên, chọn **Đồng ý**, **Cần sửa** hoặc **Bỏ** cho từng thẻ. Cần sửa và Bỏ bắt buộc ghi chú. Ý kiến lưu tạm trên trình duyệt của máy đó.
 2. Bấm **Gửi lên GitHub**: ý kiến mới (chưa gửi) được lưu thành một file trong `duyet-gui/`. GitHub Actions tự áp vào dữ liệu, chạy kiểm thử, dựng lại trang; sau khoảng 2–5 phút trang hiện trạng thái mới. Kết quả từng lần gửi xem ở `duyet-gui/da-ap/*.txt`; lần chạy lỗi hiện dấu ✗ đỏ ở tab **Actions** của repo.
