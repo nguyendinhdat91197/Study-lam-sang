@@ -366,7 +366,7 @@ function cardHTML(c, showStep){
     <p><span class="k t">THÌ</span>${linkCodes(c.thi)}</p>
     ${rel.length ? `<p class="mut">Thẻ liên quan: ${rel.map(r => byCode[r] ? `<button type="button" class="lk" data-go="${esc(r)}">${esc(r)}</button>` : esc(r)).join(' ')}</p>` : ''}
     <div class="src">${c.module && modTen[c.module] ? `<span>Module ${esc(c.module)} · ${esc(modTen[c.module])}</span>` : ''}<span>Nguồn: <strong>${esc(c.nguon)}</strong></span>${c.trang_byt ? `<span>${CFG.nhan_trang}: <strong>${esc(c.trang_byt)}</strong></span>` : ''}<span${c.trang_thai === 'Cần sửa' || c.trang_thai === 'Đề nghị bỏ' ? ' class="bad"' : ''}>${esc(c.trang_thai)}${c.tham_dinh_nguoi ? `${BID === 'dengue' ? ' · Đã thẩm định' : ''}: ${esc(c.tham_dinh_nguoi)}, ${esc(c.tham_dinh_ngay)}` : ''}${c.duyet_y_kien ? ` · Ý kiến bác sĩ: ${esc(c.duyet_y_kien)}` : ''}</span></div>
-    ${bietDuocHTML(c.neu + ' ' + c.thi)}
+    ${bietDuocHTML(c.ma_the)}
     ${c.ghi_chu_duyet ? `<p class="mut">Ghi chú duyệt: ${esc(c.ghi_chu_duyet)}</p>` : ''}
     ${inf ? `<p class="mut">Nội dung do mình suy luận, không có trong hướng dẫn của BYT; BYT chỉ nêu tên bệnh cần phân biệt [BYT tr.14].</p>` : ''}
     ${d.map(q => `<details><summary>Quyết định ${esc(q.ma)} (chốt ${esc(q.ngay_chot)})</summary>${esc(q.noi_dung)}</details>`).join('')}
@@ -429,8 +429,9 @@ const evalF = window.ClinicalDose.congThuc;   // công thức trong bảng dữ 
 const src = (s, p) => `<span class="mut">Nguồn: ${esc(s)}${p && !String(s).includes(String(p)) ? ' · trang ' + esc(p) : ''}</span>`;
 
 // --- Gợi ý tên thương mại (thu-vien/biet_duoc.json): nằm ngoài tài liệu hướng dẫn, chỉ để dễ nhận ra thuốc; không phải khuyến nghị chọn hãng
-const bietDuoc = text => BIETDUOC.muc.filter(b => b.tu_khoa.some(k => String(text).toLowerCase().includes(k.toLowerCase())));
-const bietDuocHTML = text => { const L = bietDuoc(text); return L.length ? `<p class="mut bd">Ví dụ tên thương mại (ngoài tài liệu nguồn): ${L.map(b => `<strong>${esc(b.ten)}</strong> (${esc(b.hoat_chat)}; ${esc(b.trang_thai.toLowerCase())})`).join('; ')}. Mức liều phụ thuộc hàm lượng và số nhát, không phụ thuộc tên thuốc.</p>` : ''; };
+// Tên thuốc gắn tay vào từng thẻ (cột the trong biet_duoc.json): không khớp theo từ khóa, để không hiện ở thẻ nói "không khuyến cáo"
+const bietDuoc = codes => BIETDUOC.muc.filter(b => b.benh === BID && b.the.some(c => [].concat(codes).includes(c)));
+const bietDuocHTML = text => { const L = bietDuoc(text); return L.length ? `<details class="bd"><summary>Gợi ý tên thương mại (${L.length})</summary><p class="mut">Ngoài tài liệu nguồn, chỉ là ví dụ để nhận ra thuốc, chưa đối chiếu tờ hướng dẫn sử dụng. Mức liều phụ thuộc hàm lượng và số nhát, không phụ thuộc tên thuốc.</p>${L.map(b => `<p><strong>${esc(b.ten)}</strong>: ${esc(b.hoat_chat)}${b.ham_luong ? `. ${esc(b.ham_luong)}` : ''}.${b.ghi_chu ? ` <span class="mut">${esc(b.ghi_chu)}</span>` : ''}</p>`).join('')}</details>` : ''; };
 // --- Máy tính liều dùng chung: mục liều khai báo ở benh/<bệnh>/lieu.json, phép tính ở engine/lieu.js
 function renderLieuBenh(){
   const p = P(), errs = badInput(p), W = p.W, hasW = Number.isFinite(W) && W > 0;
@@ -445,7 +446,7 @@ function renderLieuBenh(){
     for (const g of o.nhom) {
       const c = byCode[g.the];
       h += `<p style="margin-top:12px"><span class="k">${esc(g.doi_tuong)}</span></p>`;
-      if (g.kieu === 'the') { h += `<p><span class="mut">NẾU ${esc(c.neu)}</span></p><p><span class="k t">THÌ</span>${linkCodes(c.thi)}</p>${bietDuocHTML(c.neu + ' ' + c.thi)}`; continue; }
+      if (g.kieu === 'the') { h += `<p><span class="mut">NẾU ${esc(c.neu)}</span></p><p><span class="k t">THÌ</span>${linkCodes(c.thi)}</p>${bietDuocHTML(c.ma_the)}`; continue; }
       h += `<p class="mut">NẾU ${esc(c.neu)}</p>`;
       if (g.ket === 'tinh') h += `<div class="big">${so(g.kq_min, g.kq_max)} <small>${esc(m.nhom.find(x => (x.nhan || x.doi_tuong) === g.doi_tuong).don_vi_kq || g.don_vi)}${g.gioi_han ? ' (đã giới hạn)' : ''}</small></div>
         <div class="row"><span>Cách tính</span><span>${nf(g.can, 1)} kg × ${nf(g.min)}–${nf(g.max)} ${esc(g.don_vi)} = ${so(g.tho_min, g.tho_max)}</span></div>
@@ -455,13 +456,13 @@ function renderLieuBenh(){
       if (g.cach_dung) h += `<div class="row"><span>Cách dùng</span><span>${esc(g.cach_dung)}</span></div>`;
     }
     o.ghi_chu.forEach(x => h += `<p class="mut">${esc(x)}</p>`);
-    h += `${o.nhom.some(g => g.kieu === 'the') ? '' : bietDuocHTML(m.hoat_chat || '')}</div>`;
+    h += `${o.nhom.some(g => g.kieu === 'the') ? '' : bietDuocHTML(o.nhom.map(g => g.the))}</div>`;
   }
   h += `</div>`;
   const L = D.lieu_ics;
   if (L) { const N = Number.isFinite(p.A) ? CFG.who(p.A) : null, G = [...new Set(L.dong.map(r => r.doi_tuong))].filter(g => !N || N.includes(g));
     h += `<h3>Liều ICS hằng ngày: thấp, trung bình, cao</h3><p class="mut">${esc(L.nguon)}. Đơn vị: ${esc(L.don_vi)}. ${esc(L.ghi_chu)}</p>` + G.map(g => `<h4>${esc(g)}</h4><div class="scroll"><table class="stack"><thead><tr><th>Thuốc (dụng cụ)</th><th>Thấp</th><th>Trung bình</th><th>Cao</th></tr></thead><tbody>${L.dong.filter(r => r.doi_tuong === g).map(r => `<tr><td><strong>${esc(r.thuoc)}</strong></td><td>${esc(r.thap)}</td><td>${esc(r.trung_binh)}</td><td>${esc(r.cao)}</td></tr>`).join('')}</tbody></table></div>`).join(''); }
-  if (BIETDUOC.muc.length) h += `<h3>Gợi ý tên thương mại</h3><p class="mut">${esc(BIETDUOC._ghi_chu || '')}</p>${BIETDUOC.muc.map(b => `<div class="row"><span><strong>${esc(b.ten)}</strong><br><span class="mut">${esc(b.hoat_chat)} · ${esc(b.nhom_thuoc || '')}</span></span><span>${esc(b.ghi_chu || '')}<br><span class="mut">${esc(b.nguon)} · ${esc(b.trang_thai)}</span></span></div>`).join('')}`;
+  if (BIETDUOC.muc.length) h += `<h3>Gợi ý tên thương mại</h3><div class="warn" style="white-space:normal">${esc(BIETDUOC._ghi_chu || '')}</div><div class="scroll"><table class="stack"><thead><tr><th>Tên thương mại</th><th>Hoạt chất · nhóm</th><th>Hàm lượng theo nguồn tìm được</th><th>Lưu ý</th><th>Nguồn · tình trạng</th></tr></thead><tbody>${BIETDUOC.muc.map(b => `<tr><td><strong>${esc(b.ten)}</strong></td><td>${esc(b.hoat_chat)} · ${esc(b.nhom_thuoc || '')}</td><td>${esc(b.ham_luong || '')}</td><td>${esc(b.ghi_chu || '')}</td><td>${[].concat(b.nguon).map(u => /^https:\/\//.test(u) ? `<a href="${esc(u)}" rel="noopener noreferrer" target="_blank">${esc(new URL(u).hostname.replace(/^www\./, ''))}</a>` : esc(u)).join(', ')}<br><span class="mut">${esc(b.trang_thai)}</span></td></tr>`).join('')}</tbody></table></div>`;
   $('#v-lieu').innerHTML = h;
 }
 function renderLieu(){
@@ -1246,7 +1247,7 @@ if (!HOME) {
 whoChips(); renderCards(); caInfo();
 if (HOME) { renderChon(); $('#v-chon').hidden = false; } else route();
 { const t = new URLSearchParams(location.search).get('the'); if (!HOME && t && byCode[t]) go(t); }   // link từ lối vào theo triệu chứng: mở thẳng một thẻ
-window.__D = D; window.__BENH = BENH; window.__evalF = evalF;
+window.__D = D; window.__BENH = BENH; window.__BIETDUOC = BIETDUOC; window.__evalF = evalF;
 }
 </script>
 </body>

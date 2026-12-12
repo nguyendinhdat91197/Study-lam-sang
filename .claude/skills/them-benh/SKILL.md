@@ -53,4 +53,4 @@ Không âm thầm sửa thẻ. So bản mới với bản cũ, liệt kê thẻ 
 - Thẻ module 09–12 chỉ hiện ở chế độ Điều trị sau khi bác sĩ thẩm định. Không tự đặt `trang_thai` là "Đã thẩm định".
 - Ô số trong `dau_hieu.json` muốn dùng chung giữa các bệnh phải có `khai_niem` và `don_vi` đúng với thư viện. Dấu hiệu Có/Không không dùng chung.
 - Lối vào theo triệu chứng đọc `thu-vien/chi_muc.json`; sau khi thêm bệnh, chạy `sh build/dung.sh` để lập lại chỉ mục và chạy `build/run_tests_ws.js`.
-- Liều: khai báo ở `lieu.json` (kiểu `theo_can`, `co_dinh`, `the`), mỗi số phải có trong chữ thẻ nguồn; mục tính theo cân nặng cần đủ bốn loại ca kiểm thử. Không tự thêm tên thương mại vào `thu-vien/biet_duoc.json`.
+- Liều: khai báo ở `lieu.json` (kiểu `theo_can`, `co_dinh`, `the`), mỗi số phải có trong chữ thẻ nguồn; mục tính theo cân nặng cần đủ bốn loại ca kiểm thử. Chỉ thêm tên thương mại vào `thu-vien/biet_duoc.json` khi chủ dự án yêu cầu; mỗi dòng phải có đường dẫn nguồn, tình trạng đối chiếu và danh sách mã thẻ ghi tay.

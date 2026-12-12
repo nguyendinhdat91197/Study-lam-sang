@@ -69,6 +69,11 @@
   "status": "Đạt",
   "detail": "Dengue 72 thẻ, Hen 100 thẻ"
  },
+ "TC-WS-19": {
+  "mo_ta": "Tên thương mại: mọi thẻ được gắn đều có thật, mỗi tên có nguồn và tình trạng; thẻ \"không khuyến cáo\" (NL-19) không hiện gợi ý; thẻ NL-18 có gợi ý ghi rõ ngoài tài liệu nguồn",
+  "status": "Đạt",
+  "detail": "9 tên; sai: không"
+ },
  "TC-WS-14": {
   "mo_ta": "Mọi kết quả của lối vào triệu chứng dẫn tới thẻ có thật",
   "status": "Đạt",

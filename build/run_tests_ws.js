@@ -58,6 +58,12 @@ const set = (id, mo_ta, ok, detail = '') => { R[id] = {mo_ta, status: ok ? 'Đ�
   const du = p => p.w.__D.the.every(c => /^[0-9a-f]{10}$/.test(c.ma_noi_dung || ''));
   set('TC-WS-18', 'Dengue và Hen đều có tab Duyệt thẻ; mọi thẻ có dấu vân tay chữ thẻ', !d.d.getElementById('t-duyet').hidden && d.d.querySelectorAll('#v-duyet .dv').length > 0 && du(d) && h.d.querySelectorAll('#v-duyet .dv').length > 0 && du(h), `Dengue ${d.w.__D.the.length} thẻ, Hen ${h.w.__D.the.length} thẻ`);
 }
+{ // Gợi ý tên thương mại
+  const h = mo('?benh=hen&the=NL-19#the'), bd = h.w.__BIETDUOC.muc, ma = new Set(h.w.__D.the.map(c => c.ma_the));
+  const sai = bd.flatMap(b => b.the.filter(c => !ma.has(c)).map(c => b.ten + ':' + c)), thieu = bd.filter(b => !b.nguon || !b.trang_thai).map(b => b.ten);
+  const g = mo('?benh=hen&the=NL-18#the');
+  set('TC-WS-19', 'Tên thương mại: mọi thẻ được gắn đều có thật, mỗi tên có nguồn và tình trạng; thẻ "không khuyến cáo" (NL-19) không hiện gợi ý; thẻ NL-18 có gợi ý ghi rõ ngoài tài liệu nguồn', bd.length > 0 && !sai.length && !thieu.length && !h.d.querySelector('#c-NL-19 .bd') && /Ngoài tài liệu nguồn/.test(g.txt('#c-NL-18 .bd')) && !mo('#the').d.querySelector('.bd'), `${bd.length} tên; sai: ${sai.join(',') || 'không'}`);
+}
 { // Lối vào theo triệu chứng
   const h = mo(''); const w = h.w, E = w.ClinicalEntry;
   const B = {dengue: w.__D.the, ...Object.fromEntries(Object.entries(w.__BENH).map(([k, p]) => [k, p.the]))};

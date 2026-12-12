@@ -58,7 +58,7 @@ _bd = os.path.join(goc, 'thu-vien', 'biet_duoc.json')
 if os.path.exists(_bd):
     _loi = []
     for i, b in enumerate(json.load(open(_bd, encoding='utf-8')).get('muc', []), 1):
-        for k in ('ten', 'hoat_chat', 'tu_khoa', 'nguon', 'trang_thai'):
+        for k in ('ten', 'hoat_chat', 'benh', 'nguon', 'trang_thai'):
             if not b.get(k): _loi.append(f'biet_duoc dòng {i}: thiếu {k}')
     if _loi: sys.exit('\n'.join(_loi))
 chi_muc = {}

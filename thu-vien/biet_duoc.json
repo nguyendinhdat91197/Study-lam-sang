@@ -1,17 +1,168 @@
 {
- "_ghi_chu": "Tên thương mại tham khảo, nằm NGOÀI tài liệu hướng dẫn. Mỗi dòng phải ghi ai cung cấp và đã đối chiếu tờ hướng dẫn sử dụng chưa. Không phải khuyến nghị chọn hãng.",
+ "_ghi_chu": "Tên thương mại tham khảo, nằm NGOÀI tài liệu hướng dẫn và chỉ là ví dụ để nhận ra thuốc: không phải khuyến nghị chọn hãng, không đầy đủ, không xác nhận thuốc còn lưu hành. Mức liều thấp, trung bình hay cao phụ thuộc hàm lượng mỗi nhát và số nhát mỗi ngày, không phụ thuộc tên thuốc. Hàm lượng lấy từ trang nhà thuốc và trang thông tin thuốc, chưa đối chiếu tờ hướng dẫn sử dụng. Tên thuốc chỉ gắn vào những thẻ mà thuốc là một lựa chọn được nêu; cách gắn do người soạn làm, chưa thẩm định.",
  "muc": [
   {
-   "ten": "Symbicort",
+   "ten": "Symbicort Turbuhaler",
    "hoat_chat": "budesonide-formoterol",
    "nhom_thuoc": "ICS-formoterol",
-   "tu_khoa": [
-    "budesonide-formoterol",
-    "ICS-formoterol"
+   "ham_luong": "budesonide 160 mcg + formoterol 4,5 mcg mỗi liều hít (bột hít)",
+   "ghi_chu": "Tên do chủ dự án nêu; hàm lượng theo trang nhà thuốc. Sổ tay GINA ghi cùng thuốc này là 200/6 [160/4.5] (Bảng 7, tr.52). Chỉ gắn vào thẻ người lớn và thanh thiếu niên: thẻ trẻ 6–11 tuổi (TE-11) ghi hàm lượng 100/6, khác hàm lượng tìm được.",
+   "nguon": [
+    "https://nhathuoclongchau.com.vn/thuoc/symbicort-turbuhaler-2116.html",
+    "https://www.pharmacity.vn/symbicort-turbuhaler-hop-1-ong-60-lieu.html"
    ],
-   "nguon": "Chủ dự án cung cấp ngày 12/12/2026",
-   "trang_thai": "Chưa đối chiếu tờ hướng dẫn sử dụng",
-   "ghi_chu": "Mức liều thấp, trung bình hay cao phụ thuộc hàm lượng mỗi nhát và số nhát mỗi ngày, không phụ thuộc tên thuốc. Hàm lượng đang lưu hành cần đối chiếu tờ hướng dẫn sử dụng."
+   "trang_thai": "Tìm trên web ngày 12/12/2026 (trang nhà thuốc, trang thông tin thuốc); chưa đối chiếu tờ hướng dẫn sử dụng do Cục Quản lý Dược duyệt",
+   "benh": "hen",
+   "the": [
+    "NL-02",
+    "NL-03",
+    "NL-04",
+    "NL-05",
+    "NL-06",
+    "NL-07",
+    "NL-09",
+    "NL-10",
+    "NL-18"
+   ]
+  },
+  {
+   "ten": "Foster",
+   "hoat_chat": "beclometasone-formoterol",
+   "nhom_thuoc": "ICS-formoterol",
+   "ham_luong": "beclometasone dipropionate 100 mcg + formoterol 6 mcg mỗi liều (theo tài liệu nước ngoài)",
+   "ghi_chu": "Không tìm thấy số đăng ký tại Việt Nam trong kết quả tìm kiếm; cần kiểm tra thuốc có lưu hành trong nước không. Theo thẻ NL-18: dùng cho MART ở người ≥ 18 tuổi.",
+   "nguon": [
+    "https://www.kamada.com/product/foster/",
+    "https://cdn.clinicaltrials.gov/large-docs/12/NCT03453112/Prot_000.pdf"
+   ],
+   "trang_thai": "Tìm trên web ngày 12/12/2026 (nguồn nước ngoài); chưa xác nhận lưu hành tại Việt Nam",
+   "benh": "hen",
+   "the": [
+    "NL-18"
+   ]
+  },
+  {
+   "ten": "Ventolin Inhaler",
+   "hoat_chat": "salbutamol",
+   "nhom_thuoc": "SABA",
+   "ham_luong": "salbutamol 100 mcg mỗi liều xịt, bình 200 liều",
+   "ghi_chu": "Salbutamol là một SABA. Thẻ nguồn ghi không điều trị hen chỉ bằng SABA.",
+   "nguon": [
+    "https://nhathuoclongchau.com.vn/thuoc/hon-dich-xit-ventolin-gsk-ho-tro-gian-co-tron-phe-quan-100mcglieu-1814.html",
+    "https://vnras.com/drug/ventolin-inhaler/"
+   ],
+   "trang_thai": "Tìm trên web ngày 12/12/2026 (trang nhà thuốc, trang thông tin thuốc); chưa đối chiếu tờ hướng dẫn sử dụng do Cục Quản lý Dược duyệt",
+   "benh": "hen",
+   "the": [
+    "NL-08",
+    "TE-02",
+    "TE-03",
+    "TE-07",
+    "KP-04",
+    "KP-06",
+    "KP-07",
+    "KP-08"
+   ]
+  },
+  {
+   "ten": "Seretide Evohaler",
+   "hoat_chat": "salmeterol-fluticasone propionate",
+   "nhom_thuoc": "ICS-LABA",
+   "ham_luong": "salmeterol 25 mcg + fluticasone propionate 50, 125 hoặc 250 mcg mỗi nhát xịt",
+   "ghi_chu": "LABA ở đây là salmeterol, không phải formoterol: theo thẻ NL-10, bình ICS-LABA không chứa formoterol thì không dùng theo chế độ MART được.",
+   "nguon": [
+    "https://nhathuoclongchau.com.vn/thuoc/seretide-evohaler-dc-2282.html",
+    "https://www.pharmacity.vn/seretide-evohaler-dc-25250mcg-120-lieu.html",
+    "https://vnras.com/drug/seretide-evohaler-dc-25-250/"
+   ],
+   "trang_thai": "Tìm trên web ngày 12/12/2026 (trang nhà thuốc, trang thông tin thuốc); chưa đối chiếu tờ hướng dẫn sử dụng do Cục Quản lý Dược duyệt",
+   "benh": "hen",
+   "the": [
+    "NL-08",
+    "NL-12"
+   ]
+  },
+  {
+   "ten": "Flixotide Evohaler",
+   "hoat_chat": "fluticasone propionate",
+   "nhom_thuoc": "ICS",
+   "ham_luong": "fluticasone propionate 125 mcg mỗi nhát xịt (trang nhà thuốc Việt Nam); nhãn Anh có 50, 125, 250 mcg",
+   "ghi_chu": "Không tìm thấy số đăng ký tại Việt Nam trong kết quả tìm kiếm.",
+   "nguon": [
+    "https://nhathuoclongchau.com.vn/thuoc/flixotide-125mcg-1534.html",
+    "https://www.medicines.org.uk/emc/product/7601/smpc"
+   ],
+   "trang_thai": "Tìm trên web ngày 12/12/2026 (trang nhà thuốc, trang thông tin thuốc); chưa đối chiếu tờ hướng dẫn sử dụng do Cục Quản lý Dược duyệt",
+   "benh": "hen",
+   "the": []
+  },
+  {
+   "ten": "Pulmicort Respules",
+   "hoat_chat": "budesonide (khí dung)",
+   "nhom_thuoc": "ICS",
+   "ham_luong": "budesonide 500 mcg/2 ml, ống khí dung đơn liều",
+   "ghi_chu": "Dạng khí dung (nebules) trong bảng liều ICS của trẻ 6–11 tuổi.",
+   "nguon": [
+    "https://www.pharmacity.vn/thuoc-dieu-tri-hen-phe-quan-pulmicort-respules-500mcg2ml.html",
+    "https://nhathuoclongchau.com.vn/thuoc/pulmicort-respules-2495.html"
+   ],
+   "trang_thai": "Tìm trên web ngày 12/12/2026 (trang nhà thuốc, trang thông tin thuốc); chưa đối chiếu tờ hướng dẫn sử dụng do Cục Quản lý Dược duyệt",
+   "benh": "hen",
+   "the": []
+  },
+  {
+   "ten": "Spiriva Respimat",
+   "hoat_chat": "tiotropium",
+   "nhom_thuoc": "LAMA",
+   "ham_luong": "tiotropium 2,5 mcg mỗi nhát xịt, 60 nhát",
+   "ghi_chu": "Liều dùng cho hen khác nhau giữa các nước trong kết quả tìm kiếm; phải theo tờ hướng dẫn sử dụng tại Việt Nam.",
+   "nguon": [
+    "https://www.vinmec.com/vie/thuoc/tiotropium-17",
+    "https://www.medicines.org.uk/emc/product/407/smpc"
+   ],
+   "trang_thai": "Tìm trên web ngày 12/12/2026 (trang nhà thuốc, trang thông tin thuốc); chưa đối chiếu tờ hướng dẫn sử dụng do Cục Quản lý Dược duyệt",
+   "benh": "hen",
+   "the": [
+    "NL-14",
+    "NL-16",
+    "TE-08",
+    "TE-10"
+   ]
+  },
+  {
+   "ten": "Singulair",
+   "hoat_chat": "montelukast",
+   "nhom_thuoc": "LTRA",
+   "ham_luong": "montelukast 4 mg (cốm, viên nhai), 5 mg (viên nhai), 10 mg (viên bao phim)",
+   "ghi_chu": "Thẻ nguồn nhắc nguy cơ tác dụng phụ thần kinh tâm thần khi kê LTRA.",
+   "nguon": [
+    "https://nhathuoclongchau.com.vn/thuoc/singulair-10-2x14-18466.html",
+    "https://www.pharmacity.vn/singulair-chewable-4mg.html",
+    "https://vnras.com/drug/singulair-10mg-msd/"
+   ],
+   "trang_thai": "Tìm trên web ngày 12/12/2026 (trang nhà thuốc, trang thông tin thuốc); chưa đối chiếu tờ hướng dẫn sử dụng do Cục Quản lý Dược duyệt",
+   "benh": "hen",
+   "the": [
+    "NL-15",
+    "TE-08"
+   ]
+  },
+  {
+   "ten": "Combivent (ống khí dung đơn liều)",
+   "hoat_chat": "ipratropium bromide + salbutamol",
+   "nhom_thuoc": "SAMA + SABA",
+   "ham_luong": "ipratropium bromide 0,5 mg + salbutamol 2,5 mg trong ống 2,5 ml",
+   "ghi_chu": "Đây là thuốc phối hợp sẵn ipratropium với salbutamol; thẻ nguồn ghi SABA và ipratropium bromide như hai thuốc.",
+   "nguon": [
+    "https://www.pharmacity.vn/thuoc-dieu-tri-co-that-phe-quan-combivent-unit-dose-vials-25ml.html",
+    "https://vnras.com/drug/combivent-unit-dose-vials/"
+   ],
+   "trang_thai": "Tìm trên web ngày 12/12/2026 (trang nhà thuốc, trang thông tin thuốc); chưa đối chiếu tờ hướng dẫn sử dụng do Cục Quản lý Dược duyệt",
+   "benh": "hen",
+   "the": [
+    "KP-07",
+    "KP-08"
+   ]
   }
  ]
 }
