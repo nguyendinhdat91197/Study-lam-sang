@@ -1,0 +1,87 @@
+{
+ "TC-WS-01": {
+  "mo_ta": "Số đo thô cùng khái niệm và cùng đơn vị được dùng chung giữa hai bệnh, có đánh dấu ô điền sẵn",
+  "status": "Đạt",
+  "detail": "{\"v\":{\"B-SPO2\":91},\"san\":[\"B-SPO2\"]}"
+ },
+ "TC-WS-02": {
+  "mo_ta": "Dấu hiệu Có/Không cùng khái niệm KHÔNG dùng chung: bệnh kia vẫn là chưa khai thác",
+  "status": "Đạt",
+  "detail": "{\"B-SPO2\":91}"
+ },
+ "TC-WS-03": {
+  "mo_ta": "Khác đơn vị thì không dùng chung",
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-WS-04": {
+  "mo_ta": "Xóa một ô thì ô đó về chưa khai thác ở mọi bệnh",
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-WS-05": {
+  "mo_ta": "Hồ sơ ca không nhận trường ngoài danh sách (không có tên, mã người bệnh)",
+  "status": "Đạt",
+  "detail": "age"
+ },
+ "TC-WS-06": {
+  "mo_ta": "Dữ liệu ca chỉ gồm các khóa cho phép, không có trường định danh",
+  "status": "Đạt",
+  "detail": "{\"nhan\":{\"age\":\"30\"},\"nhom\":{\"hen\":[\"Người lớn và thanh thiếu niên\",\"Người lớn\"]},\"so\":{\"DH.SPO2|%\":88},\"v\":{\"hen\":{\"H-BANNGAY\":true,\"K-SPO2\":88}}}"
+ },
+ "TC-WS-07": {
+  "mo_ta": "Sang Dengue: tuổi đã có sẵn; mọi dấu hiệu Dengue vẫn là Chưa khai thác (không suy ra Không)",
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-WS-08": {
+  "mo_ta": "Quay lại Hen: dấu hiệu Hen đã nhập còn nguyên",
+  "status": "Đạt",
+  "detail": "Kịch phát nặng"
+ },
+ "TC-WS-09": {
+  "mo_ta": "Bấm Ca mới: xóa sạch hồ sơ ca của mọi bệnh, không còn gì lưu lại",
+  "status": "Đạt",
+  "detail": "null"
+ },
+ "TC-WS-10": {
+  "mo_ta": "Dữ liệu lưu bị hỏng thì trang mở như ca trống, không lỗi",
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-WS-11": {
+  "mo_ta": "Địa chỉ cũ mở đúng tab và đúng chế độ",
+  "status": "Đạt",
+  "detail": "Học tập,Chẩn đoán,Điều trị,Chẩn đoán,Học tập"
+ },
+ "TC-WS-12": {
+  "mo_ta": "Mỗi chế độ chỉ hiện tab của mình cộng Tổng quan",
+  "status": "Đạt",
+  "detail": "tong,the,kiemtra,ontap,duyet,bang | tong,danhgia | tong,dieutri | tong,kham"
+ },
+ "TC-WS-13": {
+  "mo_ta": "Chế độ Điều trị không hiện thẻ chưa thẩm định (Hen và Dengue)",
+  "status": "Đạt",
+  "detail": "Hen 0 thẻ hiện, 0 đã thẩm định; Dengue 0 hiện, 0 đã thẩm định"
+ },
+ "TC-WS-14": {
+  "mo_ta": "Mọi kết quả của lối vào triệu chứng dẫn tới thẻ có thật",
+  "status": "Đạt",
+  "detail": "46 mục, 322 liên kết; sai: không"
+ },
+ "TC-WS-15": {
+  "mo_ta": "Kết quả không có phần trăm; có ghi rõ không phải chẩn đoán phân biệt",
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-WS-16": {
+  "mo_ta": "Liên kết từ lối vào mở đúng thẻ",
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-WS-17": {
+  "mo_ta": "Tìm không thấy thì báo rõ, không gợi ý bừa",
+  "status": "Đạt",
+  "detail": ""
+ }
+}

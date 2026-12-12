@@ -159,6 +159,15 @@ button:disabled{opacity:.45;cursor:default}
 .qrev{border-top:1px solid var(--line);padding:10px 0;display:flex;flex-direction:column;gap:6px}.qrev p{margin:0}
 .otst{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:2px solid var(--ink);margin-top:16px}.otst div{padding:12px;border-right:1px solid var(--line)}.otst div:last-child{border-right:0}.otst b{display:block;font-size:clamp(26px,4vw,40px);font-weight:800;font-stretch:112%;line-height:1}.otst span{font-size:13px;color:var(--mut);font-weight:600}
 @media(max-width:600px){.otst{grid-template-columns:repeat(2,minmax(0,1fr))}.otst div:nth-child(2){border-right:0}.otst div:nth-child(-n+2){border-bottom:1px solid var(--line)}.qq{font-size:17px}}
+.modes{border-bottom:1px solid var(--ink)}
+.modes .wrap{display:flex;gap:8px;align-items:center;padding-top:8px;padding-bottom:8px;overflow-x:auto;white-space:nowrap}
+.modes span.l{font-size:13px;color:var(--mut);font-weight:600}
+.modes a,.modes span.off{font-size:14px;font-weight:700;padding:6px 14px;border:2px solid var(--ink);color:var(--ink);text-decoration:none}
+.modes a[aria-current]{background:var(--ink);color:var(--on)}
+.modes span.off{opacity:.45;border-style:dashed}
+.cainfo{margin:10px 0 0;font-size:13px}
+.tv{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.tv button{min-height:40px;padding:6px 12px;font-size:14px;font-weight:600}
 .benhbar{display:flex;gap:6px;margin:0 0 10px;overflow-x:auto;white-space:nowrap}
 .benhbar a{font-size:13px;padding:4px 10px;border:1px solid var(--ink);color:var(--ink);text-decoration:none}
 .benhbar a[aria-current]{background:var(--ink);color:var(--on);font-weight:600}
@@ -189,13 +198,17 @@ button:disabled{opacity:.45;cursor:default}
     <div class="rs"><button id="reset" type="button">Ca mới</button></div>
   </div>
   <div class="chips sx" id="who"><span>Đối tượng:</span></div>
+  <p class="mut cainfo" id="cainfo"></p>
 </div></header>
+
+<nav class="modes band" aria-label="Chế độ làm việc"><div class="wrap sx" id="modebar"></div></nav>
 
 <nav class="tabs band" aria-label="Phân hệ"><div class="wrap sx" id="tabbar">
   <a href="#tong" id="t-tong">Tổng quan</a>
   <a href="#the" id="t-the">Học guideline</a>
   <a href="#danhgia" id="t-danhgia">Đánh giá ca</a>
   <a href="#kham" id="t-kham">Khám theo ca</a>
+  <a href="#dieutri" id="t-dieutri">Thẻ điều trị</a>
   <a href="#lieu" id="t-lieu">Máy tính</a>
   <a href="#mophong" id="t-mophong">Mô phỏng<span class="lg"> ca bệnh</span></a>
   <a href="#kiemtra" id="t-kiemtra">Kiểm tra</a>
@@ -214,6 +227,7 @@ button:disabled{opacity:.45;cursor:default}
   </section>
   <section id="v-danhgia" hidden></section>
   <section id="v-kham" hidden></section>
+  <section id="v-dieutri" hidden></section>
   <section id="v-lieu" hidden></section>
   <section id="v-mophong" hidden></section>
   <section id="v-kiemtra" hidden></section>
@@ -233,6 +247,7 @@ const DENGUE = /*__DATA__*/null;
 const BENH = /*__BENH__*/{};
 // 12 module lâm sàng (schema/module.json), nhúng lúc dựng trang
 const MODULES = /*__MODULE__*/[];
+const THUVIEN = /*__THUVIEN__*/{};
 const modTen = Object.fromEntries(MODULES.map(m => [m.ma, m.ten]));
 const QB = new URLSearchParams(location.search).get('benh');
 const BID = QB && BENH[QB] ? QB : 'dengue';
@@ -243,14 +258,14 @@ const D = BID === 'dengue' ? DENGUE : adapt(BENH[BID]);
 // Cấu hình từng bệnh: tab hiện, ô nhập, nhóm đối tượng, nhóm tự chọn theo tuổi (chỉ dùng mốc tuổi có trong nguồn)
 const CFG = BID === 'dengue' ? {
   ten: 'Sốt xuất huyết Dengue', tieu_de: 'Thẻ Dengue tuyến cơ sở', nhan_trang: 'Trang BYT', ot_key: 'dengue-ontap-v1',
-  views: ['tong','the','kham','lieu','mophong','kiemtra','ontap','bang'], inputs: ['age','wt','ht','sex'],
+  views: ['tong','the','kham','dieutri','lieu','mophong','kiemtra','ontap','bang'], inputs: ['age','wt','ht','sex'],
   groups: ['Người lớn','Trẻ em','Nhũ nhi','Người cao tuổi','Có bệnh nền','Có thai','Đái tháo đường'],
   auto: ['Người lớn','Trẻ em','Nhũ nhi','Người cao tuổi'],
   who: A => [A < 16 ? 'Trẻ em' : 'Người lớn', ...(A <= 1 ? ['Nhũ nhi'] : []), ...(A >= 60 ? ['Người cao tuổi'] : [])], // trẻ em < 16 tuổi [BYT tr.41]; nhũ nhi ≤ 12 tháng (NG-04); tuổi cao ≥ 60 (gioi_thieu)
   foot: 'Công cụ hỗ trợ tra cứu, không thay quyết định lâm sàng. Mỗi thẻ ghi nguồn và trang PDF của QĐ 3848; thẻ có nhãn [Suy ra] là gợi ý do mình suy luận. Liều và dịch chỉ lấy từ bảng thẻ.'
 } : (ch => ({
   ten: D.benh.ten, tieu_de: ch.tieu_de, nhan_trang: ch.nhan_trang, ot_key: BID + '-ontap-v1',
-  views: ['tong','the',...((D.danh_gia || []).length ? ['danhgia'] : []),'kiemtra','ontap','duyet','bang'], inputs: ['age'],
+  views: ['tong','the',...((D.danh_gia || []).length ? ['danhgia'] : []),'dieutri','kiemtra','ontap','duyet','bang'], inputs: ['age'],
   groups: ch.nhom_doi_tuong, auto: [...new Set(ch.quy_tac_tuoi.map(r => r.nhom))],
   // Mốc tuổi lấy từ cau_hinh.quy_tac_tuoi trong the.json, mỗi mốc ghi nguồn
   who: A => ch.quy_tac_tuoi.filter(r => (r.tu == null || A >= r.tu) && (r.duoi == null || A < r.duoi)).map(r => r.nhom),
@@ -272,6 +287,19 @@ const steps = D.buoc;
 const dec = Object.fromEntries(D.quyet_dinh.map(q => [q.ma, q]));
 const GROUPS = CFG.groups;
 const st = { step: 1, q: '', who: new Set(), hit: null };
+
+// --- Hồ sơ ca dùng chung (engine/ca.js): nhập một lần, mọi tab và mọi bệnh cùng đọc; chỉ giữ trong phiên của tab này
+const CA = window.ClinicalCase; let ca = CA.doc();
+const SIGNS = BID === 'dengue' ? ['Symptoms','Examination','Investigations'].flatMap(t => D[t] || []) : (D.dau_hieu || []);
+const signBy = Object.fromEntries(SIGNS.map(s => [s.sign_id, s]));
+const caMo = CA.mo(ca, BID, SIGNS);   // giá trị dấu hiệu của bệnh đang mở, đã điền số đo dùng chung
+const caSet = (id, x) => { CA.dat(ca, BID, signBy[id] || {sign_id: id}, x); CA.ghi(ca); caInfo(); };
+const caSan = id => caMo.san.includes(id) ? ' <span class="tag">Lấy từ ca đang nhập</span>' : '';
+function caInfo(){
+  const el = $('#cainfo'); if (!el || HOME) return;
+  const n = BENH_LIST.map(b => [b.ten, Object.keys(ca.v[b.ma] || {}).length]).filter(x => x[1]);
+  el.textContent = 'Ca giả định, không nhập tên hay mã người bệnh. Dữ liệu ca giữ trong tab này khi đổi bệnh, đóng tab là mất.' + (n.length ? ' Đã nhập: ' + n.map(([t, k]) => `${t} ${k} dấu hiệu`).join(' · ') + '.' : '');
+}
 
 // --- meta
 if (BID !== 'dengue') {
@@ -305,6 +333,7 @@ function whoChips(){
 $('#who').addEventListener('click', e => {
   const b = e.target.closest('button[data-g]'); if (!b) return;
   const g = b.dataset.g; st.who.has(g) ? st.who.delete(g) : st.who.add(g);
+  ca.nhom[BID] = [...st.who]; CA.ghi(ca);
   whoChips(); renderCards();
 });
 function autoWho(){
@@ -533,9 +562,30 @@ const MODS = {the: ['Học guideline', `Thẻ theo ${steps.length} bước, lọ
   lieu: ['Máy tính', 'Liều thuốc và dịch theo cân nặng, có khóa khi thiếu hoặc sai số liệu.'], mophong: ['Mô phỏng ca bệnh', 'Đi qua một ca giả lập theo từng mốc, chọn xử trí, xem đáp án theo thẻ.'],
   kiemtra: ['Kiểm tra', 'Trắc nghiệm sinh từ thẻ: đọc NẾU, chọn THÌ đúng; xem lại câu sai kèm nguồn.'], ontap: ['Ôn tập', 'Thẻ ghi nhớ lặp lại ngắt quãng; tiến độ lưu trên máy người học.'],
   danhgia: ['Đánh giá ca', 'Nhập dấu hiệu của một ca giả định; trang đối chiếu quy tắc của nguồn, chỉ ra mức độ, ô còn thiếu và thẻ liên quan.'],
+  dieutri: ['Thẻ điều trị', 'Chỉ hiện thẻ xử trí, thuốc, theo dõi đã được bác sĩ thẩm định.'],
   duyet: ['Duyệt thẻ', 'Dành cho bác sĩ thẩm định: ghi Đồng ý, Cần sửa hoặc Bỏ cho từng thẻ, rồi xuất file kết quả.'],
   bang: ['Nguồn tài liệu', BID === 'dengue' ? 'Tài liệu gốc, quyết định đã chốt, quy tắc phân độ, ký hiệu nguồn.' : 'Tài liệu gốc, quy ước trang, bảng liều tham khảo.']};
-const modTiles = () => CFG.views.filter(v => v !== 'tong').map(v => `<a class="mod" href="#${v}"><b>${esc(MODS[v][0])}</b><span>${esc(MODS[v][1])}</span><i aria-hidden="true">→</i></a>`).join('');
+// Ba chế độ làm việc: mỗi tab thuộc một chế độ; Tổng quan thuộc mọi chế độ. Địa chỉ cũ (#the, #kham…) vẫn mở đúng tab.
+const CHE_DO = [['hoc', 'Học tập', ['the','lieu','mophong','kiemtra','ontap','duyet','bang']], ['chan', 'Chẩn đoán', ['danhgia','kham']], ['dieu', 'Điều trị', ['dieutri']]];
+const cheDoCua = v => (CHE_DO.find(m => m[2].includes(v)) || CHE_DO[0])[0];
+let cheDo = 'hoc';
+const modTiles = () => CHE_DO.map(([k, ten, vs]) => { const co = vs.filter(v => CFG.views.includes(v)); return co.length ? `<h3>Chế độ ${esc(ten)}</h3><div class="mods">${co.map(v => `<a class="mod" href="#${v}"><b>${esc(MODS[v][0])}</b><span>${esc(MODS[v][1])}</span><i aria-hidden="true">→</i></a>`).join('')}</div>` : ''; }).join('');
+function modeBar(){
+  $('#modebar').innerHTML = '<span class="l">Chế độ:</span>' + CHE_DO.map(([k, ten, vs]) => { const dau = vs.find(v => CFG.views.includes(v));
+    return dau ? `<a href="#${dau}" data-cd="${k}"${k === cheDo ? ' aria-current="true"' : ''}>${esc(ten)}</a>` : `<span class="off" title="Bệnh này chưa có công cụ cho chế độ ${esc(ten)}">${esc(ten)}</span>`; }).join('');
+}
+// --- Chế độ Điều trị: chỉ hiện thẻ đã được bác sĩ thẩm định (module 09–12). Thẻ chưa thẩm định không hiện ở đây.
+const daThamDinh = c => BID === 'dengue' ? !!(c.tham_dinh_nguoi && c.tham_dinh_ngay) : c.trang_thai === 'Đã thẩm định';
+function renderDieutri(){
+  const M = MODULES.filter(m => m.che_do === 'Điều trị'), ma = new Set(M.map(m => m.ma));
+  const tat = cards.filter(c => ma.has(c.module)), ok = tat.filter(daThamDinh), hien = ok.filter(fits);
+  let h = `<h2>Thẻ điều trị</h2>
+  <div class="warn"><strong>${ok.length}/${tat.length} thẻ điều trị đã được bác sĩ thẩm định.</strong> Chế độ Điều trị chỉ hiện thẻ đã thẩm định. ${ok.length ? '' : 'Hiện chưa có thẻ nào, nên chưa có nội dung dùng được ở đây.'}</div>
+  ${M.map(m => { const a = tat.filter(c => c.module === m.ma); return `<div class="row"><span><strong>${esc(m.ma)}. ${esc(m.ten)}</strong></span><span>${a.filter(daThamDinh).length}/${a.length} thẻ đã thẩm định</span></div>`; }).join('')}
+  <p class="mut">Thẻ chưa thẩm định${CFG.views.includes('lieu') ? ', máy tính liều' : ''} và các quy tắc đánh giá chỉ dùng để học: xem ở <a href="#the">chế độ Học tập</a>. ${CFG.views.includes('duyet') ? 'Bác sĩ thẩm định ghi ý kiến ở tab <a href="#duyet">Duyệt thẻ</a>.' : ''} Trang không tự kê đơn và không thay quyết định của bác sĩ.</p>`;
+  if (ok.length) h += `<h2>Thẻ đã thẩm định${st.who.size ? ' cho đối tượng đã chọn' : ''} (${hien.length})</h2>` + M.map(m => { const a = hien.filter(c => c.module === m.ma); return a.length ? `<h3>${esc(m.ma)}. ${esc(m.ten)}</h3>${a.map(c => cardHTML(c, true)).join('')}` : ''; }).join('');
+  $('#v-dieutri').innerHTML = h;
+}
 // Độ phủ theo 12 module lâm sàng: module không có thẻ được ghi rõ, không tự bổ sung nội dung
 const doPhu = () => MODULES.length ? `<h2>Độ phủ theo 12 module lâm sàng</h2>${MODULES.map(m => { const n = cards.filter(c => c.module === m.ma).length; return `<div class="row"><span><strong>${esc(m.ma)}. ${esc(m.ten)}</strong></span><span>${n ? n + ' thẻ' : 'Chưa có thẻ (nguồn không nêu hoặc chưa soạn)'}</span></div>`; }).join('')}<p class="mut">Module do người soạn gán để sắp xếp, chưa qua thẩm định; không làm thay đổi chữ thẻ.</p>` : '';
 function renderTongBenh(){
@@ -550,7 +600,7 @@ function renderTongBenh(){
   <div class="row"><span><strong>Đã so số liệu với nguồn</strong></span><span>Khi soạn, mọi con số trong thẻ được máy so với chữ của đúng trang PDF đã ghi; ${mat} thẻ có số nằm trong hình được đối chiếu bằng mắt.</span></div>
   <p class="mut">Thẻ chỉ chuyển sang "Đã thẩm định" khi bác sĩ duyệt ở tab Duyệt thẻ và kết quả được đưa vào dữ liệu. Chữ thẻ đổi sau khi duyệt thì phải duyệt lại.</p>
   <p class="mut">${window.__metaFull || ''} ${esc(D._nguon.luu_y)}</p>
-  <h2>Phân hệ</h2><div class="mods">${modTiles()}</div>`;
+  <h2>Phân hệ</h2>${modTiles()}`;
 }
 function renderBangBenh(){
   const n = D._nguon, L = D.lieu_ics, mat = cards.filter(c => c.doi_chieu_mat);
@@ -563,8 +613,31 @@ function renderBangBenh(){
   if (mat.length) h += `<h2>Số liệu đối chiếu bằng mắt</h2><p class="mut">Các số này nằm trong hình hoặc bị chữ chìm bản quyền chen giữa dòng, máy không trích được chữ.</p>${mat.map(c => `<div class="row"><span><button type="button" class="lk" data-go="${esc(c.ma_the)}">${esc(c.ma_the)}</button></span><span>${esc(c.doi_chieu_mat)}</span></div>`).join('')}`;
   $('#v-bang').innerHTML = h;
 }
+// --- Lối vào theo triệu chứng (engine/loi_vao.js): chỉ liệt kê thẻ có nhắc tới khái niệm, không chẩn đoán, không xếp hạng
+const TV_BENH = {dengue: {ten: 'Sốt xuất huyết Dengue', the: DENGUE.the}, ...Object.fromEntries(Object.values(BENH).map(p => [p.benh.ma, {ten: p.benh.ten, the: p.the}]))};
+const tv = { q: '', ma: null };
+function tvList(){
+  const G = window.ClinicalEntry.danhSach(THUVIEN, TV_BENH, tv.q);
+  $('#tvlist').innerHTML = G.length ? G.map(g => `<h3>${esc(g.ten)}</h3><div class="tv">${g.muc.map(m => `<button type="button" data-tv="${esc(m.ma)}" aria-pressed="${m.ma === tv.ma}">${esc(m.ten)}</button>`).join('')}</div>`).join('') : '<p class="mut">Không có mục nào khớp trong thư viện. Điều đó không có nghĩa là triệu chứng này không quan trọng; hệ thống mới có ít bệnh.</p>';
+}
+function tvKq(){
+  const e = THUVIEN[tv.ma], el = $('#tvkq'); if (!e) { el.innerHTML = ''; return; }
+  const R = window.ClinicalEntry.tra(THUVIEN, tv.ma, TV_BENH);
+  el.innerHTML = `<h3>${esc(e.ten)}: thẻ có nhắc tới</h3>
+  <div class="note" style="white-space:normal"><strong>Đây là danh sách tra cứu, không phải chẩn đoán phân biệt.</strong> Chỉ gồm ${BENH_LIST.length} bệnh đã có trong hệ thống; nhiều bệnh khác cũng gây triệu chứng này. Thứ tự theo tên bệnh, không theo khả năng mắc.</div>
+  ${R.map(r => `<h4>${esc(r.ten)} (${r.the.length} thẻ)</h4>${r.the.map(c => `<div class="row"><span><a href="?benh=${esc(r.benh)}&amp;the=${esc(c.ma_the)}#the"><strong>${esc(c.ma_the)}</strong></a>${c.module && modTen[c.module] ? `<br><span class="mut">${esc(modTen[c.module])}</span>` : ''}</span><span>${esc(c.neu)}</span></div>`).join('')}`).join('')}`;
+}
 function renderChon(){
-  $('#v-chon').innerHTML = `<h2>Chọn bệnh</h2><p class="mut">Mỗi bệnh có bộ thẻ riêng theo tài liệu nguồn ghi trên ô.</p><div class="mods">${BENH_LIST.map(b => `<a class="mod" href="?benh=${esc(b.ma)}#tong"><b>${esc(b.ten)}</b><span>${b.so} thẻ · ${esc(b.nguon)}<br>${esc(b.trang_thai)}</span><i aria-hidden="true">→</i></a>`).join('')}</div>`;
+  setTimeout(() => {
+    tvList();
+    $('#tvq').addEventListener('input', e => { tv.q = e.target.value; tvList(); });
+    $('#tvlist').addEventListener('click', e => { const b = e.target.closest('button[data-tv]'); if (!b) return; tv.ma = b.dataset.tv; tvList(); tvKq(); $('#tvkq').scrollIntoView?.({block: 'start'}); });
+  }, 0);
+  $('#v-chon').innerHTML = `<h2>Chọn bệnh</h2><p class="mut">Mỗi bệnh có bộ thẻ riêng theo tài liệu nguồn ghi trên ô.</p><div class="mods">${BENH_LIST.map(b => `<a class="mod" href="?benh=${esc(b.ma)}#tong"><b>${esc(b.ten)}</b><span>${b.so} thẻ · ${esc(b.nguon)}<br>${esc(b.trang_thai)}</span><i aria-hidden="true">→</i></a>`).join('')}</div>
+  <h2>Hoặc bắt đầu từ triệu chứng</h2>
+  <p class="mut">Chọn một triệu chứng, dấu hiệu hay xét nghiệm để xem thẻ nào trong hệ thống nhắc tới nó. Liên kết do người soạn lập theo từ khóa, chưa qua thẩm định.</p>
+  <p><label for="tvq">Tìm trong thư viện</label><br><input id="tvq" type="search" placeholder="vd sốt, khó thở, SpO2" autocomplete="off"></p>
+  <div id="tvlist"></div><div id="tvkq" aria-live="polite"></div>`;
 }
 function renderTong(){
   if (BID !== 'dengue') return renderTongBenh();
@@ -581,8 +654,7 @@ function renderTong(){
   <div class="row"><span><strong>Đã kiểm thử</strong></span><span>Có ca kiểm thử chạy đạt. Chạy đúng không có nghĩa là đã thẩm định.</span></div>
   <p class="mut">${window.__metaFull || ''}</p>
   ${res.length ? `<p class="mut">Lần kiểm thử gần nhất: ${cnt('Đạt')} đạt, ${cnt('Chưa đạt')} chưa đạt, ${cnt('Chờ xác minh')} chờ xác minh, ${cnt('Chưa chạy')} chưa chạy.</p>` : ''}
-  <h2>Phân hệ</h2>
-  <div class="mods">${modTiles()}</div>`;
+  <h2>Phân hệ</h2>${modTiles()}`;
 }
 // --- Duyệt thẻ: bác sĩ ghi ý kiến từng thẻ, lưu trên trình duyệt, xuất file CSV để áp vào dữ liệu (build/ap_duyet.py)
 const DV_KEY = BID + '-duyet-v1', QD = ['Đồng ý', 'Cần sửa', 'Bỏ'], GH_KEY = 'gh-token-duyet';
@@ -715,13 +787,13 @@ $('#v-duyet').addEventListener('change', e => {
 });
 
 // --- Đánh giá ca: dùng chung cho bệnh có khai báo danh_gia (dấu hiệu, quy tắc, các mức nằm trong dữ liệu của bệnh).
-// Kết luận do ClinicalAssess (engine/danh_gia.js) trả về. Dữ liệu chỉ giữ trong bộ nhớ, đóng trang là mất.
-let dgv = {};
+// Kết luận do ClinicalAssess (engine/danh_gia.js) trả về. Dữ liệu nằm trong hồ sơ ca dùng chung (engine/ca.js).
+let dgv = BID === 'dengue' ? {} : caMo.v;
 const dgSign = id => (D.dau_hieu || []).find(s => s.sign_id === id);
 function dgInput(s){
   const id = esc(s.sign_id), val = dgv[s.sign_id];
   const note = s.ghi_chu ? `<span class="mut">${linkCodes(s.ghi_chu)}</span>` : '', src = `<span class="mut">${linkCodes(s.the_nguon)}</span>`;
-  if (s.kieu === 'so') return `<div class="kq" data-sign="${id}"><div><label for="g-${id}">${esc(s.ten)}${s.don_vi ? ` (${esc(s.don_vi)})` : ''}</label> ${src} ${note}</div><input id="g-${id}" data-num="${id}" type="number" inputmode="decimal" step="any" min="0" placeholder="Chưa đo" value="${Number.isFinite(val) ? val : ''}"></div>`;
+  if (s.kieu === 'so') return `<div class="kq" data-sign="${id}"><div><label for="g-${id}">${esc(s.ten)}${s.don_vi ? ` (${esc(s.don_vi)})` : ''}</label> ${src}${caSan(s.sign_id)} ${note}</div><input id="g-${id}" data-num="${id}" type="number" inputmode="decimal" step="any" min="0" placeholder="Chưa đo" value="${Number.isFinite(val) ? val : ''}"></div>`;
   const b = (x, t) => `<button type="button" data-tri="${id}" data-x="${x}" aria-pressed="${(x === 'co' && val === true) || (x === 'khong' && val === false) || (x === 'chua' && val === undefined)}">${t}</button>`;
   return `<div class="kq" data-sign="${id}"><div><strong id="gl-${id}">${esc(s.ten)}</strong> ${src}<br>${note}</div><div class="tri" role="group" aria-labelledby="gl-${id}">${b('co', 'Có')}${b('khong', 'Không')}${b('chua', 'Chưa khai thác')}</div></div>`;
 }
@@ -741,7 +813,7 @@ function dgResult(dg){
 }
 function renderDanhgia(){
   const L = D.danh_gia || [];
-  if (!$('#dgr-' + (L[0] || {}).ma)) $('#v-danhgia').innerHTML = `<h2>Đánh giá ca</h2><div class="note" style="white-space:normal"><strong>Ca giả định, không nhập thông tin định danh người bệnh.</strong> Dữ liệu chỉ nằm trong trang này và mất khi đóng trang. Tuổi lấy từ ô Tuổi ở trên. Quy tắc chưa được thẩm định chuyên môn: chỉ dùng để học.</div>
+  if (!$('#dgr-' + (L[0] || {}).ma)) $('#v-danhgia').innerHTML = `<h2>Đánh giá ca</h2><div class="note" style="white-space:normal"><strong>Ca giả định, không nhập thông tin định danh người bệnh.</strong> Dữ liệu ca giữ trong tab này khi đổi bệnh, đóng tab hoặc bấm Ca mới là mất. Tuổi lấy từ ô Tuổi ở trên. Quy tắc chưa được thẩm định chuyên môn: chỉ dùng để học.</div>
     ${L.map(dg => `<section class="kg dg" aria-label="${esc(dg.ten)}"><h3>${esc(dg.ten)} <span class="stp">${linkCodes(dg.the_nguon)}</span></h3><p class="mut">${linkCodes(dg.mo_ta)}</p>
       ${dg.nhom_nhap.map(g => `<h4>${linkCodes(g.ten)}</h4>${g.dau_hieu.map(i => dgInput(dgSign(i))).join('')}`).join('')}
       <div class="dgr" id="dgr-${esc(dg.ma)}" aria-live="polite"></div></section>`).join('')}
@@ -749,23 +821,25 @@ function renderDanhgia(){
   L.forEach(dgResult);
 }
 $('#v-danhgia').addEventListener('click', e => {
-  if (e.target.closest('#dgnew')) { dgv = {}; $('#v-danhgia').innerHTML = ''; renderDanhgia(); return; }
+  if (e.target.closest('#dgnew')) { khamReset(); $('#v-danhgia').innerHTML = ''; renderDanhgia(); return; }
   const j = e.target.closest('button[data-jump]');
   if (j) { const el = document.querySelector(`#v-danhgia [data-sign="${j.dataset.jump}"]`); if (el) { el.scrollIntoView({block: 'center'}); (el.querySelector('input,button') || el).focus(); } return; }
   const t = e.target.closest('button[data-tri]'); if (!t) return;
   const id = t.dataset.tri, x = t.dataset.x;
   if (x === 'chua') delete dgv[id]; else dgv[id] = x === 'co';
+  caSet(id, dgv[id]);
   t.parentNode.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === t)));
   (D.danh_gia || []).forEach(dgResult);
 });
 $('#v-danhgia').addEventListener('input', e => {
   const i = e.target.closest('input[data-num]'); if (!i) return;
   const x = num(i.value); if (Number.isFinite(x) && x >= 0) dgv[i.dataset.num] = x; else delete dgv[i.dataset.num];
+  caSet(i.dataset.num, dgv[i.dataset.num]);
   (D.danh_gia || []).forEach(dgResult);
 });
 
 // --- Khám theo ca (giai đoạn 3): ô nhập lấy từ bảng dấu hiệu, nhóm theo quy tắc; kết luận do DengueRules trả về
-const kham = { v: {} };   // chỉ giữ trong bộ nhớ, đóng trang là mất
+const kham = { v: BID === 'dengue' ? caMo.v : {} };   // nằm trong hồ sơ ca dùng chung: giữ trong phiên của tab, đóng tab là mất
 const KHAM_GROUPS = [
   ['R-SOC', 'Bước 0. Sàng lọc sốc', 'Làm trước mọi bước khác.', ['S-CHENBETA']],
   ['R-NG01', 'Bước 1. Có nghi SXHD không (NG-01)', '', []],
@@ -826,7 +900,7 @@ function kbarOpen(on){ const kb = $('#kbar'); if (!kb) return; kb.setAttribute('
 function renderKham(){
   if (!$('#kres')) {
     const G = khamSigns();
-    $('#v-kham').innerHTML = `<h2>Khám theo ca</h2><div class="note" style="white-space:normal"><strong>Ca giả định, không nhập thông tin định danh người bệnh.</strong> Dữ liệu chỉ nằm trong trang này và mất khi đóng trang. Tuổi lấy từ ô Tuổi ở trên.</div>
+    $('#v-kham').innerHTML = `<h2>Khám theo ca</h2><div class="note" style="white-space:normal"><strong>Ca giả định, không nhập thông tin định danh người bệnh.</strong> Dữ liệu ca giữ trong tab này khi đổi bệnh, đóng tab hoặc bấm Ca mới là mất. Tuổi lấy từ ô Tuổi ở trên.</div>
     <div class="kgrid"><aside class="kside" aria-label="Kết luận"><button type="button" class="kbar" id="kbar" aria-expanded="false" aria-controls="kres"></button><div id="kres" aria-live="polite"></div></aside><div class="kmain">${G.map(g => `<section class="kg" aria-label="${esc(g.title)}"><h3>${esc(g.title)} <span class="stp">${linkCodes(((D.Decision_Rules || []).find(r => r.rule_id === g.rid) || {}).the_nguon || '')}</span></h3>${g.hint ? `<p class="mut">${esc(g.hint)}</p>` : ''}${g.signs.map(khamInput).join('')}</section>`).join('')}
     <p><button type="button" id="knew">Bắt đầu ca mới</button></p></div></div>`;
   } else {
@@ -834,10 +908,10 @@ function renderKham(){
   }
   khamResult();
 }
-function khamReset(){ kham.v = {}; dgv = {}; if (!$('#v-danhgia').hidden) renderDanhgia(); if ($('#kres')) { $('#v-kham').innerHTML = ''; } if (!$('#v-kham').hidden) renderKham(); }
+function khamReset(){ kham.v = {}; dgv = {}; caMo.san.length = 0; ca.v = {}; ca.so = {}; CA.ghi(ca); caInfo(); $('#v-danhgia').innerHTML = ''; if (!$('#v-danhgia').hidden) renderDanhgia(); if ($('#kres')) { $('#v-kham').innerHTML = ''; } if (!$('#v-kham').hidden) renderKham(); }
 $('#v-kham').addEventListener('click', e => {
   const t = e.target.closest('button[data-tri]');
-  if (t) { const id = t.dataset.tri, x = t.dataset.x; if (x === 'chua') delete kham.v[id]; else kham.v[id] = x === 'co';
+  if (t) { const id = t.dataset.tri, x = t.dataset.x; if (x === 'chua') delete kham.v[id]; else kham.v[id] = x === 'co'; caSet(id, kham.v[id]);
     t.parentElement.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === t))); renderKham(); return; }
   if (e.target.closest('#kbar')) { kbarOpen($('#kbar').getAttribute('aria-expanded') !== 'true'); return; }
   const j = e.target.closest('button[data-jump]');
@@ -847,6 +921,7 @@ $('#v-kham').addEventListener('click', e => {
 $('#v-kham').addEventListener('input', e => {
   const i = e.target.closest('input[data-num]'); if (!i) return;
   const x = num(i.value); if (Number.isFinite(x) && x >= 0) kham.v[i.dataset.num] = x; else delete kham.v[i.dataset.num];
+  caSet(i.dataset.num, kham.v[i.dataset.num]);
   renderKham();
 });
 // --- Mô phỏng ca bệnh (giai đoạn 4): ca giả lập theo mốc; mốc sau chỉ mở khi người học bấm, không theo đồng hồ
@@ -1041,7 +1116,8 @@ document.addEventListener('keydown', e => {
 // Đổi đối tượng hoặc tuổi: cập nhật số thẻ ở màn hình chọn phạm vi
 function learnRefresh(){ if (!$('#v-kiemtra').hidden && !quiz.qs) renderKiemtra(); if (!$('#v-ontap').hidden && !ot.q) renderOntap(); }
 const VIEWS = CFG.views;
-['tong','the','danhgia','kham','lieu','mophong','kiemtra','ontap','duyet','bang'].forEach(x => { if (!VIEWS.includes(x)) { $('#t-' + x).hidden = true; $('#v-' + x).hidden = true; } });
+const MOI_TAB = ['tong','the','danhgia','kham','dieutri','lieu','mophong','kiemtra','ontap','duyet','bang'];
+MOI_TAB.forEach(x => { if (!VIEWS.includes(x)) { $('#t-' + x).hidden = true; $('#v-' + x).hidden = true; } });
 document.querySelectorAll('#ptbox [data-in]').forEach(el => { el.hidden = !CFG.inputs.includes(el.dataset.in); });
 $('#h1').textContent = HOME ? 'Thẻ lâm sàng theo bệnh' : CFG.tieu_de;
 document.title = HOME ? 'Thẻ lâm sàng theo bệnh' : CFG.tieu_de;
@@ -1052,6 +1128,10 @@ if (BENH_LIST.length > 1) {
 }
 function show(v){
   $('#v-chon').hidden = true;
+  if (v !== 'tong') cheDo = cheDoCua(v);
+  const trong = CHE_DO.find(m => m[0] === cheDo)[2];
+  VIEWS.forEach(x => { $('#t-' + x).hidden = !(x === 'tong' || trong.includes(x)); });
+  modeBar();
   VIEWS.forEach(x => { $('#v-' + x).hidden = x !== v; $('#t-' + x).toggleAttribute('aria-current', x === v); if (x === v) $('#t-' + x).setAttribute('aria-current','page'); });
   centerIn($('#tabbar'), $('#t-' + v));
   if (v === 'lieu') renderLieu();
@@ -1063,18 +1143,19 @@ function show(v){
   if (v === 'ontap') renderOntap();
   if (v === 'duyet') renderDuyet();
   if (v === 'danhgia') renderDanhgia();
+  if (v === 'dieutri') renderDieutri();
 }
 const route = () => show(VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'tong');
 if (HOME) { // Trang chủ: chỉ hiện ô chọn bệnh
   ['#ptbox', '#who'].forEach(q => $(q).hidden = true);
-  document.querySelector('nav.tabs').hidden = true;
+  document.querySelector('nav.tabs').hidden = true; document.querySelector('nav.modes').hidden = true; $('#cainfo').hidden = true;
   $('#meta').textContent = `${BENH_LIST.length} bệnh. Mỗi thẻ ghi rõ trang tài liệu nguồn.`;
   $('#v-the').hidden = true;
 }
 window.addEventListener('hashchange', () => { if (HOME) location.reload(); else route(); });
 
-['age','wt','ht','sex'].forEach(id => $('#' + id).addEventListener('input', () => { if (id === 'age') { autoWho(); renderCards(); } if (!$('#v-lieu').hidden) renderLieu(); if (id === 'age' && !$('#v-kham').hidden) renderKham(); if (id === 'age' && !$('#v-danhgia').hidden) renderDanhgia(); }));
-$('#reset').addEventListener('click', () => { ['age','wt','ht'].forEach(id => $('#' + id).value = ''); $('#sex').value = ''; st.who.clear(); st.q=''; $('#q').value=''; st.hit=null; st.step=1; whoChips(); renderCards(); khamReset(); if (!$('#v-lieu').hidden) renderLieu(); });
+['age','wt','ht','sex'].forEach(id => $('#' + id).addEventListener('input', () => { CA.datNhan(ca, id, $('#' + id).value); if (id === 'age') { autoWho(); renderCards(); } ca.nhom[BID] = [...st.who]; CA.ghi(ca); if (!$('#v-dieutri').hidden) renderDieutri(); if (!$('#v-lieu').hidden) renderLieu(); if (id === 'age' && !$('#v-kham').hidden) renderKham(); if (id === 'age' && !$('#v-danhgia').hidden) renderDanhgia(); }));
+$('#reset').addEventListener('click', () => { CA.xoa(); ca = CA.rong(); ['age','wt','ht'].forEach(id => $('#' + id).value = ''); $('#sex').value = ''; st.who.clear(); st.q=''; $('#q').value=''; st.hit=null; st.step=1; whoChips(); renderCards(); khamReset(); if (!$('#v-lieu').hidden) renderLieu(); });
 
 // --- Nền sáng/tối: Theo máy → Sáng → Tối; lựa chọn lưu ở localStorage của trình duyệt
 {
@@ -1093,8 +1174,15 @@ $('#reset').addEventListener('click', () => { ['age','wt','ht'].forEach(id => $(
   paint();
 }
 $('#foot').textContent = HOME ? 'Công cụ hỗ trợ học tập và tra cứu, không thay quyết định lâm sàng. Mỗi thẻ ghi tài liệu nguồn và số trang.' : CFG.foot;
-whoChips(); renderCards();
+// Mở lại ca đang nhập (nếu có) trước khi vẽ trang
+if (!HOME) {
+  CA.NHAN.forEach(id => { if (ca.nhan[id] !== undefined && CFG.inputs.includes(id)) $('#' + id).value = ca.nhan[id]; });
+  (ca.nhom[BID] || []).filter(g => GROUPS.includes(g)).forEach(g => st.who.add(g));
+  autoWho();
+}
+whoChips(); renderCards(); caInfo();
 if (HOME) { renderChon(); $('#v-chon').hidden = false; } else route();
+{ const t = new URLSearchParams(location.search).get('the'); if (!HOME && t && byCode[t]) go(t); }   // link từ lối vào theo triệu chứng: mở thẳng một thẻ
 window.__D = D; window.__BENH = BENH; window.__evalF = evalF;
 }
 </script>

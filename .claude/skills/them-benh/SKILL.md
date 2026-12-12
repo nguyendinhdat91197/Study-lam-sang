@@ -47,3 +47,9 @@ Thẻ `Cần sửa`: sửa chữ theo ghi chú (vẫn bám tài liệu), đưa `
 
 ## Khi guideline có bản mới
 Không âm thầm sửa thẻ. So bản mới với bản cũ, liệt kê thẻ bị ảnh hưởng, sửa trên nhánh riêng (thẻ đổi chữ tự mất trạng thái thẩm định), chạy lại toàn bộ kiểm tra, báo chủ dự án danh sách thay đổi.
+
+## Liên quan tới Clinical Workspace
+
+- Thẻ module 09–12 chỉ hiện ở chế độ Điều trị sau khi bác sĩ thẩm định. Không tự đặt `trang_thai` là "Đã thẩm định".
+- Ô số trong `dau_hieu.json` muốn dùng chung giữa các bệnh phải có `khai_niem` và `don_vi` đúng với thư viện. Dấu hiệu Có/Không không dùng chung.
+- Lối vào theo triệu chứng đọc `thu-vien/chi_muc.json`; sau khi thêm bệnh, chạy `sh build/dung.sh` để lập lại chỉ mục và chạy `build/run_tests_ws.js`.
