@@ -133,6 +133,17 @@ select{height:auto;padding-block:11px}
   .kside.open #kres{display:block}
   .kgrid{padding-bottom:84px}
 }
+.qset{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:16px}.qset>div{flex:1 1 220px}.qset>div:last-child:has(button){flex:0 0 auto}
+.qbar{height:8px;background:var(--soft);margin-top:14px}.qbar i{display:block;height:100%;background:var(--red)}
+.qcard{border:2px solid var(--ink);padding:16px;margin-top:10px;display:flex;flex-direction:column;gap:6px}.qcard.inf{border-color:var(--red);background:var(--redbg)}.qcard .tag{align-self:flex-start}
+.qq{margin:0 0 6px;font-size:18px;line-height:1.5}
+.simopt .from{display:block;font-weight:400;font-size:14px;color:var(--mut);opacity:1;margin-top:4px}
+.qact{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+button.pri{background:var(--ink);color:var(--on)}button small{font-weight:600;opacity:.7}
+button:disabled{opacity:.45;cursor:default}
+.qrev{border-top:1px solid var(--line);padding:10px 0;display:flex;flex-direction:column;gap:6px}.qrev p{margin:0}
+.otst{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:2px solid var(--ink);margin-top:16px}.otst div{padding:12px;border-right:1px solid var(--line)}.otst div:last-child{border-right:0}.otst b{display:block;font-size:clamp(26px,4vw,40px);font-weight:800;font-stretch:112%;line-height:1}.otst span{font-size:13px;color:var(--mut);font-weight:600}
+@media(max-width:600px){.otst{grid-template-columns:repeat(2,minmax(0,1fr))}.otst div:nth-child(2){border-right:0}.otst div:nth-child(-n+2){border-bottom:1px solid var(--line)}.qq{font-size:17px}}
 [hidden]{display:none!important}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
@@ -383,6 +394,7 @@ function renderCards(){
     if (hid > 0) html += `<p class="mut">Đang ẩn ${hid} thẻ của đối tượng khác.</p>`;
   }
   $('#stepbox').innerHTML = html;
+  learnRefresh();
 }
 function go(code){
   const c = byCode[code]; if (!c) return;
@@ -554,7 +566,8 @@ function renderTong(){
   <div class="row"><span><a href="#bang">Nguồn tài liệu</a></span><span>Tài liệu gốc, quyết định đã chốt, quy tắc phân độ, ký hiệu nguồn.</span></div>
   <div class="row"><span><a href="#kham">Khám theo ca</a></span><span>Nhập dấu hiệu của một ca giả định, trang phân độ theo quy tắc và chỉ ra ô còn thiếu.</span></div>
   <div class="row"><span><a href="#mophong">Mô phỏng ca bệnh</a></span><span>Đi qua một ca giả lập theo từng mốc, chọn xử trí, xem đáp án theo thẻ và đối chiếu quy tắc.</span></div>
-  <div class="row"><span>Kiểm tra, Ôn tập</span><span>Làm ở các giai đoạn sau.</span></div>`;
+  <div class="row"><span><a href="#kiemtra">Kiểm tra</a></span><span>Trắc nghiệm sinh từ thẻ: đọc NẾU, chọn THÌ đúng; xem lại câu sai kèm nguồn.</span></div>
+  <div class="row"><span><a href="#ontap">Ôn tập</a></span><span>Thẻ ghi nhớ lặp lại ngắt quãng; tiến độ lưu trên máy người học.</span></div>`;
 }
 // --- Khám theo ca (giai đoạn 3): ô nhập lấy từ bảng dấu hiệu, nhóm theo quy tắc; kết luận do DengueRules trả về
 const kham = { v: {} };   // chỉ giữ trong bộ nhớ, đóng trang là mất
@@ -706,8 +719,132 @@ $('#v-mophong').addEventListener('click', e => {
   if (t.id === 'simredo') { sim.moc = 0; sim.chon = {}; renderMophong(); return; }
   if (t.id === 'simback') { sim.id = null; sim.moc = 0; sim.chon = {}; renderMophong(); }
 });
-const SOON = {kiemtra: ['Kiểm tra', 'Phân hệ này làm ở giai đoạn sau.'], ontap: ['Ôn tập', 'Phân hệ này làm ở giai đoạn sau.']};
-for (const [k, [t, m]] of Object.entries(SOON)) $('#v-' + k).innerHTML = `<h2>${esc(t)}</h2><p class="mut">${esc(m)}</p>`;
+// --- Kiểm tra (giai đoạn 5): trắc nghiệm sinh từ thẻ. Cho phần NẾU, chọn phần THÌ đúng; đáp án nhiễu là THÌ của thẻ khác.
+// Chỉ dùng chữ trong thẻ, không dùng thẻ [Suy ra]. Kết quả chỉ nằm trong bộ nhớ trang.
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const isInf = c => !!(c.nhan_suy_ra || c.nguon_loai === 'Suy ra');
+const same = x => norm(x).replace(/\s+/g, ' ').trim();
+const stepOpts = sel => `<option value="all"${sel === 'all' ? ' selected' : ''}>Tất cả 7 bước</option>` + steps.map(s => `<option value="${esc(s.buoc)}"${String(sel) === String(s.buoc) ? ' selected' : ''}>Bước ${esc(s.buoc)}. ${esc(s.ten_buoc)}</option>`).join('');
+const srcLine = c => `<span>Thẻ <button type="button" class="lk" data-go="${esc(c.ma_the)}">${esc(c.ma_the)}</button></span><span>Nguồn: <strong>${esc(c.nguon)}</strong></span>${c.trang_byt ? `<span>Trang BYT: <strong>${esc(c.trang_byt)}</strong></span>` : ''}`;
+const quiz = { step: 'all', n: '10', qs: null, i: 0, pick: {} };
+const quizPool = () => cards.filter(c => !isInf(c) && fits(c) && (quiz.step === 'all' || c.buoc == quiz.step));
+// Đáp án nhiễu bị loại khi: NẾU của thẻ đó trùng hoặc lồng với NẾU của câu hỏi, hoặc THÌ trùng/lồng với một đáp án đã có
+// (vd "Bình thường" nằm trong "Tưới máu bình thường"), để không có hai đáp án cùng đúng.
+const nest = (a, b) => a === b || a.includes(b) || b.includes(a);
+function quizItem(c){
+  const L = c.thi.length, N0 = same(c.neu), seen = [same(c.thi)], ds = [];
+  const near = list => shuffle(list).sort((a, b) => Math.abs(a.thi.length - L) - Math.abs(b.thi.length - L));
+  const base = cards.filter(o => o !== c && !isInf(o) && !nest(same(o.neu), N0));
+  for (const o of [...near(base.filter(o => o.buoc == c.buoc)), ...near(base.filter(o => o.buoc != c.buoc))]) {
+    const k = same(o.thi); if (seen.some(x => nest(x, k))) continue; seen.push(k); ds.push(o); if (ds.length === 3) break;
+  }
+  return {code: c.ma_the, opts: shuffle([c, ...ds]).map(o => o.ma_the)};
+}
+function quizStart(list){ quiz.qs = list.map(quizItem); quiz.i = 0; quiz.pick = {}; renderKiemtra(); }
+function renderKiemtra(){
+  const box = $('#v-kiemtra');
+  const head = `<h2>Kiểm tra</h2>`;
+  if (!quiz.qs) {
+    const pool = quizPool();
+    box.innerHTML = head + `<div class="note" style="white-space:normal"><strong>Câu hỏi sinh tự động từ thẻ:</strong> đọc phần NẾU, chọn phần THÌ đúng. Đáp án nhiễu là phần THÌ của thẻ khác. Đáp án là chữ trong thẻ, chưa thẩm định chuyên môn; không dùng thẻ [Suy ra]. Kết quả không lưu lại.</div>
+    <div class="qset"><div><label for="qz-step">Phạm vi</label><select id="qz-step">${stepOpts(quiz.step)}</select></div>
+    <div><label for="qz-n">Số câu</label><select id="qz-n">${['10','20','all'].map(v => `<option value="${v}"${quiz.n === v ? ' selected' : ''}>${v === 'all' ? 'Tất cả' : v + ' câu'}</option>`).join('')}</select></div>
+    <div><button type="button" id="qz-go"${pool.length ? '' : ' disabled'}>Bắt đầu</button></div></div>
+    <p class="mut">${pool.length ? `Có ${pool.length} thẻ dùng được${st.who.size ? ' cho đối tượng đang chọn' : ''}.` : 'Không có thẻ nào cho phạm vi và đối tượng đang chọn.'}</p>`;
+    return;
+  }
+  const N = quiz.qs.length;
+  if (quiz.i >= N) {
+    const wrong = quiz.qs.filter((q, i) => quiz.pick[i] !== q.code), ok = N - wrong.length;
+    box.innerHTML = head + `<div class="kres${ok < N / 2 ? ' sev' : ''}"><span class="k">Kết quả</span><div class="big">${ok}/${N} câu đúng</div></div>
+    ${wrong.length ? `<h3>Câu chưa đúng (${wrong.length})</h3>${wrong.map(q => { const c = byCode[q.code]; return `<div class="qrev"><p><span class="k">NẾU</span>${esc(c.neu)}</p><p><span class="k t">THÌ (theo thẻ)</span>${esc(c.thi)}</p><div class="src">${srcLine(c)}</div></div>`; }).join('')}` : '<p>Đúng hết. </p>'}
+    <div class="qact">${wrong.length ? `<button type="button" id="qz-redo">Làm lại câu sai</button><button type="button" id="qz-tolearn">Đưa ${wrong.length} thẻ sai vào Ôn tập</button>` : ''}<button type="button" id="qz-new">Bài mới</button></div><p class="mut" id="qz-msg" aria-live="polite"></p>`;
+    return;
+  }
+  const q = quiz.qs[quiz.i], c = byCode[q.code], p = quiz.pick[quiz.i], done = p !== undefined;
+  box.innerHTML = head + `<div class="qbar" role="progressbar" aria-valuemin="0" aria-valuemax="${N}" aria-valuenow="${quiz.i + 1}" aria-label="Tiến độ"><i style="width:${(quiz.i + (done ? 1 : 0)) / N * 100}%"></i></div>
+  <p class="stp">Câu ${quiz.i + 1}/${N} · Bước ${esc(c.buoc)}. ${esc(c.ten_buoc)}${c.doi_tuong && c.doi_tuong !== 'Tất cả' ? ` · ${esc(c.doi_tuong)}` : ''}</p>
+  <div class="qcard"><span class="k">NẾU</span><p class="qq">${esc(c.neu)}</p><span class="k t">Theo thẻ, THÌ gì?</span></div>
+  <div class="simopts" role="group" aria-label="Chọn đáp án">${q.opts.map((o, i) => { const cls = !done ? '' : o === q.code ? ' ok' : o === p ? ' bad' : ''; return `<button type="button" class="simopt${cls}" data-qpick="${esc(o)}"${done ? ' disabled' : ''}><b>${'ABCD'[i]}.</b> ${esc(byCode[o].thi)}${done && o === q.code ? ' <strong>✓ Đúng theo thẻ</strong>' : done && o === p ? ' <strong>✗ Bạn chọn</strong>' : ''}${done && o !== q.code ? `<small class="from">Đây là THÌ của thẻ ${esc(o)}, khi: ${esc(byCode[o].neu)}</small>` : ''}</button>`; }).join('')}</div>
+  ${done ? `<div class="simfb${p === q.code ? '' : ' bad'}" tabindex="-1"><strong>${p === q.code ? 'Đúng.' : 'Chưa đúng.'}</strong> <div class="src">${srcLine(c)}</div></div>
+  <p><button type="button" id="qz-next">${quiz.i + 1 < N ? 'Câu tiếp' : 'Xem kết quả'}</button></p>` : '<p class="mut">Phím tắt: A, B, C, D.</p>'}
+  <p><button type="button" class="lk" id="qz-quit">Dừng bài, về chọn phạm vi</button></p>`;
+}
+$('#v-kiemtra').addEventListener('change', e => { if (e.target.id === 'qz-step') { quiz.step = e.target.value; renderKiemtra(); } if (e.target.id === 'qz-n') quiz.n = e.target.value; });
+function quizPick(code){ if (!quiz.qs || quiz.i >= quiz.qs.length || quiz.pick[quiz.i] !== undefined) return; quiz.pick[quiz.i] = code; renderKiemtra(); $('#qz-next')?.focus(); }
+$('#v-kiemtra').addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t) return;
+  if (t.dataset.qpick) return quizPick(t.dataset.qpick);
+  if (t.id === 'qz-go') { const pool = shuffle(quizPool()); quizStart(quiz.n === 'all' ? pool : pool.slice(0, +quiz.n)); }
+  if (t.id === 'qz-next') { quiz.i++; renderKiemtra(); }
+  if (t.id === 'qz-redo') quizStart(shuffle(quiz.qs.filter((q, i) => quiz.pick[i] !== q.code).map(q => byCode[q.code])));
+  if (t.id === 'qz-new' || t.id === 'qz-quit') { quiz.qs = null; renderKiemtra(); }
+  if (t.id === 'qz-tolearn') { const S = otLoad(); for (const [i, q] of quiz.qs.entries()) if (quiz.pick[i] !== q.code) S[byCode[q.code].card_id] = {b: 0, d: Date.now()}; const ok = otSave(S); $('#qz-msg').textContent = ok ? 'Đã đưa vào Ôn tập: các thẻ này đến hạn ôn ngay.' : 'Trình duyệt không cho lưu, chưa đưa được vào Ôn tập.'; t.disabled = ok; }
+});
+
+// --- Ôn tập (giai đoạn 5): thẻ ghi nhớ lặp lại ngắt quãng. Mặt trước NẾU, mặt sau THÌ.
+// Tiến độ lưu ở localStorage của trình duyệt trên máy người học, không gửi đi đâu.
+const OT_KEY = 'dengue-ontap-v1', DAY = 864e5, GAP = [0, 1, 3, 7, 14, 30];   // ngày chờ theo hộp 0–5
+const otLoad = () => { try { return JSON.parse(localStorage.getItem(OT_KEY)) || {}; } catch (e) { return {}; } };
+const otSave = S => { try { localStorage.setItem(OT_KEY, JSON.stringify(S)); return true; } catch (e) { return false; } };
+const ot = { step: 'all', q: null, i: 0, flip: false, n: 0, again: new Set() };
+const otList = () => cards.filter(c => fits(c) && (ot.step === 'all' || c.buoc == ot.step));
+function otStats(){
+  const S = otLoad(), now = Date.now(), L = otList();
+  return {L, due: L.filter(c => S[c.card_id] && S[c.card_id].d <= now), fresh: L.filter(c => !S[c.card_id]), known: L.filter(c => S[c.card_id] && S[c.card_id].b >= 4)};
+}
+function renderOntap(){
+  const box = $('#v-ontap'), head = `<h2>Ôn tập</h2>`;
+  if (!ot.q) {
+    const s = otStats(), plan = s.due.length + Math.min(10, s.fresh.length);
+    box.innerHTML = head + `<div class="note" style="white-space:normal"><strong>Thẻ ghi nhớ lặp lại ngắt quãng.</strong> Đọc NẾU, tự nhớ THÌ rồi lật thẻ. Nhớ thì thẻ quay lại sau 1, 3, 7, 14, rồi 30 ngày; chưa nhớ thì gặp lại ngay trong lượt. Tiến độ lưu trên trình duyệt của máy này, không gửi đi đâu.</div>
+    <div class="qset"><div><label for="ot-step">Phạm vi</label><select id="ot-step">${stepOpts(ot.step)}</select></div></div>
+    <div class="otst"><div><b>${s.due.length}</b><span>Đến hạn ôn</span></div><div><b>${s.fresh.length}</b><span>Chưa học</span></div><div><b>${s.known.length}</b><span>Đã thuộc</span></div><div><b>${s.L.length}</b><span>Thẻ trong phạm vi</span></div></div>
+    <p class="qact"><button type="button" id="ot-go"${plan ? '' : ' disabled'}>${plan ? `Bắt đầu lượt ôn (${plan} thẻ)` : 'Hôm nay đã ôn hết'}</button>${s.L.length && !plan ? `<button type="button" id="ot-extra">Ôn thêm 10 thẻ bất kỳ</button>` : ''}</p>
+    <p class="mut">Mỗi lượt gồm thẻ đến hạn và tối đa 10 thẻ mới, theo thứ tự các bước.${st.who.size ? ' Đang lọc theo đối tượng đã chọn ở đầu trang.' : ''}</p>
+    <p><button type="button" class="lk" id="ot-clear">Xóa toàn bộ tiến độ ôn tập trên máy này</button></p>`;
+    return;
+  }
+  if (ot.i >= ot.q.length) {
+    const s = otStats();
+    box.innerHTML = head + `<div class="kres"><span class="k">Xong lượt</span><div class="big">Đã ôn ${ot.n} lượt thẻ</div></div><p>Còn đến hạn: ${s.due.length} · Chưa học: ${s.fresh.length} · Đã thuộc: ${s.known.length}/${s.L.length}</p><p><button type="button" id="ot-home">Về trang Ôn tập</button></p>`;
+    return;
+  }
+  const c = ot.q[ot.i], inf = isInf(c);
+  box.innerHTML = head + `<div class="qbar" role="progressbar" aria-valuemin="0" aria-valuemax="${ot.q.length}" aria-valuenow="${ot.i}" aria-label="Tiến độ"><i style="width:${ot.i / ot.q.length * 100}%"></i></div>
+  <p class="stp">Thẻ ${ot.i + 1}/${ot.q.length} · Bước ${esc(c.buoc)}. ${esc(c.ten_buoc)}${c.doi_tuong && c.doi_tuong !== 'Tất cả' ? ` · ${esc(c.doi_tuong)}` : ''}</p>
+  <div class="qcard${inf ? ' inf' : ''}">${inf ? `<span class="tag f">${esc(c.nhan_suy_ra || '[Suy ra]')}</span>` : ''}<span class="k">NẾU</span><p class="qq">${esc(c.neu)}</p>
+  ${ot.flip ? `<span class="k t">THÌ</span><p class="qq">${esc(c.thi)}</p><div class="src">${srcLine(c)}</div>` : ''}</div>
+  ${ot.flip ? `<div class="qact"><button type="button" id="ot-no">Chưa nhớ <small>(1)</small></button><button type="button" id="ot-yes" class="pri">Nhớ <small>(2)</small></button></div>` : `<div class="qact"><button type="button" id="ot-flip" class="pri">Lật thẻ <small>(phím cách)</small></button></div>`}
+  <p><button type="button" class="lk" id="ot-quit">Dừng lượt, về trang Ôn tập</button></p>`;
+}
+function otRate(okk){
+  const c = ot.q[ot.i], S = otLoad(), cur = S[c.card_id] || {b: 0}, now = Date.now();
+  if (okk) { const b = ot.again.has(c.card_id) ? 1 : Math.min(5, cur.b + 1); S[c.card_id] = {b, d: now + GAP[b] * DAY}; }
+  else { S[c.card_id] = {b: 0, d: now}; ot.again.add(c.card_id); if (ot.q.indexOf(c, ot.i + 1) < 0) ot.q.push(c); }
+  otSave(S); ot.n++; ot.i++; ot.flip = false; renderOntap(); ($('#ot-flip') || $('#ot-home'))?.focus();
+}
+$('#v-ontap').addEventListener('change', e => { if (e.target.id === 'ot-step') { ot.step = e.target.value; renderOntap(); } });
+$('#v-ontap').addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t) return;
+  if (t.id === 'ot-go') { const s = otStats(); ot.q = [...shuffle(s.due), ...s.fresh.slice(0, 10)]; ot.i = 0; ot.n = 0; ot.flip = false; ot.again = new Set(); renderOntap(); $('#ot-flip')?.focus(); }
+  if (t.id === 'ot-extra') { ot.q = shuffle(otList()).slice(0, 10); ot.i = 0; ot.n = 0; ot.flip = false; ot.again = new Set(); renderOntap(); $('#ot-flip')?.focus(); }
+  if (t.id === 'ot-flip') { ot.flip = true; renderOntap(); $('#ot-yes')?.focus(); }
+  if (t.id === 'ot-yes') otRate(true);
+  if (t.id === 'ot-no') otRate(false);
+  if (t.id === 'ot-quit' || t.id === 'ot-home') { ot.q = null; renderOntap(); }
+  if (t.id === 'ot-clear' && confirm('Xóa toàn bộ tiến độ ôn tập lưu trên trình duyệt này?')) { try { localStorage.removeItem(OT_KEY); } catch (er) {} renderOntap(); }
+});
+document.addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input,select,textarea')) return;
+  if (!$('#v-kiemtra').hidden && quiz.qs && quiz.i < quiz.qs.length) { const k = 'abcd'.indexOf(e.key.toLowerCase()); const o = quiz.qs[quiz.i].opts[k]; if (k >= 0 && o) { e.preventDefault(); quizPick(o); } }
+  if (!$('#v-ontap').hidden && ot.q && ot.i < ot.q.length) {
+    if (!ot.flip && e.key === ' ') { e.preventDefault(); ot.flip = true; renderOntap(); $('#ot-yes')?.focus(); }
+    else if (ot.flip && (e.key === '1' || e.key === '2')) { e.preventDefault(); otRate(e.key === '2'); }
+  }
+});
+// Đổi đối tượng hoặc tuổi: cập nhật số thẻ ở màn hình chọn phạm vi
+function learnRefresh(){ if (!$('#v-kiemtra').hidden && !quiz.qs) renderKiemtra(); if (!$('#v-ontap').hidden && !ot.q) renderOntap(); }
 const VIEWS = ['tong','the','kham','lieu','mophong','kiemtra','ontap','bang'];
 function show(v){
   VIEWS.forEach(x => { $('#v-' + x).hidden = x !== v; $('#t-' + x).toggleAttribute('aria-current', x === v); if (x === v) $('#t-' + x).setAttribute('aria-current','page'); });
@@ -717,6 +854,8 @@ function show(v){
   if (v === 'tong') renderTong();
   if (v === 'kham') renderKham();
   if (v === 'mophong') renderMophong();
+  if (v === 'kiemtra') renderKiemtra();
+  if (v === 'ontap') renderOntap();
 }
 const route = () => show(VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'tong');
 window.addEventListener('hashchange', route);

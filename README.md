@@ -17,6 +17,7 @@ Công cụ tra cứu và học hướng dẫn chẩn đoán, điều trị sốt
 | `build/finalize.py` | Ghi kết quả kiểm thử vào gói và nhúng gói vào trang. |
 | `build/build.sh` | Chạy ba bước trên theo thứ tự. |
 | `build/cap-nhat-trang.sh` | Chạy `build.sh` rồi chép trang và gói mới ra gốc repo. |
+| `build/dung-lai-giao-dien.sh` | Dựng lại trang từ `data/pack.json` khi chỉ sửa giao diện (không cần file Excel), vẫn chạy toàn bộ ca kiểm thử. |
 | `build/seeds/` | Dữ liệu đã dùng để tạo các tab quy tắc, ca kiểm thử và ca mô phỏng trong bảng thẻ. Chỉ để tham khảo, bước dựng trang không đọc các file này. |
 
 Dữ liệu gốc nằm ở bảng Google Sheets "Dengue – bảng thẻ lâm sàng (QĐ 3848/QĐ-BYT)" của chủ dự án (tab `the` là 72 thẻ, cùng các tab thuốc, dịch truyền, quyết định, quy tắc phân độ, ca kiểm thử…). Bảng để riêng tư, người khác cần được chia sẻ mới mở được.
@@ -24,7 +25,7 @@ Dữ liệu gốc nằm ở bảng Google Sheets "Dengue – bảng thẻ lâm s
 ## Sửa nội dung thẻ hay sửa giao diện?
 
 - **Nội dung lâm sàng** (thẻ, liều, ngưỡng, quy tắc): sửa trong Google Sheets, rồi dựng lại trang như mục dưới. Không sửa thẳng `data/pack.json` hay `index.html`.
-- **Giao diện và logic**: sửa `build/template.html`, rồi dựng lại trang.
+- **Giao diện và logic**: sửa `build/template.html`, rồi dựng lại trang. Nếu không đổi nội dung thẻ, chạy `sh build/dung-lai-giao-dien.sh` là đủ.
 
 ## Dựng lại trang
 
@@ -60,3 +61,4 @@ Khi giao việc cho tác tử trong Antigravity, nên dặn: chỉ sửa `build/
 - Nội dung suy luận phải gắn nhãn [Suy ra].
 - Chỉ chủ dự án được đánh dấu một thẻ là "Đã thẩm định".
 - Tiến độ học của người dùng lưu trên máy của chính họ, trang không gửi dữ liệu đi đâu.
+- Kiểm tra và Ôn tập chỉ dùng chữ có sẵn trong thẻ (NẾU, THÌ, nguồn). Kiểm tra không dùng thẻ [Suy ra]; Ôn tập có dùng và hiện rõ nhãn. Tiến độ Ôn tập lưu ở localStorage của trình duyệt, khóa `dengue-ontap-v1`.
