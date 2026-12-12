@@ -1,0 +1,3 @@
+﻿ma_the,buoc,ten_buoc,doi_tuong,neu,thi,the_lien_quan,nguon,trang,nguon_loai,trang_thai,doi_chieu_mat,tham_dinh_nguoi,tham_dinh_ngay,ghi_chu_duyet
+CD-01,1,"<Tên bước 1, vd Chẩn đoán>",Tất cả,"<VÍ DỤ: điều kiện lâm sàng, chép sát tài liệu>","<VÍ DỤ: việc cần làm, chép sát tài liệu, giữ nguyên mọi con số>",DT-01,[NHAN tr.10],tr.10,NHAN,Nháp chờ duyệt,,,,
+DT-01,2,"<Tên bước 2, vd Điều trị>",Người lớn,<VÍ DỤ: người lớn có tình trạng X>,<VÍ DỤ: xử trí Y>,,[NHAN tr.12],tr.12,NHAN,Nháp chờ duyệt,<Để trống nếu máy so được số; ghi 'Hình N (tr.X): ...' nếu số nằm trong hình>,,,

@@ -2,14 +2,15 @@
 
 Bộ thẻ NẾU → THÌ soạn từ **Sổ tay hướng dẫn quản lý và dự phòng hen, cập nhật 2025** của Sáng kiến Toàn cầu về Hen (GINA), bản tiếng Việt (người dịch GS.TSKH.BS. Dương Quý Sỹ). Toàn văn báo cáo GINA 2025: ginasthma.org/reports.
 
-> **Trạng thái: Nháp chờ duyệt.** Chưa được thẩm định chuyên môn, chưa hiển thị trên trang. File PDF nguồn không nằm trong repo (tài liệu có bản quyền).
+> **Trạng thái: Nháp chờ duyệt.** Chưa được thẩm định chuyên môn. Xem trên trang tại `?benh=hen#tong`; bác sĩ duyệt tại `?benh=hen#duyet`. File PDF nguồn không nằm trong repo (tài liệu có bản quyền).
 
 ## Nội dung
 
 | File | Nội dung |
 |---|---|
 | `the.json` | Gói dữ liệu: nguồn, 7 bước, 100 thẻ, bảng liều ICS hằng ngày (Bảng 6). |
-| `the.csv` | Cùng 100 thẻ, mở được bằng Excel hoặc nhập vào Google Sheets (cột giống tab `the` của bảng Dengue). |
+| `the.csv` | Cùng 100 thẻ, mở được bằng Excel hoặc nhập vào Google Sheets. Được xuất lại tự động từ `the.json`, không sửa tay. |
+| `lich_su_duyet.csv` | (Có sau lần duyệt đầu) Lịch sử mọi ý kiến đã áp vào dữ liệu. |
 
 | Bước | Mã | Số thẻ |
 |---|---|---|

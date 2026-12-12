@@ -1,0 +1,80 @@
+{
+ "_nguon": {
+  "ten": "<Tên đầy đủ tài liệu nguồn, đúng như bìa>",
+  "to_chuc": "<Tổ chức ban hành>",
+  "ban": "<Phiên bản, năm, người dịch nếu có>",
+  "quy_uoc_trang": "[<NHÃN> tr.X] là trang PDF X của tài liệu",
+  "toan_van": "<Nơi tải toàn văn, ví dụ trang web chính thức>",
+  "luu_y": "<Giới hạn của tài liệu, ghi kèm trang>"
+ },
+ "benh": {
+  "ma": "<mã ngắn không dấu, vd copd>",
+  "ten": "<Tên bệnh>",
+  "pham_vi": "<Đối tượng tài liệu áp dụng, ghi kèm trang>"
+ },
+ "cau_hinh": {
+  "tieu_de": "Thẻ <tên bệnh> (<nguồn ngắn>)",
+  "nguon_ngan": "<Nguồn ngắn, vd GOLD 2025>",
+  "nhan_trang": "Trang <NHÃN>",
+  "dong_nguon": "Theo <nguồn ngắn>",
+  "nhom_doi_tuong": [
+   "Người lớn",
+   "Trẻ em"
+  ],
+  "quy_tac_tuoi": [
+   {
+    "nhom": "Người lớn",
+    "tu": 18,
+    "nguon": "<Bảng/Hình [NHÃN tr.X] nêu mốc 18 tuổi>"
+   },
+   {
+    "nhom": "Trẻ em",
+    "duoi": 18,
+    "nguon": "<[NHÃN tr.X]>"
+   }
+  ],
+  "chan_trang": "Công cụ hỗ trợ học tập và tra cứu, không thay quyết định lâm sàng. Thẻ tóm tắt từ <nguồn>, ghi trang PDF."
+ },
+ "buoc": [
+  {
+   "buoc": 1,
+   "ten_buoc": "<Tên bước 1, vd Chẩn đoán>",
+   "ghi_chu": "<Tóm tắt 1–3 câu của bước, có [NHÃN tr.X]>"
+  },
+  {
+   "buoc": 2,
+   "ten_buoc": "<Tên bước 2, vd Điều trị>",
+   "ghi_chu": "<Tóm tắt bước 2 [NHÃN tr.X]>"
+  }
+ ],
+ "the": [
+  {
+   "ma_the": "CD-01",
+   "buoc": 1,
+   "ten_buoc": "<Tên bước 1, vd Chẩn đoán>",
+   "doi_tuong": "Tất cả",
+   "neu": "<VÍ DỤ: điều kiện lâm sàng, chép sát tài liệu>",
+   "thi": "<VÍ DỤ: việc cần làm, chép sát tài liệu, giữ nguyên mọi con số>",
+   "the_lien_quan": "DT-01",
+   "nguon": "[NHAN tr.10]",
+   "trang": "tr.10",
+   "nguon_loai": "NHAN",
+   "trang_thai": "Nháp chờ duyệt",
+   "doi_chieu_mat": ""
+  },
+  {
+   "ma_the": "DT-01",
+   "buoc": 2,
+   "ten_buoc": "<Tên bước 2, vd Điều trị>",
+   "doi_tuong": "Người lớn",
+   "neu": "<VÍ DỤ: người lớn có tình trạng X>",
+   "thi": "<VÍ DỤ: xử trí Y>",
+   "the_lien_quan": "",
+   "nguon": "[NHAN tr.12]",
+   "trang": "tr.12",
+   "nguon_loai": "NHAN",
+   "trang_thai": "Nháp chờ duyệt",
+   "doi_chieu_mat": "<Để trống nếu máy so được số; ghi 'Hình N (tr.X): ...' nếu số nằm trong hình>"
+  }
+ ]
+}

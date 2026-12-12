@@ -1,12 +1,17 @@
-"""Nhúng các bộ thẻ bệnh khác (benh/*/the.json) vào trang đã dựng.
+"""Nhúng các bộ thẻ bệnh khác (benh/*/the.json, trừ thư mục bắt đầu bằng _) vào trang đã dựng.
+Mỗi thẻ được gắn ma_noi_dung (dấu vân tay chữ thẻ) để tab Duyệt thẻ ghi kèm ý kiến.
 Thay chỗ giữ /*__BENH__*/{} bằng {mã bệnh: bộ thẻ}. Sửa tại chỗ từng tệp HTML được truyền vào.
 Cách dùng: python3 build/nhung_benh.py <trang.html> [<trang2.html> ...]"""
 import glob, json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from benh_chung import ma_noi_dung
 
 goc = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'benh')
 benh = {}
 for f in sorted(glob.glob(os.path.join(goc, '*', 'the.json'))):
+    if os.path.basename(os.path.dirname(f)).startswith('_'): continue   # benh/_mau: thư mục mẫu, không đưa lên trang
     p = json.load(open(f, encoding='utf-8'))
+    for c in p['the']: c['ma_noi_dung'] = ma_noi_dung(c)
     benh[p['benh']['ma']] = p
 js = json.dumps(benh, ensure_ascii=False).replace('</', '<\\/')
 for h in sys.argv[1:]:
