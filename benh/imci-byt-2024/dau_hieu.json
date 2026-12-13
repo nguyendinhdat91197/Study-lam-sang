@@ -583,5 +583,257 @@
   "the_nguon": "PDD-12",
   "ghi_chu": null,
   "khai_niem": null
+ },
+ {
+  "sign_id": "SS-BOBU",
+  "ten": "Bỏ bú hoặc bú kém",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-01; PSS-02",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-COGIAT",
+  "ten": "Co giật",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-01; PSS-02",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-NHIPTHO",
+  "ten": "Nhịp thở đếm trong một phút (trẻ nằm yên)",
+  "kieu": "so",
+  "don_vi": "lần/phút",
+  "the_nguon": "PSS-01; PSS-02",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-RUTLOM",
+  "ten": "Rút lõm lồng ngực nặng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-01; PSS-02",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-NHIET",
+  "ten": "Nhiệt độ nách",
+  "kieu": "so",
+  "don_vi": "°C",
+  "the_nguon": "PSS-01; PSS-02",
+  "ghi_chu": "Đã nhập nhiệt độ nách thì máy dùng số đo, không dùng hai ô sờ bên dưới.",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-SOSOT",
+  "ten": "Sờ thấy sốt (dùng khi chưa đo được nhiệt độ nách)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-01",
+  "ghi_chu": "Chỉ được dùng khi ô nhiệt độ nách để trống.",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-SOLANH",
+  "ten": "Sờ thấy hạ thân nhiệt (dùng khi chưa đo được nhiệt độ nách)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-01",
+  "ghi_chu": "Chỉ được dùng khi ô nhiệt độ nách để trống.",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-CUDONG",
+  "ten": "Chỉ cử động khi bị kích thích hoặc không cử động một chút nào",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-01; PSS-02; PSS-20",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-VD",
+  "ten": "Trẻ có vàng da (mắt hoặc da vàng)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-06",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-VDGIO",
+  "ten": "Tuổi của trẻ lúc vàng da bắt đầu xuất hiện",
+  "kieu": "so",
+  "don_vi": "giờ tuổi",
+  "the_nguon": "PSS-06; PSS-07; PSS-09",
+  "ghi_chu": "Bản in ghi “trước 48 giờ tuổi” và “sau 48 giờ tuổi”; đúng 48 giờ không thuộc ô nào, máy không kết luận.",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-VDCHI",
+  "ten": "Vàng ở cẳng tay hoặc cẳng chân hoặc lòng bàn tay hoặc gan bàn chân",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-06; PSS-07; PSS-09",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-RONLAN",
+  "ten": "Tấy đỏ lan rộng vùng quanh rốn",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-13; PSS-14",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-RON",
+  "ten": "Rốn đỏ hoặc chảy mủ",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-13; PSS-16",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-MUNNHIEU",
+  "ten": "Nhiều mụn mủ hoặc mụn mủ nhiễm khuẩn nặng trên da",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-13; PSS-14",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-MUN",
+  "ten": "Mụn mủ ở da",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-13; PSS-16",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-MATNANG",
+  "ten": "Chảy mủ mắt nhiều hoặc mắt sưng đỏ lan rộng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-13; PSS-14",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-MAT",
+  "ten": "Mắt có ít dử/mủ mắt và không sưng đỏ",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-13; PSS-16",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-MIENG",
+  "ten": "Vết loét hoặc vết trắng trong miệng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-13; PSS-16",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-TC",
+  "ten": "Trẻ bị tiêu chảy",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-20",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-VATVA",
+  "ten": "Vật vã, kích thích",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-20; PSS-23",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-MATTRUNG",
+  "ten": "Mắt trũng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-20; PSS-21; PSS-23",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-NEPRAT",
+  "ten": "Nếp véo da bụng mất rất chậm (trên 2 giây)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-20; PSS-21",
+  "ghi_chu": "Ô “mất chậm” chọn riêng; máy không tự coi mất rất chậm là mất chậm.",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-NEPCHAM",
+  "ten": "Nếp véo da bụng mất chậm",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-20; PSS-23",
+  "ghi_chu": "Ô CÓ MẤT NƯỚC trong bản in [PĐ tr.27] ghi “Nếu véo da mất chậm”, đọc là “Nếp”.",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-BU8",
+  "ten": "Bú mẹ dưới 8 lần trong 24 giờ",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-27; PSS-29",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-ANKHAC",
+  "ten": "Dùng các thức ăn hoặc nước uống khác",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-27; PSS-29",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-NGAMKEM",
+  "ten": "Ngậm bắt vú kém",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-28; PSS-29",
+  "ghi_chu": "Ngậm bắt vú tốt phải có tất cả các dấu hiệu: nhìn thấy quầng vú phía trên nhiều hơn phía dưới; miệng mở rộng; môi dưới hướng ra ngoài; cằm chạm vào vú (PSS-28). Người dùng tự chọn, máy không tự suy.",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-BUKHQ",
+  "ten": "Bú không hiệu quả",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-28; PSS-29",
+  "ghi_chu": "Bú có hiệu quả: mút chậm sâu, thỉnh thoảng nghỉ (PSS-28).",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "SS-NHECAN",
+  "ten": "Nhẹ cân so với tuổi",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSS-27; PSS-29",
+  "ghi_chu": "Người dùng tự tra biểu đồ cân nặng theo tuổi rồi chọn; máy không tự tính.",
+  "khai_niem": null
  }
 ]

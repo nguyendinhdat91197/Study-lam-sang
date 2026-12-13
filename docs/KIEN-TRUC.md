@@ -87,7 +87,7 @@ Một lệnh dựng duy nhất: `sh build/dung.sh`.
 
 ## 6. Rủi ro đã biết
 
-- **Mở rộng bộ máy quy tắc cho IMCI.** Dòng quy tắc có thêm `phu_dinh` (phủ định; chưa khai thác vẫn là chưa biết) và mốc tuổi `thang_tu`/`thang_duoi`/`thang_den` (chưa nhập tuổi thì chưa kết luận). Bảng đánh giá có thêm `tuoi_thang` (giới hạn tuổi của bảng) và `mo_khi` (chỉ mở khi có triệu chứng chính). `build/kiem_tra_benh.py` bắt mốc tuổi phải có trong chữ thẻ nguồn. Các điểm bản in IMCI chưa rõ: xem `benh/imci-byt-2024/README.md`.
+- **Mở rộng bộ máy quy tắc cho IMCI.** Dòng quy tắc có thêm `phu_dinh` (phủ định; chưa khai thác vẫn là chưa biết) và mốc tuổi `thang_tu`/`thang_duoi`/`thang_den` (chưa nhập tuổi thì chưa kết luận). Bảng đánh giá có thêm `tuoi_thang` (giới hạn tuổi của bảng) và `mo_khi` (chỉ mở khi có triệu chứng chính). `build/kiem_tra_benh.py` bắt mốc tuổi phải có trong chữ thẻ nguồn. Giai đoạn 3 thêm kiểu nhóm `UU_TIEN` (lấy phần tử đầu tiên đã có dữ liệu, vd số đo nhiệt độ trước, sờ sau) và `tuoi_thang.can_tuoi` (bảng chưa có tuổi thì không kết luận); tab Đánh giá ca ẩn bảng của nhóm tuổi khác khi đã nhập tuổi. Các điểm bản in IMCI chưa rõ: xem `benh/imci-byt-2024/README.md`.
 
 - **Chưa có thẩm định chuyên môn.** Module, liên kết thư viện và mọi chữ thẻ đều do người soạn làm. Chốt chặn: nhãn "chưa thẩm định" trên trang, tab Duyệt thẻ, dấu vân tay chữ thẻ.
 - **Gán module là phán đoán sắp xếp.** Một thẻ có thể thuộc hai module (vd dấu hiệu sốc vừa là khám, vừa là sàng lọc nguy hiểm); hiện mỗi thẻ một module chính.

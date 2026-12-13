@@ -56,7 +56,7 @@ if any(k in pack for k in ['dau_hieu', 'quy_tac', 'danh_gia', 'ca_kiem_thu']):
     QT = pack.get('quy_tac', []); rid = {r.get('rule_id') for r in QT}
     for n, r in enumerate(QT, 1):
         w = f'quy_tac dòng {n} ({r.get("rule_id")})'
-        if r.get('kieu_nhom') not in ('ANY', 'ALL', 'ATLEAST2', 'DEM'): err.append(f'{w}: kiểu nhóm không hợp lệ')
+        if r.get('kieu_nhom') not in ('ANY', 'ALL', 'ATLEAST2', 'DEM', 'UU_TIEN'): err.append(f'{w}: kiểu nhóm không hợp lệ')
         if r.get('phan_tu') not in S and r.get('phan_tu') not in rid: err.append(f'{w}: phần tử {r.get("phan_tu")} không có trong dau_hieu hay quy_tac')
         srcs = refs(r.get('the_nguon'))
         if not srcs: err.append(f'{w}: thiếu thẻ nguồn')

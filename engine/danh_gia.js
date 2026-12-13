@@ -5,7 +5,7 @@
 // - Kết luận mức nhẹ hơn khi mức nặng hơn còn thiếu dữ liệu thì kèm cảnh báo "chưa loại trừ" và danh sách ô còn thiếu.
 // - Không mức nào Có mà còn ô thiếu thì trả "Chưa đủ dữ liệu", không suy ra Không.
 // - Tuổi ngoài phạm vi tài liệu (cau_hinh.pham_vi_tuoi) thì không kết luận.
-// - Bảng có mốc tuổi riêng (tuoi_thang) không dùng cho trẻ ngoài mốc. Bảng có điều kiện mở (mo_khi, ví dụ "trẻ có ho hoặc khó thở"):
+// - Bảng có mốc tuổi riêng (tuoi_thang) không dùng cho trẻ ngoài mốc; bảng có tuoi_thang.can_tuoi thì chưa nhập tuổi là chưa kết luận. Bảng có điều kiện mở (mo_khi, ví dụ "trẻ có ho hoặc khó thở"):
 //   chưa hỏi thì chưa phân loại, trả lời Không thì báo không áp dụng; không bao giờ tự xếp trẻ vào mức nhẹ nhất khi chưa hỏi triệu chứng.
 window.ClinicalAssess = (() => {
   const {make, uniq} = window.ClinicalRules;
@@ -42,6 +42,7 @@ window.ClinicalAssess = (() => {
     }
     if (pv && A === null) out.ghi_chu.push('Chưa nhập tuổi. ' + pv.thong_bao);
     const thang = A === null ? null : Math.round(A * 1200) / 100, tt = dg.tuoi_thang;
+    if (tt && tt.can_tuoi && thang === null) { out.ket = 'can_tuoi'; out.muc = 'Cần nhập tuổi: bảng này chỉ dùng cho một nhóm tuổi'; out.can_kham = [{dau_hieu: '__tuoi', ten: 'Tuổi (nhập ở đầu trang)', ghi_chu: ''}]; out.ghi_chu.push(tt.thong_bao); return out; }
     if (tt && thang !== null && ((tt.tu != null && thang < tt.tu) || (tt.duoi != null && thang >= tt.duoi))) { out.ket = 'ngoai_nhom'; out.muc = 'Bảng này không dùng cho tuổi đã nhập'; out.ghi_chu.push(tt.thong_bao); return out; }
     const E = make(S, pack.quy_tac || [], {...(inp.v || {})}, {thang});
     if (dg.mo_khi) {

@@ -1023,5 +1023,435 @@
     }
    ]
   }
+ },
+ {
+  "ma": "S1",
+  "ten": "S1. Trẻ dưới 2 tháng: kiểm tra bệnh nặng",
+  "mo_ta": "Kiểm tra ở mọi trẻ bệnh từ 0 đến 2 tháng tuổi (PSS-01). Có bất kỳ dấu hiệu nào là báo ngay, không chờ các ô khác. Nhiệt độ: có số đo nách thì dùng số đo; chưa đo mới dùng ô sờ.",
+  "the_nguon": "PSS-01; PSS-02; PSS-04",
+  "tuoi_thang": {
+   "duoi": 2,
+   "can_tuoi": true,
+   "thong_bao": "Bảng này của phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26], chỉ dùng cho trẻ dưới 2 tháng. Trẻ từ 2 tháng dùng các bảng của phần trẻ từ 2 tháng đến 5 tuổi. Trẻ tròn 2 tháng: bản in không nói rõ thuộc nhóm nào (QT-02); trang đang dùng bảng của trẻ 2 tháng–5 tuổi, bác sĩ cân nhắc."
+  },
+  "nhom_nhap": [
+   {
+    "ten": "Hỏi (PSS-01)",
+    "dau_hieu": [
+     "SS-BOBU",
+     "SS-COGIAT"
+    ]
+   },
+   {
+    "ten": "Khám (PSS-01)",
+    "dau_hieu": [
+     "SS-NHIPTHO",
+     "SS-RUTLOM",
+     "SS-NHIET",
+     "SS-SOSOT",
+     "SS-SOLANH",
+     "SS-CUDONG"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-S1-NANG",
+    "ten": "BỆNH NẶNG",
+    "the": "PSS-02",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSS-03"
+      ]
+     },
+     {
+      "ten": "Kháng sinh tiêm bắp liều đầu",
+      "the": [
+       "PSS-35",
+       "PSS-36",
+       "PSS-37"
+      ]
+     },
+     {
+      "ten": "Phòng hạ đường huyết, giữ ấm khi chuyển",
+      "the": [
+       "PSS-38",
+       "PSS-39"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "CHƯA CÓ DẤU HIỆU BỆNH NẶNG",
+   "the": "PSS-04",
+   "xu_tri": [
+    {
+     "ten": "Điều trị theo phân loại",
+     "the": [
+      "PSS-05"
+     ]
+    },
+    {
+     "ten": "Chăm sóc tại nhà",
+     "the": [
+      "PSS-48",
+      "PSS-50"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "ma": "S2",
+  "ten": "S2. Trẻ dưới 2 tháng: vàng da",
+  "mo_ta": "Hỏi và khám vàng da (PSS-06). Trẻ không vàng da: KHÔNG VÀNG DA. Bản in ghi “trước 48 giờ tuổi” và “sau 48 giờ tuổi”: vàng da xuất hiện đúng 48 giờ tuổi không thuộc ô nào, máy không kết luận.",
+  "the_nguon": "PSS-06; PSS-07; PSS-09; PSS-11",
+  "tuoi_thang": {
+   "duoi": 2,
+   "can_tuoi": true,
+   "thong_bao": "Bảng này của phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26], chỉ dùng cho trẻ dưới 2 tháng. Trẻ từ 2 tháng dùng các bảng của phần trẻ từ 2 tháng đến 5 tuổi. Trẻ tròn 2 tháng: bản in không nói rõ thuộc nhóm nào (QT-02); trang đang dùng bảng của trẻ 2 tháng–5 tuổi, bác sĩ cân nhắc."
+  },
+  "nhom_nhap": [
+   {
+    "ten": "Hỏi, nhìn, sờ, khám (PSS-06)",
+    "dau_hieu": [
+     "SS-VD",
+     "SS-VDGIO",
+     "SS-VDCHI"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-S2-NANG",
+    "ten": "VÀNG DA NẶNG",
+    "the": "PSS-07",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSS-08"
+      ]
+     },
+     {
+      "ten": "Phòng hạ đường huyết, giữ ấm khi chuyển",
+      "the": [
+       "PSS-38",
+       "PSS-39"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-S2-VD",
+    "ten": "VÀNG DA",
+    "the": "PSS-09",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSS-10"
+      ]
+     },
+     {
+      "ten": "Khám lại",
+      "the": [
+       "PSS-49",
+       "PSS-53"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "KHÔNG VÀNG DA",
+   "the": "PSS-11",
+   "xu_tri": [
+    {
+     "ten": "Điều trị theo phân loại",
+     "the": [
+      "PSS-12"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "ma": "S3",
+  "ten": "S3. Trẻ dưới 2 tháng: nhiễm khuẩn tại chỗ",
+  "mo_ta": "Nhìn, khám rốn, da, mắt, miệng (PSS-13). Một dấu hiệu của ô đỏ là báo ngay.",
+  "the_nguon": "PSS-13; PSS-14; PSS-16; PSS-18",
+  "tuoi_thang": {
+   "duoi": 2,
+   "can_tuoi": true,
+   "thong_bao": "Bảng này của phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26], chỉ dùng cho trẻ dưới 2 tháng. Trẻ từ 2 tháng dùng các bảng của phần trẻ từ 2 tháng đến 5 tuổi. Trẻ tròn 2 tháng: bản in không nói rõ thuộc nhóm nào (QT-02); trang đang dùng bảng của trẻ 2 tháng–5 tuổi, bác sĩ cân nhắc."
+  },
+  "nhom_nhap": [
+   {
+    "ten": "Nhìn, khám (PSS-13)",
+    "dau_hieu": [
+     "SS-RONLAN",
+     "SS-RON",
+     "SS-MUNNHIEU",
+     "SS-MUN",
+     "SS-MATNANG",
+     "SS-MAT",
+     "SS-MIENG"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-S3-NANG",
+    "ten": "NHIỄM KHUẨN NẶNG HOẶC BỆNH NẶNG",
+    "the": "PSS-14",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSS-15"
+      ]
+     },
+     {
+      "ten": "Kháng sinh tiêm bắp liều đầu",
+      "the": [
+       "PSS-35",
+       "PSS-36",
+       "PSS-37"
+      ]
+     },
+     {
+      "ten": "Phòng hạ đường huyết, giữ ấm khi chuyển",
+      "the": [
+       "PSS-38",
+       "PSS-39"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-S3-TC",
+    "ten": "NHIỄM KHUẨN TẠI CHỖ",
+    "the": "PSS-16",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSS-17"
+      ]
+     },
+     {
+      "ten": "Kháng sinh uống",
+      "the": [
+       "PSS-40"
+      ]
+     },
+     {
+      "ten": "Điều trị tại chỗ ở nhà",
+      "the": [
+       "PSS-41",
+       "PSS-42",
+       "PSS-43",
+       "PSS-44",
+       "PSS-45"
+      ]
+     },
+     {
+      "ten": "Khám lại",
+      "the": [
+       "PSS-49",
+       "PSS-52"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "CHƯA CÓ DẤU HIỆU NHIỄM KHUẨN",
+   "the": "PSS-18",
+   "xu_tri": [
+    {
+     "ten": "Điều trị theo phân loại",
+     "the": [
+      "PSS-19"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "ma": "S4",
+  "ten": "S4. Trẻ dưới 2 tháng: tiêu chảy, tình trạng mất nước",
+  "mo_ta": "Dùng khi trẻ bị tiêu chảy (PSS-20). Mỗi phân loại cần hai trong các dấu hiệu của ô đó. Dấu hiệu chỉ cử động khi bị kích thích lấy từ bảng S1. Một dấu hiệu ở ô nặng và một dấu hiệu ở ô có mất nước: không ô nào đủ hai dấu hiệu, máy báo theo đúng chữ bản in (xem README).",
+  "the_nguon": "PSS-20; PSS-21; PSS-23; PSS-25",
+  "tuoi_thang": {
+   "duoi": 2,
+   "can_tuoi": true,
+   "thong_bao": "Bảng này của phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26], chỉ dùng cho trẻ dưới 2 tháng. Trẻ từ 2 tháng dùng các bảng của phần trẻ từ 2 tháng đến 5 tuổi. Trẻ tròn 2 tháng: bản in không nói rõ thuộc nhóm nào (QT-02); trang đang dùng bảng của trẻ 2 tháng–5 tuổi, bác sĩ cân nhắc."
+  },
+  "mo_khi": "R-S4-TC",
+  "khi_dong": "Trẻ không tiêu chảy: không phân loại",
+  "nhom_nhap": [
+   {
+    "ten": "Triệu chứng",
+    "dau_hieu": [
+     "SS-TC"
+    ]
+   },
+   {
+    "ten": "Khám (PSS-20)",
+    "dau_hieu": [
+     "SS-VATVA",
+     "SS-MATTRUNG",
+     "SS-NEPRAT",
+     "SS-NEPCHAM"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-S4-MNN",
+    "ten": "MẤT NƯỚC NẶNG",
+    "the": "PSS-21",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSS-22"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-S4-CMN",
+    "ten": "CÓ MẤT NƯỚC",
+    "the": "PSS-23",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSS-24"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "KHÔNG MẤT NƯỚC",
+   "the": "PSS-25",
+   "ghi_chu": "Nếu trẻ có một dấu hiệu của ô MẤT NƯỚC NẶNG và một dấu hiệu của ô CÓ MẤT NƯỚC, kết quả này là theo đúng chữ bản in (mỗi ô cần hai dấu hiệu), chờ bác sĩ xem.",
+   "xu_tri": [
+    {
+     "ten": "Điều trị theo phân loại",
+     "the": [
+      "PSS-26"
+     ]
+    },
+    {
+     "ten": "Điều trị tiêu chảy tại nhà",
+     "the": [
+      "PSS-46"
+     ]
+    },
+    {
+     "ten": "Khám lại",
+     "the": [
+      "PSS-49"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "ma": "S5",
+  "ten": "S5. Trẻ dưới 2 tháng: nuôi con bằng sữa mẹ và nhẹ cân",
+  "mo_ta": "Chỉ dùng khi trẻ không có chỉ định chuyển gấp đi bệnh viện (PSS-27): các bảng S1–S4 không có phân loại ô đỏ. Bảng nào còn thiếu dữ liệu ở ô đỏ thì chưa dùng bảng này.",
+  "the_nguon": "PSS-27; PSS-28; PSS-29; PSS-31",
+  "tuoi_thang": {
+   "duoi": 2,
+   "can_tuoi": true,
+   "thong_bao": "Bảng này của phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26], chỉ dùng cho trẻ dưới 2 tháng. Trẻ từ 2 tháng dùng các bảng của phần trẻ từ 2 tháng đến 5 tuổi. Trẻ tròn 2 tháng: bản in không nói rõ thuộc nhóm nào (QT-02); trang đang dùng bảng của trẻ 2 tháng–5 tuổi, bác sĩ cân nhắc."
+  },
+  "mo_khi": "R-S5-MO",
+  "khi_dong": "Trẻ đang có phân loại ô đỏ (chỉ định chuyển gấp đi bệnh viện): bảng này không dùng (PSS-27)",
+  "nhom_nhap": [
+   {
+    "ten": "Hỏi (PSS-27)",
+    "dau_hieu": [
+     "SS-BU8",
+     "SS-ANKHAC"
+    ]
+   },
+   {
+    "ten": "Đánh giá một bữa bú (PSS-28)",
+    "dau_hieu": [
+     "SS-NGAMKEM",
+     "SS-BUKHQ"
+    ]
+   },
+   {
+    "ten": "Khám: cân nặng theo tuổi (PSS-27)",
+    "dau_hieu": [
+     "SS-NHECAN"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-S5-VD",
+    "ten": "CÓ VẤN ĐỀ NUÔI CON BẰNG SỮA MẸ HOẶC NHẸ CÂN",
+    "the": "PSS-29",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSS-30"
+      ]
+     },
+     {
+      "ten": "Giữ ấm trẻ nhẹ cân, chăm sóc tại nhà",
+      "the": [
+       "PSS-47",
+       "PSS-48"
+      ]
+     },
+     {
+      "ten": "Khám lại",
+      "the": [
+       "PSS-49",
+       "PSS-54",
+       "PSS-55"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "KHÔNG CÓ VẤN ĐỀ NUÔI CON BẰNG SỮA MẸ",
+   "the": "PSS-31",
+   "xu_tri": [
+    {
+     "ten": "Điều trị theo phân loại",
+     "the": [
+      "PSS-32"
+     ]
+    },
+    {
+     "ten": "Tiêm chủng, vấn đề khác",
+     "the": [
+      "PSS-33",
+      "PSS-34"
+     ]
+    }
+   ]
+  }
  }
 ]

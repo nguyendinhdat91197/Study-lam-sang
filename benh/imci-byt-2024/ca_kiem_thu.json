@@ -3168,5 +3168,1081 @@
    "ket": "ngoai_nhom"
   },
   "mo_ta": "Trẻ 1 tháng tuổi: bảng của trẻ 2 tháng–5 tuổi không dùng"
+ },
+ {
+  "tc_id": "TC-IMCI-S1-01",
+  "loai": "Điển hình",
+  "danh_gia": "S1",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 66,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-02",
+   "khan": true,
+   "xu_tri": [
+    "PSS-03",
+    "PSS-35",
+    "PSS-36",
+    "PSS-37",
+    "PSS-38",
+    "PSS-39"
+   ]
+  },
+  "mo_ta": "Trẻ 1 tháng thở 66 lần/phút: BỆNH NẶNG"
+ },
+ {
+  "tc_id": "TC-IMCI-S1-02",
+  "loai": "Điển hình",
+  "danh_gia": "S1",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "PSS-04",
+   "canh_bao": false
+  },
+  "mo_ta": "Mọi dấu hiệu Không, nhiệt độ 37 °C: CHƯA CÓ DẤU HIỆU BỆNH NẶNG"
+ },
+ {
+  "tc_id": "TC-IMCI-S1-03",
+  "loai": "Cấp cứu",
+  "danh_gia": "S1",
+  "tuoi_thang": 0.5,
+  "v": {
+   "SS-COGIAT": true
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-02",
+   "khan": true,
+   "canh_bao": false
+  },
+  "mo_ta": "Chỉ biết co giật, các ô khác chưa khai thác: báo ngay BỆNH NẶNG (ô đỏ là mức nặng nhất của bảng)"
+ },
+ {
+  "tc_id": "TC-IMCI-S1-04",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "S1",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 60,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-02"
+  },
+  "mo_ta": "Đúng 60 lần/phút: thở nhanh (≥ 60)"
+ },
+ {
+  "tc_id": "TC-IMCI-S1-05",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "S1",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 59,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "PSS-04"
+  },
+  "mo_ta": "59 lần/phút: chưa thở nhanh"
+ },
+ {
+  "tc_id": "TC-IMCI-S1-06",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "S1",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37.5,
+   "SS-CUDONG": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-02"
+  },
+  "mo_ta": "Đúng 37,5 °C: sốt (≥ 37,5)"
+ },
+ {
+  "tc_id": "TC-IMCI-S1-07",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "S1",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 36.5,
+   "SS-CUDONG": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-02"
+  },
+  "mo_ta": "Đúng 36,5 °C: hạ thân nhiệt (≤ 36,5)"
+ },
+ {
+  "tc_id": "TC-IMCI-S1-08",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "S1",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 36.6,
+   "SS-CUDONG": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "PSS-04"
+  },
+  "mo_ta": "36,6 °C: không sốt, không hạ thân nhiệt"
+ },
+ {
+  "tc_id": "TC-IMCI-S1-09",
+  "loai": "Không điển hình",
+  "danh_gia": "S1",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false,
+   "SS-SOSOT": true
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "PSS-04"
+  },
+  "mo_ta": "Đã đo 37 °C, ô sờ thấy sốt bị bỏ qua: dùng số đo"
+ },
+ {
+  "tc_id": "TC-IMCI-S1-10",
+  "loai": "Không điển hình",
+  "danh_gia": "S1",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-CUDONG": false,
+   "SS-SOSOT": false,
+   "SS-SOLANH": true
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-02"
+  },
+  "mo_ta": "Không có nhiệt kế, sờ thấy lạnh: hạ thân nhiệt, BỆNH NẶNG"
+ },
+ {
+  "tc_id": "TC-IMCI-S1-11",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "S1",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-CUDONG": false
+  },
+  "mong_doi": {
+   "ket": "chua_du",
+   "thieu": [
+    "SS-NHIET",
+    "SS-SOSOT",
+    "SS-SOLANH"
+   ]
+  },
+  "mo_ta": "Chưa đo, chưa sờ nhiệt độ: chưa kết luận"
+ },
+ {
+  "tc_id": "TC-IMCI-S1-12",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "S1",
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false
+  },
+  "mong_doi": {
+   "ket": "can_tuoi",
+   "thieu": [
+    "__tuoi"
+   ]
+  },
+  "mo_ta": "Chưa nhập tuổi: không kết luận"
+ },
+ {
+  "tc_id": "TC-IMCI-S1-13",
+  "loai": "Ngoài phạm vi",
+  "danh_gia": "S1",
+  "tuoi_thang": 2,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false
+  },
+  "mong_doi": {
+   "ket": "ngoai_nhom"
+  },
+  "mo_ta": "Trẻ tròn 2 tháng: bảng trẻ dưới 2 tháng không dùng, kèm thông báo"
+ },
+ {
+  "tc_id": "TC-IMCI-S1-14",
+  "loai": "Ngoài phạm vi",
+  "danh_gia": "S1",
+  "tuoi_thang": 12,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false
+  },
+  "mong_doi": {
+   "ket": "ngoai_nhom"
+  },
+  "mo_ta": "Trẻ 12 tháng: bảng trẻ dưới 2 tháng không dùng"
+ },
+ {
+  "tc_id": "TC-IMCI-S1-15",
+  "loai": "Ngoài phạm vi",
+  "danh_gia": "S1",
+  "tuoi_thang": 72,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false
+  },
+  "mong_doi": {
+   "ket": "ngoai_pham_vi"
+  },
+  "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI"
+ },
+ {
+  "tc_id": "TC-IMCI-S2-01",
+  "loai": "Điển hình",
+  "danh_gia": "S2",
+  "tuoi_thang": 0.5,
+  "v": {
+   "SS-VD": true,
+   "SS-VDGIO": 72,
+   "SS-VDCHI": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-09",
+   "khan": false,
+   "xu_tri": [
+    "PSS-10",
+    "PSS-49",
+    "PSS-53"
+   ]
+  },
+  "mo_ta": "Vàng da xuất hiện lúc 72 giờ tuổi, cẳng tay chân không vàng: VÀNG DA"
+ },
+ {
+  "tc_id": "TC-IMCI-S2-02",
+  "loai": "Cấp cứu",
+  "danh_gia": "S2",
+  "tuoi_thang": 0.5,
+  "v": {
+   "SS-VD": true,
+   "SS-VDGIO": 24
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-07",
+   "khan": true
+  },
+  "mo_ta": "Vàng da xuất hiện lúc 24 giờ tuổi: VÀNG DA NẶNG"
+ },
+ {
+  "tc_id": "TC-IMCI-S2-03",
+  "loai": "Cấp cứu",
+  "danh_gia": "S2",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-VD": true,
+   "SS-VDCHI": true
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-07",
+   "khan": true
+  },
+  "mo_ta": "Vàng lòng bàn tay, chưa biết giờ xuất hiện: VÀNG DA NẶNG (ở bất cứ tuổi nào)"
+ },
+ {
+  "tc_id": "TC-IMCI-S2-04",
+  "loai": "Điển hình",
+  "danh_gia": "S2",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-VD": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "PSS-11"
+  },
+  "mo_ta": "Không vàng da: KHÔNG VÀNG DA"
+ },
+ {
+  "tc_id": "TC-IMCI-S2-05",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "S2",
+  "tuoi_thang": 0.5,
+  "v": {
+   "SS-VD": true,
+   "SS-VDGIO": 48,
+   "SS-VDCHI": false
+  },
+  "mong_doi": {
+   "ket": "chua_du",
+   "thieu": [
+    "SS-VDGIO"
+   ]
+  },
+  "mo_ta": "Đúng 48 giờ tuổi: bản in không có ô, không kết luận"
+ },
+ {
+  "tc_id": "TC-IMCI-S2-06",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "S2",
+  "tuoi_thang": 0.5,
+  "v": {
+   "SS-VD": true,
+   "SS-VDGIO": 47,
+   "SS-VDCHI": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-07"
+  },
+  "mo_ta": "47 giờ tuổi: trước 48 giờ, VÀNG DA NẶNG"
+ },
+ {
+  "tc_id": "TC-IMCI-S2-07",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "S2",
+  "tuoi_thang": 0.5,
+  "v": {
+   "SS-VD": true,
+   "SS-VDGIO": 49,
+   "SS-VDCHI": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-09"
+  },
+  "mo_ta": "49 giờ tuổi: sau 48 giờ, VÀNG DA"
+ },
+ {
+  "tc_id": "TC-IMCI-S2-08",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "S2",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-VD": true,
+   "SS-VDGIO": 72
+  },
+  "mong_doi": {
+   "ket": "chua_du",
+   "thieu": [
+    "SS-VDCHI"
+   ]
+  },
+  "mo_ta": "Chưa nhìn cẳng tay, cẳng chân, lòng bàn tay, gan bàn chân: chưa kết luận"
+ },
+ {
+  "tc_id": "TC-IMCI-S2-09",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "S2",
+  "tuoi_thang": 1,
+  "v": {},
+  "mong_doi": {
+   "ket": "chua_du",
+   "thieu": [
+    "SS-VD",
+    "SS-VDGIO",
+    "SS-VDCHI"
+   ]
+  },
+  "mo_ta": "Chưa hỏi vàng da: không tự xếp KHÔNG VÀNG DA"
+ },
+ {
+  "tc_id": "TC-IMCI-S2-10",
+  "loai": "Ngoài phạm vi",
+  "danh_gia": "S2",
+  "tuoi_thang": 3,
+  "v": {
+   "SS-VD": true,
+   "SS-VDGIO": 24
+  },
+  "mong_doi": {
+   "ket": "ngoai_nhom"
+  },
+  "mo_ta": "Trẻ 3 tháng: bảng trẻ dưới 2 tháng không dùng"
+ },
+ {
+  "tc_id": "TC-IMCI-S3-01",
+  "loai": "Điển hình",
+  "danh_gia": "S3",
+  "tuoi_thang": 0.5,
+  "v": {
+   "SS-RONLAN": false,
+   "SS-RON": true,
+   "SS-MUNNHIEU": false,
+   "SS-MUN": false,
+   "SS-MATNANG": false,
+   "SS-MAT": false,
+   "SS-MIENG": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-16",
+   "canh_bao": false,
+   "xu_tri": [
+    "PSS-17",
+    "PSS-40",
+    "PSS-41",
+    "PSS-42",
+    "PSS-43",
+    "PSS-44",
+    "PSS-45",
+    "PSS-49",
+    "PSS-52"
+   ]
+  },
+  "mo_ta": "Rốn chảy mủ, không tấy đỏ lan rộng: NHIỄM KHUẨN TẠI CHỖ"
+ },
+ {
+  "tc_id": "TC-IMCI-S3-02",
+  "loai": "Cấp cứu",
+  "danh_gia": "S3",
+  "tuoi_thang": 0.5,
+  "v": {
+   "SS-RONLAN": true
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-14",
+   "khan": true,
+   "canh_bao": false
+  },
+  "mo_ta": "Tấy đỏ lan rộng quanh rốn: báo ngay NHIỄM KHUẨN NẶNG HOẶC BỆNH NẶNG"
+ },
+ {
+  "tc_id": "TC-IMCI-S3-03",
+  "loai": "Điển hình",
+  "danh_gia": "S3",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-RONLAN": false,
+   "SS-RON": false,
+   "SS-MUNNHIEU": false,
+   "SS-MUN": false,
+   "SS-MATNANG": false,
+   "SS-MAT": false,
+   "SS-MIENG": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "PSS-18"
+  },
+  "mo_ta": "Mọi dấu hiệu Không: CHƯA CÓ DẤU HIỆU NHIỄM KHUẨN"
+ },
+ {
+  "tc_id": "TC-IMCI-S3-04",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "S3",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-RONLAN": false,
+   "SS-RON": false,
+   "SS-MUNNHIEU": false,
+   "SS-MUN": false,
+   "SS-MATNANG": false,
+   "SS-MAT": true,
+   "SS-MIENG": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-16"
+  },
+  "mo_ta": "Mắt có ít dử, không sưng đỏ: NHIỄM KHUẨN TẠI CHỖ"
+ },
+ {
+  "tc_id": "TC-IMCI-S3-05",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "S3",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-RONLAN": false,
+   "SS-RON": false,
+   "SS-MUNNHIEU": false,
+   "SS-MUN": false,
+   "SS-MATNANG": true,
+   "SS-MAT": true,
+   "SS-MIENG": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-14",
+   "khan": true
+  },
+  "mo_ta": "Có cả mủ mắt nhiều: ô đỏ được xét trước"
+ },
+ {
+  "tc_id": "TC-IMCI-S3-06",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "S3",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-RONLAN": false,
+   "SS-RON": false,
+   "SS-MUN": true,
+   "SS-MATNANG": false,
+   "SS-MAT": false,
+   "SS-MIENG": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-16",
+   "canh_bao": true,
+   "thieu": [
+    "SS-MUNNHIEU"
+   ]
+  },
+  "mo_ta": "Có mụn mủ, chưa xem có nhiều mụn mủ không: kèm cảnh báo chưa loại trừ ô đỏ"
+ },
+ {
+  "tc_id": "TC-IMCI-S3-07",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "S3",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-RONLAN": false,
+   "SS-RON": false,
+   "SS-MUNNHIEU": false,
+   "SS-MUN": false,
+   "SS-MATNANG": false,
+   "SS-MAT": false
+  },
+  "mong_doi": {
+   "ket": "chua_du",
+   "thieu": [
+    "SS-MIENG"
+   ]
+  },
+  "mo_ta": "Chưa khám miệng: không tự xếp ô xanh"
+ },
+ {
+  "tc_id": "TC-IMCI-S3-08",
+  "loai": "Ngoài phạm vi",
+  "danh_gia": "S3",
+  "tuoi_thang": 24,
+  "v": {
+   "SS-RONLAN": false,
+   "SS-RON": false,
+   "SS-MUNNHIEU": false,
+   "SS-MUN": false,
+   "SS-MATNANG": false,
+   "SS-MAT": false,
+   "SS-MIENG": false
+  },
+  "mong_doi": {
+   "ket": "ngoai_nhom"
+  },
+  "mo_ta": "Trẻ 24 tháng: bảng trẻ dưới 2 tháng không dùng"
+ },
+ {
+  "tc_id": "TC-IMCI-S4-01",
+  "loai": "Điển hình",
+  "danh_gia": "S4",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-TC": true,
+   "SS-CUDONG": false,
+   "SS-VATVA": true,
+   "SS-MATTRUNG": true,
+   "SS-NEPRAT": false,
+   "SS-NEPCHAM": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-23",
+   "khan": true,
+   "xu_tri": [
+    "PSS-24"
+   ]
+  },
+  "mo_ta": "Vật vã và mắt trũng: CÓ MẤT NƯỚC (ô đỏ, chuyển gấp)"
+ },
+ {
+  "tc_id": "TC-IMCI-S4-02",
+  "loai": "Cấp cứu",
+  "danh_gia": "S4",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-TC": true,
+   "SS-CUDONG": true,
+   "SS-VATVA": false,
+   "SS-MATTRUNG": false,
+   "SS-NEPRAT": true,
+   "SS-NEPCHAM": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-21",
+   "khan": true
+  },
+  "mo_ta": "Chỉ cử động khi kích thích và nếp véo da mất rất chậm: MẤT NƯỚC NẶNG"
+ },
+ {
+  "tc_id": "TC-IMCI-S4-03",
+  "loai": "Điển hình",
+  "danh_gia": "S4",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-TC": true,
+   "SS-CUDONG": false,
+   "SS-VATVA": false,
+   "SS-MATTRUNG": false,
+   "SS-NEPRAT": false,
+   "SS-NEPCHAM": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "PSS-25",
+   "xu_tri": [
+    "PSS-26",
+    "PSS-46",
+    "PSS-49"
+   ]
+  },
+  "mo_ta": "Không dấu hiệu nào: KHÔNG MẤT NƯỚC"
+ },
+ {
+  "tc_id": "TC-IMCI-S4-04",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "S4",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-TC": true,
+   "SS-CUDONG": false,
+   "SS-VATVA": false,
+   "SS-MATTRUNG": true,
+   "SS-NEPRAT": false,
+   "SS-NEPCHAM": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "PSS-25"
+  },
+  "mo_ta": "Chỉ 1 dấu hiệu (mắt trũng): chưa đủ hai dấu hiệu"
+ },
+ {
+  "tc_id": "TC-IMCI-S4-05",
+  "loai": "Không điển hình",
+  "danh_gia": "S4",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-TC": true,
+   "SS-CUDONG": false,
+   "SS-VATVA": true,
+   "SS-MATTRUNG": false,
+   "SS-NEPRAT": true,
+   "SS-NEPCHAM": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "PSS-25"
+  },
+  "mo_ta": "Vật vã (ô có mất nước) và nếp véo rất chậm (ô nặng): không ô nào đủ hai dấu hiệu theo bản in, kèm ghi chú"
+ },
+ {
+  "tc_id": "TC-IMCI-S4-06",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "S4",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-TC": true,
+   "SS-MATTRUNG": true,
+   "SS-CUDONG": false
+  },
+  "mong_doi": {
+   "ket": "chua_du"
+  },
+  "mo_ta": "Mắt trũng, chưa véo da: chưa kết luận"
+ },
+ {
+  "tc_id": "TC-IMCI-S4-07",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "S4",
+  "tuoi_thang": 1,
+  "v": {},
+  "mong_doi": {
+   "ket": "chua_hoi",
+   "thieu": [
+    "SS-TC"
+   ]
+  },
+  "mo_ta": "Chưa hỏi tiêu chảy: chưa phân loại"
+ },
+ {
+  "tc_id": "TC-IMCI-S4-08",
+  "loai": "Không điển hình",
+  "danh_gia": "S4",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-TC": false
+  },
+  "mong_doi": {
+   "ket": "khong_ap_dung"
+  },
+  "mo_ta": "Trẻ không tiêu chảy"
+ },
+ {
+  "tc_id": "TC-IMCI-S4-09",
+  "loai": "Ngoài phạm vi",
+  "danh_gia": "S4",
+  "tuoi_thang": 6,
+  "v": {
+   "SS-TC": true,
+   "SS-CUDONG": false,
+   "SS-VATVA": false,
+   "SS-MATTRUNG": false,
+   "SS-NEPRAT": false,
+   "SS-NEPCHAM": false
+  },
+  "mong_doi": {
+   "ket": "ngoai_nhom"
+  },
+  "mo_ta": "Trẻ 6 tháng: bảng trẻ dưới 2 tháng không dùng"
+ },
+ {
+  "tc_id": "TC-IMCI-S5-01",
+  "loai": "Điển hình",
+  "danh_gia": "S5",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false,
+   "SS-VD": false,
+   "SS-RONLAN": false,
+   "SS-RON": false,
+   "SS-MUNNHIEU": false,
+   "SS-MUN": false,
+   "SS-MATNANG": false,
+   "SS-MAT": false,
+   "SS-MIENG": false,
+   "SS-TC": false,
+   "SS-BU8": true,
+   "SS-ANKHAC": false,
+   "SS-NGAMKEM": false,
+   "SS-BUKHQ": false,
+   "SS-NHECAN": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-29",
+   "xu_tri": [
+    "PSS-30",
+    "PSS-47",
+    "PSS-48",
+    "PSS-49",
+    "PSS-54",
+    "PSS-55"
+   ]
+  },
+  "mo_ta": "Bú dưới 8 lần/24 giờ, không ô đỏ: CÓ VẤN ĐỀ NUÔI CON BẰNG SỮA MẸ HOẶC NHẸ CÂN"
+ },
+ {
+  "tc_id": "TC-IMCI-S5-02",
+  "loai": "Điển hình",
+  "danh_gia": "S5",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false,
+   "SS-VD": false,
+   "SS-RONLAN": false,
+   "SS-RON": false,
+   "SS-MUNNHIEU": false,
+   "SS-MUN": false,
+   "SS-MATNANG": false,
+   "SS-MAT": false,
+   "SS-MIENG": false,
+   "SS-TC": false,
+   "SS-BU8": false,
+   "SS-ANKHAC": false,
+   "SS-NGAMKEM": false,
+   "SS-BUKHQ": false,
+   "SS-NHECAN": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "PSS-31"
+  },
+  "mo_ta": "Mọi dấu hiệu Không: KHÔNG CÓ VẤN ĐỀ NUÔI CON BẰNG SỮA MẸ"
+ },
+ {
+  "tc_id": "TC-IMCI-S5-03",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "S5",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false,
+   "SS-VD": false,
+   "SS-RONLAN": false,
+   "SS-RON": false,
+   "SS-MUNNHIEU": false,
+   "SS-MUN": false,
+   "SS-MATNANG": false,
+   "SS-MAT": false,
+   "SS-MIENG": false,
+   "SS-TC": false,
+   "SS-BU8": false,
+   "SS-ANKHAC": false,
+   "SS-NGAMKEM": false,
+   "SS-BUKHQ": false,
+   "SS-NHECAN": true
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PSS-29"
+  },
+  "mo_ta": "Chỉ nhẹ cân so với tuổi: đủ để vào ô vàng"
+ },
+ {
+  "tc_id": "TC-IMCI-S5-04",
+  "loai": "Không điển hình",
+  "danh_gia": "S5",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 62,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false,
+   "SS-VD": false,
+   "SS-RONLAN": false,
+   "SS-RON": false,
+   "SS-MUNNHIEU": false,
+   "SS-MUN": false,
+   "SS-MATNANG": false,
+   "SS-MAT": false,
+   "SS-MIENG": false,
+   "SS-TC": false,
+   "SS-BU8": true,
+   "SS-ANKHAC": false,
+   "SS-NGAMKEM": false,
+   "SS-BUKHQ": false,
+   "SS-NHECAN": false
+  },
+  "mong_doi": {
+   "ket": "khong_ap_dung"
+  },
+  "mo_ta": "Thở 62 lần/phút (BỆNH NẶNG): có chỉ định chuyển gấp, không đánh giá bảng này"
+ },
+ {
+  "tc_id": "TC-IMCI-S5-05",
+  "loai": "Không điển hình",
+  "danh_gia": "S5",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false,
+   "SS-VD": false,
+   "SS-RONLAN": false,
+   "SS-RON": false,
+   "SS-MUNNHIEU": false,
+   "SS-MUN": false,
+   "SS-MATNANG": false,
+   "SS-MAT": false,
+   "SS-MIENG": false,
+   "SS-TC": true,
+   "SS-VATVA": true,
+   "SS-MATTRUNG": true,
+   "SS-NEPRAT": false,
+   "SS-NEPCHAM": false,
+   "SS-BU8": false,
+   "SS-ANKHAC": false,
+   "SS-NGAMKEM": false,
+   "SS-BUKHQ": false,
+   "SS-NHECAN": false
+  },
+  "mong_doi": {
+   "ket": "khong_ap_dung"
+  },
+  "mo_ta": "Tiêu chảy có mất nước (ô đỏ): không đánh giá bảng này"
+ },
+ {
+  "tc_id": "TC-IMCI-S5-06",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "S5",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false,
+   "SS-VD": false,
+   "SS-RONLAN": false,
+   "SS-RON": false,
+   "SS-MUNNHIEU": false,
+   "SS-MUN": false,
+   "SS-MATNANG": false,
+   "SS-MAT": false,
+   "SS-MIENG": false,
+   "SS-BU8": false,
+   "SS-ANKHAC": false,
+   "SS-NGAMKEM": false,
+   "SS-BUKHQ": false,
+   "SS-NHECAN": false
+  },
+  "mong_doi": {
+   "ket": "chua_hoi",
+   "thieu": [
+    "SS-TC",
+    "SS-VATVA",
+    "SS-MATTRUNG",
+    "SS-NEPRAT",
+    "SS-NEPCHAM"
+   ]
+  },
+  "mo_ta": "Chưa hỏi tiêu chảy: chưa biết có chỉ định chuyển gấp không, liệt kê các ô của bảng S4 còn thiếu"
+ },
+ {
+  "tc_id": "TC-IMCI-S5-07",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "S5",
+  "tuoi_thang": 1,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false,
+   "SS-VD": false,
+   "SS-RONLAN": false,
+   "SS-RON": false,
+   "SS-MUNNHIEU": false,
+   "SS-MUN": false,
+   "SS-MATNANG": false,
+   "SS-MAT": false,
+   "SS-MIENG": false,
+   "SS-TC": false,
+   "SS-BU8": false,
+   "SS-ANKHAC": false,
+   "SS-NGAMKEM": false,
+   "SS-NHECAN": false
+  },
+  "mong_doi": {
+   "ket": "chua_du",
+   "thieu": [
+    "SS-BUKHQ"
+   ]
+  },
+  "mo_ta": "Chưa quan sát bữa bú: không tự xếp ô xanh"
+ },
+ {
+  "tc_id": "TC-IMCI-S5-08",
+  "loai": "Ngoài phạm vi",
+  "danh_gia": "S5",
+  "tuoi_thang": 2,
+  "v": {
+   "SS-BOBU": false,
+   "SS-COGIAT": false,
+   "SS-NHIPTHO": 45,
+   "SS-RUTLOM": false,
+   "SS-NHIET": 37,
+   "SS-CUDONG": false,
+   "SS-VD": false,
+   "SS-RONLAN": false,
+   "SS-RON": false,
+   "SS-MUNNHIEU": false,
+   "SS-MUN": false,
+   "SS-MATNANG": false,
+   "SS-MAT": false,
+   "SS-MIENG": false,
+   "SS-TC": false,
+   "SS-BU8": false,
+   "SS-ANKHAC": false,
+   "SS-NGAMKEM": false,
+   "SS-BUKHQ": false,
+   "SS-NHECAN": false
+  },
+  "mong_doi": {
+   "ket": "ngoai_nhom"
+  },
+  "mo_ta": "Trẻ tròn 2 tháng: bảng trẻ dưới 2 tháng không dùng"
  }
 ]

@@ -100,7 +100,8 @@
     "S-NNKHAC",
     "X-NGUYCO",
     "X-SOTCAO",
-    "M-SOTCAO"
+    "M-SOTCAO",
+    "SS-SOSOT"
    ]
   }
  },
@@ -237,7 +238,8 @@
     "PKL-11",
     "N-LIBI",
     "T-VATVA",
-    "X-LIBI"
+    "X-LIBI",
+    "SS-VATVA"
    ]
   }
  },
@@ -667,7 +669,8 @@
     "PHO-03",
     "PKL-05",
     "PKL-14",
-    "H-NHIPTHO"
+    "H-NHIPTHO",
+    "SS-NHIPTHO"
    ]
   }
  },

@@ -342,8 +342,8 @@
   }
  },
  "imci": {
-  "tong": 181,
-  "dat": 181,
+  "tong": 231,
+  "dat": 231,
   "ca": {
    "TC-IMCI-LIEU-01": {
     "loai": "Điển hình",
@@ -1608,6 +1608,356 @@
    "TC-IMCI-MA-06": {
     "loai": "Ngoài phạm vi",
     "mo_ta": "Trẻ 1 tháng tuổi: bảng của trẻ 2 tháng–5 tuổi không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-S1-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Trẻ 1 tháng thở 66 lần/phút: BỆNH NẶNG",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "BỆNH NẶNG"
+   },
+   "TC-IMCI-S1-02": {
+    "loai": "Điển hình",
+    "mo_ta": "Mọi dấu hiệu Không, nhiệt độ 37 °C: CHƯA CÓ DẤU HIỆU BỆNH NẶNG",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CHƯA CÓ DẤU HIỆU BỆNH NẶNG"
+   },
+   "TC-IMCI-S1-03": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Chỉ biết co giật, các ô khác chưa khai thác: báo ngay BỆNH NẶNG (ô đỏ là mức nặng nhất của bảng)",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "BỆNH NẶNG"
+   },
+   "TC-IMCI-S1-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 60 lần/phút: thở nhanh (≥ 60)",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "BỆNH NẶNG"
+   },
+   "TC-IMCI-S1-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "59 lần/phút: chưa thở nhanh",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CHƯA CÓ DẤU HIỆU BỆNH NẶNG"
+   },
+   "TC-IMCI-S1-06": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 37,5 °C: sốt (≥ 37,5)",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "BỆNH NẶNG"
+   },
+   "TC-IMCI-S1-07": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 36,5 °C: hạ thân nhiệt (≤ 36,5)",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "BỆNH NẶNG"
+   },
+   "TC-IMCI-S1-08": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "36,6 °C: không sốt, không hạ thân nhiệt",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CHƯA CÓ DẤU HIỆU BỆNH NẶNG"
+   },
+   "TC-IMCI-S1-09": {
+    "loai": "Không điển hình",
+    "mo_ta": "Đã đo 37 °C, ô sờ thấy sốt bị bỏ qua: dùng số đo",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CHƯA CÓ DẤU HIỆU BỆNH NẶNG"
+   },
+   "TC-IMCI-S1-10": {
+    "loai": "Không điển hình",
+    "mo_ta": "Không có nhiệt kế, sờ thấy lạnh: hạ thân nhiệt, BỆNH NẶNG",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "BỆNH NẶNG"
+   },
+   "TC-IMCI-S1-11": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa đo, chưa sờ nhiệt độ: chưa kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-IMCI-S1-12": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập tuổi: không kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Cần nhập tuổi: bảng này chỉ dùng cho một nhóm tuổi"
+   },
+   "TC-IMCI-S1-13": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ tròn 2 tháng: bảng trẻ dưới 2 tháng không dùng, kèm thông báo",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-S1-14": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 12 tháng: bảng trẻ dưới 2 tháng không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-S1-15": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-IMCI-S2-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Vàng da xuất hiện lúc 72 giờ tuổi, cẳng tay chân không vàng: VÀNG DA",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "VÀNG DA"
+   },
+   "TC-IMCI-S2-02": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Vàng da xuất hiện lúc 24 giờ tuổi: VÀNG DA NẶNG",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "VÀNG DA NẶNG"
+   },
+   "TC-IMCI-S2-03": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Vàng lòng bàn tay, chưa biết giờ xuất hiện: VÀNG DA NẶNG (ở bất cứ tuổi nào)",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "VÀNG DA NẶNG"
+   },
+   "TC-IMCI-S2-04": {
+    "loai": "Điển hình",
+    "mo_ta": "Không vàng da: KHÔNG VÀNG DA",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG VÀNG DA"
+   },
+   "TC-IMCI-S2-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 48 giờ tuổi: bản in không có ô, không kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-IMCI-S2-06": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "47 giờ tuổi: trước 48 giờ, VÀNG DA NẶNG",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "VÀNG DA NẶNG"
+   },
+   "TC-IMCI-S2-07": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "49 giờ tuổi: sau 48 giờ, VÀNG DA",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "VÀNG DA"
+   },
+   "TC-IMCI-S2-08": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhìn cẳng tay, cẳng chân, lòng bàn tay, gan bàn chân: chưa kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-IMCI-S2-09": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa hỏi vàng da: không tự xếp KHÔNG VÀNG DA",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-IMCI-S2-10": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 3 tháng: bảng trẻ dưới 2 tháng không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-S3-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Rốn chảy mủ, không tấy đỏ lan rộng: NHIỄM KHUẨN TẠI CHỖ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "NHIỄM KHUẨN TẠI CHỖ"
+   },
+   "TC-IMCI-S3-02": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Tấy đỏ lan rộng quanh rốn: báo ngay NHIỄM KHUẨN NẶNG HOẶC BỆNH NẶNG",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "NHIỄM KHUẨN NẶNG HOẶC BỆNH NẶNG"
+   },
+   "TC-IMCI-S3-03": {
+    "loai": "Điển hình",
+    "mo_ta": "Mọi dấu hiệu Không: CHƯA CÓ DẤU HIỆU NHIỄM KHUẨN",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CHƯA CÓ DẤU HIỆU NHIỄM KHUẨN"
+   },
+   "TC-IMCI-S3-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Mắt có ít dử, không sưng đỏ: NHIỄM KHUẨN TẠI CHỖ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "NHIỄM KHUẨN TẠI CHỖ"
+   },
+   "TC-IMCI-S3-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Có cả mủ mắt nhiều: ô đỏ được xét trước",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "NHIỄM KHUẨN NẶNG HOẶC BỆNH NẶNG"
+   },
+   "TC-IMCI-S3-06": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Có mụn mủ, chưa xem có nhiều mụn mủ không: kèm cảnh báo chưa loại trừ ô đỏ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "NHIỄM KHUẨN TẠI CHỖ"
+   },
+   "TC-IMCI-S3-07": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa khám miệng: không tự xếp ô xanh",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-IMCI-S3-08": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 24 tháng: bảng trẻ dưới 2 tháng không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-S4-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Vật vã và mắt trũng: CÓ MẤT NƯỚC (ô đỏ, chuyển gấp)",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ MẤT NƯỚC"
+   },
+   "TC-IMCI-S4-02": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Chỉ cử động khi kích thích và nếp véo da mất rất chậm: MẤT NƯỚC NẶNG",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "MẤT NƯỚC NẶNG"
+   },
+   "TC-IMCI-S4-03": {
+    "loai": "Điển hình",
+    "mo_ta": "Không dấu hiệu nào: KHÔNG MẤT NƯỚC",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG MẤT NƯỚC"
+   },
+   "TC-IMCI-S4-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Chỉ 1 dấu hiệu (mắt trũng): chưa đủ hai dấu hiệu",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG MẤT NƯỚC"
+   },
+   "TC-IMCI-S4-05": {
+    "loai": "Không điển hình",
+    "mo_ta": "Vật vã (ô có mất nước) và nếp véo rất chậm (ô nặng): không ô nào đủ hai dấu hiệu theo bản in, kèm ghi chú",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG MẤT NƯỚC"
+   },
+   "TC-IMCI-S4-06": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Mắt trũng, chưa véo da: chưa kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-IMCI-S4-07": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa hỏi tiêu chảy: chưa phân loại",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ thông tin để biết có dùng bảng này không"
+   },
+   "TC-IMCI-S4-08": {
+    "loai": "Không điển hình",
+    "mo_ta": "Trẻ không tiêu chảy",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ không tiêu chảy: không phân loại"
+   },
+   "TC-IMCI-S4-09": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tháng: bảng trẻ dưới 2 tháng không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-S5-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Bú dưới 8 lần/24 giờ, không ô đỏ: CÓ VẤN ĐỀ NUÔI CON BẰNG SỮA MẸ HOẶC NHẸ CÂN",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ VẤN ĐỀ NUÔI CON BẰNG SỮA MẸ HOẶC NHẸ CÂN"
+   },
+   "TC-IMCI-S5-02": {
+    "loai": "Điển hình",
+    "mo_ta": "Mọi dấu hiệu Không: KHÔNG CÓ VẤN ĐỀ NUÔI CON BẰNG SỮA MẸ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG CÓ VẤN ĐỀ NUÔI CON BẰNG SỮA MẸ"
+   },
+   "TC-IMCI-S5-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Chỉ nhẹ cân so với tuổi: đủ để vào ô vàng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ VẤN ĐỀ NUÔI CON BẰNG SỮA MẸ HOẶC NHẸ CÂN"
+   },
+   "TC-IMCI-S5-04": {
+    "loai": "Không điển hình",
+    "mo_ta": "Thở 62 lần/phút (BỆNH NẶNG): có chỉ định chuyển gấp, không đánh giá bảng này",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ đang có phân loại ô đỏ (chỉ định chuyển gấp đi bệnh viện): bảng này không dùng (PSS-27)"
+   },
+   "TC-IMCI-S5-05": {
+    "loai": "Không điển hình",
+    "mo_ta": "Tiêu chảy có mất nước (ô đỏ): không đánh giá bảng này",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ đang có phân loại ô đỏ (chỉ định chuyển gấp đi bệnh viện): bảng này không dùng (PSS-27)"
+   },
+   "TC-IMCI-S5-06": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa hỏi tiêu chảy: chưa biết có chỉ định chuyển gấp không, liệt kê các ô của bảng S4 còn thiếu",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ thông tin để biết có dùng bảng này không"
+   },
+   "TC-IMCI-S5-07": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa quan sát bữa bú: không tự xếp ô xanh",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-IMCI-S5-08": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ tròn 2 tháng: bảng trẻ dưới 2 tháng không dùng",
     "status": "Đạt",
     "detail": "",
     "ket_qua": "Bảng này không dùng cho tuổi đã nhập"

@@ -16,7 +16,8 @@ Bộ thẻ NẾU → THÌ soạn từ hai tài liệu của Bộ Y tế:
 | `the.json` | Gói dữ liệu: nguồn, 12 bước, 306 thẻ. |
 | `the.csv` | Cùng 306 thẻ, mở được bằng Excel. Xuất tự động từ `the.json`, không sửa tay. |
 | `lieu.json` | 20 mục của Máy tính liều (`?benh=imci#lieu`). Mỗi mục trỏ về thẻ nguồn. |
-| `ca_kiem_thu.json` | 82 ca kiểm thử liều; chạy tự động mỗi lần dựng trang. |
+| `dau_hieu.json`, `quy_tac.json`, `danh_gia.json` | Dấu hiệu, quy tắc và 17 bảng của tab Đánh giá ca (12 bảng trẻ 2 tháng–5 tuổi, 5 bảng trẻ dưới 2 tháng). |
+| `ca_kiem_thu.json` | 231 ca kiểm thử (82 ca liều, 99 ca đánh giá trẻ 2 tháng–5 tuổi, 50 ca đánh giá trẻ dưới 2 tháng); chạy tự động mỗi lần dựng trang. |
 
 | Bước | Mã thẻ | Số thẻ |
 |---|---|---|
@@ -103,7 +104,7 @@ Người dùng nhập **tuổi theo tháng** và **cân nặng**; trang tô dòn
 
 ## Đánh giá ca (trẻ 2 tháng–5 tuổi)
 
-Tab Đánh giá ca có 12 bảng, chép theo các ô phân loại của Phác đồ: dấu hiệu nguy hiểm toàn thân, ho hoặc khó thở, mất nước, tiêu chảy kéo dài, lỵ, sốt theo nguy cơ sốt rét, sởi, sốt xuất huyết Dengue, tai, tay chân miệng, suy dinh dưỡng, thiếu máu. Dữ liệu: `dau_hieu.json` (65 dấu hiệu), `quy_tac.json` (53 quy tắc), `danh_gia.json`, 99 ca kiểm thử trong `ca_kiem_thu.json`. Mọi kết quả là bản nháp để học, chưa được bác sĩ thẩm định.
+Tab Đánh giá ca có 12 bảng cho trẻ 2 tháng–5 tuổi, chép theo các ô phân loại của Phác đồ: dấu hiệu nguy hiểm toàn thân, ho hoặc khó thở, mất nước, tiêu chảy kéo dài, lỵ, sốt theo nguy cơ sốt rét, sởi, sốt xuất huyết Dengue, tai, tay chân miệng, suy dinh dưỡng, thiếu máu. Dữ liệu: `dau_hieu.json` (65 dấu hiệu), `quy_tac.json` (53 quy tắc), `danh_gia.json`, 99 ca kiểm thử trong `ca_kiem_thu.json`. Mọi kết quả là bản nháp để học, chưa được bác sĩ thẩm định.
 
 Nguyên tắc:
 
@@ -111,7 +112,7 @@ Nguyên tắc:
 - Một dấu hiệu nguy hiểm có mặt là báo ngay, không chờ các ô khác.
 - Ngưỡng theo tuổi (nhịp thở PHO-02, mạch PSO-26, MUAC từ 6 tháng PDD-01): chưa nhập tuổi thì không kết luận.
 - Bảng chỉ mở khi có triệu chứng chính (ho, tiêu chảy, sốt, vấn đề về tai). Chưa hỏi triệu chứng thì báo chưa hỏi.
-- Trẻ dưới 2 tháng: 12 bảng này không dùng. Trẻ từ 5 tuổi: ngoài phạm vi.
+- Trẻ dưới 2 tháng: 12 bảng này không dùng, dùng bảng S1–S5 (mục dưới). Trẻ từ 5 tuổi: ngoài phạm vi.
 - Mỗi dấu hiệu chỉ nhập một lần; bảng sau lấy lại kết quả của bảng trước (ví dụ dấu hiệu nguy hiểm toàn thân dùng cho ho, sốt, sởi).
 
 **Chỗ máy làm đúng theo chữ bản in, cần bác sĩ xem:**
@@ -125,6 +126,37 @@ Nguyên tắc:
 | Suy dinh dưỡng | MUAC đúng 125 mm thuộc cả hai ô của bản in; máy báo ô không suy dinh dưỡng kèm cảnh báo. Chỉ số cân nặng/chiều cao do người dùng tra biểu đồ rồi chọn, máy không tự tính. Ô "có phân loại bệnh nặng" do người dùng tự chọn. |
 | Tay chân miệng | Dấu hiệu nặng chỉ xét khi có phỏng nước hoặc loét miệng, theo đúng thứ tự của PTM-01. |
 
-## Chưa làm
+## Đánh giá ca (trẻ dưới 2 tháng)
 
-- **Đánh giá ca cho trẻ 0–2 tháng** (giai đoạn 3): chưa có.
+Năm bảng S1–S5 chép theo các ô phân loại trang 26–28 của Phác đồ: kiểm tra bệnh nặng, vàng da, nhiễm khuẩn tại chỗ, tiêu chảy (tình trạng mất nước), nuôi con bằng sữa mẹ và nhẹ cân. Thêm 28 dấu hiệu (mã `SS-`), 49 dòng quy tắc, 50 ca kiểm thử. Không thêm thẻ mới; mọi mức trỏ về thẻ PSS có sẵn. Mọi kết quả là bản nháp để học, chưa được bác sĩ thẩm định.
+
+| Bảng | Mức (thẻ) | Khi nào dùng |
+|---|---|---|
+| S1. Bệnh nặng | BỆNH NẶNG (PSS-02) · CHƯA CÓ DẤU HIỆU BỆNH NẶNG (PSS-04) | Mọi trẻ dưới 2 tháng |
+| S2. Vàng da | VÀNG DA NẶNG (PSS-07) · VÀNG DA (PSS-09) · KHÔNG VÀNG DA (PSS-11) | Mọi trẻ; trả lời không vàng da thì ra KHÔNG VÀNG DA |
+| S3. Nhiễm khuẩn tại chỗ | NHIỄM KHUẨN NẶNG HOẶC BỆNH NẶNG (PSS-14) · NHIỄM KHUẨN TẠI CHỖ (PSS-16) · CHƯA CÓ DẤU HIỆU NHIỄM KHUẨN (PSS-18) | Mọi trẻ |
+| S4. Mất nước | MẤT NƯỚC NẶNG (PSS-21) · CÓ MẤT NƯỚC (PSS-23) · KHÔNG MẤT NƯỚC (PSS-25) | Chỉ khi trẻ bị tiêu chảy |
+| S5. Nuôi con bằng sữa mẹ, nhẹ cân | CÓ VẤN ĐỀ… HOẶC NHẸ CÂN (PSS-29) · KHÔNG CÓ VẤN ĐỀ… (PSS-31) | Chỉ khi S1–S4 không có ô đỏ (PSS-27) |
+
+Nguyên tắc (đã được chủ dự án duyệt):
+
+- Bảng S1–S5 chỉ dùng cho trẻ **dưới 2 tháng**; 12 bảng cũ giữ nguyên cho trẻ từ 2 tháng. **Chưa nhập tuổi thì S1–S5 không kết luận** (ngưỡng 60 nhịp/phút chỉ đúng cho lứa tuổi này).
+- **Trẻ tròn 2 tháng:** bản in không nói rõ thuộc nhóm nào (QT-02). Trang dùng 12 bảng của trẻ 2 tháng–5 tuổi như trước, và hiện dòng nhắc ở đầu tab để bác sĩ cân nhắc.
+- Đã nhập tuổi thì tab chỉ hiện các bảng của đúng nhóm tuổi.
+- Nhiệt độ: có số đo nách thì dùng số đo (≥ 37,5 °C sốt, ≤ 36,5 °C hạ thân nhiệt, PSS-02); chưa đo mới dùng hai ô "sờ thấy sốt", "sờ thấy hạ thân nhiệt" (PSS-01: "hoặc sờ xem có sốt hoặc hạ thân nhiệt không"). Bộ máy có thêm kiểu nhóm `UU_TIEN` cho việc này.
+- S5 làm chặt: một bảng S1–S4 có ô đỏ thì S5 không áp dụng; ô đỏ còn thiếu dữ liệu thì S5 báo chưa đủ thông tin.
+- Ô Chưa khai thác không tính là Không; ô đỏ có là báo ngay; mức nhẹ khi mức nặng còn thiếu dữ liệu thì kèm cảnh báo "chưa loại trừ".
+- Dấu hiệu "chỉ cử động khi bị kích thích" nhập một lần ở S1, S4 dùng lại. Nhịp thở của trẻ dưới 2 tháng là ô riêng (`SS-NHIPTHO`), không dùng chung ô nhịp thở của bảng ho để tránh một ô hiện hai lần trên trang.
+- Tiêm chủng (PSS-33) và vấn đề khác (PSS-34) không có phân loại trong bản in: chỉ hiện ở phần xử trí, không có quy tắc.
+
+**Chỗ máy làm đúng theo chữ bản in, cần bác sĩ xem:**
+
+| Bảng | Điểm cần xem |
+|---|---|
+| S4. Mất nước | Một dấu hiệu ở ô MẤT NƯỚC NẶNG và một dấu hiệu ở ô CÓ MẤT NƯỚC (ví dụ vật vã + nếp véo da mất rất chậm): không ô nào đủ hai dấu hiệu, máy báo KHÔNG MẤT NƯỚC kèm ghi chú. Máy không tự coi "mất rất chậm" là "mất chậm"; hai ô chọn riêng. |
+| S4. Mất nước | Ô CÓ MẤT NƯỚC [PĐ tr.27] in "Nếu véo da mất chậm", đọc là "Nếp". |
+| S2. Vàng da | Bản in ghi "trước 48 giờ tuổi" và "sau 48 giờ tuổi": vàng da xuất hiện đúng 48 giờ không thuộc ô nào, máy báo chưa đủ dữ liệu. |
+| S2. Vàng da | Phần điều trị VÀNG DA ghi "nếu trẻ trên 14 ngày tuổi, chuyển đi bệnh viện": chỉ hiện chữ, máy không tính ngày tuổi. |
+| S5. Nuôi con bằng sữa mẹ | Trẻ không được bú mẹ: cột dấu hiệu không có dòng riêng (chỉ phần điều trị nhắc tới). Chưa đưa vào quy tắc. |
+| S5. Nuôi con bằng sữa mẹ | Ngậm bắt vú: bản in chỉ nói "phải có tất cả các dấu hiệu này nếu ngậm bắt vú tốt". Người dùng tự chọn ngậm bắt vú kém hay không, máy không tự suy từ 4 dấu hiệu. Nhẹ cân so với tuổi: người dùng tự tra biểu đồ. |
+| S1, S3 | Tên phân loại ở PSS-37 là "BỆNH RẤT NẶNG", khác "BỆNH NẶNG" ở tr.26 (đã ghi ở trên). |

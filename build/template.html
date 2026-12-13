@@ -893,15 +893,25 @@ function dgResult(dg){
   o.ghi_chu.forEach(x => h += `<p class="mut">${esc(x)}</p>`);
   h += `<p class="mut">${esc(o.trang_thai)} Kết quả không dùng xác suất phần trăm.${o.ket === 'chua_du' ? ' Ô Chưa khai thác không được tính là Không.' : ''}</p>`;
   $('#dgr-' + dg.ma).innerHTML = h;
+  // Đã nhập tuổi: ẩn bảng của nhóm tuổi khác (kết quả "ngoai_nhom"), chỉ hiện bảng của đúng nhóm
+  const sec = $('#dgr-' + dg.ma).closest('section'); if (sec) sec.hidden = o.ket === 'ngoai_nhom';
+}
+// Tiêu đề nhóm tuổi của bảng, lấy từ mốc tuoi_thang (không thêm dữ liệu)
+const dgNhom = dg => { const t = dg.tuoi_thang; return !t ? '' : t.tu != null && t.duoi == null ? `Trẻ từ ${t.tu} tháng tuổi` : t.duoi != null && t.tu == null ? `Trẻ dưới ${t.duoi} tháng tuổi` : `Trẻ ${t.tu}–dưới ${t.duoi} tháng tuổi`; };
+function dgNhomHien(){
+  document.querySelectorAll('#v-danhgia .dgnh').forEach(hd => { const L = [...document.querySelectorAll(`#v-danhgia section.dg[data-nhom="${hd.dataset.nhom}"]`)]; hd.hidden = L.length > 0 && L.every(x => x.hidden); });
+  const A = P().A, t = Number.isFinite(A) ? Math.round(A * 1200) / 100 : null, n = $('#dg2t');
+  if (n) n.hidden = !((D.danh_gia || []).some(d => d.tuoi_thang && d.tuoi_thang.duoi === 2) && t === 2);
 }
 function renderDanhgia(){
   const L = D.danh_gia || [];
   if (!$('#dgr-' + (L[0] || {}).ma)) $('#v-danhgia').innerHTML = `<h2>Đánh giá ca</h2><div class="note" style="white-space:normal"><strong>Ca giả định, không nhập thông tin định danh người bệnh.</strong> Dữ liệu ca giữ trong tab này khi đổi bệnh, đóng tab hoặc bấm Ca mới là mất. Tuổi lấy từ ô Tuổi ở trên. Quy tắc chưa được thẩm định chuyên môn: chỉ dùng để học.</div>
-    ${L.map(dg => `<section class="kg dg" aria-label="${esc(dg.ten)}"><h3>${esc(dg.ten)} <span class="stp">${linkCodes(dg.the_nguon)}</span></h3><p class="mut">${linkCodes(dg.mo_ta)}</p>
+    <div class="warn" id="dg2t" hidden><strong>Trẻ tròn 2 tháng: bản in không nói rõ thuộc nhóm nào (QT-02). Trang đang dùng các bảng của trẻ từ 2 tháng đến 5 tuổi; bác sĩ cân nhắc.</strong></div>
+    ${L.map((dg, i) => `${dgNhom(dg) && dgNhom(dg) !== dgNhom(L[i - 1] || {}) ? `<h3 class="dgnh" data-nhom="${esc(dgNhom(dg))}">${esc(dgNhom(dg))}</h3>` : ''}<section class="kg dg" data-nhom="${esc(dgNhom(dg))}" aria-label="${esc(dg.ten)}"><h3>${esc(dg.ten)} <span class="stp">${linkCodes(dg.the_nguon)}</span></h3><p class="mut">${linkCodes(dg.mo_ta)}</p>
       ${(dg.nhom_nhap || []).map(g => `<h4>${linkCodes(g.ten)}</h4>${g.dau_hieu.map(i => dgInput(dgSign(i))).join('')}`).join('')}
       <div class="dgr" id="dgr-${esc(dg.ma)}" aria-live="polite"></div></section>`).join('')}
     <p><button type="button" id="dgnew">Bắt đầu ca mới</button></p>`;
-  L.forEach(dgRun);
+  L.forEach(dgRun); dgNhomHien();
 }
 $('#v-danhgia').addEventListener('click', e => {
   if (e.target.closest('#dgnew')) { khamReset(); $('#v-danhgia').innerHTML = ''; renderDanhgia(); return; }
@@ -914,13 +924,13 @@ $('#v-danhgia').addEventListener('click', e => {
   if (x === 'chua') delete dgv[id]; else dgv[id] = x === 'co';
   caSet(id, dgv[id]);
   t.parentNode.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === t)));
-  (D.danh_gia || []).forEach(dgRun);
+  (D.danh_gia || []).forEach(dgRun); dgNhomHien();
 });
 $('#v-danhgia').addEventListener('input', e => {
   const i = e.target.closest('input[data-num]'); if (!i) return;
   const x = num(i.value); if (Number.isFinite(x) && x >= 0) dgv[i.dataset.num] = x; else delete dgv[i.dataset.num];
   caSet(i.dataset.num, dgv[i.dataset.num]);
-  (D.danh_gia || []).forEach(dgRun);
+  (D.danh_gia || []).forEach(dgRun); dgNhomHien();
 });
 
 // --- Khám theo ca (giai đoạn 3): ô nhập lấy từ bảng dấu hiệu, nhóm theo quy tắc; kết luận do DengueRules trả về
