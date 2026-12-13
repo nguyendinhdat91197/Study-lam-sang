@@ -970,7 +970,7 @@ function renderTong(){
 // --- Duyệt thẻ: bác sĩ ghi ý kiến từng thẻ, lưu trên trình duyệt, xuất file CSV để áp vào dữ liệu (build/ap_duyet.py)
 const DV_KEY = BID + '-duyet-v1', QD = ['Đồng ý', 'Cần sửa', 'Bỏ'], GH_KEY = 'gh-token-duyet';
 // Kho GitHub nhận ý kiến: suy từ địa chỉ GitHub Pages (<chủ>.github.io/<kho>), mở ở nơi khác thì dùng kho gốc
-const GH_REPO = location.hostname.endsWith('.github.io') && location.pathname.split('/')[1] ? `${location.hostname.split('.')[0]}/${location.pathname.split('/')[1]}` : 'nguyendinhdat91197/dengue-the-lam-sang';
+const GH_REPO = location.hostname.endsWith('.github.io') && location.pathname.split('/')[1] ? `${location.hostname.split('.')[0]}/${location.pathname.split('/')[1]}` : 'nguyendinhdat91197/Study-lam-sang';
 const ghTok = () => { try { return localStorage.getItem(GH_KEY) || ''; } catch (e) { return ''; } };
 const dv = { buoc: '1', loc: 'all' };
 function dvLoad(){ try { const o = JSON.parse(localStorage.getItem(DV_KEY)); if (o && o.y) return o; } catch (e) {} return { nguoi: '', y: {} }; }
