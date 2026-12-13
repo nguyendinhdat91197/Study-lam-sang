@@ -1,0 +1,90 @@
+# Thẻ lâm sàng tay chân miệng (QĐ 292/QĐ-BYT 2024)
+
+Bộ thẻ NẾU → THÌ soạn từ **Hướng dẫn chẩn đoán, điều trị bệnh tay chân miệng**, ban hành kèm Quyết định số 292/QĐ-BYT ngày 06/02/2024 của Bộ Y tế (thay thế hướng dẫn kèm Quyết định 1003/QĐ-BYT năm 2012).
+
+> **Trạng thái: Nháp chờ duyệt.** Chưa được thẩm định chuyên môn. Xem trên trang tại `?benh=tcm#tong`; bác sĩ duyệt tại `?benh=tcm#duyet`. File nguồn (Word) không nằm trong repo.
+
+## Nội dung
+
+| File | Nội dung |
+|---|---|
+| `the.json` | Gói dữ liệu: nguồn, 6 bước, 87 thẻ. |
+| `the.csv` | Cùng 87 thẻ, mở được bằng Excel. Xuất lại tự động từ `the.json`, không sửa tay. |
+
+| Bước | Mã | Số thẻ |
+|---|---|---|
+| 1. Nhận biết và chẩn đoán | NB | 17 |
+| 2. Biến chứng và phân độ lâm sàng | PD | 9 |
+| 3. Nguyên tắc và phân tuyến điều trị | PT | 6 |
+| 4. Điều trị độ 1 và độ 2 | DT | 19 |
+| 5. Hồi sức độ 3 và độ 4 | HS | 28 |
+| 6. Chăm sóc, xuất viện và phòng bệnh | XV | 8 |
+
+## Độ phủ 12 module
+
+| Module | Số thẻ |
+|---|---|
+| 01 Nhận diện bệnh | 4 |
+| 02 Sàng lọc nguy hiểm | 3 |
+| 03 Khai thác bệnh sử | 1 (yếu tố dịch tễ) |
+| 04 Khám lâm sàng | 3 |
+| 05 Chẩn đoán phân biệt | 3 |
+| 06 Cận lâm sàng | 6 |
+| 07 Chẩn đoán | 2 |
+| 08 Phân tầng (phân độ, phân tuyến) | 11 |
+| 09 Điều trị | 27 |
+| 10 Thuốc và tính liều | 15 |
+| 11 Theo dõi và đánh giá lại | 10 |
+| 12 Kết thúc đợt điều trị (xuất viện) | 2 |
+
+Đủ 12 module.
+
+## Quy ước
+
+- Nguồn là **file Word, không có số trang in**. `[TCM tr.X]` là trang X của bản PDF chuyển từ file Word bằng LibreOffice:
+  ```sh
+  soffice --headless --convert-to pdf quyet-dinh-292.docx   # ra 19 trang
+  ```
+  Nội dung hướng dẫn ở tr.6–19. Phụ lục 1 (phiếu phân độ) tr.17, Phụ lục 2 (cân nặng hiệu chỉnh) tr.18, Phụ lục 3 (lưu đồ chăm sóc) tr.19. Mở file bằng Word có thể ra số trang khác.
+- Trang của mỗi thẻ được máy tìm theo một đoạn chữ của văn bản, không gõ tay.
+- Mọi thẻ ghi đối tượng "Tất cả" vì văn bản không chia nhóm đối tượng; ngưỡng theo tháng tuổi nằm ngay trong chữ thẻ.
+- `doi_chieu_mat` (đối chiếu bằng mắt) ở 7 thẻ chép từ 3 phụ lục dạng ảnh: PD-09, HS-26, HS-27 (Phụ lục 1); XV-08 (Phụ lục 2); DT-07, DT-19, HS-28 (Phụ lục 3). Ảnh trong file Word độ phân giải thấp.
+
+## Chỗ bản in lỗi hoặc không khớp nhau
+
+Thẻ chép đúng chữ văn bản; chỗ dưới đây chờ bác sĩ xác minh.
+
+1. **Độ 2b, thở oxy:** in "tối đa 61/phút" (tr.11). Mục độ 3 in "6 lít/phút" (tr.12). Thẻ DT-13 ghi 6 lít/phút kèm chữ bản in.
+2. **Độ 2b nhóm 2, Immunoglobulin:** in "lg/kg/ngày" (tr.11). Độ 3, độ 4 và Phụ lục 1 ghi 1g/kg/ngày. Thẻ DT-15 ghi 1 g/kg/ngày kèm chữ bản in.
+3. **Đánh số mục:** phần độ 4 in "4.4" (4.4.1 đến 4.4.9) nhưng nằm trong III.3 Điều trị cụ thể (đúng ra 3.4).
+4. **Độ 2a, sốt:** văn bản "sốt trên 39°C"; Phụ lục 1 "sốt ≥ 39°C".
+5. **Độ 3, HA tâm thu:** văn bản "≥ 100 / ≥ 110 / ≥ 115 mmHg"; Phụ lục 1 "> 100 / > 110 / > 115 mmHg".
+6. **Mốc tuổi của HA tâm thu tăng:** mục Biến chứng (tr.8) chia "dưới 1 tuổi / 1–2 tuổi / trên 2 tuổi"; mục Phân độ (tr.9) chia "dưới 12 tháng / 12 đến < 24 tháng / ≥ 24 tháng". Trẻ đúng 2 tuổi rơi vào hai nhóm khác nhau.
+7. **Độ 4, tụt HA:** "< 70 mmHg (trẻ < 12 tháng), < 80 mmHg (trẻ > 12 tháng)": trẻ đúng 12 tháng không thuộc nhóm nào.
+8. **Ngưỡng Milrinone** (≥ 110 / ≥ 115 / ≥ 120 mmHg) khác ngưỡng HA của tiêu chuẩn độ 3 (≥ 100 / ≥ 110 / ≥ 115 mmHg). Đây có thể là chủ ý của văn bản; thẻ giữ nguyên hai bộ ngưỡng.
+9. **Paracetamol độ 2a:** văn bản dẫn "điều trị như độ 1" (mỗi 4 - 6 giờ); Phụ lục 1 ghi "mỗi 6 giờ".
+10. **Tái khám độ 1:** văn bản "mỗi 1 - 2 ngày trong 7-10 ngày đầu"; Phụ lục 3 "mỗi ngày đến N8"; dấu hiệu tái khám ngay: văn bản "sốt trên 39°C hoặc kéo dài trên 48 giờ", Phụ lục 3 "≥ 39°C hoặc kéo dài ≥ 48 giờ".
+11. **Theo dõi độ 2b nhóm 1:** văn bản "mỗi 1-3 giờ trong 6 giờ đầu" cho cả độ 2b; Phụ lục 3 xếp 2b nhóm 1 cùng độ 2a "6-12 giờ"; Phụ lục 1 ghi 2b nhóm 1 "1-3 giờ".
+12. **Theo dõi độ 4:** văn bản "mỗi 15-30 phút đến khi ổn định, sau đó mỗi giờ trong 6 giờ đầu"; Phụ lục 1 "mỗi 15-30 phút trong 2 giờ đầu".
+13. Chính tả bản in: "Glassgow" (Glasgow), "bệnh phần" (bệnh phẩm), "toan kiểm" (toan kiềm), "Tay chân miệng độ IV" (độ 4), "IMMUNOLOBULINE".
+
+## Kiểm tra
+
+```sh
+soffice --headless --convert-to pdf quyet-dinh-292.docx
+python3 -I build/kiem_tra_benh.py benh/tay-chan-mieng-byt-2024/the.json "TCM=quyet-dinh-292.pdf"
+```
+
+Lần chạy gần nhất: Đạt, 87 thẻ, mọi con số khớp trang nguồn (7 thẻ phụ lục đối chiếu bằng mắt).
+
+## Ca kiểm thử còn thiếu
+
+Bộ này chưa có `danh_gia.json` (Đánh giá ca: phân độ), `lieu.json` (Máy tính liều) hay `ca_kiem_thu.json`. Khi làm, cần đủ:
+
+- **Điển hình:** độ 1; độ 2a (giật mình < 2 lần/30 phút); 2b nhóm 1; 2b nhóm 2; độ 3; độ 4.
+- **Ngưỡng biên:** giật mình đúng 2 lần/30 phút; mạch đúng 130, 150, 170; sốt đúng 39°C; SpO₂ đúng 94% và 92%; HA tâm thu đúng ngưỡng theo tháng tuổi (trẻ 11, 12, 23, 24 tháng); hiệu áp đúng 25 mmHg.
+- **Mạch khi sốt:** trẻ sốt > 38°C, quy đổi mạch theo 10 nhịp mỗi 1°C.
+- **Cấp cứu:** ngưng thở; sốc; phù phổi cấp.
+- **Phân tuyến:** độ 1 ở trẻ dưới 12 tháng tại trạm y tế; độ 2a có bệnh phối hợp tại bệnh viện huyện.
+- **Thiếu dữ liệu:** chưa đo HA ở trẻ mạch nhanh; chưa có SpO₂.
+- **Liều theo cân nặng:** Paracetamol, Ibuprofen (kèm tổng liều tối đa), Phenobarbital, Immunoglobulin (trẻ thừa cân dùng bảng Phụ lục 2), Dobutamin, Milrinone.

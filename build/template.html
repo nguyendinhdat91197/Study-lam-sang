@@ -336,6 +336,7 @@ const isChild = p => okA(p.A) ? p.A < 16 : null; // trẻ em < 16 tuổi [BYT tr
 function whoChips(){
   $('#who').innerHTML = '<span>Đối tượng:</span>' + GROUPS.map(g => `<button type="button" data-g="${esc(g)}" aria-pressed="${st.who.has(g)}">${esc(g)}</button>`).join('') + '<span class="mut" id="whohint"></span>';
   $('#whohint').textContent = st.who.size ? 'Hiện thẻ "Tất cả" và thẻ của đối tượng đã chọn' : 'Chưa chọn: hiện mọi thẻ';
+  $('#who').hidden = !GROUPS.length;   // bệnh không chia nhóm đối tượng: ẩn cả hàng
   if (typeof edges === 'function') edges($('#who'));
 }
 $('#who').addEventListener('click', e => {

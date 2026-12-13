@@ -20,5 +20,12 @@
  {"ma": "T.FORMOTEROL", "ten": "Formoterol", "tu_khoa": ["formoterol"]},
  {"ma": "T.SALBUTAMOL", "ten": "Salbutamol", "tu_khoa": ["salbutamol"]},
  {"ma": "T.IPRATROPIUM", "ten": "Ipratropium bromide", "tu_khoa": ["ipratropium"]},
- {"ma": "T.PREDNISOLONE", "ten": "Prednisolone", "tu_khoa": ["prednisolone"]}
+ {"ma": "T.PREDNISOLONE", "ten": "Prednisolone", "tu_khoa": ["re:(?i)(?<!methyl )(?<!methyl)prednisolone"]},
+ {"ma": "T.PHENOBARBITAL", "ten": "Phenobarbital", "tu_khoa": ["phenobarbital"]},
+ {"ma": "T.IMMUNOGLOBULIN", "ten": "Immunoglobulin truyền tĩnh mạch (IVIG)", "tu_khoa": ["immunoglobulin", "gammaglobulin", "IVIG"]},
+ {"ma": "T.DOBUTAMIN", "ten": "Dobutamin", "tu_khoa": ["dobutamin"]},
+ {"ma": "T.MILRINONE", "ten": "Milrinone", "tu_khoa": ["milrinone"]},
+ {"ma": "T.METHYLPREDNISOLONE", "ten": "Methylprednisolone", "tu_khoa": ["re:(?i)methyl ?prednisolone"]},
+ {"ma": "T.MIDAZOLAM", "ten": "Midazolam", "tu_khoa": ["midazolam"]},
+ {"ma": "T.DIAZEPAM", "ten": "Diazepam", "tu_khoa": ["diazepam"]}
 ]

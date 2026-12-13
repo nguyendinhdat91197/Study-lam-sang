@@ -13,5 +13,5 @@
  {"ma": "DH.CHI-LANH", "ten": "Độ ấm chi (chi lạnh, chi mát)", "tu_khoa": ["chi lạnh", "chi mát", "độ ấm chi"]},
  {"ma": "DH.NHIP-THO", "ten": "Nhịp thở", "tu_khoa": ["nhịp thở"]},
  {"ma": "DH.MACH", "ten": "Mạch", "tu_khoa": ["re:(?<!tim )(?<!động )(?<!Động )(?<!tĩnh )(?<!mao )mạch(?! vành| máu)"]},
- {"ma": "DH.SPO2", "ten": "Độ bão hòa oxy (SpO2)", "tu_khoa": ["SpO2"]}
+ {"ma": "DH.SPO2", "ten": "Độ bão hòa oxy (SpO2)", "tu_khoa": ["SpO2", "SpO₂"]}
 ]

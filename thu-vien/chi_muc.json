@@ -102,6 +102,32 @@
     "X-SOTCAO",
     "M-SOTCAO",
     "SS-SOSOT"
+   ],
+   "tcm": [
+    "NB-03",
+    "NB-04",
+    "NB-05",
+    "NB-08",
+    "NB-16",
+    "PD-04",
+    "PD-05",
+    "PD-06",
+    "PD-07",
+    "DT-02",
+    "DT-05",
+    "DT-06",
+    "DT-07",
+    "DT-10",
+    "DT-12",
+    "DT-13",
+    "HS-02",
+    "HS-08",
+    "HS-09",
+    "HS-12",
+    "HS-26",
+    "HS-27",
+    "HS-28",
+    "XV-03"
    ]
   }
  },
@@ -133,6 +159,14 @@
     "PTV-09",
     "N-NON",
     "X-NONMAU"
+   ],
+   "tcm": [
+    "NB-05",
+    "PD-04",
+    "DT-06",
+    "DT-07",
+    "DT-12",
+    "DT-19"
    ]
   }
  },
@@ -146,6 +180,11 @@
     "PB-03",
     "PB-08",
     "S-BAN"
+   ],
+   "tcm": [
+    "NB-06",
+    "NB-16",
+    "PD-03"
    ]
   }
  },
@@ -206,6 +245,9 @@
     "X-MAUMUI",
     "X-XHDA"
    ],
+   "tcm": [
+    "NB-16"
+   ],
    "tha": [
     "TP-15",
     "BD-11",
@@ -250,6 +292,13 @@
     "T-VATVA",
     "X-LIBI",
     "SS-VATVA"
+   ],
+   "tcm": [
+    "PD-04",
+    "DT-06",
+    "DT-07",
+    "DT-12",
+    "DT-19"
    ]
   }
  },
@@ -310,6 +359,10 @@
     "PHO-07",
     "PHO-09",
     "PTH-13"
+   ],
+   "tcm": [
+    "PD-02",
+    "HS-02"
    ]
   }
  },
@@ -340,6 +393,11 @@
     "PTV-09",
     "H-HO",
     "M-KHOTHO"
+   ],
+   "tcm": [
+    "PD-02",
+    "PD-07",
+    "DT-06"
    ]
   }
  },
@@ -452,6 +510,13 @@
     "DG-04",
     "DG-08",
     "DB-04"
+   ],
+   "tcm": [
+    "DT-15",
+    "HS-03",
+    "HS-16",
+    "HS-23",
+    "XV-07"
    ],
    "tha": [
     "TP-12",
@@ -579,6 +644,14 @@
     "KH-08",
     "E-HATT",
     "E-HIEUAP"
+   ],
+   "tcm": [
+    "PD-02",
+    "PD-07",
+    "PD-08",
+    "HS-05",
+    "HS-06",
+    "HS-07"
    ]
   }
  },
@@ -602,6 +675,9 @@
     "KH-07",
     "PD-04",
     "E-HIEUAP"
+   ],
+   "tcm": [
+    "PD-08"
    ]
   }
  },
@@ -612,6 +688,9 @@
    "dengue": [
     "KH-07",
     "dich_truyen:3"
+   ],
+   "tcm": [
+    "PD-08"
    ],
    "tha": [
     "DB-23",
@@ -639,6 +718,10 @@
     "CT-07",
     "E-TIEU"
    ],
+   "tcm": [
+    "HS-24",
+    "HS-25"
+   ],
    "tha": [
     "DO-06",
     "DO-07",
@@ -654,6 +737,12 @@
    "dengue": [
     "PD-03",
     "E-SUYHH"
+   ],
+   "tcm": [
+    "NB-06",
+    "NB-12",
+    "PD-01",
+    "PD-08"
    ]
   }
  },
@@ -664,6 +753,17 @@
    "dengue": [
     "PD-03",
     "E-TRIGIAC"
+   ],
+   "tcm": [
+    "PD-06",
+    "PD-07",
+    "DT-11",
+    "DT-18",
+    "DT-19",
+    "HS-14",
+    "HS-25",
+    "HS-27",
+    "HS-28"
    ]
   }
  },
@@ -678,6 +778,14 @@
    "hen": [
     "CD-16",
     "KP-09"
+   ],
+   "tcm": [
+    "NB-02",
+    "NB-12",
+    "PD-02",
+    "HS-04",
+    "HS-17",
+    "HS-19"
    ],
    "tha": [
     "TP-10",
@@ -700,6 +808,10 @@
     "CT-07",
     "E-CHILANH",
     "dich_truyen:2"
+   ],
+   "tcm": [
+    "PD-02",
+    "PD-07"
    ]
   }
  },
@@ -728,6 +840,13 @@
     "PKL-14",
     "H-NHIPTHO",
     "SS-NHIPTHO"
+   ],
+   "tcm": [
+    "PD-08",
+    "DT-11",
+    "DT-18",
+    "HS-14",
+    "HS-25"
    ],
    "tha": [
     "LS-09",
@@ -759,6 +878,24 @@
     "PKL-11",
     "PKL-19"
    ],
+   "tcm": [
+    "PD-02",
+    "PD-05",
+    "PD-06",
+    "PD-07",
+    "PD-08",
+    "DT-11",
+    "DT-18",
+    "HS-02",
+    "HS-04",
+    "HS-11",
+    "HS-14",
+    "HS-17",
+    "HS-22",
+    "HS-24",
+    "HS-26",
+    "HS-28"
+   ],
    "tha": [
     "TP-21",
     "TH-02",
@@ -787,6 +924,20 @@
     "KP-11",
     "KP-12",
     "K-SPO2"
+   ],
+   "tcm": [
+    "PD-02",
+    "PD-07",
+    "PD-08",
+    "DT-11",
+    "DT-18",
+    "DT-19",
+    "HS-02",
+    "HS-14",
+    "HS-16",
+    "HS-25",
+    "HS-27",
+    "HS-28"
    ]
   }
  },
@@ -796,6 +947,10 @@
   "dung_trong": {
    "dengue": [
     "CL-01"
+   ],
+   "tcm": [
+    "NB-10",
+    "HS-27"
    ],
    "tha": [
     "DO-06",
@@ -831,6 +986,10 @@
     "CL-06",
     "CL-11",
     "I-HCT"
+   ],
+   "tcm": [
+    "NB-10",
+    "DT-12"
    ],
    "tha": [
     "DB-09"
@@ -887,6 +1046,14 @@
     "PDD-05",
     "PTH-22"
    ],
+   "tcm": [
+    "NB-10",
+    "NB-11",
+    "DT-12",
+    "HS-01",
+    "HS-22",
+    "HS-27"
+   ],
    "tha": [
     "TP-22"
    ]
@@ -910,6 +1077,9 @@
    "dengue": [
     "CL-03",
     "CL-04"
+   ],
+   "tcm": [
+    "NB-14"
    ]
   }
  },
@@ -919,6 +1089,10 @@
   "dung_trong": {
    "dengue": [
     "CL-04"
+   ],
+   "tcm": [
+    "NB-09",
+    "NB-14"
    ]
   }
  },
@@ -996,6 +1170,11 @@
     "CL-13",
     "I-TRANDICH"
    ],
+   "tcm": [
+    "NB-12",
+    "HS-21",
+    "XV-07"
+   ],
    "tha": [
     "TP-15",
     "TP-18",
@@ -1014,6 +1193,9 @@
    ],
    "hen": [
     "KP-10"
+   ],
+   "tcm": [
+    "NB-11"
    ]
   }
  },
@@ -1050,6 +1232,12 @@
     "PTM-05",
     "PTH-21",
     "PKL-11"
+   ],
+   "tcm": [
+    "DT-02",
+    "DT-10",
+    "HS-08",
+    "HS-27"
    ]
   }
  },
@@ -1066,6 +1254,9 @@
     "NT-10",
     "DB-07"
    ],
+   "tcm": [
+    "DT-10"
+   ],
    "tha": [
     "DB-02"
    ]
@@ -1077,6 +1268,11 @@
   "dung_trong": {
    "dengue": [
     "thuoc:Aspirin, ibuprofen, diclofenac và NSAID khác"
+   ],
+   "tcm": [
+    "DT-02",
+    "DT-10",
+    "HS-08"
    ]
   }
  },
@@ -1152,6 +1348,9 @@
   "dung_trong": {
    "dengue": [
     "dich_truyen:3"
+   ],
+   "tcm": [
+    "HS-08"
    ]
   }
  },
@@ -1167,6 +1366,14 @@
     "KP-07",
     "KP-08",
     "KP-09"
+   ],
+   "tcm": [
+    "DT-13",
+    "DT-19",
+    "HS-01",
+    "HS-26",
+    "HS-27",
+    "HS-28"
    ],
    "tha": [
     "TP-14"
@@ -1299,6 +1506,94 @@
     "KP-05",
     "KP-06",
     "KP-13"
+   ]
+  }
+ },
+ "T.PHENOBARBITAL": {
+  "ten": "Phenobarbital",
+  "loai": "thuoc",
+  "dung_trong": {
+   "tcm": [
+    "DT-08",
+    "DT-09",
+    "DT-13",
+    "DT-14",
+    "DT-16",
+    "HS-01",
+    "HS-26",
+    "HS-27",
+    "HS-28"
+   ]
+  }
+ },
+ "T.IMMUNOGLOBULIN": {
+  "ten": "Immunoglobulin truyền tĩnh mạch (IVIG)",
+  "loai": "thuoc",
+  "dung_trong": {
+   "tcm": [
+    "DT-15",
+    "DT-16",
+    "HS-03",
+    "HS-23",
+    "HS-26",
+    "HS-27",
+    "HS-28",
+    "XV-07"
+   ]
+  }
+ },
+ "T.DOBUTAMIN": {
+  "ten": "Dobutamin",
+  "loai": "thuoc",
+  "dung_trong": {
+   "tcm": [
+    "HS-04",
+    "HS-26",
+    "HS-28"
+   ]
+  }
+ },
+ "T.MILRINONE": {
+  "ten": "Milrinone",
+  "loai": "thuoc",
+  "dung_trong": {
+   "tcm": [
+    "HS-05",
+    "HS-06",
+    "HS-07",
+    "HS-26",
+    "HS-28"
+   ]
+  }
+ },
+ "T.METHYLPREDNISOLONE": {
+  "ten": "Methylprednisolone",
+  "loai": "thuoc",
+  "dung_trong": {
+   "tcm": [
+    "HS-09"
+   ]
+  }
+ },
+ "T.MIDAZOLAM": {
+  "ten": "Midazolam",
+  "loai": "thuoc",
+  "dung_trong": {
+   "tcm": [
+    "HS-10",
+    "HS-15",
+    "HS-28"
+   ]
+  }
+ },
+ "T.DIAZEPAM": {
+  "ten": "Diazepam",
+  "loai": "thuoc",
+  "dung_trong": {
+   "tcm": [
+    "HS-10",
+    "HS-15",
+    "HS-28"
    ]
   }
  },
