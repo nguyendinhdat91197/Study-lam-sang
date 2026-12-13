@@ -77,7 +77,7 @@
  "TC-WS-14": {
   "mo_ta": "Mọi kết quả của lối vào triệu chứng dẫn tới thẻ có thật",
   "status": "Đạt",
-  "detail": "46 mục, 322 liên kết; sai: không"
+  "detail": "46 mục, 414 liên kết; sai: không"
  },
  "TC-WS-15": {
   "mo_ta": "Kết quả không có phần trăm; có ghi rõ không phải chẩn đoán phân biệt",

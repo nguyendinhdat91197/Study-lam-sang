@@ -174,7 +174,7 @@ button:disabled{opacity:.45;cursor:default}
 .tv{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
 .tv button{min-height:40px;padding:6px 12px;font-size:14px;font-weight:600}
 .benhbar{display:flex;gap:6px;margin:0 0 10px;overflow-x:auto;white-space:nowrap}
-.benhbar a{font-size:13px;padding:4px 10px;border:1px solid var(--ink);color:var(--ink);text-decoration:none}
+.benhbar a{flex:none;font-size:13px;padding:4px 10px;border:1px solid var(--ink);color:var(--ink);text-decoration:none}
 .benhbar a[aria-current]{background:var(--ink);color:var(--on);font-weight:600}
 .mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px;margin-top:12px}
 .mod{display:flex;flex-direction:column;gap:6px;border:2px solid var(--ink);padding:14px 16px 12px;text-decoration:none;color:var(--ink);position:relative;min-height:120px}
@@ -196,7 +196,7 @@ button:disabled{opacity:.45;cursor:default}
   <div class="hrow"><h1 id="h1">Thẻ Dengue tuyến cơ sở</h1><button type="button" id="theme" aria-label="Đổi nền sáng tối"></button></div>
   <p class="sub" id="meta">Theo QĐ 3848/QĐ-BYT ngày 08/12/2026.</p>
   <div class="pt" id="ptbox">
-    <div><label for="age">Tuổi (năm)</label><input id="age" type="number" inputmode="decimal" min="0" max="120" step="any" placeholder="vd 7"></div>
+    <div data-in="age"><label for="age">Tuổi (năm)</label><input id="age" type="number" inputmode="decimal" min="0" max="120" step="any" placeholder="vd 7"></div>
     <div data-in="wt"><label for="wt">Cân nặng (kg)</label><input id="wt" type="number" inputmode="decimal" min="0" max="300" step="any" placeholder="vd 22"></div>
     <div data-in="ht"><label for="ht">Chiều cao (cm)</label><input id="ht" type="number" inputmode="decimal" min="0" max="250" step="any" placeholder="người lớn"></div>
     <div class="sexc" data-in="sex"><label for="sex">Giới</label><select id="sex"><option value="">Chưa chọn</option><option value="nu">Nữ</option><option value="nam">Nam</option></select></div>
@@ -271,7 +271,7 @@ const CFG = BID === 'dengue' ? {
   foot: 'Công cụ hỗ trợ tra cứu, không thay quyết định lâm sàng. Mỗi thẻ ghi nguồn và trang PDF của QĐ 3848; thẻ có nhãn [Suy ra] là gợi ý do mình suy luận. Liều và dịch chỉ lấy từ bảng thẻ.'
 } : (ch => ({
   ten: D.benh.ten, tieu_de: ch.tieu_de, nhan_trang: ch.nhan_trang, ot_key: BID + '-ontap-v1',
-  views: ['tong','the',...((D.danh_gia || []).length ? ['danhgia'] : []),'dieutri',...((D.lieu || []).length ? ['lieu'] : []),'kiemtra','ontap','duyet','bang'], inputs: ['age', ...((D.lieu || []).some(m => m.nhom.some(g => g.kieu === 'theo_can')) ? ['wt'] : [])],
+  views: ['tong','the',...((D.danh_gia || []).length ? ['danhgia'] : []),'dieutri',...((D.lieu || []).length ? ['lieu'] : []),'kiemtra','ontap','duyet','bang'], inputs: [...(ch.quy_tac_tuoi.length || ch.pham_vi_tuoi ? ['age'] : []), ...((D.lieu || []).some(m => m.nhom.some(g => g.kieu === 'theo_can')) ? ['wt'] : [])],
   groups: ch.nhom_doi_tuong, auto: [...new Set(ch.quy_tac_tuoi.map(r => r.nhom))],
   // Mốc tuổi lấy từ cau_hinh.quy_tac_tuoi trong the.json, mỗi mốc ghi nguồn
   who: A => ch.quy_tac_tuoi.filter(r => (r.tu == null || A >= r.tu) && (r.duoi == null || A < r.duoi)).map(r => r.nhom),
