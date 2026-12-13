@@ -1058,7 +1058,7 @@ $('#v-mophong').addEventListener('click', e => {
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const isInf = c => !!(c.nhan_suy_ra || c.nguon_loai === 'Suy ra');
 const same = x => norm(x).replace(/\s+/g, ' ').trim();
-const stepOpts = sel => `<option value="all"${sel === 'all' ? ' selected' : ''}>Tất cả 7 bước</option>` + steps.map(s => `<option value="${esc(s.buoc)}"${String(sel) === String(s.buoc) ? ' selected' : ''}>Bước ${esc(s.buoc)}. ${esc(s.ten_buoc)}</option>`).join('');
+const stepOpts = sel => `<option value="all"${sel === 'all' ? ' selected' : ''}>Tất cả ${steps.length} bước</option>` + steps.map(s => `<option value="${esc(s.buoc)}"${String(sel) === String(s.buoc) ? ' selected' : ''}>Bước ${esc(s.buoc)}. ${esc(s.ten_buoc)}</option>`).join('');
 const srcLine = c => `<span>Thẻ <button type="button" class="lk" data-go="${esc(c.ma_the)}">${esc(c.ma_the)}</button></span><span>Nguồn: <strong>${esc(c.nguon)}</strong></span>${c.trang_byt ? `<span>${CFG.nhan_trang}: <strong>${esc(c.trang_byt)}</strong></span>` : ''}`;
 const quiz = { step: 'all', n: '10', qs: null, i: 0, pick: {} };
 const quizPool = () => cards.filter(c => !isInf(c) && fits(c) && (quiz.step === 'all' || c.buoc == quiz.step));

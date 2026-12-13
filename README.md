@@ -32,7 +32,7 @@ Kiến trúc, mô hình dữ liệu và lộ trình: xem [`docs/KIEN-TRUC.md`](d
 | `build/cap-nhat-trang.sh`, `build/nhap_xlsx.py` | Nhập một file Excel của bảng thẻ Dengue vào repo (ghi đè `benh/dengue/nguon/`) rồi dựng lại. Chỉ dùng khi có bản Excel mới hơn repo. |
 | `build/dung-lai-giao-dien.sh` | Tên cũ của `build/dung.sh`, giữ để hướng dẫn cũ vẫn chạy. |
 | `benh/hen-gina-2025/` | Bộ thẻ hen phế quản theo GINA 2025 (nháp chờ duyệt), xem tại `?benh=hen`. Xem README trong thư mục. |
-| `benh/imci-byt-2024/` | Bộ thẻ xử trí lồng ghép chăm sóc trẻ bệnh (IMCI) theo QĐ 2341/QĐ-BYT năm 2024 (nháp chờ duyệt), xem tại `?benh=imci`. Nguồn không nêu tiêu chuẩn phân loại và liều. Xem README trong thư mục. |
+| `benh/imci-byt-2024/` | Bộ thẻ xử trí lồng ghép chăm sóc trẻ bệnh (IMCI): 306 thẻ từ cuốn Phác đồ 2020 (tiêu chuẩn phân loại, liều) và QĐ 2341/QĐ-BYT năm 2024 (nháp chờ duyệt), xem tại `?benh=imci`. Xem README trong thư mục. |
 | `benh/_mau/` | Khuôn cho bệnh mới: `the.json` mẫu và hướng dẫn từng mục. Trang không hiển thị thư mục bắt đầu bằng `_`. |
 | `build/nhung_benh.py` | Nhúng mọi bộ thẻ `benh/*/the.json` vào trang khi dựng, gắn dấu vân tay chữ thẻ để tab Duyệt thẻ dùng. |
 | `build/ap_duyet.py` | Áp file kết quả duyệt (xuất từ tab Duyệt thẻ) vào `the.json`, `the.csv`, ghi `lich_su_duyet.csv`. |
@@ -41,7 +41,7 @@ Kiến trúc, mô hình dữ liệu và lộ trình: xem [`docs/KIEN-TRUC.md`](d
 | `duyet-gui/` | Hộp thư ý kiến duyệt gửi từ trang, kèm kết quả xử lý từng file. |
 | `build/benh_chung.py` | Hàm dùng chung: dấu vân tay thẻ, ghi `the.json` và xuất `the.csv`. |
 | `.claude/skills/them-benh/` | Skill cho Claude Code: gõ `/them-benh` kèm PDF hướng dẫn để soạn bộ thẻ bệnh mới đúng quy trình. |
-| `build/kiem_tra_benh.py` | Kiểm tra gói thẻ của một bệnh; có file PDF nguồn thì so mọi con số với đúng trang đã ghi. |
+| `build/kiem_tra_benh.py` | Kiểm tra gói thẻ của một bệnh; có file PDF nguồn thì so mọi con số với đúng trang đã ghi (bệnh nhiều nguồn: ghi `NHÃN=file` cho từng tài liệu). |
 | `build/seeds/` | Dữ liệu đã dùng để tạo các tab quy tắc, ca kiểm thử và ca mô phỏng trong bảng thẻ. Chỉ để tham khảo, bước dựng trang không đọc các file này. |
 
 ## Sửa nội dung thẻ hay sửa giao diện?

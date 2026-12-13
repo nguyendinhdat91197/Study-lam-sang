@@ -1,76 +1,85 @@
-# Thẻ xử trí lồng ghép chăm sóc trẻ bệnh (IMCI, Bộ Y tế 2024)
+# Thẻ xử trí lồng ghép chăm sóc trẻ bệnh (IMCI, Bộ Y tế)
 
-Bộ thẻ NẾU → THÌ soạn từ **Hướng dẫn triển khai Xử trí lồng ghép chăm sóc trẻ bệnh**, ban hành kèm Quyết định số 2341/QĐ-BYT ngày 07/08/2024 của Bộ Y tế.
+Bộ thẻ NẾU → THÌ soạn từ hai tài liệu của Bộ Y tế:
 
-> **Trạng thái: Nháp chờ duyệt.** Chưa được thẩm định chuyên môn. Xem trên trang tại `?benh=imci#tong`; bác sĩ duyệt tại `?benh=imci#duyet`. File PDF nguồn không nằm trong repo.
+| Ký hiệu | Tài liệu | Số thẻ | Nội dung lấy vào thẻ |
+|---|---|---|---|
+| `PĐ` | Phác đồ “Hướng dẫn xử trí lồng ghép các bệnh thường gặp ở trẻ em”, bản tháng 3 năm 2020 (Hướng dẫn triển khai dẫn chiếu là Quyết định 36/QĐ-K2ĐT ngày 05/3/2020) | 224 | Tiêu chuẩn phân loại, điều trị, liều thuốc, bù dịch, khám lại, tham vấn |
+| `IMCI` | Hướng dẫn triển khai Xử trí lồng ghép chăm sóc trẻ bệnh, kèm Quyết định 2341/QĐ-BYT ngày 07/08/2024 | 82 | Quy trình, tên phân loại, việc cần làm theo bảng kiểm giám sát |
 
-## Giới hạn của tài liệu nguồn
-
-Đây là hướng dẫn **triển khai** và bộ bảng kiểm giám sát, không phải cuốn Phác đồ. Tài liệu nêu:
-
-- các bước xử trí, tên các phân loại, việc cần làm theo từng phân loại, thời hạn khám lại;
-- **không nêu** tiêu chuẩn xếp trẻ vào từng phân loại (dấu hiệu nào thì xếp loại nào);
-- **không nêu** liều thuốc.
-
-Hai phần còn thiếu nằm trong cuốn Phác đồ “Hướng dẫn xử trí lồng ghép các bệnh thường gặp ở trẻ em” (Quyết định 36/QĐ-K2ĐT ngày 05/3/2020), tài liệu này chỉ dẫn chiếu tới [IMCI tr.4]. Vì vậy bộ thẻ **chưa có** phần Đánh giá ca và Máy tính liều; muốn có cần bổ sung cuốn Phác đồ.
-
-Phần việc cần làm theo phân loại lấy từ các bảng kiểm giám sát kỹ năng (Phụ lục 4, tr.14–27). Bảng kiểm là công cụ chấm điểm cán bộ y tế; thẻ chép lại các mục “điều trị đúng các phân loại” trong đó.
+> **Trạng thái: Nháp chờ duyệt (306 thẻ).** Chưa được thẩm định chuyên môn. Xem tại `?benh=imci#tong`; bác sĩ duyệt tại `?benh=imci#duyet`. Hai file PDF nguồn không nằm trong repo.
 
 ## Nội dung
 
 | File | Nội dung |
 |---|---|
-| `the.json` | Gói dữ liệu: nguồn, 8 bước, 82 thẻ. |
-| `the.csv` | Cùng 82 thẻ, mở được bằng Excel. Xuất tự động từ `the.json`, không sửa tay. |
+| `the.json` | Gói dữ liệu: nguồn, 12 bước, 306 thẻ. |
+| `the.csv` | Cùng 306 thẻ, mở được bằng Excel. Xuất tự động từ `the.json`, không sửa tay. |
 
-| Bước | Mã | Số thẻ |
+| Bước | Mã thẻ | Số thẻ |
 |---|---|---|
 | 1. Quy trình chung và chọn phác đồ theo tuổi | QT | 7 |
-| 2. Trẻ 0–2 tháng tuổi | SS | 23 |
-| 3. Trẻ 2 tháng–5 tuổi: dấu hiệu nguy hiểm toàn thân | NH | 6 |
-| 4. Ho hoặc khó thở | HO | 5 |
-| 5. Tiêu chảy | TC | 8 |
-| 6. Sốt, sởi và sốt xuất huyết | SO | 18 |
-| 7. Suy dinh dưỡng và thiếu máu | DD | 10 |
-| 8. Tư vấn chăm sóc tại nhà và khám lại | TV | 5 |
+| 2. Trẻ 0–2 tháng tuổi | SS, PSS | 79 |
+| 3. Trẻ 2 tháng–5 tuổi: dấu hiệu nguy hiểm toàn thân | NH, PNH | 11 |
+| 4. Ho hoặc khó thở | HO, PHO | 14 |
+| 5. Tiêu chảy | TC, PTC | 21 |
+| 6. Bù dịch: phác đồ A, B, C | PBD | 12 |
+| 7. Sốt, sởi và sốt xuất huyết | SO, PSO | 52 |
+| 8. Vấn đề ở tai và bệnh tay chân miệng | PTA, PTM | 16 |
+| 9. Suy dinh dưỡng, thiếu máu và tiêm chủng | DD, PDD | 32 |
+| 10. Thuốc và liều | PTH | 25 |
+| 11. Khám lại | PKL | 23 |
+| 12. Tham vấn cho bà mẹ | TV, PTV | 14 |
+
+Mã hai chữ (QT, SS...) là thẻ từ Hướng dẫn triển khai. Mã ba chữ bắt đầu bằng P là thẻ từ cuốn Phác đồ. Mỗi ô phân loại của Phác đồ tách thành hai thẻ: dấu hiệu → phân loại (module 08) và phân loại → điều trị (module 09).
 
 ## Độ phủ 12 module
 
 | Module | Số thẻ | Ghi chú |
 |---|---|---|
 | 01 Nhận diện bệnh | 3 | |
-| 02 Sàng lọc nguy hiểm | 3 | |
-| 03 Khai thác bệnh sử | 5 | |
-| 04 Khám lâm sàng | 13 | |
-| 05 Chẩn đoán phân biệt | 0 | Nguồn không nêu |
-| 06 Cận lâm sàng | 0 | Nguồn không nêu |
-| 07 Chẩn đoán | 0 | Nguồn không nêu tiêu chuẩn phân loại (nằm ở cuốn Phác đồ) |
-| 08 Phân tầng | 8 | Chỉ có tên các phân loại, không có tiêu chuẩn |
-| 09 Điều trị | 40 | Việc cần làm theo phân loại, không có liều |
-| 10 Thuốc và tính liều | 1 | Chỉ có danh mục thuốc cần có sẵn (bảng kiểm 12), không có liều |
-| 11 Theo dõi và đánh giá lại | 1 | Thời hạn khám lại ghi ở trường `theo_doi` của thẻ điều trị |
-| 12 Kết thúc đợt điều trị | 8 | |
+| 02 Sàng lọc nguy hiểm | 7 | |
+| 03 Khai thác bệnh sử | 10 | |
+| 04 Khám lâm sàng | 30 | |
+| 05 Chẩn đoán phân biệt | 1 | Danh sách nguyên nhân gây sốt khác [PĐ tr.5] |
+| 06 Cận lâm sàng | 1 | Xét nghiệm ký sinh trùng sốt rét [PĐ tr.4] |
+| 07 Chẩn đoán | 0 | IMCI dùng phân loại theo dấu hiệu, không nêu chẩn đoán xác định |
+| 08 Phân tầng | 58 | Tiêu chuẩn từng phân loại theo ô màu |
+| 09 Điều trị | 114 | |
+| 10 Thuốc và tính liều | 24 | Liều chép theo bảng tuổi/cân nặng của Phác đồ |
+| 11 Theo dõi và đánh giá lại | 33 | |
+| 12 Kết thúc đợt điều trị | 25 | Tham vấn, chăm sóc tại nhà, tiêm chủng |
 
 ## Quy ước
 
-- `[IMCI tr.X]` là **trang X của file PDF**. Số in ở đầu trang nhỏ hơn 3 (trang in 1 là trang PDF 4).
-- File PDF là bản quét ảnh, không có lớp chữ. Chữ được nhận dạng bằng máy (tesseract, tiếng Việt) để so số tự động; người soạn đọc từng trang ảnh để chép thẻ.
-- Cột `doi_chieu_mat`: 4 thẻ (SO-01, SO-03, SO-04, SO-05) máy đọc sai ký hiệu ≥ ở tr.24, đã xem ảnh trang.
-- Không đặt quy tắc tự chọn nhóm theo tuổi: mốc của nguồn tính bằng tháng (0–2 tháng; 2 tháng–5 tuổi) và không nói rõ trẻ tròn 2 tháng thuộc nhóm nào. Người dùng tự chọn nhóm đối tượng.
-- Phần không đưa vào thẻ vì không phải nội dung lâm sàng: hướng dẫn giám sát và cách chấm điểm bảng kiểm (tr.7–8), trách nhiệm các đơn vị (tr.8–9), sơ đồ tổ chức (tr.10), phần nhân lực, cơ sở vật chất, ghi chép của bảng kiểm 12 (tr.28–29).
+- `[PĐ tr.X]` là trang X của file PDF cuốn Phác đồ, trùng số in ở chân trang. Trang 35–40 là biểu đồ tăng trưởng, không soạn thẻ.
+- `[IMCI tr.X]` là trang X của file PDF Hướng dẫn triển khai (bản quét). Số in ở đầu trang nhỏ hơn 3.
+- So số tự động với cả hai file: `python3 -I build/kiem_tra_benh.py benh/imci-byt-2024/the.json IMCI=<file hướng dẫn> PĐ=<file phác đồ>`. Kết quả hiện tại: đạt 306 thẻ.
+- Cột `doi_chieu_mat`: 18 thẻ máy không so được số, người soạn đã xem ảnh trang. Lý do chính: cuốn Phác đồ in ký hiệu ≥ bằng dấu > gạch chân, lớp chữ của PDF chỉ còn dấu >; trang 17 (phác đồ C) lớp chữ bị xáo trộn.
+- Không đặt quy tắc tự chọn nhóm theo tuổi: mốc của nguồn tính bằng tháng và không nói rõ trẻ tròn 2 tháng thuộc nhóm nào. Người dùng tự chọn nhóm đối tượng.
+- Cách xếp thẻ vào module và 12 bước là của người soạn.
+
+## Chỗ hai tài liệu khác chữ (chép đúng từng tài liệu, chưa chọn bên nào)
+
+| Nội dung | Hướng dẫn triển khai 2024 | Phác đồ 2020 |
+|---|---|---|
+| Khò khè ở trẻ viêm phổi hoặc ho, cảm lạnh | HO-04, HO-05: “xử trí khò khè trong 5 ngày” | PHO-07, PHO-09: thuốc giãn phế quản “trong 2 ngày” |
+| Mất nước nặng | TC-03: bản in ghi “Nếu có phân loại bệnh nặng khác” ở cả hai dòng | PTC-03: có phân loại nặng khác thì chuyển gấp; **không có** thì bù dịch theo Phác đồ C |
+| Tiêu chảy kéo dài | TC-07: “bổ sung kẽm và vitamin” | PTC-11: “viên đa vi chất (bao gồm cả kẽm) trong 14 ngày” |
 
 ## Điểm cần bác sĩ xem khi duyệt
 
-- **TC-03 (tr.23), Mất nước nặng:** bản in ghi “Nếu có phân loại bệnh nặng khác” ở cả hai dòng (chuyển gấp, và bù dịch theo phác đồ C). Thẻ chép đúng bản in và ghi chú chỗ này; cần đối chiếu cuốn Phác đồ.
-- Thẻ có đuôi “(tiêu chuẩn xếp vào từng phân loại: xem cuốn Phác đồ)”: câu này do người soạn thêm để nhắc giới hạn của nguồn, dựa trên dẫn chiếu ở tr.4–5.
-- Cách xếp thẻ vào module và 8 bước là của người soạn.
-- Chỉ mục thư viện nối “điều trị phòng hạ đường huyết” với khái niệm xét nghiệm Đường huyết theo từ khóa; đây là nối tự động, không phải chỉ định xét nghiệm.
+- **PHO-04 [PĐ tr.2], Viêm phổi nặng hoặc bệnh rất nặng:** ô dấu hiệu trong bản in kết thúc bằng chữ “hoặc” mà không in dấu hiệu tiếp theo. Trên file PDF có chữ viết tay thêm “thở co lõm lồng ngực”. Thẻ chỉ chép phần in.
+- **PTV-09 [PĐ tr.25]:** mục trẻ có khả năng đang mắc sởi in “Thở thanh”, có thể là lỗi in của “thở nhanh”. Thẻ chép đúng bản in và ghi chú.
+- **PSS-37 [PĐ tr.29]:** dòng lưu ý ghi phân loại “BỆNH RẤT NẶNG”, trong khi phân loại của trẻ 0–2 tháng ở tr.26 tên là “BỆNH NẶNG”.
+- **PSO-32 [PĐ tr.5]:** bản in ghi “38.5” (dấu chấm).
+- **Bảng kháng sinh lỵ, tả [PĐ tr.9]:** bảng Cotrimoxazole/Ciprofloxacin không ghi hàm lượng viên.
+- **Bảng RUTF/HEBI [PĐ tr.12]:** dòng “3,5 – < 5,0 kg: 130 g/ngày” chép đúng bản in, cần xem lại.
+- **Quinin [PĐ tr.15]:** bản in ghi “QUININ HYCHLOHYDRA 500 mg … 30 mg/kg/lần”, chép đúng bản in, cần xem lại.
+- **Trang 17 (Phác đồ C, bù dịch sốc sốt xuất huyết):** lớp chữ của PDF bị xáo trộn, toàn bộ thẻ PBD-07 đến PBD-12 chép theo ảnh trang.
+- Thẻ cũ có đuôi “(tiêu chuẩn xếp vào từng phân loại: xem cuốn Phác đồ)”: nay đã nối sang thẻ tiêu chuẩn tương ứng ở mục thẻ liên quan.
 
-## Ca kiểm thử cần có (chưa soạn, vì chưa có tiêu chuẩn phân loại)
+## Chưa làm
 
-- Điển hình: trẻ 3 tuổi ho, thở nhanh; trẻ 1 tuổi tiêu chảy có mất nước.
-- Không điển hình: trẻ sốt có nhiều phân loại cùng lúc (sốt, sởi, khả năng sốt xuất huyết).
-- Cấp cứu: trẻ đang co giật; trẻ 3 tuần tuổi bỏ bú.
-- Đồng mắc: tiêu chảy mất nước nặng kèm phân loại bệnh nặng khác.
-- Thiếu dữ liệu: chưa đếm nhịp thở, chưa đo MUAC.
-- Ngoài phạm vi: trẻ từ 5 tuổi trở lên.
+- **Đánh giá ca** (nhập dấu hiệu, máy gợi ý phân loại) và **Máy tính liều** theo cân nặng/tuổi: chưa có. Cần chủ dự án duyệt phương án trước khi làm.
+- Ca kiểm thử: chưa soạn, sẽ soạn cùng phần Đánh giá ca (điển hình, ngưỡng biên, thiếu dữ liệu, ngoài phạm vi).

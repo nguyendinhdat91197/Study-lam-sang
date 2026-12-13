@@ -1,5 +1,6 @@
 # Kiểm tra gói thẻ của một bệnh (benh/<tên>/the.json) trước khi đưa lên trang.
 # Cách dùng: python3 -I build/kiem_tra_benh.py benh/hen-gina-2025/the.json [đường-dẫn-file-PDF-nguồn]
+# Bệnh có nhiều tài liệu nguồn: ghi NHÃN=file cho từng tài liệu, NHÃN là giá trị nguon_loai của thẻ, vd IMCI=a.pdf PĐ=b.pdf
 # Luôn kiểm: mã thẻ không trùng, bước hợp lệ, thẻ liên quan tồn tại, mỗi thẻ có trang nguồn và đủ chữ NẾU/THÌ.
 # Có file PDF (cần lệnh pdftotext): mọi con số, ngưỡng trong thẻ phải có trong chữ của đúng trang đã ghi.
 # Thẻ có ghi doi_chieu_mat (số nằm trong hình, máy không đọc được chữ) được bỏ qua bước so số, vì đã đối chiếu bằng mắt.
@@ -8,7 +9,8 @@
 import json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from benh_chung import TRANG_THAI, doc_goi, kiem_cdu, ma_noi_dung, trang
-pack = doc_goi(sys.argv[1]); pdf = sys.argv[2] if len(sys.argv) > 2 else None
+pack = doc_goi(sys.argv[1])
+pdfs = dict(a.split('=', 1) if '=' in a else ('', a) for a in sys.argv[2:]); pdf = bool(pdfs)   # '' là file dùng cho mọi thẻ
 err = []
 for k in ['_nguon', 'benh', 'cau_hinh', 'buoc', 'the']:
     if k not in pack: err.append(f'Thiếu mục {k}')
@@ -145,22 +147,24 @@ if pack.get('lieu'):
     for t in pack.get('ca_kiem_thu', []):
         if t.get('lieu') and t['lieu'] not in ma_lieu: err.append(f'ca_kiem_thu {t["tc_id"]}: mục liều {t["lieu"]} không có')
 if pdf:
-    def page(i): return subprocess.run(['pdftotext', '-f', str(i), '-l', str(i), '-layout', pdf, '-'], capture_output=True, text=True, check=True).stdout
+    def page(f, i): return subprocess.run(['pdftotext', '-f', str(i), '-l', str(i), '-layout', f, '-'], capture_output=True, text=True, check=True).stdout
     def nz(s):
         for a, b in [(' ', ' '), ('-', '–'), ('−', '–'), ('—', '–'), ('₁', '1')]: s = s.replace(a, b)
         for op in '≥≤><': s = s.replace(op + ' ', op)
         return re.sub(r'\s+', '', s)
-    cache = {}
+    cache = {}; chua_so = 0
     TOK = re.compile(r'[≥≤><]?\s*\d+(?:[.,/]\d+)?(?:\s*[–-]\s*\d+(?:[.,]\d+)?)?\s*(?:%|mL|ppb|mg/kg|mg|mcg|giờ|ngày|tuần|tháng|tuổi|lần|nhát|ống)?')
     for c in the:
         if c.get('doi_chieu_mat'): continue
+        f = pdfs.get(c.get('nguon_loai') or '', pdfs.get(''))
+        if not f: chua_so += 1; continue
         ps = [int(x) for x in re.findall(r'tr\.(\d+)', trang(c))]
-        src = nz(''.join(cache.setdefault(p, page(p)) for p in ps))
+        src = nz(''.join(cache.setdefault((f, p), page(f, p)) for p in ps))
         for m in TOK.finditer(c['neu'] + ' ' + c['thi']):
             tok = m.group().strip()
             if re.fullmatch(r'\d', tok) or nz(tok) in src: continue
             num = nz(re.sub(r'[^\d.,/–-]', '', tok)).strip('–')
             if num and num in src: continue
             err.append(f'{c["ma_the"]} [{trang(c)}]: không thấy "{tok}" trong trang nguồn')
-print('\n'.join(err) if err else f'Đạt: {len(the)} thẻ' + (', mọi con số khớp trang nguồn' if pdf else ' (chưa so số với PDF)'))
+print('\n'.join(err) if err else f'Đạt: {len(the)} thẻ' + ((f', {chua_so} thẻ chưa so số vì không có file PDF của nguồn đó' if chua_so else ', mọi con số khớp trang nguồn') if pdf else ' (chưa so số với PDF)'))
 sys.exit(1 if err else 0)
