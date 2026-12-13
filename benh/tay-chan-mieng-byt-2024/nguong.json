@@ -1,0 +1,171 @@
+[
+ {
+  "ma": "N-HA",
+  "khai_niem": "DH.TUT-HA",
+  "boi_canh": "Sốc (độ 4)",
+  "the": "PD-08",
+  "dong": [
+   {
+    "nhan": "trẻ <12 tháng",
+    "thang_duoi": 12,
+    "gia_tri": "HA tâm thu < 70mmHg"
+   },
+   {
+    "nhan": "trẻ > 12 tháng",
+    "thang_tren": 12,
+    "gia_tri": "< 80mmHg"
+   }
+  ]
+ },
+ {
+  "ma": "N-HA-MIL",
+  "khai_niem": "DH.TUT-HA",
+  "boi_canh": "Đang truyền Milrinone: ngưng ngay Milrinone",
+  "the": "HS-07",
+  "dong": [
+   {
+    "nhan": "trẻ < 12 tháng",
+    "thang_duoi": 12,
+    "gia_tri": "HA tâm thu < 90 mmHg"
+   },
+   {
+    "nhan": "trẻ ≥ 12 tháng",
+    "thang_tu": 12,
+    "gia_tri": "< 100 mmHg"
+   }
+  ]
+ },
+ {
+  "ma": "N-HA-TANG",
+  "khai_niem": "DH.HA-TAM-THU",
+  "boi_canh": "HA tâm thu tăng (độ 3)",
+  "the": "PD-07",
+  "dong": [
+   {
+    "nhan": "trẻ dưới 12 tháng",
+    "thang_duoi": 12,
+    "gia_tri": "HA ≥ 100mmHg"
+   },
+   {
+    "nhan": "trẻ từ 12 tháng đến < 24 tháng",
+    "thang_tu": 12,
+    "thang_duoi": 24,
+    "gia_tri": "HA ≥ 110mmHg"
+   },
+   {
+    "nhan": "trẻ ≥ 24 tháng",
+    "thang_tu": 24,
+    "gia_tri": "HA ≥ 115 mmHg"
+   }
+  ]
+ },
+ {
+  "ma": "N-HAP",
+  "khai_niem": "DH.HIEU-AP",
+  "boi_canh": "HA kẹp (sốc độ 4)",
+  "the": "PD-08",
+  "dong": [
+   {
+    "gia_tri": "hiệu áp ≤ 25mmHg"
+   }
+  ]
+ },
+ {
+  "ma": "N-MACH-2B1",
+  "khai_niem": "DH.MACH",
+  "boi_canh": "Độ 2b nhóm 1: bệnh sử có giật mình kèm mạch nhanh",
+  "the": "PD-05",
+  "dong": [
+   {
+    "gia_tri": "mạch nhanh >130 lần/phút (không sốt)"
+   }
+  ],
+  "ghi_chu": "khi trẻ sốt > 38°C, mạch tăng mỗi 10 nhịp khi thân nhiệt tăng 1°C"
+ },
+ {
+  "ma": "N-MACH-2B2",
+  "khai_niem": "DH.MACH",
+  "boi_canh": "Độ 2b nhóm 2",
+  "the": "PD-06",
+  "dong": [
+   {
+    "gia_tri": "Mạch nhanh > 150 lần/phút"
+   }
+  ],
+  "ghi_chu": "trẻ sốt > 38°C thì mạch tăng mỗi 10 nhịp khi thân nhiệt tăng 1°C"
+ },
+ {
+  "ma": "N-MACH-3",
+  "khai_niem": "DH.MACH",
+  "boi_canh": "Độ 3",
+  "the": "PD-07",
+  "dong": [
+   {
+    "gia_tri": "Mạch nhanh > 170 lần/phút"
+   }
+  ],
+  "ghi_chu": "trẻ sốt > 38°C thì mạch tăng mỗi 10 nhịp khi thân nhiệt tăng 1°C"
+ },
+ {
+  "ma": "N-MACH-NKQ",
+  "khai_niem": "DH.MACH",
+  "boi_canh": "Độ 3: chỉ định đặt nội khí quản",
+  "the": "HS-02",
+  "dong": [
+   {
+    "gia_tri": "mạch nhanh > 180 lần/phút khi trẻ nằm yên, không sốt"
+   }
+  ]
+ },
+ {
+  "ma": "N-THO-NKQ",
+  "khai_niem": "DH.NHIP-THO",
+  "boi_canh": "Độ 3: chỉ định đặt nội khí quản",
+  "the": "HS-02",
+  "dong": [
+   {
+    "gia_tri": "thở nhanh > 70 lần/phút (khi trẻ nằm yên, không sốt)"
+   }
+  ]
+ },
+ {
+  "ma": "N-SOT-1",
+  "khai_niem": "TC.SOT",
+  "boi_canh": "Trẻ độ 1 theo dõi tại nhà: tái khám ngay",
+  "the": "DT-06",
+  "dong": [
+   {
+    "gia_tri": "sốt trên 39°C hoặc kéo dài trên 48 giờ"
+   }
+  ]
+ },
+ {
+  "ma": "N-SOT-2B",
+  "khai_niem": "TC.SOT",
+  "boi_canh": "Độ 2b nhóm 2",
+  "the": "PD-06",
+  "dong": [
+   {
+    "gia_tri": "sốt cao ≥ 39°C không đáp ứng với thuốc hạ sốt"
+   }
+  ]
+ },
+ {
+  "ma": "N-SOT-3",
+  "khai_niem": "TC.SOT",
+  "boi_canh": "Độ 3: hạ sốt tích cực",
+  "the": "HS-08",
+  "dong": [
+   {
+    "gia_tri": "sốt cao liên tục ≥ 39,5 độ C"
+   }
+  ]
+ },
+ {
+  "ma": "N-CNHC",
+  "khai_niem": "CT.CAN-NANG-HIEU-CHINH",
+  "boi_canh": "Trẻ thừa cân, béo phì cần bù dịch, thở máy hoặc dùng Immunoglobulin",
+  "the": "XV-08",
+  "hien_the": true
+ }
+]

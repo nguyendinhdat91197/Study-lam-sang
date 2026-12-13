@@ -19,7 +19,10 @@
   "nguong_sot_c": 38.5,
   "te_gioi_han_lieu_mg": 1000,
   "te_gioi_han_mg_ngay": 4000,
-  "te_gioi_han_nguon": "Quyết định của bạn 12/12/2026 (M7): liều trẻ theo kg không vượt liều người lớn [BYT tr.16]; QĐ 3848 không nêu trường hợp này"
+  "te_gioi_han_nguon": "Quyết định của bạn 12/12/2026 (M7): liều trẻ theo kg không vượt liều người lớn [BYT tr.16]; QĐ 3848 không nêu trường hợp này",
+  "ma_thu_vien": [
+   "T.PARACETAMOL"
+  ]
  },
  {
   "thuoc": "Paracetamol: thận trọng",
@@ -41,7 +44,10 @@
   "nguong_sot_c": null,
   "te_gioi_han_lieu_mg": null,
   "te_gioi_han_mg_ngay": null,
-  "te_gioi_han_nguon": null
+  "te_gioi_han_nguon": null,
+  "ma_thu_vien": [
+   "T.PARACETAMOL"
+  ]
  },
  {
   "thuoc": "Aspirin, ibuprofen, diclofenac và NSAID khác",
@@ -63,7 +69,13 @@
   "nguong_sot_c": null,
   "te_gioi_han_lieu_mg": null,
   "te_gioi_han_mg_ngay": null,
-  "te_gioi_han_nguon": null
+  "te_gioi_han_nguon": null,
+  "ma_thu_vien": [
+   "NT.NSAID",
+   "T.ASPIRIN",
+   "T.IBUPROFEN",
+   "T.DICLOFENAC"
+  ]
  },
  {
   "thuoc": "Aspirin, clopidogrel đang dùng vì bệnh nền",
@@ -85,7 +97,11 @@
   "nguong_sot_c": null,
   "te_gioi_han_lieu_mg": null,
   "te_gioi_han_mg_ngay": null,
-  "te_gioi_han_nguon": null
+  "te_gioi_han_nguon": null,
+  "ma_thu_vien": [
+   "T.ASPIRIN",
+   "T.CLOPIDOGREL"
+  ]
  },
  {
   "thuoc": "Corticoid",
@@ -107,7 +123,10 @@
   "nguong_sot_c": null,
   "te_gioi_han_lieu_mg": null,
   "te_gioi_han_mg_ngay": null,
-  "te_gioi_han_nguon": null
+  "te_gioi_han_nguon": null,
+  "ma_thu_vien": [
+   "NT.CORTICOID"
+  ]
  },
  {
   "thuoc": "Metamizole",
@@ -129,7 +148,10 @@
   "nguong_sot_c": null,
   "te_gioi_han_lieu_mg": null,
   "te_gioi_han_mg_ngay": null,
-  "te_gioi_han_nguon": null
+  "te_gioi_han_nguon": null,
+  "ma_thu_vien": [
+   "T.METAMIZOLE"
+  ]
  },
  {
   "thuoc": "Metformin, ức chế SGLT2",
@@ -151,6 +173,7 @@
   "nguong_sot_c": null,
   "te_gioi_han_lieu_mg": null,
   "te_gioi_han_mg_ngay": null,
-  "te_gioi_han_nguon": null
+  "te_gioi_han_nguon": null,
+  "ma_thu_vien": []
  }
 ]

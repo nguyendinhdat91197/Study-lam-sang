@@ -1,0 +1,92 @@
+[
+ {
+  "ma": "N-THO-0",
+  "khai_niem": "DH.NHIP-THO",
+  "boi_canh": "Dấu hiệu bệnh nặng ở trẻ nhỏ",
+  "the": "PSS-02",
+  "dong": [
+   {
+    "nhan": "Trẻ 0 đến 2 tháng tuổi",
+    "thang_tu": 0,
+    "thang_duoi": 2,
+    "gia_tri": "thở nhanh (≥ 60 nhịp thở trong một phút)"
+   }
+  ]
+ },
+ {
+  "ma": "N-THO",
+  "khai_niem": "DH.NHIP-THO",
+  "boi_canh": "Trẻ ho hoặc khó thở",
+  "the": "PHO-02",
+  "dong": [
+   {
+    "nhan": "Trẻ từ 2 tháng đến < 12 tháng",
+    "thang_tu": 2,
+    "thang_duoi": 12,
+    "gia_tri": "thở nhanh là ≥ 50 lần/1 phút"
+   },
+   {
+    "nhan": "Trẻ từ 12 tháng đến 5 tuổi",
+    "thang_tu": 12,
+    "gia_tri": "thở nhanh là ≥ 40 lần/1 phút"
+   }
+  ]
+ },
+ {
+  "ma": "N-MACH",
+  "khai_niem": "DH.MACH",
+  "boi_canh": "Trẻ sốt nghi sốt xuất huyết",
+  "the": "PSO-26",
+  "dong": [
+   {
+    "nhan": "trẻ dưới 1 tuổi",
+    "thang_duoi": 12,
+    "gia_tri": "mạch > 160 lần trong 1 phút"
+   },
+   {
+    "nhan": "trẻ từ 1 đến dưới 5 tuổi",
+    "thang_tu": 12,
+    "thang_duoi": 60,
+    "gia_tri": "> 120 lần trong 1 phút"
+   }
+  ]
+ },
+ {
+  "ma": "N-SOT-0",
+  "khai_niem": "TC.SOT",
+  "boi_canh": "Dấu hiệu bệnh nặng ở trẻ nhỏ",
+  "the": "PSS-02",
+  "dong": [
+   {
+    "nhan": "Trẻ 0 đến 2 tháng tuổi",
+    "thang_tu": 0,
+    "thang_duoi": 2,
+    "gia_tri": "sốt (≥ 37,5 °C)"
+   }
+  ]
+ },
+ {
+  "ma": "N-SOT",
+  "khai_niem": "TC.SOT",
+  "boi_canh": "Xác định trẻ có sốt",
+  "the": "PSO-01",
+  "dong": [
+   {
+    "nhan": "Trẻ 2 tháng đến 5 tuổi",
+    "thang_tu": 2,
+    "gia_tri": "nhiệt độ ≥ 37,5 °C"
+   }
+  ]
+ },
+ {
+  "ma": "N-SOT-PARA",
+  "khai_niem": "TC.SOT",
+  "boi_canh": "Mốc dùng Paracetamol",
+  "the": "PTH-21",
+  "dong": [
+   {
+    "gia_tri": "sốt cao (≥ 38,5 °C)"
+   }
+  ]
+ }
+]

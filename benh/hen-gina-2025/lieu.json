@@ -28,6 +28,9 @@
     "don_vi": "mg/ngày",
     "cach_dung": "buổi sáng trong 5–7 ngày"
    }
+  ],
+  "thuoc": [
+   "T.PREDNISOLONE"
   ]
  },
  {
@@ -45,6 +48,9 @@
     "don_vi": "nhát mỗi lần",
     "cach_dung": "qua pMDI + buồng đệm, lặp lại mỗi 20 phút, tối đa 3 lần nếu cần"
    }
+  ],
+  "thuoc": [
+   "NT.SABA"
   ]
  },
  {
@@ -63,6 +69,10 @@
     "kieu": "the",
     "the": "TE-11"
    }
+  ],
+  "thuoc": [
+   "NT.ICS",
+   "T.FORMOTEROL"
   ]
  }
 ]

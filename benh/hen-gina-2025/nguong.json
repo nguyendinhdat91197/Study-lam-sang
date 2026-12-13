@@ -1,0 +1,35 @@
+[
+ {
+  "ma": "N-MACH-TB",
+  "khai_niem": "DH.MACH",
+  "boi_canh": "Kịch phát nhẹ hoặc trung bình",
+  "the": "KP-06",
+  "dong": [
+   {
+    "gia_tri": "nhịp tim 100–120 lần/phút"
+   }
+  ]
+ },
+ {
+  "ma": "N-MACH-NANG",
+  "khai_niem": "DH.MACH",
+  "boi_canh": "Kịch phát nặng",
+  "the": "KP-07",
+  "dong": [
+   {
+    "gia_tri": "nhịp tim >120 lần/phút"
+   }
+  ]
+ },
+ {
+  "ma": "N-THO-NANG",
+  "khai_niem": "DH.NHIP-THO",
+  "boi_canh": "Kịch phát nặng",
+  "the": "KP-07",
+  "dong": [
+   {
+    "gia_tri": "nhịp thở >30 lần/phút"
+   }
+  ]
+ }
+]

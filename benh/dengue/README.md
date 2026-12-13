@@ -24,3 +24,8 @@ Tab Duyệt thẻ của Dengue dùng chung luồng với các bệnh khác (xu�
 - Cần sửa hoặc Bỏ: ghi `duyet_y_kien` và `ghi_chu_duyet`; chữ thẻ giữ nguyên, chủ dự án quyết định sửa.
 - Sửa chữ thẻ đã thẩm định thì lệnh dựng trang dừng, cho tới khi xóa dấu thẩm định và gửi duyệt lại.
 - Lịch sử nằm ở `lich_su_duyet.csv` trong thư mục này.
+
+## Dùng chung với các bệnh khác
+
+- `nguon/thuoc.json` có cột `ma_thu_vien` (mã thuốc thư viện) để trang Tra theo thuốc đặt liều Dengue cạnh các bệnh khác. Chỉ dòng "Đã chốt" được đưa vào; nhóm trẻ em < 16 tuổi [BYT tr.41].
+- `nguong.json` (ngoài `nguon/`): tụt HA nặng KH-08 (công thức 70 + 2 × tuổi), hiệu áp KH-07, mốc sốt DT-04, cân nặng hiệu chỉnh (bảng công thức). Kiểm bằng `build/kiem_so_sanh.py`.

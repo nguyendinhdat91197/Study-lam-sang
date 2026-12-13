@@ -108,6 +108,11 @@ Giả định của người soạn, chờ bác sĩ xác minh:
 
 Bộ máy quy tắc có thêm mốc tuổi `thang_tren` (lớn hơn, không gồm bằng), dùng cho "trẻ > 12 tháng".
 
+## Dùng chung với các bệnh khác
+
+- `lieu.json`: mỗi mục gắn mã thuốc thư viện (`thuoc`); mục tiêm truyền ghi `duong` (chép từ thẻ) để chỉ so với mục cùng đường dùng. Đơn vị liều theo cân nặng ghi theo kg (`mg/kg/lần`), kết quả ghi ở `don_vi_kq`. Thêm mục `L-ASPIRIN` kiểu `khong_dung`, câu "Không dùng Aspirin" chép từ DT-10.
+- `nguong.json`: 13 mục ngưỡng (tụt HA PD-08, ngưng Milrinone HS-07, HA tăng PD-07, hiệu áp, mạch nhanh theo độ, thở nhanh khi đặt NKQ, mốc sốt, bảng cân nặng hiệu chỉnh XV-08) cho trang Ngưỡng theo tuổi. Bản in PD-08 để trống mốc đúng 12 tháng; trang báo "không dòng nào khớp", không tự chọn.
+
 ## Ca kiểm thử còn thiếu
 
 Mọi bảng đều đã có đủ bốn loại ca (điển hình, ngưỡng biên, thiếu dữ liệu, ngoài phạm vi). Chưa có bảng riêng cho: hạ sốt tích cực (HS-08, HS-09), cài đặt máy thở theo tuổi (HS-16); hai phần này đang là thẻ và mục liều.

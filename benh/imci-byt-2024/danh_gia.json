@@ -697,6 +697,11 @@
      ]
     }
    ]
+  },
+  "chi_tiet": {
+   "benh": "dengue",
+   "tab": "kham",
+   "nhan": "Phân độ chi tiết theo bộ Sốt xuất huyết Dengue (QĐ 3848/QĐ-BYT)"
   }
  },
  {
@@ -866,6 +871,11 @@
      ]
     }
    ]
+  },
+  "chi_tiet": {
+   "benh": "tcm",
+   "tab": "danhgia",
+   "nhan": "Phân độ chi tiết theo bộ Tay chân miệng (QĐ 292/QĐ-BYT, độ 1 đến độ 4)"
   }
  },
  {

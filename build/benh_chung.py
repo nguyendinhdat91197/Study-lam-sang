@@ -20,7 +20,7 @@ def doc(duong_dan):
     return json.load(open(duong_dan, encoding='utf-8'))
 
 
-PHU = ['dau_hieu', 'quy_tac', 'danh_gia', 'ca_kiem_thu', 'lieu']   # file tùy chọn cạnh the.json, cho phần đánh giá theo quy tắc
+PHU = ['dau_hieu', 'quy_tac', 'danh_gia', 'ca_kiem_thu', 'lieu', 'nguong']   # file tùy chọn cạnh the.json, cho phần đánh giá theo quy tắc
 
 
 def doc_goi(duong_the_json):

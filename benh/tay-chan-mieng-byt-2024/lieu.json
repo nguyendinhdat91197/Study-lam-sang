@@ -11,9 +11,10 @@
     "the": "DT-02",
     "min": 10,
     "max": 15,
-    "don_vi": "mg/lần",
+    "don_vi": "mg/kg/lần",
     "cach_dung": "mỗi 4 - 6 giờ",
-    "nhan": "Uống hoặc đặt hậu môn"
+    "nhan": "Uống hoặc đặt hậu môn",
+    "don_vi_kq": "mg/lần"
    },
    {
     "doi_tuong": "Tất cả",
@@ -21,6 +22,9 @@
     "the": "DT-10",
     "nhan": "Tổng liều tối đa mỗi ngày"
    }
+  ],
+  "thuoc": [
+   "T.PARACETAMOL"
   ]
  },
  {
@@ -35,15 +39,36 @@
     "the": "DT-02",
     "min": 5,
     "max": 10,
-    "don_vi": "mg/lần",
+    "don_vi": "mg/kg/lần",
     "cach_dung": "mỗi 6 - 8 giờ",
-    "nhan": "Ibuprofen"
+    "nhan": "Ibuprofen",
+    "don_vi_kq": "mg/lần"
    },
    {
     "doi_tuong": "Tất cả",
     "kieu": "the",
     "the": "DT-10",
     "nhan": "Tổng liều tối đa mỗi ngày, không dùng Aspirin"
+   }
+  ],
+  "thuoc": [
+   "T.IBUPROFEN"
+  ]
+ },
+ {
+  "ma": "L-ASPIRIN",
+  "ten": "Aspirin",
+  "hoat_chat": "aspirin",
+  "the_nguon": "DT-10",
+  "thuoc": [
+   "T.ASPIRIN"
+  ],
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "khong_dung",
+    "the": "DT-10",
+    "trich": "Không dùng Aspirin"
    }
   ]
  },
@@ -59,9 +84,13 @@
     "the": "DT-09",
     "min": 5,
     "max": 7,
-    "don_vi": "mg/ngày",
-    "cach_dung": "chia 2 lần"
+    "don_vi": "mg/kg/ngày",
+    "cach_dung": "chia 2 lần",
+    "don_vi_kq": "mg/ngày"
    }
+  ],
+  "thuoc": [
+   "T.PHENOBARBITAL"
   ]
  },
  {
@@ -76,10 +105,15 @@
     "the": "DT-14",
     "min": 10,
     "max": 20,
-    "don_vi": "mg/lần",
-    "cach_dung": "truyền tĩnh mạch trong 30 phút. Lặp lại sau 8-12 giờ khi cần (tổng liều không quá 40mg/kg/ngày)"
+    "don_vi": "mg/kg",
+    "cach_dung": "truyền tĩnh mạch trong 30 phút. Lặp lại sau 8-12 giờ khi cần (tổng liều không quá 40mg/kg/ngày)",
+    "don_vi_kq": "mg/lần"
    }
-  ]
+  ],
+  "thuoc": [
+   "T.PHENOBARBITAL"
+  ],
+  "duong": "truyền tĩnh mạch"
  },
  {
   "ma": "L-IVIG",
@@ -93,8 +127,9 @@
     "the": "HS-03",
     "min": 1,
     "max": 1,
-    "don_vi": "g",
-    "cach_dung": "truyền tĩnh mạch chậm trong 6 - 12 giờ, dùng 1 liều duy nhất"
+    "don_vi": "g/kg",
+    "cach_dung": "truyền tĩnh mạch chậm trong 6 - 12 giờ, dùng 1 liều duy nhất",
+    "don_vi_kq": "g"
    },
    {
     "doi_tuong": "Tất cả",
@@ -102,7 +137,11 @@
     "the": "XV-07",
     "nhan": "Trẻ thừa cân, béo phì: dùng cân nặng hiệu chỉnh"
    }
-  ]
+  ],
+  "thuoc": [
+   "T.IMMUNOGLOBULIN"
+  ],
+  "duong": "truyền tĩnh mạch"
  },
  {
   "ma": "L-PARA-TM",
@@ -116,10 +155,15 @@
     "the": "HS-08",
     "min": 10,
     "max": 15,
-    "don_vi": "mg/lần",
-    "cach_dung": "truyền tĩnh mạch chậm trong 15 phút"
+    "don_vi": "mg/kg/lần",
+    "cach_dung": "truyền tĩnh mạch chậm trong 15 phút",
+    "don_vi_kq": "mg/lần"
    }
-  ]
+  ],
+  "thuoc": [
+   "T.PARACETAMOL"
+  ],
+  "duong": "truyền tĩnh mạch"
  },
  {
   "ma": "L-MP",
@@ -133,10 +177,15 @@
     "the": "HS-09",
     "min": 10,
     "max": 10,
-    "don_vi": "mg/lần",
-    "cach_dung": "truyền tĩnh mạch chậm trong 30 phút x 2 lần/ngày"
+    "don_vi": "mg/kg/lần",
+    "cach_dung": "truyền tĩnh mạch chậm trong 30 phút x 2 lần/ngày",
+    "don_vi_kq": "mg/lần"
    }
-  ]
+  ],
+  "thuoc": [
+   "T.METHYLPREDNISOLONE"
+  ],
+  "duong": "truyền tĩnh mạch"
  },
  {
   "ma": "L-COGIAT",
@@ -150,9 +199,13 @@
     "the": "HS-10",
     "min": 0.15,
     "max": 0.15,
-    "don_vi": "mg/lần",
+    "don_vi": "mg/kg/lần",
     "cach_dung": "lặp lại sau 10 phút nếu còn co giật (tối đa 3 lần)",
-    "nhan": "Midazolam"
+    "nhan": "Midazolam",
+    "thuoc": [
+     "T.MIDAZOLAM"
+    ],
+    "don_vi_kq": "mg/lần"
    },
    {
     "doi_tuong": "Tất cả",
@@ -160,11 +213,20 @@
     "the": "HS-10",
     "min": 0.2,
     "max": 0.3,
-    "don_vi": "mg/lần",
+    "don_vi": "mg/kg",
     "cach_dung": "lặp lại sau 10 phút nếu còn co giật (tối đa 3 lần)",
-    "nhan": "Diazepam"
+    "nhan": "Diazepam",
+    "thuoc": [
+     "T.DIAZEPAM"
+    ],
+    "don_vi_kq": "mg"
    }
-  ]
+  ],
+  "thuoc": [
+   "T.MIDAZOLAM",
+   "T.DIAZEPAM"
+  ],
+  "duong": "truyền tĩnh mạch"
  },
  {
   "ma": "L-ANTHAN",
@@ -178,9 +240,13 @@
     "the": "HS-15",
     "min": 0.1,
     "max": 0.1,
-    "don_vi": "mg",
+    "don_vi": "mg/kg",
     "cach_dung": "(TM)",
-    "nhan": "Midazolam"
+    "nhan": "Midazolam",
+    "thuoc": [
+     "T.MIDAZOLAM"
+    ],
+    "don_vi_kq": "mg"
    },
    {
     "doi_tuong": "Tất cả",
@@ -188,9 +254,13 @@
     "the": "HS-15",
     "min": 0.2,
     "max": 0.2,
-    "don_vi": "mg",
+    "don_vi": "mg/kg",
     "cach_dung": "(TMC)",
-    "nhan": "Diazepam"
+    "nhan": "Diazepam",
+    "thuoc": [
+     "T.DIAZEPAM"
+    ],
+    "don_vi_kq": "mg"
    },
    {
     "doi_tuong": "Tất cả",
@@ -198,10 +268,16 @@
     "the": "HS-15",
     "min": 1,
     "max": 2,
-    "don_vi": "mcg",
+    "don_vi": "mcg/kg",
     "cach_dung": "Không dùng Ketamin",
-    "nhan": "Fentanyl"
+    "nhan": "Fentanyl",
+    "thuoc": [],
+    "don_vi_kq": "mcg"
    }
+  ],
+  "thuoc": [
+   "T.MIDAZOLAM",
+   "T.DIAZEPAM"
   ]
  },
  {
@@ -216,9 +292,14 @@
     "the": "HS-19",
     "min": 5,
     "max": 5,
-    "don_vi": "ml",
-    "cach_dung": "LR/NS 5ml/kg/15phút"
+    "don_vi": "ml/kg",
+    "cach_dung": "LR/NS 5ml/kg/15phút",
+    "don_vi_kq": "ml"
    }
+  ],
+  "thuoc": [
+   "T.RINGER-LACTAT",
+   "T.NACL-09"
   ]
  },
  {
@@ -231,32 +312,49 @@
     "doi_tuong": "Tất cả",
     "kieu": "the",
     "the": "HS-04",
-    "nhan": "Dobutamin"
+    "nhan": "Dobutamin",
+    "thuoc": [
+     "T.DOBUTAMIN"
+    ]
    },
    {
     "doi_tuong": "Tất cả",
     "kieu": "the",
     "the": "HS-05",
-    "nhan": "Milrinone"
+    "nhan": "Milrinone",
+    "thuoc": [
+     "T.MILRINONE"
+    ]
    },
    {
     "doi_tuong": "Tất cả",
     "kieu": "the",
     "the": "HS-06",
-    "nhan": "Giảm liều Milrinone"
+    "nhan": "Giảm liều Milrinone",
+    "thuoc": [
+     "T.MILRINONE"
+    ]
    },
    {
     "doi_tuong": "Tất cả",
     "kieu": "the",
     "the": "HS-07",
-    "nhan": "Ngưng Milrinone"
+    "nhan": "Ngưng Milrinone",
+    "thuoc": [
+     "T.MILRINONE"
+    ]
    },
    {
     "doi_tuong": "Tất cả",
     "kieu": "the",
     "the": "HS-21",
-    "nhan": "Còn sốc"
+    "nhan": "Còn sốc",
+    "thuoc": []
    }
+  ],
+  "thuoc": [
+   "T.DOBUTAMIN",
+   "T.MILRINONE"
   ]
  },
  {

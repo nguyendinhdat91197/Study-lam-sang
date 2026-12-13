@@ -61,3 +61,7 @@ Ba điểm là giả định tạm của người soạn, chờ bác sĩ xác mi
 - "Chọn phác đồ khởi trị": theo tuổi, trang đưa đúng các mô tả của nguồn (NL-03 đến NL-06, hoặc TE-02 đến TE-06); người dùng chọn mô tả khớp nhất. Trang không tự phân loại vì các mô tả của nguồn chồng lấn nhau.
 - Việc ghép thẻ nào vào tình trạng nào là sắp xếp của người soạn, chờ bác sĩ xác minh. Riêng mức "kiểm soát một phần": sổ tay không nêu xử trí riêng, trang ghi rõ điều đó và không suy ra tăng hay giữ bậc.
 - Toàn bộ thẻ chưa thẩm định nên phần này nằm ở chế độ Chẩn đoán với nhãn "chỉ dùng để học"; chế độ Điều trị vẫn chỉ hiện thẻ đã thẩm định.
+
+## Dùng chung với các bệnh khác
+
+- `lieu.json`: gắn mã thuốc thư viện (`thuoc`). `nguong.json`: nhịp tim, nhịp thở của cơn kịch phát (KP-06, KP-07) cho trang Ngưỡng theo tuổi.

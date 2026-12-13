@@ -11,6 +11,7 @@ D=$(dirname "$0"); O="$D/out"
 mkdir -p "$O"
 python3 -I "$D/build_pack.py" "$D/../benh/dengue/nguon" auto "$O" "$D/../data/pack.json"
 for f in "$D"/../benh/[!_]*/the.json; do python3 -I "$D/kiem_tra_benh.py" "$f"; done
+python3 -I "$D/kiem_so_sanh.py"
 python3 -I "$D/thu_vien.py"
 python3 -I -c "import json,sys;p=json.load(open(sys.argv[1]));h=open(sys.argv[2],encoding='utf-8').read().replace('/*__DATA__*/null',json.dumps(p,ensure_ascii=False).replace('</','<\\\\/'));open(sys.argv[3],'w',encoding='utf-8').write(h)" "$O/pack.json" "$D/template.html" "$O/test_page.html"
 python3 -I "$D/nhung_benh.py" "$O/test_page.html"

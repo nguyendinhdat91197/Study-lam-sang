@@ -53,11 +53,12 @@ window.ClinicalDose = (() => {
       if (khop.length) G = khop; else if (muc.khi_khong_ro_nhom) out.ghi_chu.push(muc.khi_khong_ro_nhom);   // nguồn không nêu nhóm cho tuổi này: hiện mọi nhóm, không tự chọn
     }
     out.nhom = G.map(g => {
-      const r = {doi_tuong: g.nhan || g.doi_tuong, kieu: g.kieu, the: g.the, don_vi: g.don_vi, cach_dung: g.cach_dung || '', min: g.min, max: g.max, tran: g.tran, tran_nguon: g.tran_nguon || ''};
+      const r = {doi_tuong: g.nhan || g.doi_tuong, kieu: g.kieu, don_vi_kq: g.don_vi_kq || g.don_vi, the: g.the, don_vi: g.don_vi, cach_dung: g.cach_dung || '', min: g.min, max: g.max, tran: g.tran, tran_nguon: g.tran_nguon || ''};
       if (g.kieu === 'theo_can') {
         const t = W === null ? null : theoCan(W, g.min, g.max, g.tran);
         if (!t) r.ket = 'can_can_nang'; else Object.assign(r, {ket: 'tinh', kq_min: t.min, kq_max: t.max, tho_min: t.tho_min, tho_max: t.tho_max, gioi_han: t.gioi_han, can: W});
       } else if (g.kieu === 'bang') Object.assign(r, {cot: g.cot, dong: g.dong, uu_tien_can: g.uu_tien_can || '', can: W, thang: A === null ? null : Math.round(A * 1200) / 100}, traBang(g, W, A === null ? null : Math.round(A * 1200) / 100));
+      else if (g.kieu === 'khong_dung') Object.assign(r, {ket: 'khong_dung', trich: g.trich});   // câu "không dùng" chép từ thẻ nguồn
       else r.ket = g.kieu === 'co_dinh' ? 'co_dinh' : 'the';
       return r;
     });

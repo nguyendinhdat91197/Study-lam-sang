@@ -74,6 +74,81 @@
   "status": "Đạt",
   "detail": "9 tên; sai: không"
  },
+ "TC-WS-CC-01": {
+  "mo_ta": "Điển hình: Paracetamol, 3 tuổi 14 kg: ba bệnh cùng 10–15 mg/kg/lần (ghi Giống nhau); khoảng cách khác nhau (Dengue, TCM 4–6 giờ; IMCI 6 giờ) được báo; Dengue chỉ hiện nhóm Trẻ em, 140–210 mg",
+  "status": "Đạt",
+  "detail": "{\"khac\":[{\"loai\":\"khoang_cach\",\"nhan\":\"Khoảng cách giữa hai lần\",\"gia_tri\":[{\"benh\":\"dengue\",\"ten_benh\":\"Dengue\",\"text\":\"4–6 giờ\"},{\"benh\":\"imci\",\"ten_benh\":\"Xử trí lồng ghép chăm sóc trẻ bệnh (IMCI)\",\"text\":\"6 giờ\"},{\"benh\":\"tcm\",\"ten_benh\":\"Tay chân miệng\",\"text\":\"4–6 giờ\"}]}],\"giong\":[{\"loai\":\"lieu\",\"nhan\":\"Liều theo cân nặng\",\"gia_tri\":[{\"benh\":\"dengue\",\"ten_benh\":\"Dengue\",\"text\":\"10–15 mg/kg/lần\"},{\"benh\":\"imci\",\"ten_benh\":\"Xử trí lồng ghép chăm sóc trẻ bệnh (IMCI)\",\"text\":\"10–15 mg/kg/lần\"},{\"benh\":\"tcm\",\"ten_benh\":\"Tay chân miệng\",\"text\":\"10–15 mg/kg/lần\"}]}]}"
+ },
+ "TC-WS-CC-02": {
+  "mo_ta": "Paracetamol truyền tĩnh mạch (TCM) không bị đem so với dạng uống của bệnh khác",
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-WS-CC-03": {
+  "mo_ta": "Ibuprofen: TCM có liều, Dengue ghi Không dùng: báo \"Cho dùng hay không\" khác nhau, giữ nguyên câu của nguồn",
+  "status": "Đạt",
+  "detail": "[{\"loai\":\"cho_dung\",\"nhan\":\"Cho dùng hay không\",\"gia_tri\":[{\"benh\":\"dengue\",\"ten_benh\":\"Dengue\",\"text\":\"Không dùng\"},{\"benh\":\"tcm\",\"ten_benh\":\"Tay chân miệng\",\"text\":\"Có liều dùng\"}]}]"
+ },
+ "TC-WS-CC-04": {
+  "mo_ta": "Ngoài phạm vi: người lớn 30 tuổi: IMCI (dưới 5 tuổi) báo ngoài phạm vi, không ra số; Dengue chỉ hiện liều người lớn cố định",
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-WS-CC-05": {
+  "mo_ta": "Thiếu dữ liệu: chưa có cân nặng thì mọi liều theo kg là \"cần nhập cân nặng\", không ra số",
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-WS-CC-06": {
+  "mo_ta": "Ngưỡng biên: trẻ 90 kg theo Dengue bị cắt ở trần 1000 mg và báo đã giới hạn (trần do bảng thuốc Dengue khai báo)",
+  "status": "Đạt",
+  "detail": "{\"doi_tuong\":\"Trẻ em\",\"kieu\":\"theo_can\",\"don_vi_kq\":\"mg/lần\",\"don_vi\":\"mg/kg/lần\",\"cach_dung\":\"cách 4–6 giờ; tối đa 60 mg/kg/24 giờ\",\"min\":10,\"max\":15,\"tran\":1000,\"tran_nguon\":\"Quyết định của bạn 12/12/2026 (M7): liều trẻ theo kg không vượt liều người lớn [BYT tr.16]; QĐ 3848 không nêu trường hợp này\",\"ket\":\"tinh\",\"kq_min\":900,\"kq_max\":1000,\"tho_min\":900,\"tho_max\":1350,\"gioi_han\":true,\"can\":90}"
+ },
+ "TC-WS-CC-07": {
+  "mo_ta": "Ngưỡng theo tuổi, 6 tháng: IMCI mạch nhanh tô dòng \"trẻ dưới 1 tuổi\"; TCM tụt HA tô dòng \"trẻ <12 tháng\"; các bệnh khác nhau được báo",
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-WS-CC-08": {
+  "mo_ta": "Ngưỡng biên: đúng 12 tháng, bảng TCM PD-08 (< 12 tháng / > 12 tháng) không dòng nào khớp: báo rõ, không tự chọn",
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-WS-CC-09": {
+  "mo_ta": "Dengue: công thức 70 + 2 × tuổi tính ra 76 với trẻ 3 tuổi; chưa nhập tuổi thì không tính, mọi dòng khop = null",
+  "status": "Đạt",
+  "detail": "[{\"nhan\":\"Trẻ < 10 tuổi\",\"thang_duoi\":120,\"cong_thuc\":\"70+2*A\",\"gia_tri\":\"HA tâm thu < 70 + 2 × tuổi (mmHg)\",\"chia_tuoi\":true,\"khop\":true,\"tinh\":76},{\"nhan\":\"trẻ ≥ 10 tuổi\",\"thang_tu\":120,\"gia_tri\":\"< 90 mmHg\",\"chia_tuoi\":true,\"khop\":false,\"tinh\":null}]"
+ },
+ "TC-WS-CC-10": {
+  "mo_ta": "Ngoài phạm vi: 36 tháng với Hen (từ 6 tuổi) bị ghi ngoài phạm vi tài liệu",
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-WS-CC-11": {
+  "mo_ta": "Trang Tra theo thuốc: chọn Ibuprofen hiện nhãn \"Các hướng dẫn khác nhau\", mỗi bệnh một ô có thẻ nguồn; tuổi và cân nặng ghi vào hồ sơ ca dùng chung",
+  "status": "Đạt",
+  "detail": "{\"nhan\":{\"age\":\"3\",\"wt\":\"14\"},\"nhom\":{},\"so\":{},\"v\":{}}"
+ },
+ "TC-WS-CC-12": {
+  "mo_ta": "Mở bệnh sau khi tra thuốc: tuổi (đổi sang tháng) và cân nặng đã có sẵn",
+  "status": "Đạt",
+  "detail": "36|14"
+ },
+ "TC-WS-CC-13": {
+  "mo_ta": "Trang Ngưỡng theo tuổi: 6 tháng tô dòng khớp, có thẻ nguồn, không có phần trăm",
+  "status": "Đạt",
+  "detail": ""
+ },
+ "TC-WS-CC-14": {
+  "mo_ta": "IMCI phân loại tay chân miệng: có nút sang phân độ chi tiết của bộ Tay chân miệng; chưa phân loại thì không hiện nút",
+  "status": "Đạt",
+  "detail": "?benh=tcm#danhgia"
+ },
+ "TC-WS-CC-15": {
+  "mo_ta": "Sang bộ Tay chân miệng: tuổi 24 tháng còn nguyên; dấu hiệu Có/Không của IMCI không bị chép sang",
+  "status": "Đạt",
+  "detail": "{\"nhan\":{\"age\":\"2\"},\"nhom\":{\"imci\":[]},\"so\":{},\"v\":{\"imci\":{\"M-PHONG\":true}}}"
+ },
  "TC-WS-14": {
   "mo_ta": "Mọi kết quả của lối vào triệu chứng dẫn tới thẻ có thật",
   "status": "Đạt",

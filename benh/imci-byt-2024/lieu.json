@@ -68,6 +68,9 @@
     "don_vi_kq": "mg/lần",
     "cach_dung": "6 giờ 1 lần cho đến khi hết sốt cao và hết đau tai"
    }
+  ],
+  "thuoc": [
+   "T.PARACETAMOL"
   ]
  },
  {
@@ -136,6 +139,9 @@
     "don_vi": "ml/kg",
     "don_vi_kq": "ml"
    }
+  ],
+  "thuoc": [
+   "T.ORESOL"
   ]
  },
  {
@@ -168,6 +174,9 @@
      }
     ]
    }
+  ],
+  "thuoc": [
+   "T.ORESOL"
   ]
  },
  {
@@ -356,6 +365,9 @@
     "nhan": "Viên uống",
     "cach_dung": "ngày uống 3 lần"
    }
+  ],
+  "thuoc": [
+   "T.SALBUTAMOL"
   ]
  },
  {

@@ -1,0 +1,55 @@
+[
+ {
+  "ma": "N-HA",
+  "khai_niem": "DH.TUT-HA",
+  "boi_canh": "Tụt HA nặng",
+  "the": "KH-08",
+  "dong": [
+   {
+    "nhan": "Trẻ < 10 tuổi",
+    "thang_duoi": 120,
+    "cong_thuc": "70+2*A",
+    "gia_tri": "HA tâm thu < 70 + 2 × tuổi (mmHg)"
+   },
+   {
+    "nhan": "trẻ ≥ 10 tuổi",
+    "thang_tu": 120,
+    "gia_tri": "< 90 mmHg"
+   }
+  ]
+ },
+ {
+  "ma": "N-HAP",
+  "khai_niem": "DH.HIEU-AP",
+  "boi_canh": "Sốc",
+  "the": "KH-07",
+  "dong": [
+   {
+    "gia_tri": "Hiệu áp (HA tối đa − tối thiểu) ≤ 20 mmHg"
+   }
+  ]
+ },
+ {
+  "ma": "N-SOT",
+  "khai_niem": "TC.SOT",
+  "boi_canh": "Mốc dùng thuốc hạ sốt (Paracetamol đơn chất)",
+  "the": "DT-04",
+  "dong": [
+   {
+    "nhan": "người lớn và trẻ em",
+    "gia_tri": "Sốt ≥ 38,5°C"
+   }
+  ]
+ },
+ {
+  "ma": "N-CNHC",
+  "khai_niem": "CT.CAN-NANG-HIEU-CHINH",
+  "boi_canh": "Béo phì cần truyền dịch",
+  "the": "NV-12",
+  "cong_thuc_bang": [
+   "CN-HC",
+   "CN-LT-NU",
+   "CN-LT-NAM"
+  ]
+ }
+]

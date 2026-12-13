@@ -64,6 +64,53 @@ const set = (id, mo_ta, ok, detail = '') => { R[id] = {mo_ta, status: ok ? 'Đ�
   const g = mo('?benh=hen&the=NL-18#the');
   set('TC-WS-19', 'Tên thương mại: mọi thẻ được gắn đều có thật, mỗi tên có nguồn và tình trạng; thẻ "không khuyến cáo" (NL-19) không hiện gợi ý; thẻ NL-18 có gợi ý ghi rõ ngoài tài liệu nguồn', bd.length > 0 && !sai.length && !thieu.length && !h.d.querySelector('#c-NL-19 .bd') && /Ngoài tài liệu nguồn/.test(g.txt('#c-NL-18 .bd')) && !mo('#the').d.querySelector('.bd'), `${bd.length} tên; sai: ${sai.join(',') || 'không'}`);
 }
+{ // So sánh giữa các bệnh: Tra theo thuốc, Ngưỡng theo tuổi (engine/so_sanh.js), nút Phân độ chi tiết
+  const h = mo('?cong_cu=thuoc'), w = h.w, X = w.ClinicalCompare;
+  const goi = [{ma: 'dengue', ten: 'Dengue', pack: {cau_hinh: {quy_tac_tuoi: [{nhom: 'Trẻ em', duoi: 16}, {nhom: 'Người lớn', tu: 16}]}}, lieu: X.lieuDengue(w.__D.thuoc), nguong: [], cong_thuc: w.__D.cong_thuc},
+    ...Object.values(w.__BENH).map(p => ({ma: p.benh.ma, ten: p.benh.ten, pack: p, lieu: p.lieu || [], nguong: p.nguong || []}))];
+  const M = X.gomThuoc(goi), tim = (r, b) => r.kq.filter(e => e.benh === b);
+  const p1 = X.traThuoc(M['T.PARACETAMOL'], {tuoi: 3, can: 14});
+  const kc = p1.khac.find(k => k.loai === 'khoang_cach' && !/\(/.test(k.nhan)), lg = p1.giong.find(k => k.loai === 'lieu');
+  const den = tim(p1, 'dengue')[0].o.nhom;
+  set('TC-WS-CC-01', 'Điển hình: Paracetamol, 3 tuổi 14 kg: ba bệnh cùng 10–15 mg/kg/lần (ghi Giống nhau); khoảng cách khác nhau (Dengue, TCM 4–6 giờ; IMCI 6 giờ) được báo; Dengue chỉ hiện nhóm Trẻ em, 140–210 mg',
+    ['dengue', 'imci', 'tcm'].every(b => tim(p1, b).length) && lg && lg.gia_tri.every(x => x.text === '10–15 mg/kg/lần') && kc && kc.gia_tri.find(x => x.benh === 'imci').text === '6 giờ' && kc.gia_tri.find(x => x.benh === 'dengue').text === '4–6 giờ' && den.length === 1 && den[0].kq_min === 140 && den[0].kq_max === 210,
+    JSON.stringify({khac: p1.khac, giong: p1.giong}));
+  set('TC-WS-CC-02', 'Paracetamol truyền tĩnh mạch (TCM) không bị đem so với dạng uống của bệnh khác', !p1.khac.concat(p1.giong).some(k => /truyền/.test(k.nhan)) && tim(p1, 'tcm').some(e => e.muc.duong === 'truyền tĩnh mạch'));
+  const ib = X.traThuoc(M['T.IBUPROFEN'], {tuoi: 3, can: 14}), cd = ib.khac.find(k => k.loai === 'cho_dung');
+  set('TC-WS-CC-03', 'Ibuprofen: TCM có liều, Dengue ghi Không dùng: báo "Cho dùng hay không" khác nhau, giữ nguyên câu của nguồn', cd && /Không dùng/.test(cd.gia_tri.find(x => x.benh === 'dengue').text) && cd.gia_tri.find(x => x.benh === 'tcm').text === 'Có liều dùng', JSON.stringify(ib.khac));
+  const p2 = X.traThuoc(M['T.PARACETAMOL'], {tuoi: 30, can: 60});
+  set('TC-WS-CC-04', 'Ngoài phạm vi: người lớn 30 tuổi: IMCI (dưới 5 tuổi) báo ngoài phạm vi, không ra số; Dengue chỉ hiện liều người lớn cố định',
+    tim(p2, 'imci')[0].o.ket === 'ngoai_pham_vi' && tim(p2, 'dengue')[0].o.nhom.map(g => g.kieu).join() === 'co_dinh');
+  const p3 = X.traThuoc(M['T.PARACETAMOL'], {tuoi: 3});
+  set('TC-WS-CC-05', 'Thiếu dữ liệu: chưa có cân nặng thì mọi liều theo kg là "cần nhập cân nặng", không ra số', p3.kq.flatMap(e => e.o.nhom).filter(g => g.kieu === 'theo_can').every(g => g.ket === 'can_can_nang'));
+  const den2 = X.traThuoc(M['T.PARACETAMOL'], {tuoi: 10, can: 90}), g2 = tim(den2, 'dengue')[0].o.nhom[0];
+  set('TC-WS-CC-06', 'Ngưỡng biên: trẻ 90 kg theo Dengue bị cắt ở trần 1000 mg và báo đã giới hạn (trần do bảng thuốc Dengue khai báo)', g2.gioi_han === true && g2.kq_max === 1000, JSON.stringify(g2));
+  const goiN = goi.map(b => b.ma === 'dengue' ? {...b, nguong: w.__NGUONG_DENGUE} : b);
+  const N6 = X.nguong(goiN, 6), N12 = X.nguong(goiN, 12), N36 = X.nguong(goiN, 36), N0 = X.nguong(goiN, null);
+  const dongBenh = (R, k, b, ma) => R[k].muc.find(x => x.benh === b && x.m.ma === ma);
+  set('TC-WS-CC-07', 'Ngưỡng theo tuổi, 6 tháng: IMCI mạch nhanh tô dòng "trẻ dưới 1 tuổi"; TCM tụt HA tô dòng "trẻ <12 tháng"; các bệnh khác nhau được báo',
+    dongBenh(N6, 'DH.MACH', 'imci', 'N-MACH').dong[0].khop === true && dongBenh(N6, 'DH.MACH', 'imci', 'N-MACH').dong[1].khop === false && dongBenh(N6, 'DH.TUT-HA', 'tcm', 'N-HA').dong[0].khop === true && N6['DH.TUT-HA'].khac === true);
+  set('TC-WS-CC-08', 'Ngưỡng biên: đúng 12 tháng, bảng TCM PD-08 (< 12 tháng / > 12 tháng) không dòng nào khớp: báo rõ, không tự chọn', dongBenh(N12, 'DH.TUT-HA', 'tcm', 'N-HA').khong_dong_khop === true);
+  const ha = dongBenh(N36, 'DH.TUT-HA', 'dengue', 'N-HA');
+  set('TC-WS-CC-09', 'Dengue: công thức 70 + 2 × tuổi tính ra 76 với trẻ 3 tuổi; chưa nhập tuổi thì không tính, mọi dòng khop = null', ha.dong[0].tinh === 76 && ha.dong[1].khop === false && dongBenh(N0, 'DH.TUT-HA', 'dengue', 'N-HA').dong.every(d => d.khop === null && d.tinh === null), JSON.stringify(ha.dong));
+  set('TC-WS-CC-10', 'Ngoài phạm vi: 36 tháng với Hen (từ 6 tuổi) bị ghi ngoài phạm vi tài liệu', N36['DH.MACH'].muc.filter(x => x.benh === 'hen').every(x => x.ngoai_pham_vi));
+  // Giao diện: trang Tra theo thuốc
+  h.nhap('cc-tuoi', '3'); h.nhap('cc-can', '14');
+  h.d.querySelector('#cc-ds button[data-cc="T.IBUPROFEN"]').click();
+  const o = JSON.parse(h.luu() || '{}');
+  set('TC-WS-CC-11', 'Trang Tra theo thuốc: chọn Ibuprofen hiện nhãn "Các hướng dẫn khác nhau", mỗi bệnh một ô có thẻ nguồn; tuổi và cân nặng ghi vào hồ sơ ca dùng chung', /Các hướng dẫn khác nhau/.test(h.txt('#cc-kq')) && h.d.querySelectorAll('#cc-kq .calc').length >= 2 && h.d.querySelector('#cc-kq a[href*="the=DT-02"]') && o.nhan && o.nhan.age === '3' && o.nhan.wt === '14', h.luu());
+  const tcm = mo('?benh=tcm#lieu', h.luu());
+  set('TC-WS-CC-12', 'Mở bệnh sau khi tra thuốc: tuổi (đổi sang tháng) và cân nặng đã có sẵn', tcm.d.getElementById('age').value === '36' && tcm.d.getElementById('wt').value === '14', tcm.d.getElementById('age').value + '|' + tcm.d.getElementById('wt').value);
+  const ng = mo('?cong_cu=nguong'); ng.nhap('cc-dv', 'thang'); ng.d.getElementById('cc-dv').value = 'thang'; ng.d.getElementById('cc-dv').dispatchEvent(new ng.w.Event('change', {bubbles: true})); ng.nhap('cc-tuoi', '6');
+  set('TC-WS-CC-13', 'Trang Ngưỡng theo tuổi: 6 tháng tô dòng khớp, có thẻ nguồn, không có phần trăm', ng.d.querySelectorAll('#cc-kq tr.dchon').length > 0 && ng.d.querySelector('#cc-kq a[href*="the=PSO-26"]') && !/\d\s*%/.test(ng.txt('#cc-kq')));
+  // Bước 4: IMCI → bộ đầy đủ
+  const im = mo('?benh=imci#danhgia'); im.nhap('age', '24');
+  im.d.querySelector('#v-danhgia button[data-tri="M-PHONG"][data-x=co]').click();
+  const a = im.d.querySelector('#dgr-TM a[data-chitiet]');
+  set('TC-WS-CC-14', 'IMCI phân loại tay chân miệng: có nút sang phân độ chi tiết của bộ Tay chân miệng; chưa phân loại thì không hiện nút', a && a.getAttribute('href') === '?benh=tcm#danhgia' && !im.d.querySelector('#dgr-SX a[data-chitiet]'), a && a.getAttribute('href'));
+  const sang = mo('?benh=tcm#danhgia', im.luu());
+  set('TC-WS-CC-15', 'Sang bộ Tay chân miệng: tuổi 24 tháng còn nguyên; dấu hiệu Có/Không của IMCI không bị chép sang', sang.d.getElementById('age').value === '24' && !Object.keys((JSON.parse(sang.luu()).v || {}).tcm || {}).length, sang.luu());
+}
 { // Lối vào theo triệu chứng
   const h = mo(''); const w = h.w, E = w.ClinicalEntry;
   const B = {dengue: w.__D.the, ...Object.fromEntries(Object.entries(w.__BENH).map(([k, p]) => [k, p.the]))};

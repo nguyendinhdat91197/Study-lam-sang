@@ -19,10 +19,12 @@ eng = '\n'.join(open(f, encoding='utf-8').read() for f in sorted(glob.glob(os.pa
 assert '</script' not in eng
 tv = json.dumps(json.load(open(os.path.join(goc, '..', 'thu-vien', 'chi_muc.json'), encoding='utf-8')), ensure_ascii=False).replace('</', '<\\/')
 bd = json.dumps(json.load(open(os.path.join(goc, '..', 'thu-vien', 'biet_duoc.json'), encoding='utf-8')), ensure_ascii=False).replace('</', '<\\/')
+ng_path = os.path.join(goc, 'dengue', 'nguong.json')   # Dengue không có the.json trong benh/: ngưỡng theo tuổi nhúng riêng
+ngd = json.dumps(json.load(open(ng_path, encoding='utf-8')) if os.path.exists(ng_path) else [], ensure_ascii=False).replace('</', '<\\/')
 mod = json.dumps(json.load(open(os.path.join(goc, '..', 'schema', 'module.json'), encoding='utf-8')), ensure_ascii=False)
 for h in sys.argv[1:]:
     s = open(h, encoding='utf-8').read()
     if s.count('/*__BENH__*/{}') != 1:
         sys.exit(f'{h}: không thấy đúng một chỗ giữ /*__BENH__*/{{}}')
-    open(h, 'w', encoding='utf-8').write(s.replace('/*__BENH__*/{}', '/*__BENH__*/' + js).replace('/*__MODULE__*/[]', '/*__MODULE__*/' + mod).replace('/*__THUVIEN__*/{}', '/*__THUVIEN__*/' + tv).replace('/*__BIETDUOC__*/{muc: []}', '/*__BIETDUOC__*/' + bd).replace('/*__ENGINE__*/', eng))
+    open(h, 'w', encoding='utf-8').write(s.replace('/*__BENH__*/{}', '/*__BENH__*/' + js).replace('/*__MODULE__*/[]', '/*__MODULE__*/' + mod).replace('/*__THUVIEN__*/{}', '/*__THUVIEN__*/' + tv).replace('/*__BIETDUOC__*/{muc: []}', '/*__BIETDUOC__*/' + bd).replace('/*__NGUONG_DENGUE__*/[]', '/*__NGUONG_DENGUE__*/' + ngd).replace('/*__ENGINE__*/', eng))
     print(f'{h}: nhúng {len(benh)} bệnh ({", ".join(benh)})')

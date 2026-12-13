@@ -82,6 +82,12 @@ Mã hai chữ (QT, SS...) là thẻ từ Hướng dẫn triển khai. Mã ba ch�
 - **Trang 17 (Phác đồ C, bù dịch sốc sốt xuất huyết):** lớp chữ của PDF bị xáo trộn, toàn bộ thẻ PBD-07 đến PBD-12 chép theo ảnh trang.
 - Thẻ cũ có đuôi “(tiêu chuẩn xếp vào từng phân loại: xem cuốn Phác đồ)”: nay đã nối sang thẻ tiêu chuẩn tương ứng ở mục thẻ liên quan.
 
+## Dùng chung với các bệnh khác
+
+- `lieu.json`: Paracetamol, ORS, Salbutamol gắn mã thuốc thư viện (`thuoc`) cho trang Tra theo thuốc.
+- `nguong.json`: thở nhanh (PSS-02, PHO-02), mạch nhanh (PSO-26), mốc sốt (PSS-02, PSO-01, PTH-21) cho trang Ngưỡng theo tuổi.
+- `danh_gia.json`: bảng TM (tay chân miệng) và SX (sốt xuất huyết) có `chi_tiet`: khi đã phân loại, hiện nút sang phân độ chi tiết của bộ Tay chân miệng hoặc bộ Dengue. Tuổi, cân nặng đi theo; dấu hiệu Có/Không không chép sang.
+
 ## Máy tính liều
 
 Người dùng nhập **tuổi theo tháng** và **cân nặng**; trang tô dòng tương ứng của bảng in trong Phác đồ. Nguyên tắc:

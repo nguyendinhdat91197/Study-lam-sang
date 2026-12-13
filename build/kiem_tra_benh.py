@@ -9,6 +9,7 @@
 import json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from benh_chung import TRANG_THAI, doc_goi, kiem_cdu, ma_noi_dung, trang
+from kiem_so_sanh import kiem_nguong, kiem_thuoc
 pack = doc_goi(sys.argv[1])
 pdfs = dict(a.split('=', 1) if '=' in a else ('', a) for a in sys.argv[2:]); pdf = bool(pdfs)   # '' là file dùng cho mọi thẻ
 err = []
@@ -139,7 +140,7 @@ if pack.get('lieu'):
             if c not in chu_the: err.append(f'{w}: thẻ {c} không tồn tại'); continue
             if c not in re.split(r';\s*', m.get('the_nguon', '')): err.append(f'{w}: thẻ {c} không nằm trong the_nguon')
             if g.get('doi_tuong') not in nhom_tuoi: err.append(f'{w}: nhóm {g.get("doi_tuong")} không có trong cau_hinh (quy_tac_tuoi, nhom_doi_tuong)')
-            if g.get('kieu') not in ('theo_can', 'co_dinh', 'the', 'bang'): err.append(f'{w}: kiểu {g.get("kieu")} không hợp lệ')
+            if g.get('kieu') not in ('theo_can', 'co_dinh', 'the', 'bang', 'khong_dung'): err.append(f'{w}: kiểu {g.get("kieu")} không hợp lệ')
             if g.get('kieu') in ('theo_can', 'co_dinh'):
                 for k in ('min', 'max') + (('tran',) if 'tran' in g else ()):
                     if not isinstance(g.get(k), (int, float)): err.append(f'{w}: {k} phải là số')
@@ -169,8 +170,12 @@ if pack.get('lieu'):
             co = {t['loai'] for t in pack.get('ca_kiem_thu', []) if t.get('lieu') == m.get('ma')}
             thieu = {'Điển hình', 'Ngưỡng biên', 'Thiếu dữ liệu', 'Ngoài phạm vi'} - co
             if thieu: err.append(f'{w}: thiếu ca kiểm thử loại: {", ".join(sorted(thieu))}')
+    err += kiem_thuoc(pack['lieu'], chu_the)
     for t in pack.get('ca_kiem_thu', []):
         if t.get('lieu') and t['lieu'] not in ma_lieu: err.append(f'ca_kiem_thu {t["tc_id"]}: mục liều {t["lieu"]} không có')
+# Ngưỡng theo tuổi (nguong.json): nhãn, giá trị, ghi chú chép từ thẻ nguồn; mốc tuổi có trong nhãn; khái niệm có trong thư viện
+if pack.get('nguong'):
+    err += kiem_nguong(pack['nguong'], {c['ma_the']: ' '.join(str(c.get(k) or '') for k in ('neu', 'thi', 'tru_khi')) for c in the})
 if pdf:
     def page(f, i): return subprocess.run(['pdftotext', '-f', str(i), '-l', str(i), '-layout', f, '-'], capture_output=True, text=True, check=True).stdout
     def nz(s):

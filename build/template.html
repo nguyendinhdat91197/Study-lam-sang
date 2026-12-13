@@ -87,7 +87,7 @@ summary{cursor:pointer;font-weight:700;padding:4px 0}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:18px}
 .calc{border:2px solid var(--ink);padding:16px;margin-top:14px}
 .calc h3{margin-top:0;border-top:0;padding-top:0}
-tr.dchon td{background:var(--ink);color:var(--bg)}tr.dchon td .mut{color:inherit;opacity:.8}
+tr.dchon td{background:var(--ink);color:var(--bg)}tr.dchon td a{color:inherit}tr.dchon td .mut{color:inherit;opacity:.8}
 .big{font-size:clamp(28px,4.5vw,44px);font-weight:800;font-stretch:112%;line-height:1.05}
 .big small{font-size:16px;font-weight:600;color:var(--mut);font-stretch:100%}
 .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:8px 0;border-bottom:1px solid var(--line)}
@@ -255,10 +255,14 @@ const BENH = /*__BENH__*/{};
 const MODULES = /*__MODULE__*/[];
 const BIETDUOC = /*__BIETDUOC__*/{muc: []};
 const THUVIEN = /*__THUVIEN__*/{};
+// Ngưỡng theo tuổi của Dengue (benh/dengue/nguong.json), nhúng lúc dựng trang; các bệnh khác nằm trong gói (nguong)
+const NGUONG_DENGUE = /*__NGUONG_DENGUE__*/[];
 const modTen = Object.fromEntries(MODULES.map(m => [m.ma, m.ten]));
 const QB = new URLSearchParams(location.search).get('benh');
 const BID = QB && BENH[QB] ? QB : 'dengue';
-const HOME = !QB && !location.hash.slice(1) && Object.keys(BENH).length > 0;   // link gốc không kèm gì: trang chọn bệnh
+// Công cụ dùng chung giữa các bệnh: ?cong_cu=thuoc (Tra theo thuốc), ?cong_cu=nguong (Ngưỡng theo tuổi)
+const CC = (q => !QB && ['thuoc', 'nguong'].includes(q) ? q : null)(new URLSearchParams(location.search).get('cong_cu'));
+const HOME = !QB && (!!CC || !location.hash.slice(1)) && Object.keys(BENH).length > 0;   // link gốc không kèm gì: trang chọn bệnh; có cong_cu: trang công cụ
 // Gói của bệnh khác đổi về cùng dạng với gói Dengue để dùng chung phần thẻ, Kiểm tra, Ôn tập
 const adapt = p => ({...p, quyet_dinh: [], gioi_thieu: [], the: p.the.map(c => ({...c, trang_byt: c.trang || c.trang_gina || c.trang_byt, card_id: c.card_id || (p.benh.ma.toUpperCase() + '.' + c.ma_the)}))});
 const D = BID === 'dengue' ? DENGUE : adapt(BENH[BID]);
@@ -336,7 +340,7 @@ const isChild = p => okA(p.A) ? p.A < 16 : null; // trẻ em < 16 tuổi [BYT tr
 function whoChips(){
   $('#who').innerHTML = '<span>Đối tượng:</span>' + GROUPS.map(g => `<button type="button" data-g="${esc(g)}" aria-pressed="${st.who.has(g)}">${esc(g)}</button>`).join('') + '<span class="mut" id="whohint"></span>';
   $('#whohint').textContent = st.who.size ? 'Hiện thẻ "Tất cả" và thẻ của đối tượng đã chọn' : 'Chưa chọn: hiện mọi thẻ';
-  $('#who').hidden = !GROUPS.length;   // bệnh không chia nhóm đối tượng: ẩn cả hàng
+  $('#who').hidden = HOME || !GROUPS.length;   // bệnh không chia nhóm đối tượng: ẩn cả hàng
   if (typeof edges === 'function') edges($('#who'));
 }
 $('#who').addEventListener('click', e => {
@@ -469,12 +473,13 @@ function renderLieuBenh(){
       h += `<p style="margin-top:12px"><span class="k">${esc(g.doi_tuong)}</span></p>`;
       if (g.kieu === 'the') { h += `<p><span class="mut">NẾU ${esc(c.neu)}</span></p><p><span class="k t">THÌ</span>${linkCodes(c.thi)}</p>${bietDuocHTML(c.ma_the)}`; continue; }
       if (g.kieu === 'bang') { h += bangHTML(g, c); if (g.cach_dung) h += `<div class="row"><span>Cách dùng</span><span>${esc(g.cach_dung)}</span></div>`; continue; }
+      if (g.kieu === 'khong_dung') { h += `<div class="warn"><strong>${esc(g.trich)}</strong></div><p class="mut">Chép từ thẻ ${linkCodes(g.the)}: NẾU ${esc(c.neu)}</p>`; continue; }
       h += `<p class="mut">NẾU ${esc(c.neu)}</p>`;
-      if (g.ket === 'tinh') h += `<div class="big">${so(g.kq_min, g.kq_max)} <small>${esc(m.nhom.find(x => (x.nhan || x.doi_tuong) === g.doi_tuong).don_vi_kq || g.don_vi)}${g.gioi_han ? ' (đã giới hạn)' : ''}</small></div>
-        <div class="row"><span>Cách tính</span><span>${nf(g.can, 1)} kg × ${g.min === g.max ? nf(g.min) : nf(g.min) + '–' + nf(g.max)} ${esc(g.don_vi)} = ${so(g.tho_min, g.tho_max)}</span></div>
+      if (g.ket === 'tinh') h += `<div class="big">${so(g.kq_min, g.kq_max)} <small>${esc(g.don_vi_kq)}${g.gioi_han ? ' (đã giới hạn)' : ''}</small></div>
+        <div class="row"><span>Cách tính</span><span>${nf(g.can, 1)} kg × ${g.min === g.max ? nf(g.min, 2) : nf(g.min, 2) + '–' + nf(g.max, 2)} ${esc(g.don_vi)} = ${so(g.tho_min, g.tho_max)}</span></div>
         ${g.gioi_han ? `<div class="warn"><strong>Đã giới hạn ở ${nf(g.tran)} mg.</strong> Liều theo kg vượt mức tối đa. ${esc(g.tran_nguon)}</div>` : ''}`;
-      else if (g.ket === 'can_can_nang') h += `<div class="big">– <small>cần nhập cân nặng</small></div><div class="row"><span>Theo thẻ</span><span class="v">${g.min === g.max ? nf(g.min) : nf(g.min) + '–' + nf(g.max)} ${esc(g.don_vi)}${Number.isFinite(g.tran) ? `, tối đa ${nf(g.tran)} mg` : ''}</span></div>`;
-      else h += `<div class="big">${nf(g.min)}–${nf(g.max)} <small>${esc(g.don_vi)}</small></div>`;
+      else if (g.ket === 'can_can_nang') h += `<div class="big">– <small>cần nhập cân nặng</small></div><div class="row"><span>Theo thẻ</span><span class="v">${g.min === g.max ? nf(g.min, 2) : nf(g.min, 2) + '–' + nf(g.max, 2)} ${esc(g.don_vi)}${Number.isFinite(g.tran) ? `, tối đa ${nf(g.tran)} mg` : ''}</span></div>`;
+      else h += `<div class="big">${g.min === g.max ? nf(g.min, 2) : nf(g.min, 2) + "–" + nf(g.max, 2)} <small>${esc(g.don_vi)}</small></div>`;
       if (g.cach_dung) h += `<div class="row"><span>Cách dùng</span><span>${esc(g.cach_dung)}</span></div>`;
     }
     o.ghi_chu.forEach(x => h += `<p class="mut">${esc(x)}</p>`);
@@ -689,6 +694,106 @@ function tvKq(){
   <div class="note" style="white-space:normal"><strong>Đây là danh sách tra cứu, không phải chẩn đoán phân biệt.</strong> Chỉ gồm ${BENH_LIST.length} bệnh đã có trong hệ thống; nhiều bệnh khác cũng gây triệu chứng này. Thứ tự theo tên bệnh, không theo khả năng mắc.</div>
   ${R.map(r => `<h4>${esc(r.ten)} (${r.the.length} thẻ)</h4>${r.the.map(c => `<div class="row"><span><a href="?benh=${esc(r.benh)}&amp;the=${esc(c.ma_the)}#the"><strong>${esc(c.ma_the)}</strong></a>${c.module && modTen[c.module] ? `<br><span class="mut">${esc(modTen[c.module])}</span>` : ''}</span><span>${esc(c.neu)}</span></div>`).join('')}`).join('')}`;
 }
+// --- Công cụ dùng chung giữa các bệnh (?cong_cu=thuoc | nguong): gộp chỗ tra cứu, không gộp nội dung. Phép so sánh ở engine/so_sanh.js
+const CCV = { ma: null };
+// Nhóm tuổi Dengue khi tra liều: trẻ em < 16 tuổi [BYT tr.41] (cùng mốc với CFG.who của Dengue)
+const DENGUE_TUOI = [{nhom: 'Trẻ em', duoi: 16, nguon: '[BYT tr.41]'}, {nhom: 'Người lớn', tu: 16, nguon: '[BYT tr.41]'}];
+const ccGoi = () => [{ma: 'dengue', ten: 'Sốt xuất huyết Dengue', pack: {cau_hinh: {quy_tac_tuoi: DENGUE_TUOI}}, lieu: window.ClinicalCompare.lieuDengue(DENGUE.thuoc), nguong: NGUONG_DENGUE, cong_thuc: DENGUE.cong_thuc, the: DENGUE.the},
+  ...Object.values(BENH).map(p => ({ma: p.benh.ma, ten: p.benh.ten, pack: p, lieu: p.lieu || [], nguong: p.nguong || [], the: p.the}))];
+const ccThe = (b, c) => (ccGoi().find(x => x.ma === b)?.the || []).find(x => x.ma_the === c);
+const ccLink = (b, c) => `<a href="?benh=${esc(b)}&amp;the=${esc(c)}#the"><strong>${esc(c)}</strong></a>`;
+const ccTen = k => (THUVIEN[k] || {}).ten || k;
+function ccNhap(){
+  const t = num($('#cc-tuoi')?.value), dv = $('#cc-dv')?.value, W = num($('#cc-can')?.value);
+  const nam = Number.isFinite(t) ? (dv === 'thang' ? t / 12 : t) : NaN, loi = [];
+  if (Number.isFinite(nam) && (nam < 0 || nam > 120)) loi.push('tuổi phải từ 0 đến 120 năm');
+  if (Number.isFinite(W) && (W <= 0 || W > 300)) loi.push('cân nặng phải lớn hơn 0 và không quá 300 kg');
+  return {nam: loi.length || !Number.isFinite(nam) ? null : nam, W: loi.length || !Number.isFinite(W) ? null : W, loi};
+}
+function ccInputs(canNang){
+  const A = num(ca.nhan.age), thang = Number.isFinite(A) && A < 2;
+  const tuoi = Number.isFinite(A) ? (thang ? Math.round(A * 1200) / 100 : A) : '';
+  return `<div class="pt"><div><label for="cc-tuoi">Tuổi</label><input id="cc-tuoi" type="number" inputmode="decimal" min="0" step="any" placeholder="vd 3" value="${esc(tuoi)}"></div>
+  <div><label for="cc-dv">Tính theo</label><select id="cc-dv"><option value="nam"${thang ? '' : ' selected'}>năm</option><option value="thang"${thang ? ' selected' : ''}>tháng</option></select></div>
+  ${canNang ? `<div><label for="cc-can">Cân nặng (kg)</label><input id="cc-can" type="number" inputmode="decimal" min="0" max="300" step="any" placeholder="vd 14" value="${esc(ca.nhan.wt ?? '')}"></div>` : ''}</div>
+  <p class="mut">Tuổi và cân nặng dùng chung với mọi bệnh trong tab này; mở một bệnh sẽ thấy số đã nhập.</p>`;
+}
+function ccLuu(){ const v = ccNhap(); CA.datNhan(ca, 'age', v.nam === null ? '' : String(v.nam)); if ($('#cc-can')) CA.datNhan(ca, 'wt', v.W === null ? '' : String(v.W)); CA.ghi(ca); return v; }
+const ccKhacHTML = (khac, giong) => (khac.length ? `<div class="warn" style="white-space:normal"><strong>Các hướng dẫn khác nhau.</strong> Trang không chọn hướng dẫn nào; bác sĩ dùng đúng hướng dẫn của bệnh đang điều trị.<ul class="kl">${khac.map(k => `<li><strong>${esc(k.nhan)}:</strong> ${k.gia_tri.map(x => `${esc(x.ten_benh)}: ${esc(x.text)}`).join(' · ')}</li>`).join('')}</ul></div>` : '')
+  + (giong.length ? `<p class="mut"><strong>Giống nhau:</strong> ${giong.map(k => `${esc(k.nhan)} (${esc(k.gia_tri[0].text)})`).join('; ')}.</p>` : '');
+function ccThuocKq(){
+  const el = $('#cc-kq'); if (!el) return;
+  const v = ccLuu(), M = window.ClinicalCompare.gomThuoc(ccGoi());
+  if (v.loi.length) { el.innerHTML = `<div class="warn"><strong>Đã khóa phép tính</strong> vì số nhập chưa hợp lệ: ${v.loi.map(esc).join('; ')}.</div>`; return; }
+  if (!CCV.ma || !M[CCV.ma]) { el.innerHTML = '<p class="mut">Chọn một thuốc ở trên.</p>'; return; }
+  const r = window.ClinicalCompare.traThuoc(M[CCV.ma], {tuoi: v.nam ?? undefined, can: v.W ?? undefined});
+  const so = (a, b) => nf(a, 1) === nf(b, 1) ? nf(a, 1) : nf(a, 1) + '–' + nf(b, 1), lieu = (a, b) => a === b ? nf(a, 2) : nf(a, 2) + '–' + nf(b, 2);
+  let h = `<h3>${esc(ccTen(CCV.ma))}</h3><p class="mut">${v.W !== null ? `Cân nặng <strong>${nf(v.W, 1)} kg</strong>` : 'Chưa nhập cân nặng: liều theo kg chưa tính được'}${v.nam !== null ? `, tuổi <strong>${v.nam < 2 ? nf(Math.round(v.nam * 1200) / 100, 2) + ' tháng' : nf(v.nam, 1) + ' năm'}</strong>` : '; chưa nhập tuổi nên hiện mọi nhóm đối tượng'}.</p>` + ccKhacHTML(r.khac, r.giong) + '<div class="grid2">';
+  for (const e of r.kq) {
+    const o = e.o;
+    h += `<div class="calc" data-cc="${esc(e.benh)}"><h3>${esc(e.ten_benh)}</h3><p class="mut">${esc(e.muc.ten)}${e.muc.duong ? ` · ${esc(e.muc.duong)}` : ''}</p>`;
+    if (o.ket === 'ngoai_pham_vi') h += `<div class="big" style="font-size:24px">Ngoài phạm vi tài liệu</div>`;
+    for (const g of o.nhom) {
+      h += `<p style="margin-top:12px"><span class="k">${esc(g.doi_tuong)}</span></p>`;
+      if (g.ket === 'khong_dung') h += `<div class="warn"><strong>${esc(g.trich)}</strong></div>`;
+      else if (g.ket === 'tinh') h += `<div class="big">${so(g.kq_min, g.kq_max)} <small>${esc(g.don_vi_kq)}${g.gioi_han ? ' (đã giới hạn)' : ''}</small></div><div class="row"><span>Cách tính</span><span>${nf(g.can, 1)} kg × ${lieu(g.min, g.max)} ${esc(g.don_vi)} = ${so(g.tho_min, g.tho_max)}</span></div>${g.gioi_han ? `<div class="warn"><strong>Đã giới hạn ở ${nf(g.tran)} mg.</strong> ${esc(g.tran_nguon)}</div>` : ''}`;
+      else if (g.ket === 'can_can_nang') h += `<div class="big">– <small>cần nhập cân nặng</small></div><div class="row"><span>Theo nguồn</span><span class="v">${lieu(g.min, g.max)} ${esc(g.don_vi)}${Number.isFinite(g.tran) ? `, tối đa ${nf(g.tran)} mg` : ''}</span></div>`;
+      else if (g.ket === 'co_dinh') h += `<div class="big">${lieu(g.min, g.max)} <small>${esc(g.don_vi)}</small></div>`;
+      else if (g.kieu === 'bang') h += `<p>Liều tra bảng theo tuổi hoặc cân nặng: <a href="?benh=${esc(e.benh)}#lieu">mở Máy tính của bệnh này</a>.</p>`;
+      else { const c = ccThe(e.benh, g.the); if (c) h += `<p>${esc(c.thi)}</p>`; }
+      if (g.cach_dung) h += `<div class="row"><span>Cách dùng</span><span>${esc(g.cach_dung)}</span></div>`;
+      if (g.the) h += `<p class="mut">Thẻ nguồn: ${ccLink(e.benh, g.the)}</p>`;
+    }
+    o.ghi_chu.forEach(x => h += `<p class="mut">${esc(x)}</p>`);
+    if (e.benh === 'dengue') h += `<p class="mut">Bảng thuốc ${esc(e.muc.the_nguon)}${e.muc.ghi_chu_nguon ? `: ${esc(e.muc.ghi_chu_nguon)}` : ''}</p>`;
+    h += `<p><a href="?benh=${esc(e.benh)}#${e.benh === 'dengue' ? 'lieu' : 'lieu'}">Mở Máy tính của ${esc(e.ten_benh)} →</a></p></div>`;
+  }
+  el.innerHTML = h + '</div>';
+}
+function ccNguongKq(){
+  const el = $('#cc-kq'); if (!el) return;
+  const v = ccLuu();
+  if (v.loi.length) { el.innerHTML = `<div class="warn"><strong>Số nhập chưa hợp lệ:</strong> ${v.loi.map(esc).join('; ')}.</div>`; return; }
+  const thang = v.nam === null ? null : Math.round(v.nam * 1200) / 100, R = window.ClinicalCompare.nguong(ccGoi(), thang);
+  const THU_TU = ['DH.TUT-HA', 'DH.HA-TAM-THU', 'DH.HIEU-AP', 'DH.MACH', 'DH.NHIP-THO', 'TC.SOT', 'CT.CAN-NANG-HIEU-CHINH'];
+  const ks = Object.keys(R).sort((a, b) => (THU_TU.indexOf(a) + 1 || 99) - (THU_TU.indexOf(b) + 1 || 99));
+  let h = `<p class="mut">${thang === null ? 'Chưa nhập tuổi: hiện mọi dòng.' : `Đang tô các dòng khớp tuổi <strong>${thang < 24 ? nf(thang, 2) + ' tháng' : nf(v.nam, 1) + ' năm'}</strong>.`} Dòng không ghi nhóm tuổi là ngưỡng tài liệu không chia theo tuổi.</p>`;
+  h += `<p class="toc">${ks.map(k => `<a href="#cc-${esc(k)}">${esc(ccTen(k))}</a>`).join(' · ')}</p>`;
+  for (const k of ks) {
+    const x = R[k];
+    h += `<section class="ccn" id="cc-${esc(k)}"><h3>${esc(ccTen(k))} <span class="mut" style="font-size:14px;font-weight:600">${x.so_benh} bệnh</span></h3>`;
+    if (x.khac) h += `<div class="warn"><strong>Các hướng dẫn khác nhau.</strong> Mỗi ngưỡng dùng trong bối cảnh riêng của tài liệu đó (cột Bối cảnh); trang không chọn ngưỡng nào.</div>`;
+    h += `<div class="scroll"><table class="stack"><thead><tr><th>Bệnh</th><th>Bối cảnh</th><th>Nhóm tuổi</th><th>Ngưỡng</th><th>Thẻ</th></tr></thead><tbody>`;
+    for (const m of x.muc) {
+      const c = ccThe(m.benh, m.m.the), the = `${ccLink(m.benh, m.m.the)}${c ? `<br><span class="mut">${esc(c.nguon || '')}</span>` : ''}`;
+      const ghi = (m.m.ghi_chu ? `<br><span class="mut">${esc(m.m.ghi_chu)}</span>` : '') + (m.ngoai_pham_vi ? `<br><span class="mut">Ngoài phạm vi tài liệu: ${esc(m.thong_bao)}</span>` : '') + (m.khong_dong_khop ? '<br><span class="mut">Không dòng nào của bảng in khớp đúng tuổi này; trang không tự chọn.</span>' : '');
+      if (m.dong.length) m.dong.forEach((d, i) => h += `<tr${d.khop && !m.ngoai_pham_vi ? ' class="dchon"' : ''}><td><strong>${esc(m.ten_benh)}</strong></td><td>${esc(m.m.boi_canh)}${i === 0 ? ghi : ''}</td><td>${esc(d.nhan || (d.chia_tuoi ? '' : 'Không chia theo tuổi'))}${d.khop === false ? '<br><span class="mut">khác tuổi đang nhập</span>' : ''}</td><td><strong>${esc(d.gia_tri)}</strong>${d.tinh !== null ? `<br>= ${nf(d.tinh, 1)} với tuổi ${nf(v.nam, 2)} năm (A tính theo năm)` : ''}</td><td>${the}</td></tr>`);
+      else if (m.cong_thuc.length) h += `<tr><td><strong>${esc(m.ten_benh)}</strong></td><td>${esc(m.m.boi_canh)}${ghi}</td><td>${esc([...new Set(m.cong_thuc.map(r => r.doi_tuong))].join(', '))}</td><td>${m.cong_thuc.map(r => `${esc(r.ten)}: <strong>${esc(r.cong_thuc)}</strong> <span class="mut">(${esc(r.bien)}; ${esc(r.nguon)})</span>`).join('<br>')}</td><td>${the}</td></tr>`;
+      else h += `<tr><td><strong>${esc(m.ten_benh)}</strong></td><td>${esc(m.m.boi_canh)}${ghi}</td><td>${esc(c?.doi_tuong || '')}</td><td>${esc(c?.thi || '')}</td><td>${the}</td></tr>`;
+    }
+    h += `</tbody></table></div></section>`;
+  }
+  el.innerHTML = h;
+}
+function renderCongCu(){
+  const thuoc = CC === 'thuoc', box = $('#v-chon');
+  const canhBao = `<div class="warn" style="white-space:normal"><strong>Thẻ chưa được bác sĩ thẩm định: chỉ dùng để học, không dùng để kê đơn hay quyết định điều trị.</strong> Mỗi hướng dẫn giữ nguyên số của mình kèm thẻ nguồn. Trang đặt các hướng dẫn cạnh nhau và chỉ ra chỗ khác nhau, không gộp, không lấy trung bình, không chọn hướng dẫn nào.</div>`;
+  if (thuoc) {
+    const M = window.ClinicalCompare.gomThuoc(ccGoi());
+    const ds = Object.keys(M).map(k => ({k, n: new Set(M[k].map(e => e.benh)).size})).sort((a, b) => b.n - a.n || ccTen(a.k).localeCompare(ccTen(b.k), 'vi'));
+    if (!CCV.ma) CCV.ma = ds[0]?.k || null;
+    box.innerHTML = `<p class="mut">Nhập tuổi, cân nặng một lần, chọn thuốc: xem liều của từng bệnh cạnh nhau, kèm thẻ nguồn.</p>${canhBao}${ccInputs(true)}
+    <div id="cc-ds">${[['Có ở từ hai bệnh trở lên', ds.filter(x => x.n > 1)], ['Chỉ có ở một bệnh', ds.filter(x => x.n === 1)]].filter(([, L]) => L.length).map(([t, L]) => `<h3>${t}</h3><div class="tv">${L.map(x => `<button type="button" data-cc="${esc(x.k)}" aria-pressed="${x.k === CCV.ma}">${esc(ccTen(x.k))} <small>${x.n} bệnh</small></button>`).join('')}</div>`).join('')}</div>
+    <p class="mut">Chỉ gồm thuốc có mục liều trong Máy tính của từng bệnh (và bảng thuốc Dengue). Mục liều tiêm truyền chỉ so với mục cùng đường dùng.</p><div id="cc-kq" aria-live="polite"></div>`;
+    ccThuocKq();
+  } else {
+    box.innerHTML = `<p class="mut">Ngưỡng huyết áp, mạch, nhịp thở, mốc sốt và cân nặng hiệu chỉnh theo từng hướng dẫn, đặt cạnh nhau. Nhập tuổi để tô dòng khớp.</p>${canhBao}${ccInputs(false)}<div id="cc-kq" aria-live="polite"></div>`;
+    ccNguongKq();
+  }
+  box.addEventListener('input', e => { if (e.target.closest('#cc-tuoi,#cc-can')) (thuoc ? ccThuocKq : ccNguongKq)(); });
+  box.addEventListener('change', e => { if (e.target.id === 'cc-dv') (thuoc ? ccThuocKq : ccNguongKq)(); });
+  box.addEventListener('click', e => { const b = e.target.closest('#cc-ds button[data-cc]'); if (!b) return; CCV.ma = b.dataset.cc; box.querySelectorAll('#cc-ds button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); ccThuocKq(); });
+}
 function renderChon(){
   setTimeout(() => {
     tvList();
@@ -696,6 +801,8 @@ function renderChon(){
     $('#tvlist').addEventListener('click', e => { const b = e.target.closest('button[data-tv]'); if (!b) return; tv.ma = b.dataset.tv; tvList(); tvKq(); $('#tvkq').scrollIntoView?.({block: 'start'}); });
   }, 0);
   $('#v-chon').innerHTML = `<h2>Chọn bệnh</h2><p class="mut">Mỗi bệnh có bộ thẻ riêng theo tài liệu nguồn ghi trên ô.</p><div class="mods">${BENH_LIST.map(b => `<a class="mod" href="?benh=${esc(b.ma)}#tong"><b>${esc(b.ten)}</b><span>${b.so} thẻ · ${esc(b.nguon)}<br>${esc(b.trang_thai)}</span><i aria-hidden="true">→</i></a>`).join('')}</div>
+  <h2>Tra cứu chung giữa các bệnh</h2><p class="mut">Đặt các hướng dẫn cạnh nhau và chỉ ra chỗ khác nhau. Mỗi hướng dẫn giữ nguyên số của mình, kèm thẻ nguồn.</p>
+  <div class="mods"><a class="mod" href="?cong_cu=thuoc"><b>Tra theo thuốc</b><span>Nhập tuổi, cân nặng một lần, chọn thuốc (vd Paracetamol): xem liều theo từng bệnh cạnh nhau</span><i aria-hidden="true">→</i></a><a class="mod" href="?cong_cu=nguong"><b>Ngưỡng theo tuổi</b><span>Huyết áp, mạch, nhịp thở, mốc sốt, cân nặng hiệu chỉnh theo từng hướng dẫn</span><i aria-hidden="true">→</i></a></div>
   <h2>Hoặc bắt đầu từ triệu chứng</h2>
   <p class="mut">Chọn một triệu chứng, dấu hiệu hay xét nghiệm để xem thẻ nào trong hệ thống nhắc tới nó. Liên kết do người soạn lập theo từ khóa, chưa qua thẩm định.</p>
   <p><label for="tvq">Tìm trong thư viện</label><br><input id="tvq" type="search" placeholder="vd sốt, khó thở, SpO2" autocomplete="off"></p>
@@ -892,6 +999,8 @@ function dgResult(dg){
   if (o.xu_tri.length) h += dgXuTri(o.xu_tri);
   else if (o.xem_tiep.length) h += `<h4>Thẻ nên xem tiếp</h4><ul class="kl">${o.xem_tiep.filter(c => byCode[c]).map(c => `<li>${go(c)} ${esc(byCode[c].neu)}</li>`).join('')}</ul>`;
   o.ghi_chu.forEach(x => h += `<p class="mut">${esc(x)}</p>`);
+  // Bảng sơ bộ có bộ bệnh đầy đủ (vd IMCI → Tay chân miệng, Dengue): nút sang phân độ chi tiết; tuổi, cân nặng đi theo hồ sơ ca
+  if (dg.chi_tiet && o.ket === 'muc') { const ct = dg.chi_tiet; h += `<div class="note" style="white-space:normal"><p><a data-chitiet="${esc(ct.benh)}" href="?benh=${esc(ct.benh)}#${esc(ct.tab)}"><strong>${esc(ct.nhan)} →</strong></a></p><p class="mut">Tuổi và cân nặng đã nhập đi theo sang trang kia. Dấu hiệu Có/Không cần khám lại theo tiêu chuẩn của bộ đó, vì mỗi tài liệu định nghĩa dấu hiệu khác nhau; ô chưa khám vẫn là Chưa khai thác.</p></div>`; }
   h += `<p class="mut">${esc(o.trang_thai)} Kết quả không dùng xác suất phần trăm.${o.ket === 'chua_du' ? ' Ô Chưa khai thác không được tính là Không.' : ''}</p>`;
   $('#dgr-' + dg.ma).innerHTML = h;
   // Đã nhập tuổi: ẩn bảng của nhóm tuổi khác (kết quả "ngoai_nhom"), chỉ hiện bảng của đúng nhóm
@@ -1215,12 +1324,13 @@ const VIEWS = CFG.views;
 const MOI_TAB = ['tong','the','danhgia','kham','dieutri','lieu','mophong','kiemtra','ontap','duyet','bang'];
 MOI_TAB.forEach(x => { if (!VIEWS.includes(x)) { $('#t-' + x).hidden = true; $('#v-' + x).hidden = true; } });
 document.querySelectorAll('#ptbox [data-in]').forEach(el => { el.hidden = !CFG.inputs.includes(el.dataset.in); });
-$('#h1').textContent = HOME ? 'Thẻ lâm sàng theo bệnh' : CFG.tieu_de;
-document.title = HOME ? 'Thẻ lâm sàng theo bệnh' : CFG.tieu_de;
+const TIEU_DE = CC === 'thuoc' ? 'Tra theo thuốc' : CC === 'nguong' ? 'Ngưỡng theo tuổi' : HOME ? 'Thẻ lâm sàng theo bệnh' : CFG.tieu_de;
+$('#h1').textContent = TIEU_DE;
+document.title = TIEU_DE;
 // Thanh chọn bệnh: chỉ hiện khi có từ hai bệnh trở lên
 if (BENH_LIST.length > 1) {
   $('#benhbar').hidden = false;
-  $('#benhbar').innerHTML = `<a href="./"${HOME ? ' aria-current="page"' : ''}>Tất cả bệnh</a>` + BENH_LIST.map(b => `<a href="?benh=${esc(b.ma)}#tong"${!HOME && b.ma === BID ? ' aria-current="page"' : ''}>${esc(b.ten)}</a>`).join('');
+  $('#benhbar').innerHTML = `<a href="./"${HOME && !CC ? ' aria-current="page"' : ''}>Tất cả bệnh</a>` + BENH_LIST.map(b => `<a href="?benh=${esc(b.ma)}#tong"${!HOME && b.ma === BID ? ' aria-current="page"' : ''}>${esc(b.ten)}</a>`).join('') + [['thuoc', 'Tra theo thuốc'], ['nguong', 'Ngưỡng theo tuổi']].map(([k, t]) => `<a href="?cong_cu=${k}"${CC === k ? ' aria-current="page"' : ''}>${t}</a>`).join('');
 }
 function show(v){
   $('#v-chon').hidden = true;
@@ -1245,7 +1355,7 @@ const route = () => show(VIEWS.includes(location.hash.slice(1)) ? location.hash.
 if (HOME) { // Trang chủ: chỉ hiện ô chọn bệnh
   ['#ptbox', '#who'].forEach(q => $(q).hidden = true);
   document.querySelector('nav.tabs').hidden = true; document.querySelector('nav.modes').hidden = true; $('#cainfo').hidden = true;
-  $('#meta').textContent = `${BENH_LIST.length} bệnh. Mỗi thẻ ghi rõ trang tài liệu nguồn.`;
+  $('#meta').textContent = CC ? `So sánh ${BENH_LIST.length} bộ hướng dẫn. Mỗi số ghi thẻ nguồn.` : `${BENH_LIST.length} bệnh. Mỗi thẻ ghi rõ trang tài liệu nguồn.`;
   $('#v-the').hidden = true;
 }
 window.addEventListener('hashchange', () => { if (HOME) location.reload(); else route(); });
@@ -1278,9 +1388,9 @@ if (!HOME) {
   autoWho();
 }
 whoChips(); renderCards(); caInfo();
-if (HOME) { renderChon(); $('#v-chon').hidden = false; } else route();
+if (HOME) { CC ? renderCongCu() : renderChon(); $('#v-chon').hidden = false; } else route();
 { const t = new URLSearchParams(location.search).get('the'); if (!HOME && t && byCode[t]) go(t); }   // link từ lối vào theo triệu chứng: mở thẳng một thẻ
-window.__D = D; window.__BENH = BENH; window.__BIETDUOC = BIETDUOC; window.__evalF = evalF;
+window.__D = D; window.__NGUONG_DENGUE = NGUONG_DENGUE; window.__BENH = BENH; window.__BIETDUOC = BIETDUOC; window.__evalF = evalF;
 }
 </script>
 </body>
