@@ -1965,8 +1965,8 @@
   }
  },
  "tcm": {
-  "tong": 134,
-  "dat": 134,
+  "tong": 174,
+  "dat": 174,
   "ca": {
    "TC-TCM-PD-01": {
     "loai": "Điển hình",
@@ -2905,6 +2905,286 @@
     "status": "Đạt",
     "detail": "",
     "ket_qua": "Không phải ca nội trú độ 1, độ 2a: dùng bảng xuất viện biến chứng nặng"
+   },
+   "TC-TCM-PT-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Trạm y tế xã, độ 1, trẻ 24 tháng, không bệnh phối hợp: điều trị ngoại trú tại chỗ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÁM, ĐIỀU TRỊ TẠI TUYẾN NÀY"
+   },
+   "TC-TCM-PT-02": {
+    "loai": "Điển hình",
+    "mo_ta": "Trạm y tế xã, độ 2a: chuyển tuyến",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CHUYỂN TUYẾN"
+   },
+   "TC-TCM-PT-03": {
+    "loai": "Điển hình",
+    "mo_ta": "Bệnh viện huyện, độ 2a không bệnh phối hợp: điều trị tại chỗ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÁM, ĐIỀU TRỊ TẠI TUYẾN NÀY"
+   },
+   "TC-TCM-PT-04": {
+    "loai": "Điển hình",
+    "mo_ta": "Bệnh viện huyện, độ 2a có bệnh phối hợp: chuyển tuyến",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CHUYỂN TUYẾN"
+   },
+   "TC-TCM-PT-05": {
+    "loai": "Điển hình",
+    "mo_ta": "Bệnh viện huyện, độ 2b: chuyển tuyến",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CHUYỂN TUYẾN"
+   },
+   "TC-TCM-PT-06": {
+    "loai": "Điển hình",
+    "mo_ta": "Bệnh viện tỉnh không đủ điều kiện hồi sức tích cực Nhi, độ 3: chuyển tuyến",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CHUYỂN TUYẾN"
+   },
+   "TC-TCM-PT-07": {
+    "loai": "Điển hình",
+    "mo_ta": "Bệnh viện tỉnh đủ điều kiện hồi sức, độ 3: điều trị tại chỗ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÁM, ĐIỀU TRỊ TẠI TUYẾN NÀY"
+   },
+   "TC-TCM-PT-08": {
+    "loai": "Điển hình",
+    "mo_ta": "Bệnh viện tuyến cuối (không thuộc 3 tuyến trên), độ 4: điều trị tại chỗ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÁM, ĐIỀU TRỊ TẠI TUYẾN NÀY"
+   },
+   "TC-TCM-PT-09": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Trạm y tế xã, độ 1, trẻ 11 tháng (dưới 12 tháng): chuyển tuyến",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CHUYỂN TUYẾN"
+   },
+   "TC-TCM-PT-10": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Trạm y tế xã, độ 1, trẻ đúng 12 tháng: điều trị tại chỗ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÁM, ĐIỀU TRỊ TẠI TUYẾN NÀY"
+   },
+   "TC-TCM-PT-11": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Trạm y tế xã, độ 1 có bệnh phối hợp: chuyển tuyến",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CHUYỂN TUYẾN"
+   },
+   "TC-TCM-PT-12": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Trạm y tế xã, độ 1, chưa nhập tuổi: chưa kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-TCM-PT-13": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Bệnh viện huyện, độ 2a, chưa hỏi bệnh phối hợp: chưa kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-TCM-PT-14": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Chưa chẩn đoán tay chân miệng: chưa phân tuyến",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa chẩn đoán bệnh tay chân miệng: chưa phân tuyến"
+   },
+   "TC-TCM-MI-01": {
+    "loai": "Điển hình",
+    "mo_ta": "HA tâm thu 125: tiếp tục Milrinone",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ điều kiện giảm liều hay ngưng: tiếp tục theo HS-05"
+   },
+   "TC-TCM-MI-02": {
+    "loai": "Điển hình",
+    "mo_ta": "HA tâm thu 105 ổn định 16 giờ: giảm dần liều",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "GIẢM DẦN LIỀU MILRINONE"
+   },
+   "TC-TCM-MI-03": {
+    "loai": "Điển hình",
+    "mo_ta": "Ổn định 8 giờ ở liều tối thiểu: xem xét ngưng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "XEM XÉT NGƯNG MILRINONE"
+   },
+   "TC-TCM-MI-04": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Trẻ 30 tháng, HA tâm thu 95 (< 100): ngưng ngay",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "NGƯNG NGAY MILRINONE"
+   },
+   "TC-TCM-MI-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Trẻ 10 tháng, HA tâm thu đúng 90 (ngưng khi < 90): không ngưng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ điều kiện giảm liều hay ngưng: tiếp tục theo HS-05"
+   },
+   "TC-TCM-MI-06": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Trẻ đúng 12 tháng, HA tâm thu 90 (< 100 ở trẻ ≥ 12 tháng): ngưng ngay",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "NGƯNG NGAY MILRINONE"
+   },
+   "TC-TCM-MI-07": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "HA tâm thu đúng 110, ổn định đúng 12 giờ: giảm dần liều",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "GIẢM DẦN LIỀU MILRINONE"
+   },
+   "TC-TCM-MI-08": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Ổn định ở liều tối thiểu mới 5 giờ (cần ít nhất 6 giờ): chưa xem xét ngưng, giữ liều tối thiểu",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ điều kiện giảm liều hay ngưng: tiếp tục theo HS-05"
+   },
+   "TC-TCM-MI-09": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập tuổi: chưa loại trừ ngưng ngay",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-TCM-MI-10": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa đo huyết áp: chưa kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-TCM-MI-11": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Không truyền Milrinone: bảng không áp dụng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không truyền Milrinone: bảng này không áp dụng"
+   },
+   "TC-TCM-SH-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Độ 4 sốc, không phù phổi, chưa test dịch: test dịch truyền",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không phù phổi, chưa test dịch: test dịch truyền theo HS-19"
+   },
+   "TC-TCM-SH-02": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Có phù phổi: ngừng dịch, tăng Dobutamine",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ PHÙ PHỔI: NGỪNG DỊCH, TĂNG DOBUTAMINE"
+   },
+   "TC-TCM-SH-03": {
+    "loai": "Điển hình",
+    "mo_ta": "Đã test dịch, sốc cải thiện: duy trì",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SỐC CẢI THIỆN: DUY TRÌ DỊCH VÀ DOBUTAMINE"
+   },
+   "TC-TCM-SH-04": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Đã test dịch, còn sốc",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÒN SỐC"
+   },
+   "TC-TCM-SH-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Sốc cải thiện nhưng xuất hiện phù phổi: xử trí phù phổi trước",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ PHÙ PHỔI: NGỪNG DỊCH, TĂNG DOBUTAMINE"
+   },
+   "TC-TCM-SH-06": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Đã test dịch, chưa đánh giá đáp ứng: chưa kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-TCM-SH-07": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Còn sốc, chưa đánh giá phù phổi: kết luận còn sốc kèm cảnh báo chưa loại trừ phù phổi",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÒN SỐC"
+   },
+   "TC-TCM-SH-08": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Độ 4 không sốc: bảng không áp dụng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không phải độ 4 đang sốc: bảng này không áp dụng"
+   },
+   "TC-TCM-MT-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Đủ 5 mục tiêu",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐẠT CÁC MỤC TIÊU HỒI SỨC"
+   },
+   "TC-TCM-MT-02": {
+    "loai": "Điển hình",
+    "mo_ta": "Lactate 3 mmol/L: chưa đạt",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đạt đủ mục tiêu HS-20"
+   },
+   "TC-TCM-MT-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "CVP đúng 14, HA tâm thu đúng 100, HA trung bình đúng 50, ScvO₂ đúng 70: đạt",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐẠT CÁC MỤC TIÊU HỒI SỨC"
+   },
+   "TC-TCM-MT-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Lactate đúng 2 (cần < 2): chưa đạt",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đạt đủ mục tiêu HS-20"
+   },
+   "TC-TCM-MT-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "CVP 5 (dưới 6): chưa đạt",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đạt đủ mục tiêu HS-20"
+   },
+   "TC-TCM-MT-06": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa có ScvO₂: chưa kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-TCM-MT-07": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Sốc chưa cải thiện: bảng không áp dụng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Sốc chưa cải thiện: dùng bảng chống sốc"
    }
   }
  }

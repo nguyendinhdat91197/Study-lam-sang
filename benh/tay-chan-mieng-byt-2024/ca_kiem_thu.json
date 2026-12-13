@@ -3874,5 +3874,814 @@
    "ket": "khong_ap_dung"
   },
   "mo_ta": "Không phải ca nội trú độ 1, độ 2a: bảng không áp dụng"
+ },
+ {
+  "tc_id": "TC-TCM-PT-01",
+  "loai": "Điển hình",
+  "danh_gia": "PT",
+  "tuoi_thang": 24,
+  "v": {
+   "T-CD": true,
+   "T-TUYENXA": true,
+   "T-TUYENHUYEN": false,
+   "T-TUYENTINH": false,
+   "T-DO1": true,
+   "T-DO2A": false,
+   "T-DO2B": false,
+   "T-DO3": false,
+   "T-DO4": false,
+   "T-BENHPH": false,
+   "T-HSTC": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "PT-05"
+  },
+  "mo_ta": "Trạm y tế xã, độ 1, trẻ 24 tháng, không bệnh phối hợp: điều trị ngoại trú tại chỗ"
+ },
+ {
+  "tc_id": "TC-TCM-PT-02",
+  "loai": "Điển hình",
+  "danh_gia": "PT",
+  "tuoi_thang": 24,
+  "v": {
+   "T-CD": true,
+   "T-TUYENXA": true,
+   "T-TUYENHUYEN": false,
+   "T-TUYENTINH": false,
+   "T-DO1": false,
+   "T-DO2A": true,
+   "T-DO2B": false,
+   "T-DO3": false,
+   "T-DO4": false,
+   "T-BENHPH": false,
+   "T-HSTC": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PT-02",
+   "khan": true
+  },
+  "mo_ta": "Trạm y tế xã, độ 2a: chuyển tuyến"
+ },
+ {
+  "tc_id": "TC-TCM-PT-03",
+  "loai": "Điển hình",
+  "danh_gia": "PT",
+  "tuoi_thang": 24,
+  "v": {
+   "T-CD": true,
+   "T-TUYENXA": false,
+   "T-TUYENHUYEN": true,
+   "T-TUYENTINH": false,
+   "T-DO1": false,
+   "T-DO2A": true,
+   "T-DO2B": false,
+   "T-DO3": false,
+   "T-DO4": false,
+   "T-BENHPH": false,
+   "T-HSTC": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "PT-05"
+  },
+  "mo_ta": "Bệnh viện huyện, độ 2a không bệnh phối hợp: điều trị tại chỗ"
+ },
+ {
+  "tc_id": "TC-TCM-PT-04",
+  "loai": "Điển hình",
+  "danh_gia": "PT",
+  "tuoi_thang": 24,
+  "v": {
+   "T-CD": true,
+   "T-TUYENXA": false,
+   "T-TUYENHUYEN": true,
+   "T-TUYENTINH": false,
+   "T-DO1": false,
+   "T-DO2A": true,
+   "T-DO2B": false,
+   "T-DO3": false,
+   "T-DO4": false,
+   "T-BENHPH": true,
+   "T-HSTC": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PT-02",
+   "khan": true
+  },
+  "mo_ta": "Bệnh viện huyện, độ 2a có bệnh phối hợp: chuyển tuyến"
+ },
+ {
+  "tc_id": "TC-TCM-PT-05",
+  "loai": "Điển hình",
+  "danh_gia": "PT",
+  "tuoi_thang": 24,
+  "v": {
+   "T-CD": true,
+   "T-TUYENXA": false,
+   "T-TUYENHUYEN": true,
+   "T-TUYENTINH": false,
+   "T-DO1": false,
+   "T-DO2A": false,
+   "T-DO2B": true,
+   "T-DO3": false,
+   "T-DO4": false,
+   "T-BENHPH": false,
+   "T-HSTC": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PT-02",
+   "khan": true
+  },
+  "mo_ta": "Bệnh viện huyện, độ 2b: chuyển tuyến"
+ },
+ {
+  "tc_id": "TC-TCM-PT-06",
+  "loai": "Điển hình",
+  "danh_gia": "PT",
+  "tuoi_thang": 24,
+  "v": {
+   "T-CD": true,
+   "T-TUYENXA": false,
+   "T-TUYENHUYEN": false,
+   "T-TUYENTINH": true,
+   "T-DO1": false,
+   "T-DO2A": false,
+   "T-DO2B": false,
+   "T-DO3": true,
+   "T-DO4": false,
+   "T-BENHPH": false,
+   "T-HSTC": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PT-02",
+   "khan": true
+  },
+  "mo_ta": "Bệnh viện tỉnh không đủ điều kiện hồi sức tích cực Nhi, độ 3: chuyển tuyến"
+ },
+ {
+  "tc_id": "TC-TCM-PT-07",
+  "loai": "Điển hình",
+  "danh_gia": "PT",
+  "tuoi_thang": 24,
+  "v": {
+   "T-CD": true,
+   "T-TUYENXA": false,
+   "T-TUYENHUYEN": false,
+   "T-TUYENTINH": true,
+   "T-DO1": false,
+   "T-DO2A": false,
+   "T-DO2B": false,
+   "T-DO3": true,
+   "T-DO4": false,
+   "T-BENHPH": false,
+   "T-HSTC": true
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "PT-05"
+  },
+  "mo_ta": "Bệnh viện tỉnh đủ điều kiện hồi sức, độ 3: điều trị tại chỗ"
+ },
+ {
+  "tc_id": "TC-TCM-PT-08",
+  "loai": "Điển hình",
+  "danh_gia": "PT",
+  "tuoi_thang": 24,
+  "v": {
+   "T-CD": true,
+   "T-TUYENXA": false,
+   "T-TUYENHUYEN": false,
+   "T-TUYENTINH": false,
+   "T-DO1": false,
+   "T-DO2A": false,
+   "T-DO2B": false,
+   "T-DO3": false,
+   "T-DO4": true,
+   "T-BENHPH": false,
+   "T-HSTC": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "PT-05"
+  },
+  "mo_ta": "Bệnh viện tuyến cuối (không thuộc 3 tuyến trên), độ 4: điều trị tại chỗ"
+ },
+ {
+  "tc_id": "TC-TCM-PT-09",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "PT",
+  "tuoi_thang": 11,
+  "v": {
+   "T-CD": true,
+   "T-TUYENXA": true,
+   "T-TUYENHUYEN": false,
+   "T-TUYENTINH": false,
+   "T-DO1": true,
+   "T-DO2A": false,
+   "T-DO2B": false,
+   "T-DO3": false,
+   "T-DO4": false,
+   "T-BENHPH": false,
+   "T-HSTC": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PT-02",
+   "khan": true
+  },
+  "mo_ta": "Trạm y tế xã, độ 1, trẻ 11 tháng (dưới 12 tháng): chuyển tuyến"
+ },
+ {
+  "tc_id": "TC-TCM-PT-10",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "PT",
+  "tuoi_thang": 12,
+  "v": {
+   "T-CD": true,
+   "T-TUYENXA": true,
+   "T-TUYENHUYEN": false,
+   "T-TUYENTINH": false,
+   "T-DO1": true,
+   "T-DO2A": false,
+   "T-DO2B": false,
+   "T-DO3": false,
+   "T-DO4": false,
+   "T-BENHPH": false,
+   "T-HSTC": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "PT-05"
+  },
+  "mo_ta": "Trạm y tế xã, độ 1, trẻ đúng 12 tháng: điều trị tại chỗ"
+ },
+ {
+  "tc_id": "TC-TCM-PT-11",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "PT",
+  "tuoi_thang": 24,
+  "v": {
+   "T-CD": true,
+   "T-TUYENXA": true,
+   "T-TUYENHUYEN": false,
+   "T-TUYENTINH": false,
+   "T-DO1": true,
+   "T-DO2A": false,
+   "T-DO2B": false,
+   "T-DO3": false,
+   "T-DO4": false,
+   "T-BENHPH": true,
+   "T-HSTC": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "PT-02",
+   "khan": true
+  },
+  "mo_ta": "Trạm y tế xã, độ 1 có bệnh phối hợp: chuyển tuyến"
+ },
+ {
+  "tc_id": "TC-TCM-PT-12",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "PT",
+  "v": {
+   "T-CD": true,
+   "T-TUYENXA": true,
+   "T-TUYENHUYEN": false,
+   "T-TUYENTINH": false,
+   "T-DO1": true,
+   "T-DO2A": false,
+   "T-DO2B": false,
+   "T-DO3": false,
+   "T-DO4": false,
+   "T-BENHPH": false,
+   "T-HSTC": false
+  },
+  "mong_doi": {
+   "ket": "chua_du",
+   "thieu": [
+    "__tuoi"
+   ]
+  },
+  "mo_ta": "Trạm y tế xã, độ 1, chưa nhập tuổi: chưa kết luận"
+ },
+ {
+  "tc_id": "TC-TCM-PT-13",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "PT",
+  "tuoi_thang": 24,
+  "v": {
+   "T-CD": true,
+   "T-TUYENXA": false,
+   "T-TUYENHUYEN": true,
+   "T-TUYENTINH": false,
+   "T-DO1": false,
+   "T-DO2A": true,
+   "T-DO2B": false,
+   "T-DO3": false,
+   "T-DO4": false,
+   "T-HSTC": false
+  },
+  "mong_doi": {
+   "ket": "chua_du",
+   "thieu": [
+    "T-BENHPH"
+   ]
+  },
+  "mo_ta": "Bệnh viện huyện, độ 2a, chưa hỏi bệnh phối hợp: chưa kết luận"
+ },
+ {
+  "tc_id": "TC-TCM-PT-14",
+  "loai": "Ngoài phạm vi",
+  "danh_gia": "PT",
+  "tuoi_thang": 24,
+  "v": {
+   "T-CD": false,
+   "T-TUYENXA": true,
+   "T-TUYENHUYEN": false,
+   "T-TUYENTINH": false,
+   "T-DO1": true,
+   "T-DO2A": false,
+   "T-DO2B": false,
+   "T-DO3": false,
+   "T-DO4": false,
+   "T-BENHPH": false,
+   "T-HSTC": false
+  },
+  "mong_doi": {
+   "ket": "khong_ap_dung"
+  },
+  "mo_ta": "Chưa chẩn đoán tay chân miệng: chưa phân tuyến"
+ },
+ {
+  "tc_id": "TC-TCM-MI-01",
+  "loai": "Điển hình",
+  "danh_gia": "MI",
+  "tuoi_thang": 30,
+  "v": {
+   "T-MILRI": true,
+   "T-HATT": 125,
+   "T-GIOOD": 0,
+   "T-LIEUTT": false,
+   "T-GIOODTT": 0
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "HS-05"
+  },
+  "mo_ta": "HA tâm thu 125: tiếp tục Milrinone"
+ },
+ {
+  "tc_id": "TC-TCM-MI-02",
+  "loai": "Điển hình",
+  "danh_gia": "MI",
+  "tuoi_thang": 30,
+  "v": {
+   "T-MILRI": true,
+   "T-HATT": 105,
+   "T-GIOOD": 16,
+   "T-LIEUTT": false,
+   "T-GIOODTT": 0
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-06"
+  },
+  "mo_ta": "HA tâm thu 105 ổn định 16 giờ: giảm dần liều"
+ },
+ {
+  "tc_id": "TC-TCM-MI-03",
+  "loai": "Điển hình",
+  "danh_gia": "MI",
+  "tuoi_thang": 30,
+  "v": {
+   "T-MILRI": true,
+   "T-HATT": 105,
+   "T-GIOOD": 20,
+   "T-LIEUTT": true,
+   "T-GIOODTT": 8
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-06"
+  },
+  "mo_ta": "Ổn định 8 giờ ở liều tối thiểu: xem xét ngưng"
+ },
+ {
+  "tc_id": "TC-TCM-MI-04",
+  "loai": "Cấp cứu",
+  "danh_gia": "MI",
+  "tuoi_thang": 30,
+  "v": {
+   "T-MILRI": true,
+   "T-HATT": 95,
+   "T-GIOOD": 0,
+   "T-LIEUTT": false,
+   "T-GIOODTT": 0
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-07",
+   "khan": true
+  },
+  "mo_ta": "Trẻ 30 tháng, HA tâm thu 95 (< 100): ngưng ngay"
+ },
+ {
+  "tc_id": "TC-TCM-MI-05",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "MI",
+  "tuoi_thang": 10,
+  "v": {
+   "T-MILRI": true,
+   "T-HATT": 90,
+   "T-GIOOD": 0,
+   "T-LIEUTT": false,
+   "T-GIOODTT": 0
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "HS-05"
+  },
+  "mo_ta": "Trẻ 10 tháng, HA tâm thu đúng 90 (ngưng khi < 90): không ngưng"
+ },
+ {
+  "tc_id": "TC-TCM-MI-06",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "MI",
+  "tuoi_thang": 12,
+  "v": {
+   "T-MILRI": true,
+   "T-HATT": 90,
+   "T-GIOOD": 0,
+   "T-LIEUTT": false,
+   "T-GIOODTT": 0
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-07",
+   "khan": true
+  },
+  "mo_ta": "Trẻ đúng 12 tháng, HA tâm thu 90 (< 100 ở trẻ ≥ 12 tháng): ngưng ngay"
+ },
+ {
+  "tc_id": "TC-TCM-MI-07",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "MI",
+  "tuoi_thang": 30,
+  "v": {
+   "T-MILRI": true,
+   "T-HATT": 110,
+   "T-GIOOD": 12,
+   "T-LIEUTT": false,
+   "T-GIOODTT": 0
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-06"
+  },
+  "mo_ta": "HA tâm thu đúng 110, ổn định đúng 12 giờ: giảm dần liều"
+ },
+ {
+  "tc_id": "TC-TCM-MI-08",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "MI",
+  "tuoi_thang": 30,
+  "v": {
+   "T-MILRI": true,
+   "T-HATT": 105,
+   "T-GIOOD": 20,
+   "T-LIEUTT": true,
+   "T-GIOODTT": 5
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "HS-05"
+  },
+  "mo_ta": "Ổn định ở liều tối thiểu mới 5 giờ (cần ít nhất 6 giờ): chưa xem xét ngưng, giữ liều tối thiểu"
+ },
+ {
+  "tc_id": "TC-TCM-MI-09",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "MI",
+  "v": {
+   "T-MILRI": true,
+   "T-HATT": 105,
+   "T-GIOOD": 0,
+   "T-LIEUTT": false,
+   "T-GIOODTT": 0
+  },
+  "mong_doi": {
+   "ket": "chua_du",
+   "thieu": [
+    "__tuoi"
+   ]
+  },
+  "mo_ta": "Chưa nhập tuổi: chưa loại trừ ngưng ngay"
+ },
+ {
+  "tc_id": "TC-TCM-MI-10",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "MI",
+  "tuoi_thang": 30,
+  "v": {
+   "T-MILRI": true,
+   "T-GIOOD": 0,
+   "T-LIEUTT": false,
+   "T-GIOODTT": 0
+  },
+  "mong_doi": {
+   "ket": "chua_du"
+  },
+  "mo_ta": "Chưa đo huyết áp: chưa kết luận"
+ },
+ {
+  "tc_id": "TC-TCM-MI-11",
+  "loai": "Ngoài phạm vi",
+  "danh_gia": "MI",
+  "tuoi_thang": 30,
+  "v": {
+   "T-MILRI": false,
+   "T-HATT": 125,
+   "T-GIOOD": 0,
+   "T-LIEUTT": false,
+   "T-GIOODTT": 0
+  },
+  "mong_doi": {
+   "ket": "khong_ap_dung"
+  },
+  "mo_ta": "Không truyền Milrinone: bảng không áp dụng"
+ },
+ {
+  "tc_id": "TC-TCM-SH-01",
+  "loai": "Điển hình",
+  "danh_gia": "SH",
+  "v": {
+   "T-DO4": true,
+   "T-SOC": true,
+   "T-PHUPHOI": false,
+   "T-DATEST": false,
+   "T-SOCCT": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "HS-19"
+  },
+  "mo_ta": "Độ 4 sốc, không phù phổi, chưa test dịch: test dịch truyền"
+ },
+ {
+  "tc_id": "TC-TCM-SH-02",
+  "loai": "Cấp cứu",
+  "danh_gia": "SH",
+  "v": {
+   "T-DO4": true,
+   "T-SOC": true,
+   "T-PHUPHOI": true,
+   "T-DATEST": false,
+   "T-SOCCT": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-18",
+   "khan": true
+  },
+  "mo_ta": "Có phù phổi: ngừng dịch, tăng Dobutamine"
+ },
+ {
+  "tc_id": "TC-TCM-SH-03",
+  "loai": "Điển hình",
+  "danh_gia": "SH",
+  "v": {
+   "T-DO4": true,
+   "T-SOC": true,
+   "T-PHUPHOI": false,
+   "T-DATEST": true,
+   "T-SOCCT": true
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-20",
+   "khan": false
+  },
+  "mo_ta": "Đã test dịch, sốc cải thiện: duy trì"
+ },
+ {
+  "tc_id": "TC-TCM-SH-04",
+  "loai": "Cấp cứu",
+  "danh_gia": "SH",
+  "v": {
+   "T-DO4": true,
+   "T-SOC": true,
+   "T-PHUPHOI": false,
+   "T-DATEST": true,
+   "T-SOCCT": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-21",
+   "khan": true
+  },
+  "mo_ta": "Đã test dịch, còn sốc"
+ },
+ {
+  "tc_id": "TC-TCM-SH-05",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "SH",
+  "v": {
+   "T-DO4": true,
+   "T-SOC": true,
+   "T-PHUPHOI": true,
+   "T-DATEST": true,
+   "T-SOCCT": true
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-18"
+  },
+  "mo_ta": "Sốc cải thiện nhưng xuất hiện phù phổi: xử trí phù phổi trước"
+ },
+ {
+  "tc_id": "TC-TCM-SH-06",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "SH",
+  "v": {
+   "T-DO4": true,
+   "T-SOC": true,
+   "T-PHUPHOI": false,
+   "T-DATEST": true
+  },
+  "mong_doi": {
+   "ket": "chua_du",
+   "thieu": [
+    "T-SOCCT"
+   ]
+  },
+  "mo_ta": "Đã test dịch, chưa đánh giá đáp ứng: chưa kết luận"
+ },
+ {
+  "tc_id": "TC-TCM-SH-07",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "SH",
+  "v": {
+   "T-DO4": true,
+   "T-SOC": true,
+   "T-DATEST": true,
+   "T-SOCCT": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-21",
+   "canh_bao": true,
+   "thieu": [
+    "T-PHUPHOI"
+   ]
+  },
+  "mo_ta": "Còn sốc, chưa đánh giá phù phổi: kết luận còn sốc kèm cảnh báo chưa loại trừ phù phổi"
+ },
+ {
+  "tc_id": "TC-TCM-SH-08",
+  "loai": "Ngoài phạm vi",
+  "danh_gia": "SH",
+  "v": {
+   "T-DO4": true,
+   "T-SOC": false,
+   "T-PHUPHOI": false,
+   "T-DATEST": false,
+   "T-SOCCT": false
+  },
+  "mong_doi": {
+   "ket": "khong_ap_dung"
+  },
+  "mo_ta": "Độ 4 không sốc: bảng không áp dụng"
+ },
+ {
+  "tc_id": "TC-TCM-MT-01",
+  "loai": "Điển hình",
+  "danh_gia": "MT",
+  "v": {
+   "T-SOCCT": true,
+   "T-CVP": 10,
+   "T-HATT": 105,
+   "T-HATB": 60,
+   "T-SCVO2": 75,
+   "T-LACTATE": 1.5
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-20"
+  },
+  "mo_ta": "Đủ 5 mục tiêu"
+ },
+ {
+  "tc_id": "TC-TCM-MT-02",
+  "loai": "Điển hình",
+  "danh_gia": "MT",
+  "v": {
+   "T-SOCCT": true,
+   "T-CVP": 10,
+   "T-HATT": 105,
+   "T-HATB": 60,
+   "T-SCVO2": 75,
+   "T-LACTATE": 3
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "HS-20"
+  },
+  "mo_ta": "Lactate 3 mmol/L: chưa đạt"
+ },
+ {
+  "tc_id": "TC-TCM-MT-03",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "MT",
+  "v": {
+   "T-SOCCT": true,
+   "T-CVP": 14,
+   "T-HATT": 100,
+   "T-HATB": 50,
+   "T-SCVO2": 70,
+   "T-LACTATE": 1.5
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-20"
+  },
+  "mo_ta": "CVP đúng 14, HA tâm thu đúng 100, HA trung bình đúng 50, ScvO₂ đúng 70: đạt"
+ },
+ {
+  "tc_id": "TC-TCM-MT-04",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "MT",
+  "v": {
+   "T-SOCCT": true,
+   "T-CVP": 10,
+   "T-HATT": 105,
+   "T-HATB": 60,
+   "T-SCVO2": 75,
+   "T-LACTATE": 2
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "HS-20"
+  },
+  "mo_ta": "Lactate đúng 2 (cần < 2): chưa đạt"
+ },
+ {
+  "tc_id": "TC-TCM-MT-05",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "MT",
+  "v": {
+   "T-SOCCT": true,
+   "T-CVP": 5,
+   "T-HATT": 105,
+   "T-HATB": 60,
+   "T-SCVO2": 75,
+   "T-LACTATE": 1.5
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "HS-20"
+  },
+  "mo_ta": "CVP 5 (dưới 6): chưa đạt"
+ },
+ {
+  "tc_id": "TC-TCM-MT-06",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "MT",
+  "v": {
+   "T-SOCCT": true,
+   "T-CVP": 10,
+   "T-HATT": 105,
+   "T-HATB": 60,
+   "T-LACTATE": 1.5
+  },
+  "mong_doi": {
+   "ket": "chua_du",
+   "thieu": [
+    "T-SCVO2"
+   ]
+  },
+  "mo_ta": "Chưa có ScvO₂: chưa kết luận"
+ },
+ {
+  "tc_id": "TC-TCM-MT-07",
+  "loai": "Ngoài phạm vi",
+  "danh_gia": "MT",
+  "v": {
+   "T-SOCCT": false,
+   "T-CVP": 10,
+   "T-HATT": 105,
+   "T-HATB": 60,
+   "T-SCVO2": 75,
+   "T-LACTATE": 1.5
+  },
+  "mong_doi": {
+   "ket": "khong_ap_dung"
+  },
+  "mo_ta": "Sốc chưa cải thiện: bảng không áp dụng"
  }
 ]

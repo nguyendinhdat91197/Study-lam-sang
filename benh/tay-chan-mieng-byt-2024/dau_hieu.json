@@ -628,5 +628,149 @@
   "the_nguon": "XV-03",
   "ghi_chu": "Bản in: “nếu chưa đến ngày thứ 8 của bệnh, tính từ lúc khởi phát bệnh” (XV-03).",
   "khai_niem": null
+ },
+ {
+  "sign_id": "T-TUYENXA",
+  "ten": "Đang ở trạm y tế xã hoặc phòng khám tư nhân",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PT-02",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-TUYENHUYEN",
+  "ten": "Đang ở bệnh viện huyện hoặc bệnh viện tư nhân",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PT-03",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-TUYENTINH",
+  "ten": "Đang ở bệnh viện đa khoa khu vực, đa khoa tỉnh hoặc chuyên khoa Nhi tuyến tỉnh",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PT-04",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-DO1",
+  "ten": "Trẻ được phân độ 1",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PT-02",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-DO2B",
+  "ten": "Trẻ được phân độ 2b",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PT-03",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-BENHPH",
+  "ten": "Có bệnh phối hợp kèm theo",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PT-02; PT-03",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-HSTC",
+  "ten": "Cơ sở đủ điều kiện hồi sức tích cực Nhi",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PT-04",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-MILRI",
+  "ten": "Đang truyền Milrinone",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-06; HS-07",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-GIOOD",
+  "ten": "Số giờ HA tâm thu ổn định trong khoảng 100 - 110 mmHg",
+  "kieu": "so",
+  "don_vi": "giờ",
+  "the_nguon": "HS-06",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-LIEUTT",
+  "ten": "Đang ở liều tối thiểu 0,25 µg/kg/phút",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-06",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-GIOODTT",
+  "ten": "Số giờ huyết áp ổn định ở liều tối thiểu",
+  "kieu": "so",
+  "don_vi": "giờ",
+  "the_nguon": "HS-06",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-SOC",
+  "ten": "Trẻ độ 4 đang sốc (theo tiêu chuẩn sốc ở PD-08)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-17; PD-08",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-DATEST",
+  "ten": "Đã test dịch truyền LR/NS 5ml/kg/15phút",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-19",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-SOCCT",
+  "ten": "Sốc cải thiện sau hồi sức",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-20; HS-21",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-CVP",
+  "ten": "Áp lực tĩnh mạch trung ương (CVP)",
+  "kieu": "so",
+  "don_vi": "cmH₂O",
+  "the_nguon": "HS-20",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-SCVO2",
+  "ten": "ScvO₂",
+  "kieu": "so",
+  "don_vi": "%",
+  "the_nguon": "HS-20",
+  "ghi_chu": null,
+  "khai_niem": null
  }
 ]

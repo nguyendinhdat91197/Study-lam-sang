@@ -624,5 +624,223 @@
    "ten": "Chưa đủ 4 điều kiện xuất viện",
    "the": "XV-03"
   }
+ },
+ {
+  "ma": "PT",
+  "ten": "Phân tuyến điều trị: điều trị tại chỗ hay chuyển tuyến",
+  "mo_ta": "Chọn đúng một tuyến đang khám (Có), các tuyến khác Không. Độ 1 ở trạm y tế xã cần nhập tuổi.",
+  "the_nguon": "PT-02; PT-03; PT-04; PT-05",
+  "mo_khi": "R-MO",
+  "khi_dong": "Chưa chẩn đoán bệnh tay chân miệng: chưa phân tuyến",
+  "nhom_nhap": [
+   {
+    "ten": "Chẩn đoán",
+    "dau_hieu": [
+     "T-CD"
+    ]
+   },
+   {
+    "ten": "Tuyến đang khám (PT-02 đến PT-04)",
+    "dau_hieu": [
+     "T-TUYENXA",
+     "T-TUYENHUYEN",
+     "T-TUYENTINH"
+    ]
+   },
+   {
+    "ten": "Phân độ",
+    "dau_hieu": [
+     "T-DO1",
+     "T-DO2A",
+     "T-DO2B",
+     "T-DO3",
+     "T-DO4"
+    ]
+   },
+   {
+    "ten": "Điều kiện khác",
+    "dau_hieu": [
+     "T-BENHPH",
+     "T-HSTC"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-PT",
+    "ten": "CHUYỂN TUYẾN",
+    "the": "PT-02",
+    "khan": true,
+    "xem_tiep": [
+     "PT-03",
+     "PT-04"
+    ],
+    "ghi_chu": "Tuyến huyện và tuyến tỉnh: hội chẩn với tuyến trên và phối hợp chuyển tuyến; tuyến tỉnh đảm bảo chuyển viện an toàn (PT-03, PT-04)."
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "KHÁM, ĐIỀU TRỊ TẠI TUYẾN NÀY",
+   "the": "PT-05",
+   "xem_tiep": [
+    "PT-02",
+    "PT-03",
+    "PT-04"
+   ],
+   "ghi_chu": "Không thuộc trường hợp phải chuyển tuyến của PT-02 đến PT-04. Bệnh viện Nhi, Truyền nhiễm tuyến cuối khám, điều trị tất cả các độ (PT-05)."
+  }
+ },
+ {
+  "ma": "MI",
+  "ten": "Điều chỉnh Milrinone (độ 3 có tăng huyết áp)",
+  "mo_ta": "Xét ngưng ngay trước, rồi xem xét ngưng, rồi giảm liều (HS-06, HS-07). Cần nhập tuổi.",
+  "the_nguon": "HS-05; HS-06; HS-07",
+  "mo_khi": "R-MI-MO",
+  "khi_dong": "Không truyền Milrinone: bảng này không áp dụng",
+  "nhom_nhap": [
+   {
+    "ten": "Đang truyền",
+    "dau_hieu": [
+     "T-MILRI"
+    ]
+   },
+   {
+    "ten": "Huyết áp (HS-06, HS-07)",
+    "dau_hieu": [
+     "T-HATT",
+     "T-GIOOD"
+    ]
+   },
+   {
+    "ten": "Liều tối thiểu (HS-06)",
+    "dau_hieu": [
+     "T-LIEUTT",
+     "T-GIOODTT"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-MI-NGUNG",
+    "ten": "NGƯNG NGAY MILRINONE",
+    "the": "HS-07",
+    "khan": true
+   },
+   {
+    "rule_id": "R-MI-XN",
+    "ten": "XEM XÉT NGƯNG MILRINONE",
+    "the": "HS-06"
+   },
+   {
+    "rule_id": "R-MI-GIAM",
+    "ten": "GIẢM DẦN LIỀU MILRINONE",
+    "the": "HS-06"
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "Chưa đủ điều kiện giảm liều hay ngưng: tiếp tục theo HS-05",
+   "the": "HS-05"
+  }
+ },
+ {
+  "ma": "SH",
+  "ten": "Chống sốc ở trẻ độ 4: bước tiếp theo",
+  "mo_ta": "Dùng khi trẻ độ 4 có sốc (HS-17 đến HS-21). Phù phổi xét trước.",
+  "the_nguon": "HS-17; HS-18; HS-19; HS-20; HS-21",
+  "mo_khi": "R-SH-MO",
+  "khi_dong": "Không phải độ 4 đang sốc: bảng này không áp dụng",
+  "nhom_nhap": [
+   {
+    "ten": "Tình trạng",
+    "dau_hieu": [
+     "T-DO4",
+     "T-SOC"
+    ]
+   },
+   {
+    "ten": "Phù phổi (HS-18)",
+    "dau_hieu": [
+     "T-PHUPHOI"
+    ]
+   },
+   {
+    "ten": "Đáp ứng (HS-19 đến HS-21)",
+    "dau_hieu": [
+     "T-DATEST",
+     "T-SOCCT"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-SH-PP",
+    "ten": "CÓ PHÙ PHỔI: NGỪNG DỊCH, TĂNG DOBUTAMINE",
+    "the": "HS-18",
+    "khan": true
+   },
+   {
+    "rule_id": "R-SH-CON",
+    "ten": "CÒN SỐC",
+    "the": "HS-21",
+    "khan": true
+   },
+   {
+    "rule_id": "R-SH-CT",
+    "ten": "SỐC CẢI THIỆN: DUY TRÌ DỊCH VÀ DOBUTAMINE",
+    "the": "HS-20",
+    "xem_tiep": [
+     "HS-23"
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "Không phù phổi, chưa test dịch: test dịch truyền theo HS-19",
+   "the": "HS-19",
+   "xem_tiep": [
+    "HS-17"
+   ]
+  }
+ },
+ {
+  "ma": "MT",
+  "ten": "Mục tiêu sau hồi sức sốc (độ 4)",
+  "mo_ta": "Đủ cả 5 mục tiêu của HS-20. Bản in ghi HA trung bình “≥ 50 - 65 mmHg”; trang dùng mốc 50.",
+  "the_nguon": "HS-20",
+  "mo_khi": "R-MT-MO",
+  "khi_dong": "Sốc chưa cải thiện: dùng bảng chống sốc",
+  "nhom_nhap": [
+   {
+    "ten": "Đáp ứng",
+    "dau_hieu": [
+     "T-SOCCT"
+    ]
+   },
+   {
+    "ten": "Mục tiêu (HS-20)",
+    "dau_hieu": [
+     "T-CVP",
+     "T-HATT",
+     "T-HATB",
+     "T-SCVO2",
+     "T-LACTATE"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-MT",
+    "ten": "ĐẠT CÁC MỤC TIÊU HỒI SỨC",
+    "the": "HS-20",
+    "xem_tiep": [
+     "HS-23"
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "Chưa đạt đủ mục tiêu HS-20",
+   "the": "HS-20",
+   "xem_tiep": [
+    "HS-21"
+   ]
+  }
  }
 ]
