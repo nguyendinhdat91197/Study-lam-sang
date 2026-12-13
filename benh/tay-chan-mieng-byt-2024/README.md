@@ -81,11 +81,11 @@ Lần chạy gần nhất: Đạt, 87 thẻ, mọi con số khớp trang nguồn
 
 | File | Nội dung |
 |---|---|
-| `dau_hieu.json` | 36 ô nhập (Có / Không / Chưa khai thác, hoặc số đo), mỗi ô trỏ về thẻ nguồn. |
-| `quy_tac.json` | 63 dòng quy tắc. Mọi ngưỡng số và mốc tháng tuổi đều có trong chữ thẻ nguồn (máy kiểm). |
-| `danh_gia.json` | 2 bảng: **Phân độ lâm sàng** (độ 4 → 3 → 2b nhóm 2 → 2b nhóm 1 → 2a → 1, theo PD-03 đến PD-08) và **Yếu tố nguy cơ ở trẻ độ 2a** (DT-12). Mỗi độ kèm danh sách thẻ xử trí. |
+| `dau_hieu.json` | 70 ô nhập (Có / Không / Chưa khai thác, hoặc số đo), mỗi ô trỏ về thẻ nguồn. |
+| `quy_tac.json` | 113 dòng quy tắc. Mọi ngưỡng số và mốc tháng tuổi đều có trong chữ thẻ nguồn (máy kiểm). |
+| `danh_gia.json` | 7 bảng: **Phân độ lâm sàng** (độ 4 → 3 → 2b nhóm 2 → 2b nhóm 1 → 2a → 1, theo PD-03 đến PD-08); **Yếu tố nguy cơ ở trẻ độ 2a** (DT-12); **Chỉ định đặt nội khí quản** (HS-02); **Chỉ định lọc máu liên tục** (HS-12); **Chỉ định ECMO** (HS-24); **Xuất viện** biến chứng nặng (XV-02) và độ 1, 2a (XV-03). Mỗi kết luận kèm danh sách thẻ xử trí. |
 | `lieu.json` | 12 mục Máy tính liều: Paracetamol uống và truyền, Ibuprofen, Phenobarbital uống và truyền, Immunoglobulin, Methyl prednisolone, cắt cơn co giật, an thần đặt nội khí quản, test dịch truyền (tính theo cân nặng); thuốc vận mạch và cân nặng hiệu chỉnh (hiện chữ thẻ). |
-| `ca_kiem_thu.json` | 99 ca: 50 ca phân độ, 9 ca yếu tố nguy cơ, 40 ca liều. `sh build/dung.sh` chạy lại tất cả; hiện đạt 99/99. |
+| `ca_kiem_thu.json` | 134 ca: 50 ca phân độ, 9 ca yếu tố nguy cơ, 8 ca nội khí quản, 9 ca lọc máu, 9 ca ECMO, 9 ca xuất viện, 40 ca liều. `sh build/dung.sh` chạy lại tất cả; hiện đạt 134/134. |
 
 Nguyên tắc: ô chưa khai thác không tính là Không. Độ nặng hơn còn thiếu dữ liệu thì kết luận độ nhẹ hơn kèm cảnh báo "chưa loại trừ". Chưa trả lời "đã chẩn đoán tay chân miệng" thì không phân độ.
 
@@ -98,10 +98,13 @@ Giả định của người soạn, chờ bác sĩ xác minh:
 5. **Không có phát ban, loét miệng và không có dấu hiệu độ 2–4:** trang không tự xếp độ 1, chỉ đưa về thẻ thể không điển hình (NB-06).
 6. **Ghép thẻ xử trí theo từng độ** là sắp xếp của người soạn.
 7. **Liều:** chỉ nhân theo cân nặng, không cắt theo tổng liều tối đa mỗi ngày (40 mg/kg/ngày, 60 mg/kg/ngày); tổng liều tối đa hiện bằng chữ thẻ. Không tự dùng cân nặng hiệu chỉnh; bảng Phụ lục 2 hiện để người dùng tự tra.
+8. **Đặt nội khí quản (HS-02):** mỗi biểu hiện trong mục “rối loạn thần kinh thực vật nặng: SpO₂ dao động, da xanh tái, vã mồ hôi, mạch nhanh > 180” được tính riêng là đủ (một ô cho ba biểu hiện đầu, một ô số cho mạch).
+9. **ECMO (HS-24):** câu “thất bại sau 6-12 giờ với lọc máu; huyết động chưa ổn định, VIS > 50, EF < 30%…” được hiểu là thất bại với lọc máu **và** có ít nhất 1 chỉ số trong danh sách; rối loạn nhịp ảnh hưởng huyết động là tiêu chuẩn riêng.
+10. **Lọc máu, ECMO:** xét các trường hợp “không chỉ định” trước tiêu chuẩn chỉ định.
 
 Bộ máy quy tắc có thêm mốc tuổi `thang_tren` (lớn hơn, không gồm bằng), dùng cho "trẻ > 12 tháng".
 
 ## Ca kiểm thử còn thiếu
 
-- Chỉ định đặt nội khí quản (HS-02), lọc máu liên tục (HS-12), ECMO (HS-24), tiêu chuẩn xuất viện (XV-02, XV-03): chưa có bảng đánh giá.
 - Phân tuyến (PT-02 đến PT-05): chưa có bảng chọn theo tuyến.
+- Theo dõi và chỉnh Milrinone (HS-06, HS-07), đánh giá đáp ứng hồi sức sốc (HS-20, HS-21): hiện là thẻ, chưa có bảng.

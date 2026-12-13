@@ -322,5 +322,311 @@
   "the_nguon": "DT-12; NB-10",
   "ghi_chu": null,
   "khai_niem": null
+ },
+ {
+  "sign_id": "T-DO3",
+  "ten": "Trẻ được phân độ 3",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-02; HS-12",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-DO4",
+  "ten": "Trẻ được phân độ 4",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-02; HS-12; HS-24",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-THOBT",
+  "ten": "Thở bất thường: cơn ngưng thở, thở bụng, thở nông, khò khè, thở rít hít vào, rút lõm ngực",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-02",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-NHIPTHO",
+  "ten": "Nhịp thở (khi trẻ nằm yên, không sốt)",
+  "kieu": "so",
+  "don_vi": "lần/phút",
+  "the_nguon": "HS-02",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-RLTKTV",
+  "ten": "SpO₂ dao động, da xanh tái, vã mồ hôi",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-02",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-GONG",
+  "ten": "Gồng chi hoặc hôn mê (Glasgow < 10 hoặc mức P thang điểm AVPU)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-02",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-THOMAY",
+  "ten": "Đang thở máy",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-12",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-SOCKDU",
+  "ten": "Sốc không đáp ứng với các biện pháp chống sốc sau 1 - 2 giờ",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-12",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-HATB",
+  "ten": "Huyết áp trung bình",
+  "kieu": "so",
+  "don_vi": "mmHg",
+  "the_nguon": "HS-12",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-SOTKDU",
+  "ten": "Sốt cao liên tục thất bại với tất cả các biện pháp hạ sốt tích cực sau 6 - 12 giờ",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-12",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-HATHAN",
+  "ten": "Hạ thân nhiệt",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-12; HS-24",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-DONGTU",
+  "ten": "Đồng tử dãn",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-12; HS-24",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-LMTB",
+  "ten": "Thất bại sau 6-12 giờ với lọc máu",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-24",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-HDKOD",
+  "ten": "Huyết động chưa ổn định",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-24",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-VIS",
+  "ten": "Chỉ số thuốc vận mạch (VIS)",
+  "kieu": "so",
+  "don_vi": null,
+  "the_nguon": "HS-24",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-EF",
+  "ten": "Phân suất tống máu (EF)",
+  "kieu": "so",
+  "don_vi": "%",
+  "the_nguon": "HS-24",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-CSTIM",
+  "ten": "Chỉ số tim thấp",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-24",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-MENTIM",
+  "ten": "Men tim tăng cao",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-24",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-PH",
+  "ten": "pH máu (toan chuyển hoá kéo dài)",
+  "kieu": "so",
+  "don_vi": null,
+  "the_nguon": "HS-24",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-LACTATE",
+  "ten": "Lactate máu",
+  "kieu": "so",
+  "don_vi": "mmol/L",
+  "the_nguon": "HS-24",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-NUOCTIEU",
+  "ten": "Nước tiểu",
+  "kieu": "so",
+  "don_vi": "ml/kg/giờ",
+  "the_nguon": "HS-24",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-LNHIP",
+  "ten": "Rối loạn nhịp ảnh hưởng huyết động, kém đáp ứng với thuốc chống loạn nhịp, sốc điện, máy tạo nhịp",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-24",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-HONMESAU",
+  "ten": "Hôn mê sâu",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-24",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-DICHUNG",
+  "ten": "Tiên lượng di chứng thần kinh nặng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "HS-24",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-XVNANG",
+  "ten": "Bệnh có biến chứng nặng (độ 2b, độ 3, độ 4) đang nằm viện",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "XV-02",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-ODLS",
+  "ten": "Ổn định lâm sàng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "XV-02",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-ODBC",
+  "ten": "Ổn định về các biến chứng và di chứng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "XV-02",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-KHOTRO",
+  "ten": "Không cần hỗ trợ hô hấp",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "XV-02",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-ANUONG",
+  "ten": "Ăn uống được qua đường miệng hoặc ăn qua ống thông dạ dày",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "XV-02",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-XVNHE",
+  "ten": "Điều trị nội trú độ 1 hoặc độ 2a",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "XV-03",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-GIOHETSOT",
+  "ten": "Số giờ không sốt liên tục (không dùng thuốc hạ sốt)",
+  "kieu": "so",
+  "don_vi": "giờ",
+  "the_nguon": "XV-03",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-GIOHET2A",
+  "ten": "Số giờ không còn biểu hiện lâm sàng phân độ nặng từ 2a trở lên",
+  "kieu": "so",
+  "don_vi": "giờ",
+  "the_nguon": "XV-03",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-ANMIENG",
+  "ten": "Ăn được qua đường miệng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "XV-03",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-THEODOINHA",
+  "ten": "Có điều kiện theo dõi tại nhà và tái khám ngay nếu có diễn tiến nặng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "XV-03",
+  "ghi_chu": "Bản in: “nếu chưa đến ngày thứ 8 của bệnh, tính từ lúc khởi phát bệnh” (XV-03).",
+  "khai_niem": null
  }
 ]

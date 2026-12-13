@@ -1965,8 +1965,8 @@
   }
  },
  "tcm": {
-  "tong": 99,
-  "dat": 99,
+  "tong": 134,
+  "dat": 134,
   "ca": {
    "TC-TCM-PD-01": {
     "loai": "Điển hình",
@@ -2660,6 +2660,251 @@
     "status": "Đạt",
     "detail": "",
     "ket_qua": "Tất cả: can_can_nang"
+   },
+   "TC-TCM-NKQ-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Độ 4: có chỉ định đặt nội khí quản",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ CHỈ ĐỊNH ĐẶT NỘI KHÍ QUẢN VÀ THỞ MÁY"
+   },
+   "TC-TCM-NKQ-02": {
+    "loai": "Điển hình",
+    "mo_ta": "Độ 3 kèm thở bất thường: có chỉ định",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ CHỈ ĐỊNH ĐẶT NỘI KHÍ QUẢN VÀ THỞ MÁY"
+   },
+   "TC-TCM-NKQ-03": {
+    "loai": "Điển hình",
+    "mo_ta": "Độ 3 không có biểu hiện kèm: chưa có chỉ định, thở oxy theo HS-01",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa có chỉ định đặt nội khí quản theo HS-02"
+   },
+   "TC-TCM-NKQ-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Nhịp thở đúng 70 (cần > 70): chưa có chỉ định",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa có chỉ định đặt nội khí quản theo HS-02"
+   },
+   "TC-TCM-NKQ-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Nhịp thở 71: có chỉ định",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ CHỈ ĐỊNH ĐẶT NỘI KHÍ QUẢN VÀ THỞ MÁY"
+   },
+   "TC-TCM-NKQ-06": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Mạch đúng 180 (cần > 180): chưa có chỉ định",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa có chỉ định đặt nội khí quản theo HS-02"
+   },
+   "TC-TCM-NKQ-07": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Độ 3, chưa đếm nhịp thở: chưa đủ dữ liệu",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-TCM-NKQ-08": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Không phải độ 3, độ 4: bảng không áp dụng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ không ở độ 3 hay độ 4: bảng này không áp dụng"
+   },
+   "TC-TCM-LM-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Sốc không đáp ứng sau 1 - 2 giờ, HA trung bình 60: có chỉ định lọc máu",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ CHỈ ĐỊNH LỌC MÁU LIÊN TỤC"
+   },
+   "TC-TCM-LM-02": {
+    "loai": "Điển hình",
+    "mo_ta": "Mạch 190 kèm da nổi vân tím: có chỉ định",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ CHỈ ĐỊNH LỌC MÁU LIÊN TỤC"
+   },
+   "TC-TCM-LM-03": {
+    "loai": "Điển hình",
+    "mo_ta": "Không có tiêu chuẩn nào: chưa có chỉ định",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa có tiêu chuẩn chỉ định lọc máu liên tục theo HS-12"
+   },
+   "TC-TCM-LM-04": {
+    "loai": "Điển hình",
+    "mo_ta": "Có tiêu chuẩn nhưng đồng tử dãn: không chỉ định lọc máu",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG CHỈ ĐỊNH LỌC MÁU LIÊN TỤC"
+   },
+   "TC-TCM-LM-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "HA trung bình đúng 50 (≥ 50): có chỉ định",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ CHỈ ĐỊNH LỌC MÁU LIÊN TỤC"
+   },
+   "TC-TCM-LM-06": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "HA trung bình 49 (dưới 50): không chỉ định",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG CHỈ ĐỊNH LỌC MÁU LIÊN TỤC"
+   },
+   "TC-TCM-LM-07": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Mạch đúng 180 (cần > 180) kèm da vân tím: chưa có chỉ định",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa có tiêu chuẩn chỉ định lọc máu liên tục theo HS-12"
+   },
+   "TC-TCM-LM-08": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Sốc không đáp ứng nhưng chưa có HA trung bình: chưa đủ dữ liệu, không kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-TCM-LM-09": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Độ 3 chưa thở máy: bảng không áp dụng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không phải độ 3, độ 4 đang thở máy: bảng này không áp dụng"
+   },
+   "TC-TCM-ECMO-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Thất bại sau lọc máu, EF 25%: có tiêu chuẩn ECMO",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ TIÊU CHUẨN ECMO: XIN Ý KIẾN HỘI CHẨN BỆNH VIỆN"
+   },
+   "TC-TCM-ECMO-02": {
+    "loai": "Điển hình",
+    "mo_ta": "Rối loạn nhịp ảnh hưởng huyết động, kém đáp ứng điều trị: có tiêu chuẩn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ TIÊU CHUẨN ECMO: XIN Ý KIẾN HỘI CHẨN BỆNH VIỆN"
+   },
+   "TC-TCM-ECMO-03": {
+    "loai": "Điển hình",
+    "mo_ta": "Có tiêu chuẩn nhưng tiên lượng di chứng thần kinh nặng: không chỉ định ECMO",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG CHỈ ĐỊNH ECMO"
+   },
+   "TC-TCM-ECMO-04": {
+    "loai": "Điển hình",
+    "mo_ta": "EF 25% nhưng chưa thất bại với lọc máu: chưa có tiêu chuẩn (theo cách hiểu ở README)",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa có tiêu chuẩn ECMO theo HS-24"
+   },
+   "TC-TCM-ECMO-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "pH đúng 7,15 (cần < 7,15): chưa có tiêu chuẩn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa có tiêu chuẩn ECMO theo HS-24"
+   },
+   "TC-TCM-ECMO-06": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "VIS đúng 50 (cần > 50): chưa có tiêu chuẩn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa có tiêu chuẩn ECMO theo HS-24"
+   },
+   "TC-TCM-ECMO-07": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Nước tiểu 0,4 ml/kg/giờ (< 0,5): có tiêu chuẩn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ TIÊU CHUẨN ECMO: XIN Ý KIẾN HỘI CHẨN BỆNH VIỆN"
+   },
+   "TC-TCM-ECMO-08": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Thất bại lọc máu, chưa có lactate, các chỉ số khác bình thường: chưa đủ dữ liệu",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-TCM-ECMO-09": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Không phải độ 4: bảng không áp dụng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ không ở độ 4: bảng này không áp dụng"
+   },
+   "TC-TCM-XVN-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Đủ 4 điều kiện: xuất viện được",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỦ ĐIỀU KIỆN XUẤT VIỆN"
+   },
+   "TC-TCM-XVN-02": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đủ 3 điều kiện, còn cần hỗ trợ hô hấp: chưa xuất viện",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ 4 điều kiện xuất viện"
+   },
+   "TC-TCM-XVN-03": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa đánh giá biến chứng và di chứng: chưa đủ dữ liệu",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-TCM-XVN-04": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Không phải ca biến chứng nặng: bảng không áp dụng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không phải ca biến chứng nặng: dùng bảng xuất viện độ 1, độ 2a"
+   },
+   "TC-TCM-XVL-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Hết sốt 30 giờ, hết biểu hiện 2a 60 giờ, ăn được, theo dõi được tại nhà: xuất viện được",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỦ ĐIỀU KIỆN XUẤT VIỆN"
+   },
+   "TC-TCM-XVL-02": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 24 giờ hết sốt và 48 giờ hết biểu hiện 2a (ít nhất): xuất viện được",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỦ ĐIỀU KIỆN XUẤT VIỆN"
+   },
+   "TC-TCM-XVL-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Mới hết sốt 23 giờ: chưa xuất viện",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ 4 điều kiện xuất viện"
+   },
+   "TC-TCM-XVL-04": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa ghi số giờ hết biểu hiện 2a: chưa đủ dữ liệu",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-TCM-XVL-05": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Không phải ca nội trú độ 1, độ 2a: bảng không áp dụng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không phải ca nội trú độ 1, độ 2a: dùng bảng xuất viện biến chứng nặng"
    }
   }
  }

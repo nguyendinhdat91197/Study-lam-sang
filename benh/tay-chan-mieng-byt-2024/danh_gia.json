@@ -366,5 +366,263 @@
     }
    ]
   }
+ },
+ {
+  "ma": "NKQ",
+  "ten": "Chỉ định đặt nội khí quản và thở máy",
+  "mo_ta": "Dùng cho trẻ độ 3 hoặc độ 4 (HS-02). Nhịp thở và mạch đo khi trẻ nằm yên, không sốt.",
+  "the_nguon": "HS-02",
+  "mo_khi": "R-D34",
+  "khi_dong": "Trẻ không ở độ 3 hay độ 4: bảng này không áp dụng",
+  "nhom_nhap": [
+   {
+    "ten": "Phân độ",
+    "dau_hieu": [
+     "T-DO4",
+     "T-DO3"
+    ]
+   },
+   {
+    "ten": "Biểu hiện kèm độ 3 (HS-02)",
+    "dau_hieu": [
+     "T-THOBT",
+     "T-NHIPTHO",
+     "T-RLTKTV",
+     "T-MACH",
+     "T-GONG"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-NKQ",
+    "ten": "CÓ CHỈ ĐỊNH ĐẶT NỘI KHÍ QUẢN VÀ THỞ MÁY",
+    "the": "HS-02",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "An thần và cài đặt máy thở",
+      "the": [
+       "HS-15",
+       "HS-16"
+      ]
+     },
+     {
+      "ten": "Theo dõi",
+      "the": [
+       "HS-11"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "Chưa có chỉ định đặt nội khí quản theo HS-02",
+   "the": "HS-01",
+   "ghi_chu": "Thở oxy qua mũi; sau 30-60 phút nếu đáp ứng kém nên đặt nội khí quản sớm (HS-01)."
+  }
+ },
+ {
+  "ma": "LM",
+  "ten": "Chỉ định lọc máu liên tục",
+  "mo_ta": "Dùng cho trẻ độ 3 hoặc độ 4 đang thở máy (HS-12). Xét các trường hợp không chỉ định trước.",
+  "the_nguon": "HS-12",
+  "mo_khi": "R-LM-MO",
+  "khi_dong": "Không phải độ 3, độ 4 đang thở máy: bảng này không áp dụng",
+  "nhom_nhap": [
+   {
+    "ten": "Phân độ và thở máy",
+    "dau_hieu": [
+     "T-DO4",
+     "T-DO3",
+     "T-THOMAY"
+    ]
+   },
+   {
+    "ten": "Không chỉ định khi (HS-12)",
+    "dau_hieu": [
+     "T-HATHAN",
+     "T-DONGTU",
+     "T-HATB"
+    ]
+   },
+   {
+    "ten": "Tiêu chuẩn chỉ định (HS-12)",
+    "dau_hieu": [
+     "T-SOCKDU",
+     "T-SOTKDU",
+     "T-MACH",
+     "T-DABONG"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-LM-CCD",
+    "ten": "KHÔNG CHỈ ĐỊNH LỌC MÁU LIÊN TỤC",
+    "the": "HS-12"
+   },
+   {
+    "rule_id": "R-LM",
+    "ten": "CÓ CHỈ ĐỊNH LỌC MÁU LIÊN TỤC",
+    "the": "HS-12",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Cài đặt máy",
+      "the": [
+       "HS-13"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "Chưa có tiêu chuẩn chỉ định lọc máu liên tục theo HS-12",
+   "the": "HS-12"
+  }
+ },
+ {
+  "ma": "ECMO",
+  "ten": "Chỉ định ECMO (VA-ECMO, nếu có điều kiện)",
+  "mo_ta": "Dùng cho trẻ độ 4 (HS-24). Xét các trường hợp không chỉ định trước. Cần hội chẩn bệnh viện.",
+  "the_nguon": "HS-24",
+  "mo_khi": "R-ECMO-MO",
+  "khi_dong": "Trẻ không ở độ 4: bảng này không áp dụng",
+  "nhom_nhap": [
+   {
+    "ten": "Phân độ",
+    "dau_hieu": [
+     "T-DO4"
+    ]
+   },
+   {
+    "ten": "Không chỉ định khi (HS-24)",
+    "dau_hieu": [
+     "T-HONMESAU",
+     "T-DONGTU",
+     "T-HATHAN",
+     "T-DICHUNG"
+    ]
+   },
+   {
+    "ten": "Thất bại với lọc máu (HS-24)",
+    "dau_hieu": [
+     "T-LMTB",
+     "T-HDKOD",
+     "T-VIS",
+     "T-EF",
+     "T-CSTIM",
+     "T-MENTIM",
+     "T-PH",
+     "T-LACTATE",
+     "T-NUOCTIEU"
+    ]
+   },
+   {
+    "ten": "Rối loạn nhịp (HS-24)",
+    "dau_hieu": [
+     "T-LNHIP"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-ECMO-CCD",
+    "ten": "KHÔNG CHỈ ĐỊNH ECMO",
+    "the": "HS-24"
+   },
+   {
+    "rule_id": "R-ECMO",
+    "ten": "CÓ TIÊU CHUẨN ECMO: XIN Ý KIẾN HỘI CHẨN BỆNH VIỆN",
+    "the": "HS-24",
+    "khan": true
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "Chưa có tiêu chuẩn ECMO theo HS-24",
+   "the": "HS-24"
+  }
+ },
+ {
+  "ma": "XVN",
+  "ten": "Xuất viện: biến chứng nặng (độ 2b, độ 3, độ 4)",
+  "mo_ta": "Đủ cả 4 điều kiện (XV-02).",
+  "the_nguon": "XV-02",
+  "mo_khi": "R-XVN-MO",
+  "khi_dong": "Không phải ca biến chứng nặng: dùng bảng xuất viện độ 1, độ 2a",
+  "nhom_nhap": [
+   {
+    "ten": "Nhóm bệnh",
+    "dau_hieu": [
+     "T-XVNANG"
+    ]
+   },
+   {
+    "ten": "4 điều kiện (XV-02)",
+    "dau_hieu": [
+     "T-ODLS",
+     "T-ODBC",
+     "T-KHOTRO",
+     "T-ANUONG"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-XVN",
+    "ten": "ĐỦ ĐIỀU KIỆN XUẤT VIỆN",
+    "the": "XV-02"
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "Chưa đủ 4 điều kiện xuất viện",
+   "the": "XV-02"
+  }
+ },
+ {
+  "ma": "XVL",
+  "ten": "Xuất viện: điều trị nội trú độ 1, độ 2a",
+  "mo_ta": "Đủ cả 4 điều kiện (XV-03).",
+  "the_nguon": "XV-03",
+  "mo_khi": "R-XVL-MO",
+  "khi_dong": "Không phải ca nội trú độ 1, độ 2a: dùng bảng xuất viện biến chứng nặng",
+  "nhom_nhap": [
+   {
+    "ten": "Nhóm bệnh",
+    "dau_hieu": [
+     "T-XVNHE"
+    ]
+   },
+   {
+    "ten": "4 điều kiện (XV-03)",
+    "dau_hieu": [
+     "T-GIOHETSOT",
+     "T-GIOHET2A",
+     "T-ANMIENG",
+     "T-THEODOINHA"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-XVL",
+    "ten": "ĐỦ ĐIỀU KIỆN XUẤT VIỆN",
+    "the": "XV-03",
+    "xu_tri": [
+     {
+      "ten": "Dặn dò",
+      "the": [
+       "DT-06",
+       "XV-06"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "Chưa đủ 4 điều kiện xuất viện",
+   "the": "XV-03"
+  }
  }
 ]

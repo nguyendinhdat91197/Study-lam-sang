@@ -130,7 +130,10 @@
     "XV-03",
     "T-SOTNGAY",
     "T-KDU",
-    "T-MACH"
+    "T-MACH",
+    "T-NHIPTHO",
+    "T-SOTKDU",
+    "T-GIOHETSOT"
    ]
   }
  },
@@ -369,7 +372,8 @@
    ],
    "tcm": [
     "PD-02",
-    "HS-02"
+    "HS-02",
+    "T-THOBT"
    ]
   }
  },
@@ -730,7 +734,8 @@
    ],
    "tcm": [
     "HS-24",
-    "HS-25"
+    "HS-25",
+    "T-NUOCTIEU"
    ],
    "tha": [
     "DO-06",
@@ -859,7 +864,8 @@
     "DT-18",
     "HS-14",
     "HS-25",
-    "T-NGUNGTHO"
+    "T-NGUNGTHO",
+    "T-NHIPTHO"
    ],
    "tha": [
     "LS-09",
@@ -907,7 +913,8 @@
     "HS-22",
     "HS-24",
     "HS-26",
-    "HS-28"
+    "HS-28",
+    "T-VIS"
    ],
    "tha": [
     "TP-21",
@@ -951,7 +958,8 @@
     "HS-25",
     "HS-27",
     "HS-28",
-    "T-SPO2"
+    "T-SPO2",
+    "T-RLTKTV"
    ]
   }
  },

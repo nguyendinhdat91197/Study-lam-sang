@@ -3121,5 +3121,758 @@
    ]
   },
   "mo_ta": "Test dịch truyền khi sốc không phù phổi (độ 4): Cân nặng 0 kg (không hợp lệ): không ra số"
+ },
+ {
+  "tc_id": "TC-TCM-NKQ-01",
+  "loai": "Điển hình",
+  "danh_gia": "NKQ",
+  "v": {
+   "T-DO4": true,
+   "T-DO3": false,
+   "T-THOBT": false,
+   "T-NHIPTHO": 50,
+   "T-RLTKTV": false,
+   "T-MACH": 160,
+   "T-GONG": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-02",
+   "khan": true
+  },
+  "mo_ta": "Độ 4: có chỉ định đặt nội khí quản"
+ },
+ {
+  "tc_id": "TC-TCM-NKQ-02",
+  "loai": "Điển hình",
+  "danh_gia": "NKQ",
+  "v": {
+   "T-DO4": false,
+   "T-DO3": true,
+   "T-THOBT": true,
+   "T-NHIPTHO": 50,
+   "T-RLTKTV": false,
+   "T-MACH": 160,
+   "T-GONG": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-02"
+  },
+  "mo_ta": "Độ 3 kèm thở bất thường: có chỉ định"
+ },
+ {
+  "tc_id": "TC-TCM-NKQ-03",
+  "loai": "Điển hình",
+  "danh_gia": "NKQ",
+  "v": {
+   "T-DO4": false,
+   "T-DO3": true,
+   "T-THOBT": false,
+   "T-NHIPTHO": 50,
+   "T-RLTKTV": false,
+   "T-MACH": 160,
+   "T-GONG": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "HS-01"
+  },
+  "mo_ta": "Độ 3 không có biểu hiện kèm: chưa có chỉ định, thở oxy theo HS-01"
+ },
+ {
+  "tc_id": "TC-TCM-NKQ-04",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "NKQ",
+  "v": {
+   "T-DO4": false,
+   "T-DO3": true,
+   "T-THOBT": false,
+   "T-NHIPTHO": 70,
+   "T-RLTKTV": false,
+   "T-MACH": 160,
+   "T-GONG": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "HS-01"
+  },
+  "mo_ta": "Nhịp thở đúng 70 (cần > 70): chưa có chỉ định"
+ },
+ {
+  "tc_id": "TC-TCM-NKQ-05",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "NKQ",
+  "v": {
+   "T-DO4": false,
+   "T-DO3": true,
+   "T-THOBT": false,
+   "T-NHIPTHO": 71,
+   "T-RLTKTV": false,
+   "T-MACH": 160,
+   "T-GONG": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-02"
+  },
+  "mo_ta": "Nhịp thở 71: có chỉ định"
+ },
+ {
+  "tc_id": "TC-TCM-NKQ-06",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "NKQ",
+  "v": {
+   "T-DO4": false,
+   "T-DO3": true,
+   "T-THOBT": false,
+   "T-NHIPTHO": 50,
+   "T-RLTKTV": false,
+   "T-MACH": 180,
+   "T-GONG": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "HS-01"
+  },
+  "mo_ta": "Mạch đúng 180 (cần > 180): chưa có chỉ định"
+ },
+ {
+  "tc_id": "TC-TCM-NKQ-07",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "NKQ",
+  "v": {
+   "T-DO4": false,
+   "T-DO3": true,
+   "T-THOBT": false,
+   "T-RLTKTV": false,
+   "T-MACH": 160,
+   "T-GONG": false
+  },
+  "mong_doi": {
+   "ket": "chua_du",
+   "thieu": [
+    "T-NHIPTHO"
+   ]
+  },
+  "mo_ta": "Độ 3, chưa đếm nhịp thở: chưa đủ dữ liệu"
+ },
+ {
+  "tc_id": "TC-TCM-NKQ-08",
+  "loai": "Ngoài phạm vi",
+  "danh_gia": "NKQ",
+  "v": {
+   "T-DO4": false,
+   "T-DO3": false,
+   "T-THOBT": false,
+   "T-NHIPTHO": 50,
+   "T-RLTKTV": false,
+   "T-MACH": 160,
+   "T-GONG": false
+  },
+  "mong_doi": {
+   "ket": "khong_ap_dung"
+  },
+  "mo_ta": "Không phải độ 3, độ 4: bảng không áp dụng"
+ },
+ {
+  "tc_id": "TC-TCM-LM-01",
+  "loai": "Điển hình",
+  "danh_gia": "LM",
+  "v": {
+   "T-DO4": false,
+   "T-DO3": true,
+   "T-THOMAY": true,
+   "T-HATHAN": false,
+   "T-DONGTU": false,
+   "T-HATB": 60,
+   "T-SOCKDU": true,
+   "T-SOTKDU": false,
+   "T-MACH": 160,
+   "T-DABONG": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-12",
+   "khan": true
+  },
+  "mo_ta": "Sốc không đáp ứng sau 1 - 2 giờ, HA trung bình 60: có chỉ định lọc máu"
+ },
+ {
+  "tc_id": "TC-TCM-LM-02",
+  "loai": "Điển hình",
+  "danh_gia": "LM",
+  "v": {
+   "T-DO4": false,
+   "T-DO3": true,
+   "T-THOMAY": true,
+   "T-HATHAN": false,
+   "T-DONGTU": false,
+   "T-HATB": 60,
+   "T-SOCKDU": false,
+   "T-SOTKDU": false,
+   "T-MACH": 190,
+   "T-DABONG": true
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-12",
+   "khan": true
+  },
+  "mo_ta": "Mạch 190 kèm da nổi vân tím: có chỉ định"
+ },
+ {
+  "tc_id": "TC-TCM-LM-03",
+  "loai": "Điển hình",
+  "danh_gia": "LM",
+  "v": {
+   "T-DO4": false,
+   "T-DO3": true,
+   "T-THOMAY": true,
+   "T-HATHAN": false,
+   "T-DONGTU": false,
+   "T-HATB": 60,
+   "T-SOCKDU": false,
+   "T-SOTKDU": false,
+   "T-MACH": 160,
+   "T-DABONG": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "HS-12"
+  },
+  "mo_ta": "Không có tiêu chuẩn nào: chưa có chỉ định"
+ },
+ {
+  "tc_id": "TC-TCM-LM-04",
+  "loai": "Điển hình",
+  "danh_gia": "LM",
+  "v": {
+   "T-DO4": false,
+   "T-DO3": true,
+   "T-THOMAY": true,
+   "T-HATHAN": false,
+   "T-DONGTU": true,
+   "T-HATB": 60,
+   "T-SOCKDU": false,
+   "T-SOTKDU": true,
+   "T-MACH": 160,
+   "T-DABONG": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-12",
+   "khan": false
+  },
+  "mo_ta": "Có tiêu chuẩn nhưng đồng tử dãn: không chỉ định lọc máu"
+ },
+ {
+  "tc_id": "TC-TCM-LM-05",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "LM",
+  "v": {
+   "T-DO4": false,
+   "T-DO3": true,
+   "T-THOMAY": true,
+   "T-HATHAN": false,
+   "T-DONGTU": false,
+   "T-HATB": 50,
+   "T-SOCKDU": true,
+   "T-SOTKDU": false,
+   "T-MACH": 160,
+   "T-DABONG": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-12",
+   "khan": true
+  },
+  "mo_ta": "HA trung bình đúng 50 (≥ 50): có chỉ định"
+ },
+ {
+  "tc_id": "TC-TCM-LM-06",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "LM",
+  "v": {
+   "T-DO4": false,
+   "T-DO3": true,
+   "T-THOMAY": true,
+   "T-HATHAN": false,
+   "T-DONGTU": false,
+   "T-HATB": 49,
+   "T-SOCKDU": true,
+   "T-SOTKDU": false,
+   "T-MACH": 160,
+   "T-DABONG": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-12",
+   "khan": false
+  },
+  "mo_ta": "HA trung bình 49 (dưới 50): không chỉ định"
+ },
+ {
+  "tc_id": "TC-TCM-LM-07",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "LM",
+  "v": {
+   "T-DO4": false,
+   "T-DO3": true,
+   "T-THOMAY": true,
+   "T-HATHAN": false,
+   "T-DONGTU": false,
+   "T-HATB": 60,
+   "T-SOCKDU": false,
+   "T-SOTKDU": false,
+   "T-MACH": 180,
+   "T-DABONG": true
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "HS-12"
+  },
+  "mo_ta": "Mạch đúng 180 (cần > 180) kèm da vân tím: chưa có chỉ định"
+ },
+ {
+  "tc_id": "TC-TCM-LM-08",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "LM",
+  "v": {
+   "T-DO4": false,
+   "T-DO3": true,
+   "T-THOMAY": true,
+   "T-HATHAN": false,
+   "T-DONGTU": false,
+   "T-SOCKDU": true,
+   "T-SOTKDU": false,
+   "T-MACH": 160,
+   "T-DABONG": false
+  },
+  "mong_doi": {
+   "ket": "chua_du"
+  },
+  "mo_ta": "Sốc không đáp ứng nhưng chưa có HA trung bình: chưa đủ dữ liệu, không kết luận"
+ },
+ {
+  "tc_id": "TC-TCM-LM-09",
+  "loai": "Ngoài phạm vi",
+  "danh_gia": "LM",
+  "v": {
+   "T-DO4": false,
+   "T-DO3": true,
+   "T-THOMAY": false,
+   "T-HATHAN": false,
+   "T-DONGTU": false,
+   "T-HATB": 60,
+   "T-SOCKDU": false,
+   "T-SOTKDU": false,
+   "T-MACH": 160,
+   "T-DABONG": false
+  },
+  "mong_doi": {
+   "ket": "khong_ap_dung"
+  },
+  "mo_ta": "Độ 3 chưa thở máy: bảng không áp dụng"
+ },
+ {
+  "tc_id": "TC-TCM-ECMO-01",
+  "loai": "Điển hình",
+  "danh_gia": "ECMO",
+  "v": {
+   "T-DO4": true,
+   "T-HONMESAU": false,
+   "T-DONGTU": false,
+   "T-HATHAN": false,
+   "T-DICHUNG": false,
+   "T-LMTB": true,
+   "T-HDKOD": false,
+   "T-VIS": 20,
+   "T-EF": 25,
+   "T-CSTIM": false,
+   "T-MENTIM": false,
+   "T-PH": 7.3,
+   "T-LACTATE": 2,
+   "T-NUOCTIEU": 1,
+   "T-LNHIP": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-24",
+   "khan": true
+  },
+  "mo_ta": "Thất bại sau lọc máu, EF 25%: có tiêu chuẩn ECMO"
+ },
+ {
+  "tc_id": "TC-TCM-ECMO-02",
+  "loai": "Điển hình",
+  "danh_gia": "ECMO",
+  "v": {
+   "T-DO4": true,
+   "T-HONMESAU": false,
+   "T-DONGTU": false,
+   "T-HATHAN": false,
+   "T-DICHUNG": false,
+   "T-LMTB": false,
+   "T-HDKOD": false,
+   "T-VIS": 20,
+   "T-EF": 45,
+   "T-CSTIM": false,
+   "T-MENTIM": false,
+   "T-PH": 7.3,
+   "T-LACTATE": 2,
+   "T-NUOCTIEU": 1,
+   "T-LNHIP": true
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-24",
+   "khan": true
+  },
+  "mo_ta": "Rối loạn nhịp ảnh hưởng huyết động, kém đáp ứng điều trị: có tiêu chuẩn"
+ },
+ {
+  "tc_id": "TC-TCM-ECMO-03",
+  "loai": "Điển hình",
+  "danh_gia": "ECMO",
+  "v": {
+   "T-DO4": true,
+   "T-HONMESAU": false,
+   "T-DONGTU": false,
+   "T-HATHAN": false,
+   "T-DICHUNG": true,
+   "T-LMTB": true,
+   "T-HDKOD": true,
+   "T-VIS": 20,
+   "T-EF": 45,
+   "T-CSTIM": false,
+   "T-MENTIM": false,
+   "T-PH": 7.3,
+   "T-LACTATE": 2,
+   "T-NUOCTIEU": 1,
+   "T-LNHIP": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-24",
+   "khan": false
+  },
+  "mo_ta": "Có tiêu chuẩn nhưng tiên lượng di chứng thần kinh nặng: không chỉ định ECMO"
+ },
+ {
+  "tc_id": "TC-TCM-ECMO-04",
+  "loai": "Điển hình",
+  "danh_gia": "ECMO",
+  "v": {
+   "T-DO4": true,
+   "T-HONMESAU": false,
+   "T-DONGTU": false,
+   "T-HATHAN": false,
+   "T-DICHUNG": false,
+   "T-LMTB": false,
+   "T-HDKOD": false,
+   "T-VIS": 20,
+   "T-EF": 25,
+   "T-CSTIM": false,
+   "T-MENTIM": false,
+   "T-PH": 7.3,
+   "T-LACTATE": 2,
+   "T-NUOCTIEU": 1,
+   "T-LNHIP": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "HS-24"
+  },
+  "mo_ta": "EF 25% nhưng chưa thất bại với lọc máu: chưa có tiêu chuẩn (theo cách hiểu ở README)"
+ },
+ {
+  "tc_id": "TC-TCM-ECMO-05",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "ECMO",
+  "v": {
+   "T-DO4": true,
+   "T-HONMESAU": false,
+   "T-DONGTU": false,
+   "T-HATHAN": false,
+   "T-DICHUNG": false,
+   "T-LMTB": true,
+   "T-HDKOD": false,
+   "T-VIS": 20,
+   "T-EF": 45,
+   "T-CSTIM": false,
+   "T-MENTIM": false,
+   "T-PH": 7.15,
+   "T-LACTATE": 2,
+   "T-NUOCTIEU": 1,
+   "T-LNHIP": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "HS-24"
+  },
+  "mo_ta": "pH đúng 7,15 (cần < 7,15): chưa có tiêu chuẩn"
+ },
+ {
+  "tc_id": "TC-TCM-ECMO-06",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "ECMO",
+  "v": {
+   "T-DO4": true,
+   "T-HONMESAU": false,
+   "T-DONGTU": false,
+   "T-HATHAN": false,
+   "T-DICHUNG": false,
+   "T-LMTB": true,
+   "T-HDKOD": false,
+   "T-VIS": 50,
+   "T-EF": 45,
+   "T-CSTIM": false,
+   "T-MENTIM": false,
+   "T-PH": 7.3,
+   "T-LACTATE": 2,
+   "T-NUOCTIEU": 1,
+   "T-LNHIP": false
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "HS-24"
+  },
+  "mo_ta": "VIS đúng 50 (cần > 50): chưa có tiêu chuẩn"
+ },
+ {
+  "tc_id": "TC-TCM-ECMO-07",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "ECMO",
+  "v": {
+   "T-DO4": true,
+   "T-HONMESAU": false,
+   "T-DONGTU": false,
+   "T-HATHAN": false,
+   "T-DICHUNG": false,
+   "T-LMTB": true,
+   "T-HDKOD": false,
+   "T-VIS": 20,
+   "T-EF": 45,
+   "T-CSTIM": false,
+   "T-MENTIM": false,
+   "T-PH": 7.3,
+   "T-LACTATE": 2,
+   "T-NUOCTIEU": 0.4,
+   "T-LNHIP": false
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "HS-24",
+   "khan": true
+  },
+  "mo_ta": "Nước tiểu 0,4 ml/kg/giờ (< 0,5): có tiêu chuẩn"
+ },
+ {
+  "tc_id": "TC-TCM-ECMO-08",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "ECMO",
+  "v": {
+   "T-DO4": true,
+   "T-HONMESAU": false,
+   "T-DONGTU": false,
+   "T-HATHAN": false,
+   "T-DICHUNG": false,
+   "T-LMTB": true,
+   "T-HDKOD": false,
+   "T-VIS": 20,
+   "T-EF": 45,
+   "T-CSTIM": false,
+   "T-MENTIM": false,
+   "T-PH": 7.3,
+   "T-NUOCTIEU": 1,
+   "T-LNHIP": false
+  },
+  "mong_doi": {
+   "ket": "chua_du",
+   "thieu": [
+    "T-LACTATE"
+   ]
+  },
+  "mo_ta": "Thất bại lọc máu, chưa có lactate, các chỉ số khác bình thường: chưa đủ dữ liệu"
+ },
+ {
+  "tc_id": "TC-TCM-ECMO-09",
+  "loai": "Ngoài phạm vi",
+  "danh_gia": "ECMO",
+  "v": {
+   "T-DO4": false,
+   "T-HONMESAU": false,
+   "T-DONGTU": false,
+   "T-HATHAN": false,
+   "T-DICHUNG": false,
+   "T-LMTB": false,
+   "T-HDKOD": false,
+   "T-VIS": 20,
+   "T-EF": 45,
+   "T-CSTIM": false,
+   "T-MENTIM": false,
+   "T-PH": 7.3,
+   "T-LACTATE": 2,
+   "T-NUOCTIEU": 1,
+   "T-LNHIP": false
+  },
+  "mong_doi": {
+   "ket": "khong_ap_dung"
+  },
+  "mo_ta": "Không phải độ 4: bảng không áp dụng"
+ },
+ {
+  "tc_id": "TC-TCM-XVN-01",
+  "loai": "Điển hình",
+  "danh_gia": "XVN",
+  "v": {
+   "T-XVNANG": true,
+   "T-ODLS": true,
+   "T-ODBC": true,
+   "T-KHOTRO": true,
+   "T-ANUONG": true
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "XV-02"
+  },
+  "mo_ta": "Đủ 4 điều kiện: xuất viện được"
+ },
+ {
+  "tc_id": "TC-TCM-XVN-02",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "XVN",
+  "v": {
+   "T-XVNANG": true,
+   "T-ODLS": true,
+   "T-ODBC": true,
+   "T-KHOTRO": false,
+   "T-ANUONG": true
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "XV-02"
+  },
+  "mo_ta": "Đủ 3 điều kiện, còn cần hỗ trợ hô hấp: chưa xuất viện"
+ },
+ {
+  "tc_id": "TC-TCM-XVN-03",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "XVN",
+  "v": {
+   "T-XVNANG": true,
+   "T-ODLS": true,
+   "T-KHOTRO": true,
+   "T-ANUONG": true
+  },
+  "mong_doi": {
+   "ket": "chua_du",
+   "thieu": [
+    "T-ODBC"
+   ]
+  },
+  "mo_ta": "Chưa đánh giá biến chứng và di chứng: chưa đủ dữ liệu"
+ },
+ {
+  "tc_id": "TC-TCM-XVN-04",
+  "loai": "Ngoài phạm vi",
+  "danh_gia": "XVN",
+  "v": {
+   "T-XVNANG": false,
+   "T-ODLS": true,
+   "T-ODBC": true,
+   "T-KHOTRO": true,
+   "T-ANUONG": true
+  },
+  "mong_doi": {
+   "ket": "khong_ap_dung"
+  },
+  "mo_ta": "Không phải ca biến chứng nặng: bảng không áp dụng"
+ },
+ {
+  "tc_id": "TC-TCM-XVL-01",
+  "loai": "Điển hình",
+  "danh_gia": "XVL",
+  "v": {
+   "T-XVNHE": true,
+   "T-GIOHETSOT": 30,
+   "T-GIOHET2A": 60,
+   "T-ANMIENG": true,
+   "T-THEODOINHA": true
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "XV-03"
+  },
+  "mo_ta": "Hết sốt 30 giờ, hết biểu hiện 2a 60 giờ, ăn được, theo dõi được tại nhà: xuất viện được"
+ },
+ {
+  "tc_id": "TC-TCM-XVL-02",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "XVL",
+  "v": {
+   "T-XVNHE": true,
+   "T-GIOHETSOT": 24,
+   "T-GIOHET2A": 48,
+   "T-ANMIENG": true,
+   "T-THEODOINHA": true
+  },
+  "mong_doi": {
+   "ket": "muc",
+   "the": "XV-03"
+  },
+  "mo_ta": "Đúng 24 giờ hết sốt và 48 giờ hết biểu hiện 2a (ít nhất): xuất viện được"
+ },
+ {
+  "tc_id": "TC-TCM-XVL-03",
+  "loai": "Ngưỡng biên",
+  "danh_gia": "XVL",
+  "v": {
+   "T-XVNHE": true,
+   "T-GIOHETSOT": 23,
+   "T-GIOHET2A": 60,
+   "T-ANMIENG": true,
+   "T-THEODOINHA": true
+  },
+  "mong_doi": {
+   "ket": "khong_muc",
+   "the": "XV-03"
+  },
+  "mo_ta": "Mới hết sốt 23 giờ: chưa xuất viện"
+ },
+ {
+  "tc_id": "TC-TCM-XVL-04",
+  "loai": "Thiếu dữ liệu",
+  "danh_gia": "XVL",
+  "v": {
+   "T-XVNHE": true,
+   "T-GIOHETSOT": 30,
+   "T-ANMIENG": true,
+   "T-THEODOINHA": true
+  },
+  "mong_doi": {
+   "ket": "chua_du",
+   "thieu": [
+    "T-GIOHET2A"
+   ]
+  },
+  "mo_ta": "Chưa ghi số giờ hết biểu hiện 2a: chưa đủ dữ liệu"
+ },
+ {
+  "tc_id": "TC-TCM-XVL-05",
+  "loai": "Ngoài phạm vi",
+  "danh_gia": "XVL",
+  "v": {
+   "T-XVNHE": false,
+   "T-GIOHETSOT": 30,
+   "T-GIOHET2A": 60,
+   "T-ANMIENG": true,
+   "T-THEODOINHA": true
+  },
+  "mong_doi": {
+   "ket": "khong_ap_dung"
+  },
+  "mo_ta": "Không phải ca nội trú độ 1, độ 2a: bảng không áp dụng"
  }
 ]
