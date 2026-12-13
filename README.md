@@ -35,7 +35,9 @@ Kiến trúc, mô hình dữ liệu và lộ trình: xem [`docs/KIEN-TRUC.md`](d
 | `benh/hen-gina-2025/` | Bộ thẻ hen phế quản theo GINA 2025 (nháp chờ duyệt), xem tại `?benh=hen`. Xem README trong thư mục. |
 | `benh/imci-byt-2024/` | Bộ thẻ xử trí lồng ghép chăm sóc trẻ bệnh (IMCI): 306 thẻ từ cuốn Phác đồ 2020 (tiêu chuẩn phân loại, liều) và QĐ 2341/QĐ-BYT năm 2024 (nháp chờ duyệt), kèm Máy tính liều và Đánh giá ca cho trẻ 0–2 tháng và 2 tháng–5 tuổi; xem tại `?benh=imci`. Xem README trong thư mục. |
 | `benh/tay-chan-mieng-byt-2024/` | Bộ thẻ tay chân miệng theo QĐ 292/QĐ-BYT năm 2024: 87 thẻ, đủ 12 module, kèm Đánh giá ca (11 bảng: phân độ 1–4, yếu tố nguy cơ, nội khí quản, lọc máu, ECMO, xuất viện, phân tuyến, Milrinone, chống sốc, mục tiêu hồi sức) và Máy tính liều, 174 ca kiểm thử (nháp chờ duyệt); xem tại `?benh=tcm`. Xem README trong thư mục. |
+| `benh/hp-espghan-2024/` | Bộ thẻ nhiễm H. pylori ở trẻ em theo ESPGHAN/NASPGHAN 2024: 45 thẻ, đủ 23 khuyến cáo GRADE, kèm Máy tính liều tra bảng theo cân nặng (Bảng 5), 25 ca kiểm thử (bản dịch tóm tắt, nháp chờ duyệt); xem tại `?benh=hp`. Xem README trong thư mục. |
 | `benh/tha-aha-2025/` | Bộ thẻ tăng huyết áp người lớn theo guideline AHA/ACC 2025: 147 thẻ, đủ 108 khuyến cáo có mức COR/LOE (bản dịch tóm tắt, nháp chờ duyệt); xem tại `?benh=tha`. Xem README trong thư mục. |
+| `benh/tha-ish-2026/` | Bộ thẻ tăng huyết áp theo guideline ISH 2026: 89 thẻ, chia mức Essential/Optimal, có phần trẻ em, thai kỳ, cấp cứu (bản dịch tóm tắt, nháp chờ duyệt); tách riêng với bộ AHA; xem tại `?benh=ish`. Xem README trong thư mục. |
 | `benh/_mau/` | Khuôn cho bệnh mới: `the.json` mẫu và hướng dẫn từng mục. Trang không hiển thị thư mục bắt đầu bằng `_`. |
 | `build/nhung_benh.py` | Nhúng mọi bộ thẻ `benh/*/the.json` vào trang khi dựng, gắn dấu vân tay chữ thẻ để tab Duyệt thẻ dùng. |
 | `build/ap_duyet.py` | Áp file kết quả duyệt (xuất từ tab Duyệt thẻ) vào `the.json`, `the.csv`, ghi `lich_su_duyet.csv`. |

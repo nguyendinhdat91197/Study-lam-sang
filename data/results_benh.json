@@ -341,6 +341,187 @@
    }
   }
  },
+ "hp": {
+  "tong": 25,
+  "dat": 25,
+  "ca": {
+   "TC-HP-BI-01": {
+    "loai": "Điển hình",
+    "mo_ta": "20 kg: dòng 15–24 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_khop"
+   },
+   "TC-HP-BI-02": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 25 kg: dòng 25–34 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_khop"
+   },
+   "TC-HP-BI-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 50 kg: bảng in ghi 35–49 và >50 kg nên 50 kg không thuộc dòng nào; trang không tự chọn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_ngoai"
+   },
+   "TC-HP-BI-04": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_chua_nhap"
+   },
+   "TC-HP-BI-05": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "12 kg: dưới dòng thấp nhất (15 kg), không ngoại suy",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_ngoai"
+   },
+   "TC-HP-PPI-01": {
+    "loai": "Điển hình",
+    "mo_ta": "20 kg: dòng 15–24 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_khop"
+   },
+   "TC-HP-PPI-02": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 25 kg: dòng 25–34 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_khop"
+   },
+   "TC-HP-PPI-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 50 kg: bảng in ghi 35–49 và >50 kg nên 50 kg không thuộc dòng nào; trang không tự chọn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_ngoai"
+   },
+   "TC-HP-PPI-04": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_chua_nhap"
+   },
+   "TC-HP-PPI-05": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "12 kg: dưới dòng thấp nhất (15 kg), không ngoại suy",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_ngoai"
+   },
+   "TC-HP-AMO-01": {
+    "loai": "Điển hình",
+    "mo_ta": "20 kg: dòng 15–24 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_khop"
+   },
+   "TC-HP-AMO-02": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 25 kg: dòng 25–34 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_khop"
+   },
+   "TC-HP-AMO-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 50 kg: bảng in ghi 35–49 và >50 kg nên 50 kg không thuộc dòng nào; trang không tự chọn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_ngoai"
+   },
+   "TC-HP-AMO-04": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_chua_nhap"
+   },
+   "TC-HP-AMO-05": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "12 kg: dưới dòng thấp nhất (15 kg), không ngoại suy",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_ngoai"
+   },
+   "TC-HP-MET-01": {
+    "loai": "Điển hình",
+    "mo_ta": "20 kg: dòng 15–24 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_khop"
+   },
+   "TC-HP-MET-02": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 25 kg: dòng 25–34 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_khop"
+   },
+   "TC-HP-MET-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 50 kg: bảng in ghi 35–49 và >50 kg nên 50 kg không thuộc dòng nào; trang không tự chọn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_ngoai"
+   },
+   "TC-HP-MET-04": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_chua_nhap"
+   },
+   "TC-HP-MET-05": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "12 kg: dưới dòng thấp nhất (15 kg), không ngoại suy",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_ngoai"
+   },
+   "TC-HP-CLA-01": {
+    "loai": "Điển hình",
+    "mo_ta": "20 kg: dòng 15–24 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_khop"
+   },
+   "TC-HP-CLA-02": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 25 kg: dòng 25–34 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_khop"
+   },
+   "TC-HP-CLA-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 50 kg: bảng in ghi 35–49 và >50 kg nên 50 kg không thuộc dòng nào; trang không tự chọn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_ngoai"
+   },
+   "TC-HP-CLA-04": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_chua_nhap"
+   },
+   "TC-HP-CLA-05": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "12 kg: dưới dòng thấp nhất (15 kg), không ngoại suy",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: bang_ngoai"
+   }
+  }
+ },
  "imci": {
   "tong": 231,
   "dat": 231,

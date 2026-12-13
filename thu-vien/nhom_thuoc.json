@@ -8,5 +8,6 @@
  {"ma": "NT.LABA", "ten": "Thuốc giãn phế quản beta-2 tác dụng dài (LABA)", "tu_khoa": ["LABA"]},
  {"ma": "NT.LAMA", "ten": "Thuốc kháng muscarinic tác dụng dài (LAMA)", "tu_khoa": ["LAMA"]},
  {"ma": "NT.LTRA", "ten": "Thuốc đối kháng thụ thể leukotriene (LTRA)", "tu_khoa": ["LTRA"]},
- {"ma": "NT.OCS", "ten": "Corticosteroid đường uống (OCS)", "tu_khoa": ["OCS", "corticosteroid đường uống"]}
+ {"ma": "NT.OCS", "ten": "Corticosteroid đường uống (OCS)", "tu_khoa": ["OCS", "corticosteroid đường uống"]},
+ {"ma": "NT.PPI", "ten": "Thuốc ức chế bơm proton (PPI)", "tu_khoa": ["PPI", "ức chế bơm proton"]}
 ]

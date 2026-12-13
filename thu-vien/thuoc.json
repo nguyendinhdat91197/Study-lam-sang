@@ -27,5 +27,10 @@
  {"ma": "T.MILRINONE", "ten": "Milrinone", "tu_khoa": ["milrinone"]},
  {"ma": "T.METHYLPREDNISOLONE", "ten": "Methylprednisolone", "tu_khoa": ["re:(?i)methyl ?prednisolone"]},
  {"ma": "T.MIDAZOLAM", "ten": "Midazolam", "tu_khoa": ["midazolam"]},
- {"ma": "T.DIAZEPAM", "ten": "Diazepam", "tu_khoa": ["diazepam"]}
+ {"ma": "T.DIAZEPAM", "ten": "Diazepam", "tu_khoa": ["diazepam"]},
+ {"ma": "T.AMOXICILLIN", "ten": "Amoxicillin", "tu_khoa": ["amoxicillin", "amoxicilin"]},
+ {"ma": "T.CLARITHROMYCIN", "ten": "Clarithromycin", "tu_khoa": ["clarithromycin"]},
+ {"ma": "T.METRONIDAZOLE", "ten": "Metronidazole", "tu_khoa": ["metronidazole"]},
+ {"ma": "T.TETRACYCLINE", "ten": "Tetracycline", "tu_khoa": ["tetracycline"]},
+ {"ma": "T.BISMUTH", "ten": "Bismuth (muối bismuth)", "tu_khoa": ["bismuth"]}
 ]

@@ -1,0 +1,329 @@
+[
+ {
+  "ma": "L-BI",
+  "ten": "Bismuth subcitrate dạng keo",
+  "hoat_chat": "bismuth subcitrate",
+  "the_nguon": "LI-01",
+  "thuoc": [
+   "T.BISMUTH"
+  ],
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "bang",
+    "the": "LI-01",
+    "cot": [
+     "Sáng",
+     "Trưa",
+     "Tối"
+    ],
+    "dong": [
+     {
+      "nhan": "15–24 kg",
+      "can_tu": 15,
+      "can_den": 24,
+      "o": [
+       "60 mg",
+       "60 mg",
+       "60 mg"
+      ]
+     },
+     {
+      "nhan": "25–34 kg",
+      "can_tu": 25,
+      "can_den": 34,
+      "o": [
+       "120 mg",
+       "60 mg",
+       "60 mg"
+      ]
+     },
+     {
+      "nhan": "35–49 kg",
+      "can_tu": 35,
+      "can_den": 49,
+      "o": [
+       "120 mg",
+       "120 mg",
+       "120 mg"
+      ]
+     },
+     {
+      "nhan": ">50 kg",
+      "can_tren": 50,
+      "o": [
+       "180 mg",
+       "120 mg",
+       "120 mg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ma": "L-PPI",
+  "ten": "PPI (thuốc ức chế bơm proton)",
+  "hoat_chat": "PPI",
+  "the_nguon": "LI-02",
+  "thuoc": [
+   "NT.PPI"
+  ],
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "bang",
+    "the": "LI-02",
+    "cot": [
+     "Sáng",
+     "Trưa",
+     "Tối"
+    ],
+    "dong": [
+     {
+      "nhan": "15–24 kg",
+      "can_tu": 15,
+      "can_den": 24,
+      "o": [
+       "20 mg",
+       "—",
+       "20 mg"
+      ]
+     },
+     {
+      "nhan": "25–34 kg",
+      "can_tu": 25,
+      "can_den": 34,
+      "o": [
+       "30 mg",
+       "—",
+       "30 mg"
+      ]
+     },
+     {
+      "nhan": "35–49 kg",
+      "can_tu": 35,
+      "can_den": 49,
+      "o": [
+       "40 mg",
+       "—",
+       "40 mg"
+      ]
+     },
+     {
+      "nhan": ">50 kg",
+      "can_tren": 50,
+      "o": [
+       "40 mg",
+       "—",
+       "40 mg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ma": "L-AMO",
+  "ten": "Amoxicillin (phác đồ diệt H. pylori)",
+  "hoat_chat": "amoxicillin",
+  "the_nguon": "LI-03",
+  "thuoc": [
+   "T.AMOXICILLIN"
+  ],
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "bang",
+    "the": "LI-03",
+    "cot": [
+     "Sáng",
+     "Trưa",
+     "Tối"
+    ],
+    "dong": [
+     {
+      "nhan": "15–24 kg",
+      "can_tu": 15,
+      "can_den": 24,
+      "o": [
+       "500 mg",
+       "500 mg",
+       "500 mg"
+      ]
+     },
+     {
+      "nhan": "25–34 kg",
+      "can_tu": 25,
+      "can_den": 34,
+      "o": [
+       "750 mg",
+       "750 mg",
+       "750 mg"
+      ]
+     },
+     {
+      "nhan": "35–49 kg",
+      "can_tu": 35,
+      "can_den": 49,
+      "o": [
+       "1000 mg",
+       "1000 mg",
+       "1000 mg"
+      ]
+     },
+     {
+      "nhan": ">50 kg",
+      "can_tren": 50,
+      "o": [
+       "1000 mg",
+       "1000 mg",
+       "1000 mg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ma": "L-MET",
+  "ten": "Metronidazole (phác đồ diệt H. pylori)",
+  "hoat_chat": "metronidazole",
+  "the_nguon": "LI-04",
+  "thuoc": [
+   "T.METRONIDAZOLE"
+  ],
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "bang",
+    "the": "LI-04",
+    "cot": [
+     "Sáng",
+     "Trưa",
+     "Tối"
+    ],
+    "dong": [
+     {
+      "nhan": "15–24 kg",
+      "can_tu": 15,
+      "can_den": 24,
+      "o": [
+       "250 mg",
+       "—",
+       "250 mg"
+      ]
+     },
+     {
+      "nhan": "25–34 kg",
+      "can_tu": 25,
+      "can_den": 34,
+      "o": [
+       "500 mg",
+       "—",
+       "250 mg"
+      ]
+     },
+     {
+      "nhan": "35–49 kg",
+      "can_tu": 35,
+      "can_den": 49,
+      "o": [
+       "500 mg",
+       "—",
+       "500 mg"
+      ]
+     },
+     {
+      "nhan": ">50 kg",
+      "can_tren": 50,
+      "o": [
+       "750 mg",
+       "—",
+       "750 mg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ma": "L-CLA",
+  "ten": "Clarithromycin (chỉ khi chủng nhạy CLA)",
+  "hoat_chat": "clarithromycin",
+  "the_nguon": "LI-05",
+  "thuoc": [
+   "T.CLARITHROMYCIN"
+  ],
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "bang",
+    "the": "LI-05",
+    "cot": [
+     "Sáng",
+     "Trưa",
+     "Tối"
+    ],
+    "dong": [
+     {
+      "nhan": "15–24 kg",
+      "can_tu": 15,
+      "can_den": 24,
+      "o": [
+       "250 mg",
+       "—",
+       "250 mg"
+      ]
+     },
+     {
+      "nhan": "25–34 kg",
+      "can_tu": 25,
+      "can_den": 34,
+      "o": [
+       "500 mg",
+       "—",
+       "250 mg"
+      ]
+     },
+     {
+      "nhan": "35–49 kg",
+      "can_tu": 35,
+      "can_den": 49,
+      "o": [
+       "500 mg",
+       "—",
+       "500 mg"
+      ]
+     },
+     {
+      "nhan": ">50 kg",
+      "can_tren": 50,
+      "o": [
+       "500 mg",
+       "—",
+       "500 mg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ma": "L-TET",
+  "ten": "Tetracycline và bismuth subsalicylate",
+  "hoat_chat": "tetracycline; bismuth subsalicylate",
+  "the_nguon": "LI-06",
+  "thuoc": [
+   "T.TETRACYCLINE",
+   "T.BISMUTH"
+  ],
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "the",
+    "the": "LI-06"
+   }
+  ]
+ }
+]
