@@ -189,7 +189,8 @@ if pdf:
             tok = m.group().strip()
             if re.fullmatch(r'\d', tok) or nz(tok) in src: continue
             num = nz(re.sub(r'[^\d.,/–-]', '', tok)).strip('–')
-            if num and num in src: continue
+            # Bản dịch tiếng Việt dùng dấu phẩy thập phân và dấu chấm hàng nghìn; nguồn tiếng Anh in ngược lại (7,5 ↔ 7.5; 2.300 ↔ 2,300)
+            if num and any(v in src for v in {num, num.translate(str.maketrans(',.', '.,'))}): continue
             err.append(f'{c["ma_the"]} [{trang(c)}]: không thấy "{tok}" trong trang nguồn')
 print('\n'.join(err) if err else f'Đạt: {len(the)} thẻ' + ((f', {chua_so} thẻ chưa so số vì không có file PDF của nguồn đó' if chua_so else ', mọi con số khớp trang nguồn') if pdf else ' (chưa so số với PDF)'))
 sys.exit(1 if err else 0)

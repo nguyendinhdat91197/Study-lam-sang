@@ -1,6 +1,6 @@
 # Thẻ lâm sàng theo bệnh (Clinical Operating System)
 
-Công cụ học và tra cứu hướng dẫn chẩn đoán, điều trị theo từng bệnh, mỗi thẻ ghi rõ trang tài liệu nguồn. Hiện có: sốt xuất huyết Dengue (QĐ 3848/QĐ-BYT) và hen phế quản (Sổ tay GINA 2025). Toàn bộ trang là một file HTML tĩnh đã gói sẵn dữ liệu, không cần máy chủ hay cơ sở dữ liệu. Mọi dữ liệu gốc nằm trong repo này.
+Công cụ học và tra cứu hướng dẫn chẩn đoán, điều trị theo từng bệnh, mỗi thẻ ghi rõ trang tài liệu nguồn. Hiện có: sốt xuất huyết Dengue (QĐ 3848/QĐ-BYT), hen phế quản (Sổ tay GINA 2025), IMCI và tăng huyết áp (AHA/ACC 2025). Toàn bộ trang là một file HTML tĩnh đã gói sẵn dữ liệu, không cần máy chủ hay cơ sở dữ liệu. Mọi dữ liệu gốc nằm trong repo này.
 
 Kiến trúc, mô hình dữ liệu và lộ trình: xem [`docs/KIEN-TRUC.md`](docs/KIEN-TRUC.md).
 
@@ -33,6 +33,7 @@ Kiến trúc, mô hình dữ liệu và lộ trình: xem [`docs/KIEN-TRUC.md`](d
 | `build/dung-lai-giao-dien.sh` | Tên cũ của `build/dung.sh`, giữ để hướng dẫn cũ vẫn chạy. |
 | `benh/hen-gina-2025/` | Bộ thẻ hen phế quản theo GINA 2025 (nháp chờ duyệt), xem tại `?benh=hen`. Xem README trong thư mục. |
 | `benh/imci-byt-2024/` | Bộ thẻ xử trí lồng ghép chăm sóc trẻ bệnh (IMCI): 306 thẻ từ cuốn Phác đồ 2020 (tiêu chuẩn phân loại, liều) và QĐ 2341/QĐ-BYT năm 2024 (nháp chờ duyệt), kèm Máy tính liều và Đánh giá ca cho trẻ 0–2 tháng và 2 tháng–5 tuổi; xem tại `?benh=imci`. Xem README trong thư mục. |
+| `benh/tha-aha-2025/` | Bộ thẻ tăng huyết áp người lớn theo guideline AHA/ACC 2025: 147 thẻ, đủ 108 khuyến cáo có mức COR/LOE (bản dịch tóm tắt, nháp chờ duyệt); xem tại `?benh=tha`. Xem README trong thư mục. |
 | `benh/_mau/` | Khuôn cho bệnh mới: `the.json` mẫu và hướng dẫn từng mục. Trang không hiển thị thư mục bắt đầu bằng `_`. |
 | `build/nhung_benh.py` | Nhúng mọi bộ thẻ `benh/*/the.json` vào trang khi dựng, gắn dấu vân tay chữ thẻ để tab Duyệt thẻ dùng. |
 | `build/ap_duyet.py` | Áp file kết quả duyệt (xuất từ tab Duyệt thẻ) vào `the.json`, `the.csv`, ghi `lich_su_duyet.csv`. |
