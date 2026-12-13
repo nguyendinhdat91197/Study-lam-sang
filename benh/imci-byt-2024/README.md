@@ -101,6 +101,30 @@ Người dùng nhập **tuổi theo tháng** và **cân nặng**; trang tô dòn
 
 **Chưa đưa vào máy tính, chờ bác sĩ xác nhận bản in:** Quinin (PTH-25), bảng RUTF/HEBI (PDD-03, PDD-22), Cotrimoxazole và Ciprofloxacin cho lỵ (PTH-03, bảng không ghi hàm lượng viên).
 
+## Đánh giá ca (trẻ 2 tháng–5 tuổi)
+
+Tab Đánh giá ca có 12 bảng, chép theo các ô phân loại của Phác đồ: dấu hiệu nguy hiểm toàn thân, ho hoặc khó thở, mất nước, tiêu chảy kéo dài, lỵ, sốt theo nguy cơ sốt rét, sởi, sốt xuất huyết Dengue, tai, tay chân miệng, suy dinh dưỡng, thiếu máu. Dữ liệu: `dau_hieu.json` (65 dấu hiệu), `quy_tac.json` (53 quy tắc), `danh_gia.json`, 99 ca kiểm thử trong `ca_kiem_thu.json`. Mọi kết quả là bản nháp để học, chưa được bác sĩ thẩm định.
+
+Nguyên tắc:
+
+- Ô Chưa khai thác không được tính là Không. Thiếu dấu hiệu thì báo "chưa đủ dữ liệu" hoặc kèm cảnh báo "chưa loại trừ mức nặng hơn".
+- Một dấu hiệu nguy hiểm có mặt là báo ngay, không chờ các ô khác.
+- Ngưỡng theo tuổi (nhịp thở PHO-02, mạch PSO-26, MUAC từ 6 tháng PDD-01): chưa nhập tuổi thì không kết luận.
+- Bảng chỉ mở khi có triệu chứng chính (ho, tiêu chảy, sốt, vấn đề về tai). Chưa hỏi triệu chứng thì báo chưa hỏi.
+- Trẻ dưới 2 tháng: 12 bảng này không dùng. Trẻ từ 5 tuổi: ngoài phạm vi.
+- Mỗi dấu hiệu chỉ nhập một lần; bảng sau lấy lại kết quả của bảng trước (ví dụ dấu hiệu nguy hiểm toàn thân dùng cho ho, sốt, sởi).
+
+**Chỗ máy làm đúng theo chữ bản in, cần bác sĩ xem:**
+
+| Bảng | Điểm cần xem |
+|---|---|
+| Ho hoặc khó thở | Ô VIÊM PHỔI NẶNG trong bản in bỏ dở sau chữ "hoặc" (PHO-04). Rút lõm lồng ngực chưa đưa vào quy tắc; trang có ghi chú ở mọi kết quả của bảng này. |
+| Mất nước | Một dấu hiệu ở ô nặng và một dấu hiệu ở ô có mất nước: không ô nào đủ hai dấu hiệu, máy báo KHÔNG MẤT NƯỚC theo đúng chữ bản in. |
+| Sốt, nguy cơ sốt rét | Có nguy cơ, xét nghiệm âm tính hoặc chưa có, có chảy nước mũi, không có nguyên nhân gây sốt khác: bản in không có ô, máy báo "không khớp ô nào". |
+| Sốt xuất huyết | Phác đồ không nêu tiêu chí "có nguy cơ sốt xuất huyết"; người dùng tự chọn Có/Không. Mạch đúng 120 hoặc 160 chưa tính là mạch nhanh vì bản in ghi dấu ">". |
+| Suy dinh dưỡng | MUAC đúng 125 mm thuộc cả hai ô của bản in; máy báo ô không suy dinh dưỡng kèm cảnh báo. Chỉ số cân nặng/chiều cao do người dùng tra biểu đồ rồi chọn, máy không tự tính. Ô "có phân loại bệnh nặng" do người dùng tự chọn. |
+| Tay chân miệng | Dấu hiệu nặng chỉ xét khi có phỏng nước hoặc loét miệng, theo đúng thứ tự của PTM-01. |
+
 ## Chưa làm
 
-- **Đánh giá ca** (nhập dấu hiệu, máy gợi ý phân loại): chưa có. Làm ở giai đoạn 2 (trẻ 2 tháng–5 tuổi) và 3 (trẻ 0–2 tháng).
+- **Đánh giá ca cho trẻ 0–2 tháng** (giai đoạn 3): chưa có.

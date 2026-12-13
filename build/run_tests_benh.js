@@ -25,7 +25,7 @@ for (const [ma, P] of Object.entries(w.__BENH || {})) {
       continue;
     }
     const dg = (P.danh_gia || []).find(x => x.ma === tc.danh_gia), m = tc.mong_doi, sai = [];
-    const o = !dg ? null : dg.kieu === 'chon' ? w.ClinicalAssess.chon(P, dg, {tuoi: tc.tuoi, chon: tc.chon}) : w.ClinicalAssess.evaluate(P, dg, {tuoi: tc.tuoi, v: tc.v});
+    const o = !dg ? null : dg.kieu === 'chon' ? w.ClinicalAssess.chon(P, dg, {tuoi: tc.tuoi, chon: tc.chon}) : w.ClinicalAssess.evaluate(P, dg, {tuoi: tc.tuoi !== undefined ? tc.tuoi : tc.tuoi_thang !== undefined ? tc.tuoi_thang / 12 : undefined, v: tc.v});
     if (!o) sai.push('không có đánh giá ' + tc.danh_gia);
     else {
       if (o.ket !== m.ket) sai.push(`ket: ${o.ket}, mong đợi ${m.ket}`);

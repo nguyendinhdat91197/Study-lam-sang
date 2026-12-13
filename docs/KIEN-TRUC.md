@@ -9,7 +9,7 @@ Tài liệu này ghi phương án kiến trúc, mô hình dữ liệu và lộ t
 | Evidence (nguồn bằng chứng) | `benh/<bệnh>/` mục `_nguon`; Dengue: `benh/dengue/nguon/Guidelines.json`, `nguon.json` | Có |
 | Knowledge Base (thẻ, bảng) | Dengue: `benh/dengue/nguon/*.json`. Bệnh khác: `benh/<thư mục>/the.json` | Có, cùng khuôn thẻ |
 | Thư viện dùng chung | `thu-vien/*.json`, chỉ mục `thu-vien/chi_muc.json` | Có (giai đoạn B) |
-| Rule Engine | `engine/rule.js` (lõi ba trạng thái, dùng chung), `engine/danh_gia.js` (đánh giá theo bậc cho mọi bệnh có `danh_gia.json`), `engine/dengue.js` (phân độ Dengue) | Có, dùng chung cho Dengue và Hen |
+| Rule Engine | `engine/rule.js` (lõi ba trạng thái, dùng chung), `engine/danh_gia.js` (đánh giá theo bậc cho mọi bệnh có `danh_gia.json`), `engine/dengue.js` (phân độ Dengue) | Có, dùng chung cho Dengue, Hen và IMCI |
 | Drug / Safety Engine | `engine/lieu.js`: phép tính liều dùng chung (theo cân nặng có trần, bảng theo khoảng cân nặng, công thức). Mục liều khai báo ở `benh/<bệnh>/lieu.json`, bốn kiểu: `theo_can` (nhân theo kg), `co_dinh`, `the` (chỉ hiện chữ thẻ), `bang` (tra bảng in theo khoảng cân nặng hoặc tuổi tính bằng tháng; không nội suy, không ngoại suy; lệch giữa cân nặng và tuổi thì báo, không tự chọn). Bệnh nhi khai báo `cau_hinh.tuoi_thang` để ô tuổi nhập theo tháng; Dengue dùng các bảng `thuoc`, `dich_uong`, `cong_thuc` sẵn có | Có, dùng chung. Dịch truyền theo tình huống và cân nặng hiệu chỉnh của Dengue vẫn hiển thị riêng |
 | Patient State | `engine/ca.js`: hồ sơ ca dùng chung cho mọi tab và mọi bệnh; giữ trong phiên của tab trình duyệt (sessionStorage), đóng tab hoặc bấm Ca mới là mất; không có trường định danh; ba trạng thái Có / Không / Chưa khai thác | Có, dùng chung |
 | Learning Engine | Kiểm tra, Ôn tập, Mô phỏng ca | Có, dùng chung |
@@ -86,6 +86,8 @@ Một lệnh dựng duy nhất: `sh build/dung.sh`.
 | E. Skill `/them-benh` v2 | Quy trình 12 bước đầy đủ, báo cáo độ phủ và nghiệm thu | Một phần (đã có module và thư viện) |
 
 ## 6. Rủi ro đã biết
+
+- **Mở rộng bộ máy quy tắc cho IMCI.** Dòng quy tắc có thêm `phu_dinh` (phủ định; chưa khai thác vẫn là chưa biết) và mốc tuổi `thang_tu`/`thang_duoi`/`thang_den` (chưa nhập tuổi thì chưa kết luận). Bảng đánh giá có thêm `tuoi_thang` (giới hạn tuổi của bảng) và `mo_khi` (chỉ mở khi có triệu chứng chính). `build/kiem_tra_benh.py` bắt mốc tuổi phải có trong chữ thẻ nguồn. Các điểm bản in IMCI chưa rõ: xem `benh/imci-byt-2024/README.md`.
 
 - **Chưa có thẩm định chuyên môn.** Module, liên kết thư viện và mọi chữ thẻ đều do người soạn làm. Chốt chặn: nhãn "chưa thẩm định" trên trang, tab Duyệt thẻ, dấu vân tay chữ thẻ.
 - **Gán module là phán đoán sắp xếp.** Một thẻ có thể thuộc hai module (vd dấu hiệu sốc vừa là khám, vừa là sàng lọc nguy hiểm); hiện mỗi thẻ một module chính.

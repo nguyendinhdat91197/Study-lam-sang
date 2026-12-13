@@ -92,7 +92,15 @@
     "PKL-19",
     "TV-04",
     "PTV-08",
-    "PTV-09"
+    "PTV-09",
+    "S-SOT",
+    "S-NGUYCOSR",
+    "S-KSTDUONG",
+    "S-KSTCHUA",
+    "S-NNKHAC",
+    "X-NGUYCO",
+    "X-SOTCAO",
+    "M-SOTCAO"
    ]
   }
  },
@@ -121,7 +129,9 @@
     "PSO-25",
     "PSO-29",
     "PKL-11",
-    "PTV-09"
+    "PTV-09",
+    "N-NON",
+    "X-NONMAU"
    ]
   }
  },
@@ -190,7 +200,10 @@
     "PKL-11",
     "PKL-12",
     "PTV-08",
-    "PTV-09"
+    "PTV-09",
+    "X-NGUYCO",
+    "X-MAUMUI",
+    "X-XHDA"
    ]
   }
  },
@@ -221,7 +234,10 @@
     "SO-13",
     "PSO-25",
     "PSO-29",
-    "PKL-11"
+    "PKL-11",
+    "N-LIBI",
+    "T-VATVA",
+    "X-LIBI"
    ]
   }
  },
@@ -261,7 +277,8 @@
     "PTH-23",
     "PKL-05",
     "TV-04",
-    "PTV-09"
+    "PTV-09",
+    "T-UONGKEM"
    ]
   }
  },
@@ -308,7 +325,9 @@
     "PKL-04",
     "PKL-14",
     "PKL-19",
-    "PTV-09"
+    "PTV-09",
+    "H-HO",
+    "M-KHOTHO"
    ]
   }
  },
@@ -353,7 +372,9 @@
     "PSO-21",
     "PTH-16",
     "PKL-04",
-    "PTV-09"
+    "PTV-09",
+    "H-HO",
+    "S-HO"
    ]
   }
  },
@@ -645,7 +666,8 @@
     "PHO-01",
     "PHO-03",
     "PKL-05",
-    "PKL-14"
+    "PKL-14",
+    "H-NHIPTHO"
    ]
   }
  },

@@ -342,8 +342,8 @@
   }
  },
  "imci": {
-  "tong": 82,
-  "dat": 82,
+  "tong": 181,
+  "dat": 181,
   "ca": {
    "TC-IMCI-LIEU-01": {
     "loai": "Điển hình",
@@ -918,6 +918,699 @@
     "status": "Đạt",
     "detail": "",
     "ket_qua": "Trẻ 0–2 tháng: bang_lech"
+   },
+   "TC-IMCI-NH-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Trẻ đang co giật",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "BỆNH RẤT NẶNG"
+   },
+   "TC-IMCI-NH-02": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Mới nhập một ô Có (li bì), các ô khác chưa hỏi: báo ngay, không chờ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "BỆNH RẤT NẶNG"
+   },
+   "TC-IMCI-NH-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Cả 5 ô Không",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không có dấu hiệu nguy hiểm toàn thân nào trong 5 ô đã nhập"
+   },
+   "TC-IMCI-NH-04": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "4 ô Không, 1 ô chưa hỏi: không kết luận là không có",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-IMCI-NH-05": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-IMCI-NH-06": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 1 tháng tuổi: bảng của trẻ 2 tháng–5 tuổi không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-HO-01": {
+    "loai": "Điển hình",
+    "mo_ta": "3 tuổi, ho, nhịp thở 46: thở nhanh (≥ 40)",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "VIÊM PHỔI"
+   },
+   "TC-IMCI-HO-02": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "8 tháng, nhịp thở đúng 50: thở nhanh",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "VIÊM PHỔI"
+   },
+   "TC-IMCI-HO-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "8 tháng, nhịp thở 49: không thở nhanh",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG VIÊM PHỔI: HO HOẶC CẢM LẠNH"
+   },
+   "TC-IMCI-HO-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 12 tháng, nhịp thở 45: ngưỡng 40 áp dụng, thở nhanh",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "VIÊM PHỔI"
+   },
+   "TC-IMCI-HO-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "11 tháng, nhịp thở 45: ngưỡng 50 áp dụng, không thở nhanh",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG VIÊM PHỔI: HO HOẶC CẢM LẠNH"
+   },
+   "TC-IMCI-HO-06": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Thở rít khi nằm yên",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "VIÊM PHỔI NẶNG HOẶC BỆNH RẤT NẶNG"
+   },
+   "TC-IMCI-HO-07": {
+    "loai": "Đồng mắc",
+    "mo_ta": "Ho kèm dấu hiệu nguy hiểm toàn thân (nôn tất cả mọi thứ)",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "VIÊM PHỔI NẶNG HOẶC BỆNH RẤT NẶNG"
+   },
+   "TC-IMCI-HO-08": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa đếm nhịp thở: không xếp vào ô xanh",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-IMCI-HO-09": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Có nhịp thở 45 nhưng chưa nhập tuổi: ngưỡng phụ thuộc tuổi nên chưa kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-IMCI-HO-10": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Thở nhanh nhưng chưa hỏi đủ dấu hiệu nguy hiểm: báo VIÊM PHỔI kèm cảnh báo chưa loại trừ mức nặng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "VIÊM PHỔI"
+   },
+   "TC-IMCI-HO-11": {
+    "loai": "Không điển hình",
+    "mo_ta": "Trẻ không ho, không khó thở: không phân loại",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ không ho, không khó thở: không phân loại"
+   },
+   "TC-IMCI-HO-12": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa hỏi trẻ có ho không: chưa mở bảng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ thông tin để biết có dùng bảng này không"
+   },
+   "TC-IMCI-HO-13": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-IMCI-HO-14": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 1 tháng tuổi: bảng của trẻ 2 tháng–5 tuổi không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-MN-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Vật vã và khát: có mất nước",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ MẤT NƯỚC"
+   },
+   "TC-IMCI-MN-02": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Li bì và nếp véo da mất rất chậm: mất nước nặng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "MẤT NƯỚC NẶNG"
+   },
+   "TC-IMCI-MN-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Chỉ 1 dấu hiệu (mắt trũng): chưa đủ hai dấu hiệu",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG MẤT NƯỚC"
+   },
+   "TC-IMCI-MN-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Mắt trũng và uống kém: đủ hai dấu hiệu của ô mất nước nặng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "MẤT NƯỚC NẶNG"
+   },
+   "TC-IMCI-MN-05": {
+    "loai": "Không điển hình",
+    "mo_ta": "Một dấu hiệu của ô nặng (uống kém) và một dấu hiệu của ô có mất nước (khát): không ô nào đủ hai dấu hiệu theo bản in",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG MẤT NƯỚC"
+   },
+   "TC-IMCI-MN-06": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Mắt trũng, chưa véo da và chưa cho uống: chưa kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-IMCI-MN-07": {
+    "loai": "Không điển hình",
+    "mo_ta": "Trẻ không tiêu chảy",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ không tiêu chảy: không phân loại"
+   },
+   "TC-IMCI-MN-08": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-IMCI-MN-09": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 1 tháng tuổi: bảng của trẻ 2 tháng–5 tuổi không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-KD-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Tiêu chảy 20 ngày, không mất nước",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "TIÊU CHẢY KÉO DÀI"
+   },
+   "TC-IMCI-KD-02": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 14 ngày, có mất nước: kéo dài nặng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "TIÊU CHẢY KÉO DÀI NẶNG"
+   },
+   "TC-IMCI-KD-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "13 ngày: chưa phải tiêu chảy kéo dài",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tiêu chảy dưới 14 ngày hoặc không tiêu chảy: không phân loại tiêu chảy kéo dài"
+   },
+   "TC-IMCI-KD-04": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa hỏi số ngày",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ thông tin để biết có dùng bảng này không"
+   },
+   "TC-IMCI-KD-05": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-IMCI-KD-06": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 1 tháng tuổi: bảng của trẻ 2 tháng–5 tuổi không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-LY-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Có máu trong phân",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "LỴ"
+   },
+   "TC-IMCI-LY-02": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Không có máu trong phân",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không có máu trong phân: không phân loại LỴ"
+   },
+   "TC-IMCI-LY-03": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa hỏi máu trong phân",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-IMCI-LY-04": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-IMCI-LY-05": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 1 tháng tuổi: bảng của trẻ 2 tháng–5 tuổi không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-SO-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Có nguy cơ sốt rét, xét nghiệm dương tính",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SỐT RÉT"
+   },
+   "TC-IMCI-SO-02": {
+    "loai": "Điển hình",
+    "mo_ta": "Không có nguy cơ sốt rét, không dấu hiệu nguy hiểm, không cổ cứng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SỐT - KHÔNG CÓ NGUY CƠ SỐT RÉT"
+   },
+   "TC-IMCI-SO-03": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Có nguy cơ sốt rét và cổ cứng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "BỆNH RẤT NẶNG CÓ SỐT HOẶC SỐT RÉT NẶNG"
+   },
+   "TC-IMCI-SO-04": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Không nguy cơ sốt rét, có dấu hiệu nguy hiểm toàn thân",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "BỆNH RẤT NẶNG CÓ SỐT"
+   },
+   "TC-IMCI-SO-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Có nguy cơ, chưa có kết quả xét nghiệm, không chảy mũi, không nguyên nhân khác: giống sốt rét",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SỐT - GIỐNG SỐT RÉT"
+   },
+   "TC-IMCI-SO-06": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Có nguy cơ, xét nghiệm âm tính, có nguyên nhân gây sốt khác: không giống sốt rét",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SỐT - KHÔNG GIỐNG SỐT RÉT"
+   },
+   "TC-IMCI-SO-07": {
+    "loai": "Không điển hình",
+    "mo_ta": "Có nguy cơ, âm tính, có chảy mũi, không ghi nhận nguyên nhân khác: bảng in không có ô",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không khớp ô nào của bảng in"
+   },
+   "TC-IMCI-SO-08": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Có sốt nhưng chưa xác định nguy cơ sốt rét",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-IMCI-SO-09": {
+    "loai": "Không điển hình",
+    "mo_ta": "Trẻ không sốt",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ không sốt: không phân loại"
+   },
+   "TC-IMCI-SO-10": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-IMCI-SO-11": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 1 tháng tuổi: bảng của trẻ 2 tháng–5 tuổi không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-SI-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Sốt, ban toàn thân và ho, không biến chứng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ KHẢ NĂNG ĐANG MẮC SỞI"
+   },
+   "TC-IMCI-SI-02": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Mờ giác mạc",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SỞI BIẾN CHỨNG NẶNG"
+   },
+   "TC-IMCI-SI-03": {
+    "loai": "Đồng mắc",
+    "mo_ta": "Có mủ ở mắt",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SỞI BIẾN CHỨNG MẮT VÀ/HOẶC MIỆNG"
+   },
+   "TC-IMCI-SI-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Ban toàn thân nhưng không ho, không chảy mũi, không mắt đỏ, không sởi 3 tháng: không mở bảng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ không sốt, hoặc không có dấu hiệu có khả năng mắc sởi và không mắc sởi trong 3 tháng gần đây: không phân loại sởi"
+   },
+   "TC-IMCI-SI-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Không ban, đã mắc sởi trong 3 tháng, không biến chứng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐÃ MẮC SỞI"
+   },
+   "TC-IMCI-SI-06": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Sốt, chưa khám ban",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ thông tin để biết có dùng bảng này không"
+   },
+   "TC-IMCI-SI-07": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-IMCI-SI-08": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 1 tháng tuổi: bảng của trẻ 2 tháng–5 tuổi không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-SX-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Sốt cao liên tục dưới 7 ngày, không nguyên nhân khác",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SỐT - CÓ KHẢ NĂNG SỐT XUẤT HUYẾT DENGUE"
+   },
+   "TC-IMCI-SX-02": {
+    "loai": "Cấp cứu",
+    "mo_ta": "3 tuổi, chân tay nhớp lạnh, mạch 130 và yếu",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "BỆNH RẤT NẶNG CÓ SỐC HOẶC HỘI CHỨNG SỐC SỐT XUẤT HUYẾT DENGUE"
+   },
+   "TC-IMCI-SX-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "3 tuổi, nhớp lạnh, mạch yếu, mạch đúng 120: bản in ghi “> 120” nên chưa là mạch nhanh",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SỐT - CÓ KHẢ NĂNG SỐT XUẤT HUYẾT DENGUE"
+   },
+   "TC-IMCI-SX-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "8 tháng, nhớp lạnh, mạch yếu, mạch 150: ngưỡng của trẻ dưới 1 tuổi là > 160",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SỐT - CÓ KHẢ NĂNG SỐT XUẤT HUYẾT DENGUE"
+   },
+   "TC-IMCI-SX-05": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Chảy máu mũi",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ KHẢ NĂNG SỐT XUẤT HUYẾT DENGUE NẶNG"
+   },
+   "TC-IMCI-SX-06": {
+    "loai": "Không điển hình",
+    "mo_ta": "Có nguyên nhân gây sốt khác, không dấu hiệu nặng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SỐT - KHÔNG GIỐNG SỐT XUẤT HUYẾT DENGUE"
+   },
+   "TC-IMCI-SX-07": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Nhớp lạnh, mạch yếu, chưa đếm mạch",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SỐT - CÓ KHẢ NĂNG SỐT XUẤT HUYẾT DENGUE"
+   },
+   "TC-IMCI-SX-08": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-IMCI-SX-09": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 1 tháng tuổi: bảng của trẻ 2 tháng–5 tuổi không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-TA-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Đau tai",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "VIÊM TAI CẤP"
+   },
+   "TC-IMCI-TA-02": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Sưng đau sau tai",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "VIÊM XƯƠNG CHŨM"
+   },
+   "TC-IMCI-TA-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Chảy tai đúng 14 ngày: mạn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "VIÊM TAI MẠN"
+   },
+   "TC-IMCI-TA-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Chảy tai 13 ngày: cấp",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "VIÊM TAI CẤP"
+   },
+   "TC-IMCI-TA-05": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chảy tai, chưa hỏi số ngày",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-IMCI-TA-06": {
+    "loai": "Không điển hình",
+    "mo_ta": "Có vấn đề về tai nhưng không đau, không chảy",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG VIÊM TAI"
+   },
+   "TC-IMCI-TA-07": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-IMCI-TA-08": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 1 tháng tuổi: bảng của trẻ 2 tháng–5 tuổi không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-TM-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Phỏng nước lòng bàn tay, không dấu hiệu nặng: độ 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "BỆNH TAY CHÂN MIỆNG ĐỘ 1"
+   },
+   "TC-IMCI-TM-02": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Loét miệng và run giật cơ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "BỆNH TAY CHÂN MIỆNG NẶNG (ĐỘ 2, ĐỘ 3, ĐỘ 4)"
+   },
+   "TC-IMCI-TM-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Sốt cao liên tục nhưng không phỏng nước, không loét miệng: không phải tay chân miệng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CHƯA CÓ DẤU HIỆU BỆNH TAY CHÂN MIỆNG"
+   },
+   "TC-IMCI-TM-04": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Có phỏng nước, chưa khám dấu hiệu nặng: báo độ 1 kèm cảnh báo chưa loại trừ mức nặng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "BỆNH TAY CHÂN MIỆNG ĐỘ 1"
+   },
+   "TC-IMCI-TM-05": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-IMCI-TM-06": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 1 tháng tuổi: bảng của trẻ 2 tháng–5 tuổi không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-DD-01": {
+    "loai": "Điển hình",
+    "mo_ta": "MUAC 120 mm: suy dinh dưỡng cấp tính",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SUY DINH DƯỠNG CẤP TÍNH"
+   },
+   "TC-IMCI-DD-02": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Phù cả hai bàn chân",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SUY DINH DƯỠNG CẤP TÍNH NẶNG CÓ BIẾN CHỨNG"
+   },
+   "TC-IMCI-DD-03": {
+    "loai": "Đồng mắc",
+    "mo_ta": "MUAC 110 mm và có phân loại bệnh nặng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SUY DINH DƯỠNG CẤP TÍNH NẶNG CÓ BIẾN CHỨNG"
+   },
+   "TC-IMCI-DD-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "MUAC 114 mm, dùng được RUTF/HEBI, không biến chứng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SUY DINH DƯỠNG CẤP TÍNH NẶNG"
+   },
+   "TC-IMCI-DD-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "MUAC đúng 115 mm: suy dinh dưỡng cấp tính",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "SUY DINH DƯỠNG CẤP TÍNH"
+   },
+   "TC-IMCI-DD-06": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "MUAC 126 mm: không suy dinh dưỡng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG SUY DINH DƯỠNG CẤP TÍNH"
+   },
+   "TC-IMCI-DD-07": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "MUAC đúng 125 mm: bản in xếp vào cả hai ô; báo ô không suy dinh dưỡng kèm cảnh báo chưa loại trừ ô suy dinh dưỡng cấp tính",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG SUY DINH DƯỠNG CẤP TÍNH"
+   },
+   "TC-IMCI-DD-08": {
+    "loai": "Không điển hình",
+    "mo_ta": "4 tháng tuổi, MUAC 110 mm: MUAC không dùng cho trẻ dưới 6 tháng; chỉ số ≥ -2SD",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG SUY DINH DƯỠNG CẤP TÍNH"
+   },
+   "TC-IMCI-DD-09": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa đo gì",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-IMCI-DD-10": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-IMCI-DD-11": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 1 tháng tuổi: bảng của trẻ 2 tháng–5 tuổi không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
+   },
+   "TC-IMCI-MA-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Lòng bàn tay nhợt",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "THIẾU MÁU"
+   },
+   "TC-IMCI-MA-02": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Lòng bàn tay rất nhợt",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "THIẾU MÁU NẶNG"
+   },
+   "TC-IMCI-MA-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Không rất nhợt và không nhợt",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "KHÔNG THIẾU MÁU"
+   },
+   "TC-IMCI-MA-04": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa khám lòng bàn tay",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-IMCI-MA-05": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ngoài phạm vi tài liệu"
+   },
+   "TC-IMCI-MA-06": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 1 tháng tuổi: bảng của trẻ 2 tháng–5 tuổi không dùng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
    }
   }
  }

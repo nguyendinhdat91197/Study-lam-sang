@@ -5,6 +5,8 @@
 // - Kết luận mức nhẹ hơn khi mức nặng hơn còn thiếu dữ liệu thì kèm cảnh báo "chưa loại trừ" và danh sách ô còn thiếu.
 // - Không mức nào Có mà còn ô thiếu thì trả "Chưa đủ dữ liệu", không suy ra Không.
 // - Tuổi ngoài phạm vi tài liệu (cau_hinh.pham_vi_tuoi) thì không kết luận.
+// - Bảng có mốc tuổi riêng (tuoi_thang) không dùng cho trẻ ngoài mốc. Bảng có điều kiện mở (mo_khi, ví dụ "trẻ có ho hoặc khó thở"):
+//   chưa hỏi thì chưa phân loại, trả lời Không thì báo không áp dụng; không bao giờ tự xếp trẻ vào mức nhẹ nhất khi chưa hỏi triệu chứng.
 window.ClinicalAssess = (() => {
   const {make, uniq} = window.ClinicalRules;
   const TT = 'Kết quả theo quy tắc trong gói dữ liệu, chưa được thẩm định chuyên môn. Không thay đánh giá của bác sĩ.';
@@ -39,7 +41,14 @@ window.ClinicalAssess = (() => {
       out.ket = 'ngoai_pham_vi'; out.muc = 'Ngoài phạm vi tài liệu'; out.ghi_chu.push(pv.thong_bao); return out;
     }
     if (pv && A === null) out.ghi_chu.push('Chưa nhập tuổi. ' + pv.thong_bao);
-    const E = make(S, pack.quy_tac || [], {...(inp.v || {})});
+    const thang = A === null ? null : Math.round(A * 1200) / 100, tt = dg.tuoi_thang;
+    if (tt && thang !== null && ((tt.tu != null && thang < tt.tu) || (tt.duoi != null && thang >= tt.duoi))) { out.ket = 'ngoai_nhom'; out.muc = 'Bảng này không dùng cho tuổi đã nhập'; out.ghi_chu.push(tt.thong_bao); return out; }
+    const E = make(S, pack.quy_tac || [], {...(inp.v || {})}, {thang});
+    if (dg.mo_khi) {
+      const g = E.rule(dg.mo_khi);
+      if (g.value === false) { out.ket = 'khong_ap_dung'; out.muc = dg.khi_dong || 'Không có triệu chứng này: không phân loại'; return out; }
+      if (g.value === null) { out.ket = 'chua_hoi'; out.muc = 'Chưa đủ thông tin để biết có dùng bảng này không'; out.can_kham = uniq(E.missing(g)); return out; }
+    }
     const L = dg.muc.map(m => ({m, r: E.rule(m.rule_id)}));
     const i = L.findIndex(x => x.r.value === true);
     if (i >= 0) {

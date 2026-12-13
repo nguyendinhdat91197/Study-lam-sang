@@ -1,0 +1,1027 @@
+[
+ {
+  "ma": "NH",
+  "ten": "1. Dấu hiệu nguy hiểm toàn thân",
+  "mo_ta": "Kiểm tra ở mọi trẻ bệnh từ 2 tháng đến 5 tuổi (PNH-01). Có bất kỳ dấu hiệu nào là báo ngay, không chờ các ô khác.",
+  "the_nguon": "PNH-01; PNH-02",
+  "tuoi_thang": {
+   "tu": 2,
+   "thong_bao": "Bảng này của phần trẻ từ 2 tháng đến 5 tuổi [PĐ tr.2]. Trẻ dưới 2 tháng dùng phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26]."
+  },
+  "nhom_nhap": [
+   {
+    "ten": "Hỏi và nhìn (PNH-01)",
+    "dau_hieu": [
+     "N-UONG",
+     "N-NON",
+     "N-COGIAT",
+     "N-LIBI",
+     "N-DANGCOGIAT"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-NGUYHIEM",
+    "ten": "BỆNH RẤT NẶNG",
+    "the": "PNH-02",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị trước khi chuyển",
+      "the": [
+       "PTH-22",
+       "PTH-20"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "Không có dấu hiệu nguy hiểm toàn thân nào trong 5 ô đã nhập",
+   "ghi_chu": "Đây là kết luận loại trừ, không phải một phân loại của Phác đồ. Tiếp tục hỏi các triệu chứng chính.",
+   "xem_tiep": [
+    "PNH-03"
+   ]
+  }
+ },
+ {
+  "ma": "HO",
+  "ten": "2. Ho hoặc khó thở",
+  "mo_ta": "Dùng khi trẻ có ho hoặc khó thở (PHO-01). Dấu hiệu nguy hiểm toàn thân lấy từ bảng 1. Lưu ý: ô dấu hiệu VIÊM PHỔI NẶNG HOẶC BỆNH RẤT NẶNG trong bản in bị bỏ dở sau chữ “hoặc” (xem PHO-04). Dấu hiệu rút lõm lồng ngực CHƯA được đưa vào quy tắc. Nếu trẻ có rút lõm lồng ngực, bác sĩ tự đối chiếu Phác đồ.",
+  "the_nguon": "PHO-01; PHO-02; PHO-04; PHO-06; PHO-08",
+  "tuoi_thang": {
+   "tu": 2,
+   "thong_bao": "Bảng này của phần trẻ từ 2 tháng đến 5 tuổi [PĐ tr.2]. Trẻ dưới 2 tháng dùng phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26]."
+  },
+  "mo_khi": "R-HO",
+  "khi_dong": "Trẻ không ho, không khó thở: không phân loại",
+  "nhom_nhap": [
+   {
+    "ten": "Triệu chứng",
+    "dau_hieu": [
+     "H-HO"
+    ]
+   },
+   {
+    "ten": "Khám (PHO-01, PHO-02)",
+    "dau_hieu": [
+     "H-THORIT",
+     "H-NHIPTHO"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-VPNANG",
+    "ten": "VIÊM PHỔI NẶNG HOẶC BỆNH RẤT NẶNG",
+    "the": "PHO-04",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PHO-05"
+      ]
+     },
+     {
+      "ten": "Kháng sinh tiêm bắp trước khi chuyển",
+      "the": [
+       "PTH-20"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-THONHANH",
+    "ten": "VIÊM PHỔI",
+    "the": "PHO-06",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PHO-07"
+      ]
+     },
+     {
+      "ten": "Thuốc",
+      "the": [
+       "PTH-02",
+       "PTH-13"
+      ]
+     }
+    ],
+    "ghi_chu": "Lưu ý: ô dấu hiệu VIÊM PHỔI NẶNG HOẶC BỆNH RẤT NẶNG trong bản in bị bỏ dở sau chữ “hoặc” (xem PHO-04). Dấu hiệu rút lõm lồng ngực CHƯA được đưa vào quy tắc. Nếu trẻ có rút lõm lồng ngực, bác sĩ tự đối chiếu Phác đồ."
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "KHÔNG VIÊM PHỔI: HO HOẶC CẢM LẠNH",
+   "the": "PHO-08",
+   "xu_tri": [
+    {
+     "ten": "Điều trị theo phân loại",
+     "the": [
+      "PHO-09"
+     ]
+    }
+   ],
+   "ghi_chu": "Lưu ý: ô dấu hiệu VIÊM PHỔI NẶNG HOẶC BỆNH RẤT NẶNG trong bản in bị bỏ dở sau chữ “hoặc” (xem PHO-04). Dấu hiệu rút lõm lồng ngực CHƯA được đưa vào quy tắc. Nếu trẻ có rút lõm lồng ngực, bác sĩ tự đối chiếu Phác đồ."
+  }
+ },
+ {
+  "ma": "MN",
+  "ten": "3. Tiêu chảy: tình trạng mất nước",
+  "mo_ta": "Dùng khi trẻ bị tiêu chảy (PTC-01). Mỗi phân loại cần hai trong các dấu hiệu của ô đó. Dấu hiệu li bì hoặc khó đánh thức lấy từ bảng 1.",
+  "the_nguon": "PTC-01; PTC-02; PTC-04; PTC-06",
+  "tuoi_thang": {
+   "tu": 2,
+   "thong_bao": "Bảng này của phần trẻ từ 2 tháng đến 5 tuổi [PĐ tr.2]. Trẻ dưới 2 tháng dùng phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26]."
+  },
+  "mo_khi": "R-TC",
+  "khi_dong": "Trẻ không tiêu chảy: không phân loại",
+  "nhom_nhap": [
+   {
+    "ten": "Triệu chứng",
+    "dau_hieu": [
+     "T-TC"
+    ]
+   },
+   {
+    "ten": "Khám (PTC-01)",
+    "dau_hieu": [
+     "T-VATVA",
+     "T-MATTRUNG",
+     "T-UONGKEM",
+     "T-KHAT",
+     "T-NEPRATCHAM",
+     "T-NEPCHAM"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-MNNANG",
+    "ten": "MẤT NƯỚC NẶNG",
+    "the": "PTC-02",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PTC-03"
+      ]
+     },
+     {
+      "ten": "Phác đồ C",
+      "the": [
+       "PBD-07",
+       "PBD-08",
+       "PBD-09",
+       "PBD-10"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-COMN",
+    "ten": "CÓ MẤT NƯỚC",
+    "the": "PTC-04",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PTC-05"
+      ]
+     },
+     {
+      "ten": "Phác đồ B",
+      "the": [
+       "PBD-04",
+       "PBD-05"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "KHÔNG MẤT NƯỚC",
+   "the": "PTC-06",
+   "xu_tri": [
+    {
+     "ten": "Điều trị theo phân loại",
+     "the": [
+      "PTC-07"
+     ]
+    },
+    {
+     "ten": "Phác đồ A",
+     "the": [
+      "PBD-01",
+      "PBD-02",
+      "PBD-03"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "ma": "KD",
+  "ten": "4. Tiêu chảy 14 ngày hoặc hơn",
+  "mo_ta": "Dùng khi trẻ tiêu chảy 14 ngày hoặc hơn. Tình trạng mất nước lấy từ bảng 3.",
+  "the_nguon": "PTC-08; PTC-10",
+  "tuoi_thang": {
+   "tu": 2,
+   "thong_bao": "Bảng này của phần trẻ từ 2 tháng đến 5 tuổi [PĐ tr.2]. Trẻ dưới 2 tháng dùng phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26]."
+  },
+  "mo_khi": "R-TC14",
+  "khi_dong": "Tiêu chảy dưới 14 ngày hoặc không tiêu chảy: không phân loại tiêu chảy kéo dài",
+  "nhom_nhap": [
+   {
+    "ten": "Hỏi (PTC-01)",
+    "dau_hieu": [
+     "T-NGAY"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-KDNANG",
+    "ten": "TIÊU CHẢY KÉO DÀI NẶNG",
+    "the": "PTC-08",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PTC-09"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "TIÊU CHẢY KÉO DÀI",
+   "the": "PTC-10",
+   "xu_tri": [
+    {
+     "ten": "Điều trị theo phân loại",
+     "the": [
+      "PTC-11"
+     ]
+    },
+    {
+     "ten": "Nuôi dưỡng và thuốc",
+     "the": [
+      "PTV-07",
+      "PTH-09"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "ma": "LY",
+  "ten": "5. Tiêu chảy: máu trong phân",
+  "mo_ta": "Dùng khi trẻ bị tiêu chảy (PTC-01).",
+  "the_nguon": "PTC-12",
+  "tuoi_thang": {
+   "tu": 2,
+   "thong_bao": "Bảng này của phần trẻ từ 2 tháng đến 5 tuổi [PĐ tr.2]. Trẻ dưới 2 tháng dùng phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26]."
+  },
+  "mo_khi": "R-TC",
+  "khi_dong": "Trẻ không tiêu chảy: không phân loại",
+  "nhom_nhap": [
+   {
+    "ten": "Hỏi (PTC-01)",
+    "dau_hieu": [
+     "T-MAU"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-LY",
+    "ten": "LỴ",
+    "the": "PTC-12",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PTC-13"
+      ]
+     },
+     {
+      "ten": "Thuốc",
+      "the": [
+       "PTH-03"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "Không có máu trong phân: không phân loại LỴ",
+   "ghi_chu": "Đây là kết luận loại trừ, không phải một phân loại của Phác đồ."
+  }
+ },
+ {
+  "ma": "SO",
+  "ten": "6. Sốt: phân loại theo nguy cơ sốt rét",
+  "mo_ta": "Dùng khi trẻ bị sốt (PSO-01). Dấu hiệu nguy hiểm toàn thân lấy từ bảng 1.",
+  "the_nguon": "PSO-01; PSO-04; PSO-06; PSO-08; PSO-10; PSO-12; PSO-14",
+  "tuoi_thang": {
+   "tu": 2,
+   "thong_bao": "Bảng này của phần trẻ từ 2 tháng đến 5 tuổi [PĐ tr.2]. Trẻ dưới 2 tháng dùng phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26]."
+  },
+  "mo_khi": "R-SOT",
+  "khi_dong": "Trẻ không sốt: không phân loại",
+  "nhom_nhap": [
+   {
+    "ten": "Triệu chứng và nguy cơ (PSO-01)",
+    "dau_hieu": [
+     "S-SOT",
+     "S-NGUYCOSR"
+    ]
+   },
+   {
+    "ten": "Khám và xét nghiệm",
+    "dau_hieu": [
+     "S-COCUNG",
+     "S-KSTDUONG",
+     "S-KSTCHUA",
+     "S-CHAYMUI",
+     "S-NNKHAC"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-SR-DO",
+    "ten": "BỆNH RẤT NẶNG CÓ SỐT HOẶC SỐT RÉT NẶNG",
+    "the": "PSO-04",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSO-05"
+      ]
+     },
+     {
+      "ten": "Trước khi chuyển",
+      "the": [
+       "PTH-23",
+       "PTH-24",
+       "PTH-20",
+       "PTH-22"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-SK-DO",
+    "ten": "BỆNH RẤT NẶNG CÓ SỐT",
+    "the": "PSO-12",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSO-13"
+      ]
+     },
+     {
+      "ten": "Trước khi chuyển",
+      "the": [
+       "PTH-20",
+       "PTH-22"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-SR",
+    "ten": "SỐT RÉT",
+    "the": "PSO-06",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSO-07"
+      ]
+     },
+     {
+      "ten": "Thuốc sốt rét",
+      "the": [
+       "PTH-05",
+       "PTH-06",
+       "PTH-07",
+       "PTH-08"
+      ]
+     },
+     {
+      "ten": "Hạ sốt",
+      "the": [
+       "PTH-21"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-SR-GIONG",
+    "ten": "SỐT - GIỐNG SỐT RÉT",
+    "the": "PSO-08",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSO-09"
+      ]
+     },
+     {
+      "ten": "Thuốc sốt rét",
+      "the": [
+       "PTH-05",
+       "PTH-06",
+       "PTH-07",
+       "PTH-08"
+      ]
+     },
+     {
+      "ten": "Hạ sốt",
+      "the": [
+       "PTH-21"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-SR-KGIONG",
+    "ten": "SỐT - KHÔNG GIỐNG SỐT RÉT",
+    "the": "PSO-10",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSO-11"
+      ]
+     },
+     {
+      "ten": "Hạ sốt",
+      "the": [
+       "PTH-21"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-SK",
+    "ten": "SỐT - KHÔNG CÓ NGUY CƠ SỐT RÉT",
+    "the": "PSO-14",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSO-15"
+      ]
+     },
+     {
+      "ten": "Hạ sốt",
+      "the": [
+       "PTH-21"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "Không khớp ô nào của bảng in",
+   "ghi_chu": "Ví dụ: trẻ có nguy cơ sốt rét, xét nghiệm âm tính hoặc chưa có, có chảy nước mũi nhưng không ghi nhận nguyên nhân gây sốt khác. Bảng in không có ô cho trường hợp này; bác sĩ quyết định.",
+   "xem_tiep": [
+    "PSO-08",
+    "PSO-10"
+   ]
+  }
+ },
+ {
+  "ma": "SI",
+  "ten": "7. Sốt: sởi",
+  "mo_ta": "Dùng khi trẻ sốt và có khả năng đang mắc sởi (ban toàn thân và một trong các dấu hiệu ho, chảy mũi, mắt đỏ) hoặc đã mắc sởi trong vòng 3 tháng gần đây. Ô sốt và chảy nước mũi nằm ở bảng 6.",
+  "the_nguon": "PSO-16; PSO-17; PSO-19; PSO-21; PSO-23",
+  "tuoi_thang": {
+   "tu": 2,
+   "thong_bao": "Bảng này của phần trẻ từ 2 tháng đến 5 tuổi [PĐ tr.2]. Trẻ dưới 2 tháng dùng phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26]."
+  },
+  "mo_khi": "R-SOI-MO",
+  "khi_dong": "Trẻ không sốt, hoặc không có dấu hiệu có khả năng mắc sởi và không mắc sởi trong 3 tháng gần đây: không phân loại sởi",
+  "nhom_nhap": [
+   {
+    "ten": "Dấu hiệu có khả năng mắc sởi (PSO-01)",
+    "dau_hieu": [
+     "S-BAN",
+     "S-HO",
+     "S-MATDO",
+     "S-SOI3T"
+    ]
+   },
+   {
+    "ten": "Biến chứng (PSO-16)",
+    "dau_hieu": [
+     "S-MOGM",
+     "S-LOETSAU",
+     "S-MUMAT",
+     "S-LOET"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-SOINANG",
+    "ten": "SỞI BIẾN CHỨNG NẶNG",
+    "the": "PSO-17",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSO-18"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-SOIMM",
+    "ten": "SỞI BIẾN CHỨNG MẮT VÀ/HOẶC MIỆNG",
+    "the": "PSO-19",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSO-20"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-KNSOI",
+    "ten": "CÓ KHẢ NĂNG ĐANG MẮC SỞI",
+    "the": "PSO-21",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSO-22"
+      ]
+     },
+     {
+      "ten": "Thuốc",
+      "the": [
+       "PTH-09"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-SOI3",
+    "ten": "ĐÃ MẮC SỞI",
+    "the": "PSO-23",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSO-24"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "Không khớp ô nào của bảng in"
+  }
+ },
+ {
+  "ma": "SX",
+  "ten": "8. Sốt: sốt xuất huyết Dengue",
+  "mo_ta": "Dùng khi trẻ sốt có nguy cơ sốt xuất huyết (PSO-25). Ô sốt và ô nguyên nhân gây sốt khác nằm ở bảng 6.",
+  "the_nguon": "PSO-25; PSO-26; PSO-27; PSO-29; PSO-31; PSO-33",
+  "tuoi_thang": {
+   "tu": 2,
+   "thong_bao": "Bảng này của phần trẻ từ 2 tháng đến 5 tuổi [PĐ tr.2]. Trẻ dưới 2 tháng dùng phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26]."
+  },
+  "mo_khi": "R-SXH-MO",
+  "khi_dong": "Trẻ không sốt hoặc không có nguy cơ sốt xuất huyết: không phân loại",
+  "nhom_nhap": [
+   {
+    "ten": "Nguy cơ",
+    "dau_hieu": [
+     "X-NGUYCO"
+    ]
+   },
+   {
+    "ten": "Hỏi và khám (PSO-25, PSO-26)",
+    "dau_hieu": [
+     "X-NHOPLANH",
+     "X-MACH",
+     "X-MACHYEU",
+     "X-LIBI",
+     "X-MAUMUI",
+     "X-NONMAU",
+     "X-XHDA",
+     "X-SOTCAO"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-SXHSOC",
+    "ten": "BỆNH RẤT NẶNG CÓ SỐC HOẶC HỘI CHỨNG SỐC SỐT XUẤT HUYẾT DENGUE",
+    "the": "PSO-27",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSO-28"
+      ]
+     },
+     {
+      "ten": "Bù dịch",
+      "the": [
+       "PBD-12"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-SXHNANG",
+    "ten": "CÓ KHẢ NĂNG SỐT XUẤT HUYẾT DENGUE NẶNG",
+    "the": "PSO-29",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSO-30"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-SXHKN",
+    "ten": "SỐT - CÓ KHẢ NĂNG SỐT XUẤT HUYẾT DENGUE",
+    "the": "PSO-31",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PSO-32"
+      ]
+     },
+     {
+      "ten": "Hạ sốt",
+      "the": [
+       "PTH-21"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "SỐT - KHÔNG GIỐNG SỐT XUẤT HUYẾT DENGUE",
+   "the": "PSO-33",
+   "xu_tri": [
+    {
+     "ten": "Điều trị theo phân loại",
+     "the": [
+      "PSO-34"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "ma": "TA",
+  "ten": "9. Vấn đề ở tai",
+  "mo_ta": "Dùng khi trẻ có vấn đề về tai (PTA-01).",
+  "the_nguon": "PTA-01; PTA-02; PTA-04; PTA-06; PTA-08",
+  "tuoi_thang": {
+   "tu": 2,
+   "thong_bao": "Bảng này của phần trẻ từ 2 tháng đến 5 tuổi [PĐ tr.2]. Trẻ dưới 2 tháng dùng phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26]."
+  },
+  "mo_khi": "R-TAI",
+  "khi_dong": "Trẻ không có vấn đề về tai: không phân loại",
+  "nhom_nhap": [
+   {
+    "ten": "Triệu chứng",
+    "dau_hieu": [
+     "A-TAI"
+    ]
+   },
+   {
+    "ten": "Hỏi và khám (PTA-01)",
+    "dau_hieu": [
+     "A-SUNG",
+     "A-DAU",
+     "A-CHAY",
+     "A-NGAY"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-XC",
+    "ten": "VIÊM XƯƠNG CHŨM",
+    "the": "PTA-02",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PTA-03"
+      ]
+     },
+     {
+      "ten": "Trước khi chuyển",
+      "the": [
+       "PTH-20",
+       "PTH-21"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-TAICAP",
+    "ten": "VIÊM TAI CẤP",
+    "the": "PTA-04",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PTA-05"
+      ]
+     },
+     {
+      "ten": "Thuốc",
+      "the": [
+       "PTH-02",
+       "PTH-21"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-TAIMAN",
+    "ten": "VIÊM TAI MẠN",
+    "the": "PTA-06",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PTA-07"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "KHÔNG VIÊM TAI",
+   "the": "PTA-08",
+   "xu_tri": [
+    {
+     "ten": "Điều trị theo phân loại",
+     "the": [
+      "PTA-09"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "ma": "TM",
+  "ten": "10. Bệnh tay chân miệng",
+  "mo_ta": "Kiểm tra ở mọi trẻ (PTM-01). Nếu có phỏng nước hoặc loét miệng thì khám tiếp các dấu hiệu nặng.",
+  "the_nguon": "PTM-01; PTM-02; PTM-04; PTM-06",
+  "tuoi_thang": {
+   "tu": 2,
+   "thong_bao": "Bảng này của phần trẻ từ 2 tháng đến 5 tuổi [PĐ tr.2]. Trẻ dưới 2 tháng dùng phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26]."
+  },
+  "nhom_nhap": [
+   {
+    "ten": "Dấu hiệu có khả năng mắc bệnh (PTM-01)",
+    "dau_hieu": [
+     "M-PHONG",
+     "M-LOET"
+    ]
+   },
+   {
+    "ten": "Nếu có một trong hai dấu hiệu trên, khám (PTM-01)",
+    "dau_hieu": [
+     "M-SOTCAO",
+     "M-RUN",
+     "M-NGUGA",
+     "M-YEU",
+     "M-MACH",
+     "M-KHOTHO",
+     "M-COGIAT"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-TCM-NANG",
+    "ten": "BỆNH TAY CHÂN MIỆNG NẶNG (ĐỘ 2, ĐỘ 3, ĐỘ 4)",
+    "the": "PTM-02",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PTM-03"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-TCM-1",
+    "ten": "BỆNH TAY CHÂN MIỆNG ĐỘ 1",
+    "the": "PTM-04",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PTM-05"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "CHƯA CÓ DẤU HIỆU BỆNH TAY CHÂN MIỆNG",
+   "the": "PTM-06",
+   "xu_tri": [
+    {
+     "ten": "Điều trị theo phân loại",
+     "the": [
+      "PTM-07"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "ma": "DD",
+  "ten": "11. Suy dinh dưỡng",
+  "mo_ta": "Kiểm tra ở mọi trẻ (PDD-01). Chỉ số cân nặng/chiều cao tra theo biểu đồ, chọn một trong ba ô. MUAC chỉ dùng cho trẻ ≥ 6 tháng.",
+  "the_nguon": "PDD-01; PDD-02; PDD-04; PDD-06; PDD-08; PDD-10",
+  "tuoi_thang": {
+   "tu": 2,
+   "thong_bao": "Bảng này của phần trẻ từ 2 tháng đến 5 tuổi [PĐ tr.2]. Trẻ dưới 2 tháng dùng phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26]."
+  },
+  "nhom_nhap": [
+   {
+    "ten": "Khám (PDD-01)",
+    "dau_hieu": [
+     "D-PHU",
+     "D-CC3",
+     "D-CC32",
+     "D-CC2",
+     "D-MUAC"
+    ]
+   },
+   {
+    "ten": "Nếu chỉ số < -3SD hoặc MUAC < 115 mm (PDD-02)",
+    "dau_hieu": [
+     "D-BENHNANG",
+     "D-RUTF",
+     "D-BUME"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-SDDBC",
+    "ten": "SUY DINH DƯỠNG CẤP TÍNH NẶNG CÓ BIẾN CHỨNG",
+    "the": "PDD-04",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PDD-05"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-SDDNANG",
+    "ten": "SUY DINH DƯỠNG CẤP TÍNH NẶNG",
+    "the": "PDD-06",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PDD-07"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-SDD",
+    "ten": "SUY DINH DƯỠNG CẤP TÍNH",
+    "the": "PDD-08",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PDD-09"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-KSDD",
+    "ten": "KHÔNG SUY DINH DƯỠNG CẤP TÍNH",
+    "the": "PDD-10",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PDD-11"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "Không khớp ô nào của bảng in",
+   "ghi_chu": "Ví dụ: chỉ số < -3SD hoặc MUAC < 115 mm, không có biến chứng nhưng trẻ không có khả năng sử dụng RUTF/HEBI chưa được ghi nhận. Bác sĩ quyết định."
+  }
+ },
+ {
+  "ma": "MA",
+  "ten": "12. Thiếu máu",
+  "mo_ta": "Kiểm tra ở mọi trẻ (PDD-12).",
+  "the_nguon": "PDD-12; PDD-13; PDD-15; PDD-17",
+  "tuoi_thang": {
+   "tu": 2,
+   "thong_bao": "Bảng này của phần trẻ từ 2 tháng đến 5 tuổi [PĐ tr.2]. Trẻ dưới 2 tháng dùng phần trẻ từ 0 đến 2 tháng tuổi [PĐ tr.26]."
+  },
+  "nhom_nhap": [
+   {
+    "ten": "Khám (PDD-12)",
+    "dau_hieu": [
+     "P-RATNHOT",
+     "P-NHOT"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-TMNANG",
+    "ten": "THIẾU MÁU NẶNG",
+    "the": "PDD-13",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PDD-14"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-TM",
+    "ten": "THIẾU MÁU",
+    "the": "PDD-15",
+    "xu_tri": [
+     {
+      "ten": "Điều trị theo phân loại",
+      "the": [
+       "PDD-16"
+      ]
+     },
+     {
+      "ten": "Thuốc",
+      "the": [
+       "PTH-10",
+       "PTH-12"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "KHÔNG THIẾU MÁU",
+   "the": "PDD-17",
+   "xu_tri": [
+    {
+     "ten": "Điều trị theo phân loại",
+     "the": [
+      "PDD-18"
+     ]
+    }
+   ]
+  }
+ }
+]

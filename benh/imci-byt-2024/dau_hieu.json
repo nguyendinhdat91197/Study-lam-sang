@@ -1,0 +1,587 @@
+[
+ {
+  "sign_id": "N-UONG",
+  "ten": "Trẻ không thể uống hoặc bú mẹ được",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PNH-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "N-NON",
+  "ten": "Nôn tất cả mọi thứ",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PNH-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "N-COGIAT",
+  "ten": "Co giật trong đợt bệnh này",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PNH-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "N-LIBI",
+  "ten": "Ngủ li bì hoặc khó đánh thức",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PNH-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "N-DANGCOGIAT",
+  "ten": "Hiện tại đang co giật",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PNH-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "H-HO",
+  "ten": "Trẻ có ho hoặc khó thở",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PHO-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "H-THORIT",
+  "ten": "Thở rít khi nằm yên",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PHO-04",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "H-NHIPTHO",
+  "ten": "Nhịp thở đếm trong một phút",
+  "kieu": "so",
+  "don_vi": "lần/phút",
+  "the_nguon": "PHO-02",
+  "ghi_chu": "Thở nhanh: ≥ 50 với trẻ 2 đến < 12 tháng; ≥ 40 với trẻ 12 tháng đến 5 tuổi (PHO-02). Cần nhập tuổi.",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-TC",
+  "ten": "Trẻ bị tiêu chảy",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTC-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-VATVA",
+  "ten": "Vật vã, kích thích",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTC-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-MATTRUNG",
+  "ten": "Mắt trũng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTC-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-UONGKEM",
+  "ten": "Không uống được hoặc uống kém",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTC-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-KHAT",
+  "ten": "Uống háo hức, khát",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTC-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-NEPRATCHAM",
+  "ten": "Nếp véo da bụng mất rất chậm (trên 2 giây)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTC-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-NEPCHAM",
+  "ten": "Nếp véo da bụng mất chậm",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTC-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-NGAY",
+  "ten": "Số ngày tiêu chảy",
+  "kieu": "so",
+  "don_vi": "ngày",
+  "the_nguon": "PTC-01; PTC-08",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-MAU",
+  "ten": "Có máu trong phân",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTC-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "S-SOT",
+  "ten": "Trẻ bị sốt (sốt từ mấy hôm trước, hoặc đang có nhiệt độ ≥ 37,5 °C, hoặc sờ thấy nóng)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "S-NGUYCOSR",
+  "ten": "Có nguy cơ sốt rét (sống trong vùng sốt rét hoặc đến vùng sốt rét trong 6 tháng gần đây)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "S-COCUNG",
+  "ten": "Cổ cứng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "S-KSTDUONG",
+  "ten": "Xét nghiệm KST sốt rét dương tính",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-06",
+  "ghi_chu": "Chọn Không khi kết quả âm tính.",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "S-KSTCHUA",
+  "ten": "Chưa có kết quả xét nghiệm KST sốt rét",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-08",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "S-CHAYMUI",
+  "ten": "Chảy nước mũi",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "S-NNKHAC",
+  "ten": "Tìm được nguyên nhân gây sốt khác",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-01; PSO-03",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "S-BAN",
+  "ten": "Ban toàn thân",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "S-HO",
+  "ten": "Ho",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "S-MATDO",
+  "ten": "Mắt đỏ",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "S-SOI3T",
+  "ten": "Mắc sởi trong vòng 3 tháng gần đây",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "S-MOGM",
+  "ten": "Mờ giác mạc",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-16",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "S-LOETSAU",
+  "ten": "Vết loét miệng sâu hoặc rộng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-16",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "S-MUMAT",
+  "ten": "Có mủ ở mắt",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-19",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "S-LOET",
+  "ten": "Đau, loét miệng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-19",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "X-NGUYCO",
+  "ten": "Trẻ sốt có nguy cơ sốt xuất huyết",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-25",
+  "ghi_chu": "Ô “Phân loại sốt có nguy cơ sốt xuất huyết” của Phác đồ không nêu tiêu chí nguy cơ; cán bộ y tế tự nhận định.",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "X-NHOPLANH",
+  "ten": "Chân tay nhớp lạnh",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-25",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "X-MACH",
+  "ten": "Mạch",
+  "kieu": "so",
+  "don_vi": "lần/phút",
+  "the_nguon": "PSO-26",
+  "ghi_chu": "Mạch nhanh: > 160 với trẻ dưới 1 tuổi; > 120 với trẻ từ 1 đến dưới 5 tuổi (PSO-26). Cần nhập tuổi.",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "X-MACHYEU",
+  "ten": "Mạch yếu",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-25",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "X-LIBI",
+  "ten": "Li bì hoặc vật vã",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-25",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "X-MAUMUI",
+  "ten": "Chảy máu mũi hoặc chảy máu lợi",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-25",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "X-NONMAU",
+  "ten": "Nôn ra máu hoặc ỉa phân đen",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-25",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "X-XHDA",
+  "ten": "Chấm, nốt hoặc mảng xuất huyết dưới da",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-25",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "X-SOTCAO",
+  "ten": "Sốt cao liên tục dưới 7 ngày",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PSO-25",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "A-TAI",
+  "ten": "Trẻ có vấn đề về tai",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTA-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "A-SUNG",
+  "ten": "Sưng đau sau tai",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTA-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "A-DAU",
+  "ten": "Đau tai",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTA-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "A-CHAY",
+  "ten": "Chảy mủ tai hoặc chảy nước tai",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTA-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "A-NGAY",
+  "ten": "Số ngày chảy tai",
+  "kieu": "so",
+  "don_vi": "ngày",
+  "the_nguon": "PTA-01; PTA-04",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "M-PHONG",
+  "ten": "Phỏng nước lòng bàn tay, chân, gối, mông",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTM-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "M-LOET",
+  "ten": "Loét miệng (vết loét hoặc phỏng nước)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTM-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "M-SOTCAO",
+  "ten": "Sốt cao liên tục",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTM-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "M-RUN",
+  "ten": "Run giật cơ, nhãn cầu, run chi",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTM-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "M-NGUGA",
+  "ten": "Ngủ gà, bứt rứt",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTM-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "M-YEU",
+  "ten": "Yếu, liệt chi, đi loạng choạng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTM-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "M-MACH",
+  "ten": "Mạch nhanh, yếu, da nổi vân tím, vã mồ hôi, tay chân lạnh",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTM-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "M-KHOTHO",
+  "ten": "Khó thở, thở nhanh",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTM-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "M-COGIAT",
+  "ten": "Co giật, hôn mê",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PTM-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "D-PHU",
+  "ten": "Phù cả hai bàn chân",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PDD-01",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "D-CC3",
+  "ten": "Chỉ số cân nặng/chiều cao < -3SD",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PDD-04",
+  "ghi_chu": "Tra biểu đồ tăng trưởng; trang không tự tính chỉ số.",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "D-CC32",
+  "ten": "Chỉ số cân nặng/chiều cao từ -3SD đến -2SD",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PDD-08",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "D-CC2",
+  "ten": "Chỉ số cân nặng/chiều cao ≥ -2SD",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PDD-10",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "D-MUAC",
+  "ten": "Vòng cánh tay (MUAC)",
+  "kieu": "so",
+  "don_vi": "mm",
+  "the_nguon": "PDD-01; PDD-04; PDD-08; PDD-10",
+  "ghi_chu": "Chỉ đo cho trẻ ≥ 6 tháng (PDD-01). Bản in ghi “từ 115 - 125 mm” ở ô suy dinh dưỡng cấp tính và “từ 125 mm” ở ô không suy dinh dưỡng: đúng 125 mm thuộc cả hai ô, trang không tự chọn.",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "D-BENHNANG",
+  "ten": "Có phân loại bệnh nặng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PDD-02; PDD-04",
+  "ghi_chu": "Người dùng tự xác định từ các bảng khác; trang không tự điền.",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "D-RUTF",
+  "ten": "Có khả năng sử dụng RUTF/HEBI",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PDD-02; PDD-06",
+  "ghi_chu": "Kiểm tra ở trẻ ≥ 6 tháng tuổi (PDD-02).",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "D-BUME",
+  "ten": "Có vấn đề về bú mẹ",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PDD-02; PDD-04",
+  "ghi_chu": "Kiểm tra ở trẻ dưới 6 tháng (PDD-02).",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "P-RATNHOT",
+  "ten": "Lòng bàn tay rất nhợt",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PDD-12",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "P-NHOT",
+  "ten": "Lòng bàn tay nhợt",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PDD-12",
+  "ghi_chu": null,
+  "khai_niem": null
+ }
+]

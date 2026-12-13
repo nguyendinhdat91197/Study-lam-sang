@@ -863,7 +863,7 @@ const dgGo = c => `<button type="button" class="lk" data-go="${esc(c)}">${esc(c)
 function dgXuTri(X){
   return `<h4>Xử trí theo thẻ nguồn</h4><p class="mut">Chữ lấy nguyên từ thẻ, chưa được bác sĩ thẩm định: chỉ dùng để học, không dùng để kê đơn.</p>` + X.map(g => `<h5>${esc(g.ten)}</h5>${g.the.map(c => `<div class="xt"><p>${dgGo(c)} <span class="tag">${esc(byCode[c].doi_tuong || 'Tất cả')}</span> <span class="mut">NẾU ${esc(byCode[c].neu)}</span></p><p><span class="k t">THÌ</span>${linkCodes(byCode[c].thi)}</p></div>`).join('')}`).join('');
 }
-const dgTuoi = () => { const A = num($('#age').value); return Number.isFinite(A) && A >= 0 && A < 130 ? A : undefined; };
+const dgTuoi = () => { const A = P().A; return Number.isFinite(A) && A >= 0 && A < 130 ? A : undefined; };
 let dgChon = {};
 function dgChonResult(dg){
   const o = window.ClinicalAssess.chon(D, dg, {tuoi: dgTuoi(), chon: dgChon[dg.ma]});
@@ -880,11 +880,11 @@ function dgChonResult(dg){
 }
 const dgRun = dg => dg.kieu === 'chon' ? dgChonResult(dg) : dgResult(dg);
 function dgResult(dg){
-  const A = num($('#age').value);
+  const A = P().A;
   const o = window.ClinicalAssess.evaluate(D, dg, {tuoi: Number.isFinite(A) && A >= 0 && A < 130 ? A : undefined, v: dgv});
   const go = c => `<button type="button" class="lk" data-go="${esc(c)}">${esc(c)}</button>`;
   let h = o.canh_bao.map(x => `<div class="warn"><strong>${esc(x)}</strong></div>`).join('');
-  h += `<div class="kres${o.khan ? ' sev' : ''}"><span class="k">Kết luận theo quy tắc</span><div class="big">${esc(o.muc)}</div>${o.the.length ? `<p class="mut">Thẻ: ${o.the.map(go).join(' ')}</p>` : ''}</div>`;
+  h += `<div class="kres${o.khan ? ' sev' : ''}"><span class="k">${o.ket === 'muc' || o.ket === 'khong_muc' ? 'Kết luận theo quy tắc' : 'Chưa phân loại'}</span><div class="big">${esc(o.muc)}</div>${o.the.length ? `<p class="mut">Thẻ: ${o.the.map(go).join(' ')}</p>` : ''}</div>`;
   o.the.filter(c => byCode[c]).forEach(c => h += `<p><span class="k t">THÌ</span>${linkCodes(byCode[c].thi)}</p>`);
   if (o.ly_do.length) h += `<h4>Vì sao</h4><ul class="kl">${o.ly_do.map(x => `<li>${esc(x.ten)}${typeof x.gia_tri === 'number' ? `: ${esc(String(x.gia_tri).replace('.', ','))}` : ''} ${x.the ? go(x.the) : ''}</li>`).join('')}</ul>`;
   if (o.can_kham.length) h += `<h4>Còn thiếu để kết luận (${o.can_kham.length})</h4><ul class="kl">${o.can_kham.map(x => `<li><button type="button" class="lk" data-jump="${esc(x.dau_hieu)}">${esc(x.ten)}</button></li>`).join('')}</ul>`;
@@ -908,7 +908,7 @@ $('#v-danhgia').addEventListener('click', e => {
   const ch = e.target.closest('button[data-chon]');
   if (ch) { dgChon[ch.dataset.chon] = dgChon[ch.dataset.chon] === ch.dataset.c ? undefined : ch.dataset.c; const dg = (D.danh_gia || []).find(x => x.ma === ch.dataset.chon); dgRun(dg); document.querySelector(`#dgr-${dg.ma} button[data-c="${ch.dataset.c}"]`)?.focus(); return; }
   const j = e.target.closest('button[data-jump]');
-  if (j) { const el = document.querySelector(`#v-danhgia [data-sign="${j.dataset.jump}"]`); if (el) { el.scrollIntoView({block: 'center'}); (el.querySelector('input,button') || el).focus(); } return; }
+  if (j) { if (j.dataset.jump === '__tuoi') { $('#age').scrollIntoView({block: 'center'}); $('#age').focus(); return; } const el = document.querySelector(`#v-danhgia [data-sign="${j.dataset.jump}"]`); if (el) { el.scrollIntoView({block: 'center'}); (el.querySelector('input,button') || el).focus(); } return; }
   const t = e.target.closest('button[data-tri]'); if (!t) return;
   const id = t.dataset.tri, x = t.dataset.x;
   if (x === 'chua') delete dgv[id]; else dgv[id] = x === 'co';
