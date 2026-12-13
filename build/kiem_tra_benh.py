@@ -119,7 +119,7 @@ if any(k in pack for k in ['dau_hieu', 'quy_tac', 'danh_gia', 'ca_kiem_thu']):
 # Mục liều (lieu.json): mọi con số phải có trong chữ của thẻ nguồn; mục tính theo cân nặng phải có đủ bốn loại ca kiểm thử.
 if pack.get('lieu'):
     chu_the = {c['ma_the']: c['neu'] + ' ' + c['thi'] for c in the}
-    nhom_tuoi = {r['nhom'] for r in (pack.get('cau_hinh') or {}).get('quy_tac_tuoi', [])} | {'Tất cả'}
+    nhom_tuoi = {r['nhom'] for r in (pack.get('cau_hinh') or {}).get('quy_tac_tuoi', [])} | set((pack.get('cau_hinh') or {}).get('nhom_doi_tuong', [])) | {'Tất cả'}
     co_so = lambda x, txt: re.search(r'(?<![\d,])' + re.escape(str(int(x)) if float(x).is_integer() else str(x).replace('.', ',')) + r'(?![\d,])', txt)
     ma_lieu = [m.get('ma') for m in pack['lieu']]
     for m in pack['lieu']:
@@ -131,8 +131,8 @@ if pack.get('lieu'):
             c = g.get('the')
             if c not in chu_the: err.append(f'{w}: thẻ {c} không tồn tại'); continue
             if c not in re.split(r';\s*', m.get('the_nguon', '')): err.append(f'{w}: thẻ {c} không nằm trong the_nguon')
-            if g.get('doi_tuong') not in nhom_tuoi: err.append(f'{w}: nhóm {g.get("doi_tuong")} không có trong cau_hinh.quy_tac_tuoi')
-            if g.get('kieu') not in ('theo_can', 'co_dinh', 'the'): err.append(f'{w}: kiểu {g.get("kieu")} không hợp lệ')
+            if g.get('doi_tuong') not in nhom_tuoi: err.append(f'{w}: nhóm {g.get("doi_tuong")} không có trong cau_hinh (quy_tac_tuoi, nhom_doi_tuong)')
+            if g.get('kieu') not in ('theo_can', 'co_dinh', 'the', 'bang'): err.append(f'{w}: kiểu {g.get("kieu")} không hợp lệ')
             if g.get('kieu') in ('theo_can', 'co_dinh'):
                 for k in ('min', 'max') + (('tran',) if 'tran' in g else ()):
                     if not isinstance(g.get(k), (int, float)): err.append(f'{w}: {k} phải là số')
@@ -140,7 +140,25 @@ if pack.get('lieu'):
                 if not g.get('don_vi'): err.append(f'{w}: thiếu đơn vị')
                 if g.get('cach_dung') and g['cach_dung'] not in chu_the[c]: err.append(f'{w}: cách dùng "{g["cach_dung"]}" không phải chữ của thẻ {c}')
                 if 'tran' in g and not g.get('tran_nguon'): err.append(f'{w}: có trần liều thì phải ghi tran_nguon')
-        if any(g.get('kieu') == 'theo_can' for g in m.get('nhom', [])):
+            if g.get('kieu') == 'bang':   # liều tra bảng: nhãn dòng, từng ô, tên cột và mọi mốc số phải là chữ của thẻ nguồn
+                txt = chu_the[c]; cot = g.get('cot') or []
+                if not cot or not g.get('dong'): err.append(f'{w}: bảng thiếu cot hoặc dong')
+                for x in cot:
+                    if x.split(': ')[-1] not in txt: err.append(f'{w}: tên cột "{x}" không phải chữ của thẻ {c}')
+                for i, d in enumerate(g.get('dong', []), 1):
+                    if d.get('nhan', '') not in txt or not d.get('nhan'): err.append(f'{w}: nhãn dòng {i} "{d.get("nhan")}" không phải chữ của thẻ {c}')
+                    if len(d.get('o', [])) != len(cot): err.append(f'{w}: dòng {i} có {len(d.get("o", []))} ô, bảng có {len(cot)} cột')
+                    for x in d.get('o', []):
+                        if x not in txt: err.append(f'{w}: ô "{x}" (dòng {i}) không phải chữ của thẻ {c}')
+                    moc = [(k, d[k]) for k in d if k.split('_')[0] in ('can', 'thang') and k not in ('nhan',)]
+                    if not moc: err.append(f'{w}: dòng {i} không có mốc cân nặng hay tuổi')
+                    for k, v in moc:
+                        if k.split('_', 1)[1] not in ('tu', 'tren', 'duoi', 'den') or not isinstance(v, (int, float)): err.append(f'{w}: dòng {i} mốc {k} không hợp lệ'); continue
+                        nam = v / 12 if k.startswith('thang') and v % 12 == 0 else None   # mốc tuổi in bằng năm thì ghi tháng = năm × 12
+                        if not (co_so(v, d['nhan']) or (float(v).is_integer() and f'{int(v)},0' in d['nhan']) or (nam is not None and co_so(nam, d['nhan']))): err.append(f'{w}: dòng {i} mốc {k}={v} không có trong nhãn dòng "{d["nhan"]}"')
+                if g.get('cach_dung') and g['cach_dung'] not in txt: err.append(f'{w}: cách dùng "{g["cach_dung"]}" không phải chữ của thẻ {c}')
+                if g.get('uu_tien_can') and g['uu_tien_can'] not in txt: err.append(f'{w}: câu ưu tiên cân nặng không phải chữ của thẻ {c}')
+        if any(g.get('kieu') in ('theo_can', 'bang') for g in m.get('nhom', [])):
             co = {t['loai'] for t in pack.get('ca_kiem_thu', []) if t.get('lieu') == m.get('ma')}
             thieu = {'Điển hình', 'Ngưỡng biên', 'Thiếu dữ liệu', 'Ngoài phạm vi'} - co
             if thieu: err.append(f'{w}: thiếu ca kiểm thử loại: {", ".join(sorted(thieu))}')

@@ -87,6 +87,7 @@ summary{cursor:pointer;font-weight:700;padding:4px 0}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:18px}
 .calc{border:2px solid var(--ink);padding:16px;margin-top:14px}
 .calc h3{margin-top:0;border-top:0;padding-top:0}
+tr.dchon td{background:var(--ink);color:var(--bg)}tr.dchon td .mut{color:inherit;opacity:.8}
 .big{font-size:clamp(28px,4.5vw,44px);font-weight:800;font-stretch:112%;line-height:1.05}
 .big small{font-size:16px;font-weight:600;color:var(--mut);font-stretch:100%}
 .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:8px 0;border-bottom:1px solid var(--line)}
@@ -271,7 +272,7 @@ const CFG = BID === 'dengue' ? {
   foot: 'Công cụ hỗ trợ tra cứu, không thay quyết định lâm sàng. Mỗi thẻ ghi nguồn và trang PDF của QĐ 3848; thẻ có nhãn [Suy ra] là gợi ý do mình suy luận. Liều và dịch chỉ lấy từ bảng thẻ.'
 } : (ch => ({
   ten: D.benh.ten, tieu_de: ch.tieu_de, nhan_trang: ch.nhan_trang, ot_key: BID + '-ontap-v1',
-  views: ['tong','the',...((D.danh_gia || []).length ? ['danhgia'] : []),'dieutri',...((D.lieu || []).length ? ['lieu'] : []),'kiemtra','ontap','duyet','bang'], inputs: [...(ch.quy_tac_tuoi.length || ch.pham_vi_tuoi ? ['age'] : []), ...((D.lieu || []).some(m => m.nhom.some(g => g.kieu === 'theo_can')) ? ['wt'] : [])],
+  views: ['tong','the',...((D.danh_gia || []).length ? ['danhgia'] : []),'dieutri',...((D.lieu || []).length ? ['lieu'] : []),'kiemtra','ontap','duyet','bang'], inputs: [...(ch.quy_tac_tuoi.length || ch.pham_vi_tuoi ? ['age'] : []), ...((D.lieu || []).some(m => m.nhom.some(g => g.kieu === 'theo_can' || (g.kieu === 'bang' && g.dong.some(d => Object.keys(d).some(k => k.startsWith('can_')))))) ? ['wt'] : [])],
   groups: ch.nhom_doi_tuong, auto: [...new Set(ch.quy_tac_tuoi.map(r => r.nhom))],
   // Mốc tuổi lấy từ cau_hinh.quy_tac_tuoi trong the.json, mỗi mốc ghi nguồn
   who: A => ch.quy_tac_tuoi.filter(r => (r.tu == null || A >= r.tu) && (r.duoi == null || A < r.duoi)).map(r => r.nhom),
@@ -319,7 +320,8 @@ if (BID !== 'dengue') {
 }
 
 // --- patient
-const P = () => ({ A: num($('#age').value), W: num($('#wt').value), H: num($('#ht').value), sex: $('#sex').value });
+const TUOI_THANG = !HOME && BID !== 'dengue' && !!D.cau_hinh.tuoi_thang;   // bệnh nhi: ô tuổi nhập theo tháng; hồ sơ ca dùng chung vẫn lưu theo năm
+const P = () => ({ A: TUOI_THANG ? num($('#age').value) / 12 : num($('#age').value), W: num($('#wt').value), H: num($('#ht').value), sex: $('#sex').value });
 // Giới hạn nhập liệu (trùng min/max của ô nhập), không phải ngưỡng lâm sàng
 const okA = a => Number.isFinite(a) && a >= 0 && a <= 120;
 function badInput(p){
@@ -340,7 +342,7 @@ $('#who').addEventListener('click', e => {
   const b = e.target.closest('button[data-g]'); if (!b) return;
   const g = b.dataset.g; st.who.has(g) ? st.who.delete(g) : st.who.add(g);
   ca.nhom[BID] = [...st.who]; CA.ghi(ca);
-  whoChips(); renderCards();
+  whoChips(); renderCards(); if (!$('#v-lieu').hidden) renderLieu();
 });
 function autoWho(){
   const p = P();
@@ -352,7 +354,7 @@ function autoWho(){
 }
 
 // --- cards
-const linkCodes = s => esc(s).replace(/\b([A-Z]{2}-\d{2})\b/g, (m, c) => byCode[c] ? `<button type="button" class="lk" data-go="${c}">${c}</button>` : m);
+const linkCodes = s => esc(s).replace(/\b([A-Z]{2,3}-\d{2})\b/g, (m, c) => byCode[c] ? `<button type="button" class="lk" data-go="${c}">${c}</button>` : m);
 function cardHTML(c, showStep){
   const inf = c.nhan_suy_ra || c.nguon_loai === 'Suy ra';
   const d = c.quyet_dinh ? String(c.quyet_dinh).split(/[;,]\s*/).map(x => dec[x]).filter(Boolean) : [];
@@ -437,9 +439,27 @@ function renderLieuBenh(){
   const p = P(), errs = badInput(p), W = p.W, hasW = Number.isFinite(W) && W > 0;
   if (errs.length) { $('#v-lieu').innerHTML = `<h2>Liều theo thẻ nguồn</h2><div class="warn"><strong>Đã khóa mọi phép tính</strong> vì số nhập chưa hợp lệ: ${errs.map(esc).join('; ')}. Đây là giới hạn nhập liệu để chặn lỗi gõ, không phải ngưỡng lâm sàng. Sửa lại số ở đầu trang.</div>`; return; }
   const so = (a, b) => nf(a, 1) === nf(b, 1) ? nf(a, 1) : nf(a, 1) + '–' + nf(b, 1);
+  const locNhom = D.cau_hinh.quy_tac_tuoi.length ? [] : [...st.who];   // bệnh không có quy tắc tự chọn nhóm theo tuổi: lọc theo đối tượng người dùng đã chọn
+  // Liều tra bảng: tô dòng khớp; lệch hoặc ngoài bảng thì nói rõ và không chọn thay
+  const bangHTML = (g, c) => {
+    const thieu = [g.dung_can && !g.da_can ? 'cân nặng' : '', g.dung_tuoi && !g.da_tuoi ? 'tuổi' : ''].filter(Boolean), da = [g.da_can ? `${nf(g.can, 2)} kg` : '', g.da_tuoi ? `${nf(g.thang, 2)} tháng` : ''].filter(Boolean).join(', ');
+    const tag = i => [g.da_can && i === g.dong_can ? 'theo cân nặng' : '', g.da_tuoi && i === g.dong_tuoi ? 'theo tuổi' : ''].filter(Boolean);
+    const chon = g.ket === 'bang_khop' ? [g.theo === 'tuoi' ? g.dong_tuoi : g.dong_can] : g.ket === 'bang_lech' ? [g.dong_can, g.dong_tuoi].filter(i => i >= 0) : [];
+    let h = '';
+    if (g.ket === 'bang_khop') { const d = g.dong[chon[0]]; h += `<div class="big" style="font-size:clamp(20px,2.6vw,28px)">${g.cot.length === 1 ? esc(d.o[0]) : esc(d.nhan)}</div><div class="row"><span>Dòng của bảng</span><span class="v">${esc(d.nhan)} · chọn theo ${g.theo === 'ca_hai' ? 'cân nặng và tuổi (cùng một dòng)' : g.theo === 'can' ? 'cân nặng' : 'tuổi'}</span></div>`;
+      if (g.theo === 'can' && g.da_tuoi && g.dong_tuoi !== g.dong_can) h += `<div class="warn" style="white-space:normal"><strong>Tuổi rơi vào dòng khác${g.dong_tuoi >= 0 ? ` (${esc(g.dong[g.dong_tuoi].nhan)})` : ' hoặc ngoài bảng'}.</strong> Lấy dòng theo cân nặng vì thẻ nguồn ghi: “${esc(g.uu_tien_can)}”.</div>`;
+      else if (thieu.length) h += `<p class="mut">Chưa nhập ${thieu.join(' và ')} nên chưa đối chiếu được chiều còn lại của bảng.</p>`; }
+    else if (g.ket === 'bang_lech') h += `<div class="warn" style="white-space:normal"><strong>Cân nặng và tuổi không rơi vào cùng một dòng (${esc(da)}).</strong> ${g.dong_can < 0 ? 'Cân nặng nằm ngoài bảng. ' : ''}${g.dong_tuoi < 0 ? 'Tuổi nằm ngoài bảng. ' : ''}Thẻ nguồn không nêu ưu tiên bên nào; trang không tự chọn. Bác sĩ quyết định.</div>`;
+    else if (g.ket === 'bang_ngoai') h += `<div class="warn" style="white-space:normal"><strong>Ngoài bảng của tài liệu (${esc(da)}).</strong> Bảng không có dòng cho giá trị này. Trang không ngoại suy liều.</div>`;
+    else h += `<div class="big">– <small>cần nhập ${thieu.join(' hoặc ')}</small></div>`;
+    h += `<div class="scroll"><table><thead><tr><th>Tuổi hoặc cân nặng</th>${g.cot.map(x => `<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${g.dong.map((d, i) => `<tr${chon.includes(i) ? ' class="dchon"' : ''}><td><strong>${esc(d.nhan)}</strong>${chon.includes(i) && tag(i).length ? `<br><span class="mut">${tag(i).join(', ')}</span>` : ''}</td>${d.o.map(x => `<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+    if (c.tru_khi) h += `<div class="warn" style="white-space:normal"><strong>TRỪ KHI:</strong> ${esc(c.tru_khi)}</div>`;
+    return h + `<details class="bd"><summary>Chữ của thẻ nguồn ${esc(c.ma_the)} (${esc(c.nguon)})</summary><p class="mut">NẾU ${esc(c.neu)}</p><p>${linkCodes(c.thi)}</p></details>`;
+  };
   let h = `<h2>Liều theo thẻ nguồn</h2><div class="warn"><strong>Thẻ chưa được bác sĩ thẩm định: chỉ dùng để học, không dùng để kê đơn.</strong> Chỉ dùng số có trong thẻ. Trang không làm tròn theo dạng bào chế và không thay quyết định của bác sĩ.</div>
-  <p class="mut">${hasW ? `Đang tính cho cân nặng <strong>${nf(W, 1)} kg</strong>` : 'Chưa nhập cân nặng: liều theo kg chưa tính được'}${Number.isFinite(p.A) ? `, ${nf(p.A, 1)} tuổi` : '; chưa nhập tuổi nên hiện mọi nhóm đối tượng'}.</p><div class="grid2">`;
+  <p class="mut">${hasW ? `Đang tính cho cân nặng <strong>${nf(W, 1)} kg</strong>` : 'Chưa nhập cân nặng: liều theo kg chưa tính được'}${Number.isFinite(p.A) ? (TUOI_THANG ? `, ${nf(Math.round(p.A * 1200) / 100, 2)} tháng tuổi` : `, ${nf(p.A, 1)} tuổi`) : '; chưa nhập tuổi nên hiện mọi nhóm đối tượng'}.${D.lieu.some(m => m.nhom.some(g => g.kieu === 'bang')) ? ' Liều tra bảng: trang chỉ tô dòng của bảng in ứng với cân nặng hoặc tuổi đã nhập, không nội suy và không ngoại suy.' : ''}</p>${locNhom.length ? `<p class="mut">Đang lọc theo đối tượng đã chọn: ${locNhom.map(esc).join(', ')}.</p>` : ''}<div class="grid2">`;
   for (const m of D.lieu) {
+    if (locNhom.length && !m.nhom.some(g => g.doi_tuong === 'Tất cả' || locNhom.includes(g.doi_tuong))) continue;
     const o = window.ClinicalDose.tinh(D, m, {tuoi: Number.isFinite(p.A) ? p.A : undefined, can: W});
     h += `<div class="calc" data-lieu="${esc(m.ma)}"><h3>${esc(m.ten)}</h3><p class="mut">Thẻ nguồn: ${linkCodes(m.the_nguon)}</p>`;
     if (o.ket === 'ngoai_pham_vi') h += `<div class="big">Ngoài phạm vi tài liệu</div>`;
@@ -447,11 +467,12 @@ function renderLieuBenh(){
       const c = byCode[g.the];
       h += `<p style="margin-top:12px"><span class="k">${esc(g.doi_tuong)}</span></p>`;
       if (g.kieu === 'the') { h += `<p><span class="mut">NẾU ${esc(c.neu)}</span></p><p><span class="k t">THÌ</span>${linkCodes(c.thi)}</p>${bietDuocHTML(c.ma_the)}`; continue; }
+      if (g.kieu === 'bang') { h += bangHTML(g, c); if (g.cach_dung) h += `<div class="row"><span>Cách dùng</span><span>${esc(g.cach_dung)}</span></div>`; continue; }
       h += `<p class="mut">NẾU ${esc(c.neu)}</p>`;
       if (g.ket === 'tinh') h += `<div class="big">${so(g.kq_min, g.kq_max)} <small>${esc(m.nhom.find(x => (x.nhan || x.doi_tuong) === g.doi_tuong).don_vi_kq || g.don_vi)}${g.gioi_han ? ' (đã giới hạn)' : ''}</small></div>
-        <div class="row"><span>Cách tính</span><span>${nf(g.can, 1)} kg × ${nf(g.min)}–${nf(g.max)} ${esc(g.don_vi)} = ${so(g.tho_min, g.tho_max)}</span></div>
+        <div class="row"><span>Cách tính</span><span>${nf(g.can, 1)} kg × ${g.min === g.max ? nf(g.min) : nf(g.min) + '–' + nf(g.max)} ${esc(g.don_vi)} = ${so(g.tho_min, g.tho_max)}</span></div>
         ${g.gioi_han ? `<div class="warn"><strong>Đã giới hạn ở ${nf(g.tran)} mg.</strong> Liều theo kg vượt mức tối đa. ${esc(g.tran_nguon)}</div>` : ''}`;
-      else if (g.ket === 'can_can_nang') h += `<div class="big">– <small>cần nhập cân nặng</small></div><div class="row"><span>Theo thẻ</span><span class="v">${nf(g.min)}–${nf(g.max)} ${esc(g.don_vi)}${Number.isFinite(g.tran) ? `, tối đa ${nf(g.tran)} mg` : ''}</span></div>`;
+      else if (g.ket === 'can_can_nang') h += `<div class="big">– <small>cần nhập cân nặng</small></div><div class="row"><span>Theo thẻ</span><span class="v">${g.min === g.max ? nf(g.min) : nf(g.min) + '–' + nf(g.max)} ${esc(g.don_vi)}${Number.isFinite(g.tran) ? `, tối đa ${nf(g.tran)} mg` : ''}</span></div>`;
       else h += `<div class="big">${nf(g.min)}–${nf(g.max)} <small>${esc(g.don_vi)}</small></div>`;
       if (g.cach_dung) h += `<div class="row"><span>Cách dùng</span><span>${esc(g.cach_dung)}</span></div>`;
     }
@@ -1218,7 +1239,7 @@ if (HOME) { // Trang chủ: chỉ hiện ô chọn bệnh
 }
 window.addEventListener('hashchange', () => { if (HOME) location.reload(); else route(); });
 
-['age','wt','ht','sex'].forEach(id => $('#' + id).addEventListener('input', () => { CA.datNhan(ca, id, $('#' + id).value); if (id === 'age') { autoWho(); renderCards(); } ca.nhom[BID] = [...st.who]; CA.ghi(ca); if (!$('#v-dieutri').hidden) renderDieutri(); if (!$('#v-lieu').hidden) renderLieu(); if (id === 'age' && !$('#v-kham').hidden) renderKham(); if (id === 'age' && !$('#v-danhgia').hidden) renderDanhgia(); }));
+['age','wt','ht','sex'].forEach(id => $('#' + id).addEventListener('input', () => { CA.datNhan(ca, id, id === 'age' && TUOI_THANG && $('#age').value !== '' ? String(num($('#age').value) / 12) : $('#' + id).value); if (id === 'age') { autoWho(); renderCards(); } ca.nhom[BID] = [...st.who]; CA.ghi(ca); if (!$('#v-dieutri').hidden) renderDieutri(); if (!$('#v-lieu').hidden) renderLieu(); if (id === 'age' && !$('#v-kham').hidden) renderKham(); if (id === 'age' && !$('#v-danhgia').hidden) renderDanhgia(); }));
 $('#reset').addEventListener('click', () => { CA.xoa(); ca = CA.rong(); ['age','wt','ht'].forEach(id => $('#' + id).value = ''); $('#sex').value = ''; st.who.clear(); st.q=''; $('#q').value=''; st.hit=null; st.step=1; whoChips(); renderCards(); khamReset(); if (!$('#v-lieu').hidden) renderLieu(); });
 
 // --- Nền sáng/tối: Theo máy → Sáng → Tối; lựa chọn lưu ở localStorage của trình duyệt
@@ -1240,7 +1261,8 @@ $('#reset').addEventListener('click', () => { CA.xoa(); ca = CA.rong(); ['age','
 $('#foot').textContent = HOME ? 'Công cụ hỗ trợ học tập và tra cứu, không thay quyết định lâm sàng. Mỗi thẻ ghi tài liệu nguồn và số trang.' : CFG.foot;
 // Mở lại ca đang nhập (nếu có) trước khi vẽ trang
 if (!HOME) {
-  CA.NHAN.forEach(id => { if (ca.nhan[id] !== undefined && CFG.inputs.includes(id)) $('#' + id).value = ca.nhan[id]; });
+  if (TUOI_THANG) { $('label[for=age]').textContent = 'Tuổi (tháng)'; $('#age').max = 1440; $('#age').placeholder = 'vd 9'; }
+  CA.NHAN.forEach(id => { if (ca.nhan[id] !== undefined && CFG.inputs.includes(id)) $('#' + id).value = id === 'age' && TUOI_THANG ? Math.round(num(ca.nhan[id]) * 1200) / 100 : ca.nhan[id]; });
   (ca.nhom[BID] || []).filter(g => GROUPS.includes(g)).forEach(g => st.who.add(g));
   autoWho();
 }

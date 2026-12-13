@@ -340,5 +340,585 @@
     "ket_qua": "Trẻ em: can_can_nang"
    }
   }
+ },
+ "imci": {
+  "tong": 82,
+  "dat": 82,
+  "ca": {
+   "TC-IMCI-LIEU-01": {
+    "loai": "Điển hình",
+    "mo_ta": "9 tháng, 8 kg: dòng 1 (1 viên hoặc 5 ml mỗi lần)",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-02": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 10 kg, 12 tháng: sang dòng 2",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-03": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng và tuổi: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_chua_nhap"
+   },
+   "TC-IMCI-LIEU-04": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI, không tra",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "19 kg, 48 tháng: bảng in “14 – < 19 kg” nên 19 kg không thuộc dòng nào; tuổi rơi dòng 3: báo lệch, không tự chọn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_lech"
+   },
+   "TC-IMCI-LIEU-06": {
+    "loai": "Không điển hình",
+    "mo_ta": "18 tháng nhưng chỉ 9 kg: cân nặng dòng 1, tuổi dòng 2, nguồn không nêu ưu tiên: báo lệch",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_lech"
+   },
+   "TC-IMCI-LIEU-07": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "3 kg, chưa nhập tuổi: dưới mọi dòng của bảng, không ngoại suy",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_ngoai"
+   },
+   "TC-IMCI-LIEU-08": {
+    "loai": "Điển hình",
+    "mo_ta": "10 kg: 100–150 mg/lần",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: tinh 100–150"
+   },
+   "TC-IMCI-LIEU-09": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "4 kg: 40–60 mg/lần",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: tinh 40–60"
+   },
+   "TC-IMCI-LIEU-10": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa có cân nặng: không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: can_can_nang"
+   },
+   "TC-IMCI-LIEU-11": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-12": {
+    "loai": "Điển hình",
+    "mo_ta": "8 kg, 9 tháng: 400 - 700 ml; ước tính 8 × 75 = 600 ml",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Theo bảng: bang_khop; Ước tính theo cân nặng: tinh 600–600"
+   },
+   "TC-IMCI-LIEU-13": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 6 kg: dòng 2",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Theo bảng: bang_khop; Ước tính theo cân nặng: tinh 450–450"
+   },
+   "TC-IMCI-LIEU-14": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng và tuổi: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Theo bảng: bang_chua_nhap; Ước tính theo cân nặng: can_can_nang"
+   },
+   "TC-IMCI-LIEU-15": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI, không tra",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-16": {
+    "loai": "Không điển hình",
+    "mo_ta": "14 tháng, 9 kg: tuổi dòng 3, cân nặng dòng 2; nguồn ghi chỉ dùng tuổi khi không biết cân nặng nên lấy dòng theo cân nặng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Theo bảng: bang_khop; Ước tính theo cân nặng: tinh 675–675"
+   },
+   "TC-IMCI-LIEU-17": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chỉ có tuổi 9 tháng: tra theo tuổi; ước tính theo kg chưa tính được",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Theo bảng: bang_khop; Ước tính theo cân nặng: can_can_nang"
+   },
+   "TC-IMCI-LIEU-18": {
+    "loai": "Điển hình",
+    "mo_ta": "12 tháng: 50 đến 100 ml",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-19": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 24 tháng: từ 2 tuổi trở lên",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-20": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng và tuổi: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_chua_nhap"
+   },
+   "TC-IMCI-LIEU-21": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI, không tra",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-22": {
+    "loai": "Điển hình",
+    "mo_ta": "12 tháng: 20 mg/ngày",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-23": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 6 tháng: 20 mg/ngày",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-24": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng và tuổi: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_chua_nhap"
+   },
+   "TC-IMCI-LIEU-25": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI, không tra",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-26": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "5 tháng: 10 mg/ngày",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-27": {
+    "loai": "Điển hình",
+    "mo_ta": "8 kg, 9 tháng: 20 mg/ngày",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-28": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "19 kg, 48 tháng: bảng in “10 - 19 kg”, 19 kg vẫn thuộc dòng 3",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-29": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng và tuổi: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_chua_nhap"
+   },
+   "TC-IMCI-LIEU-30": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI, không tra",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-31": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "3,5 kg, chưa nhập tuổi: dưới dòng thấp nhất (4 kg)",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_ngoai"
+   },
+   "TC-IMCI-LIEU-32": {
+    "loai": "Điển hình",
+    "mo_ta": "24 tháng: 2 viên/liều",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-33": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 12 tháng: 2 viên/liều",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-34": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng và tuổi: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_chua_nhap"
+   },
+   "TC-IMCI-LIEU-35": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI, không tra",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-36": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "4 tháng: bảng bắt đầu từ 6 tháng, không có dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_ngoai"
+   },
+   "TC-IMCI-LIEU-37": {
+    "loai": "Điển hình",
+    "mo_ta": "18 tháng, 11 kg: khí dung 1 ống/lần; viên dòng 2",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Khí dung: bang_khop; Viên uống: bang_khop"
+   },
+   "TC-IMCI-LIEU-38": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 5 kg, 3 tháng: bảng khí dung in “< 5 kg” và “> 5 kg” nên 5 kg không thuộc dòng nào: báo lệch với tuổi",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Khí dung: bang_lech; Viên uống: bang_khop"
+   },
+   "TC-IMCI-LIEU-39": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng và tuổi: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Khí dung: bang_chua_nhap; Viên uống: bang_chua_nhap"
+   },
+   "TC-IMCI-LIEU-40": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI, không tra",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-41": {
+    "loai": "Điển hình",
+    "mo_ta": "7 kg, 6 tháng: dòng 2",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-42": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 14 kg, 36 tháng: dòng 5",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-43": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng và tuổi: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_chua_nhap"
+   },
+   "TC-IMCI-LIEU-44": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI, không tra",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-45": {
+    "loai": "Điển hình",
+    "mo_ta": "15 kg, 36 tháng: 1 viên",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-46": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 12 kg, 24 tháng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-47": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng và tuổi: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_chua_nhap"
+   },
+   "TC-IMCI-LIEU-48": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI, không tra",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-49": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "10 tháng, 8 kg: bảng chỉ có dòng cho trẻ 12 - 19 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_ngoai"
+   },
+   "TC-IMCI-LIEU-50": {
+    "loai": "Điển hình",
+    "mo_ta": "10 kg: 1 viên mỗi ngày",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-51": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 8 kg: dòng 2",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-52": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng và tuổi: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_chua_nhap"
+   },
+   "TC-IMCI-LIEU-53": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI, không tra",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-54": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chỉ có tuổi: bảng tra theo cân nặng, chưa chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_chua_nhap"
+   },
+   "TC-IMCI-LIEU-55": {
+    "loai": "Điển hình",
+    "mo_ta": "24 tháng: dòng 1-5 tuổi",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-56": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 12 tháng: dòng 1-5 tuổi",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-57": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng và tuổi: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_chua_nhap"
+   },
+   "TC-IMCI-LIEU-58": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI, không tra",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-59": {
+    "loai": "Điển hình",
+    "mo_ta": "24 tháng: dòng 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-60": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 36 tháng: dòng 2",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-61": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng và tuổi: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_chua_nhap"
+   },
+   "TC-IMCI-LIEU-62": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI, không tra",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-63": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "4 tháng: bảng bắt đầu từ 6 tháng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_ngoai"
+   },
+   "TC-IMCI-LIEU-64": {
+    "loai": "Điển hình",
+    "mo_ta": "6 tháng: 2 ml",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-65": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 12 tháng: 4 ml",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_khop"
+   },
+   "TC-IMCI-LIEU-66": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng và tuổi: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 2 tháng–5 tuổi: bang_chua_nhap"
+   },
+   "TC-IMCI-LIEU-67": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI, không tra",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-68": {
+    "loai": "Điển hình",
+    "mo_ta": "3,2 kg: 0,8 ml",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 0–2 tháng: bang_khop"
+   },
+   "TC-IMCI-LIEU-69": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 4,5 kg: bảng in “4,0 - 4,5 kg”, vẫn thuộc dòng cuối",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 0–2 tháng: bang_khop"
+   },
+   "TC-IMCI-LIEU-70": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng và tuổi: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 0–2 tháng: bang_chua_nhap"
+   },
+   "TC-IMCI-LIEU-71": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI, không tra",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-72": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "4,6 kg: trên dòng cao nhất, không ngoại suy",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 0–2 tháng: bang_ngoai"
+   },
+   "TC-IMCI-LIEU-73": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "0,9 kg: dưới dòng thấp nhất",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 0–2 tháng: bang_ngoai"
+   },
+   "TC-IMCI-LIEU-74": {
+    "loai": "Điển hình",
+    "mo_ta": "2,7 kg: dòng 4 (hiện cả hai cột tuổi theo ngày)",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 0–2 tháng: bang_khop"
+   },
+   "TC-IMCI-LIEU-75": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 1,5 kg: dòng 2",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 0–2 tháng: bang_khop"
+   },
+   "TC-IMCI-LIEU-76": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng và tuổi: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 0–2 tháng: bang_chua_nhap"
+   },
+   "TC-IMCI-LIEU-77": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI, không tra",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-78": {
+    "loai": "Điển hình",
+    "mo_ta": "0,5 tháng, 3,5 kg: dòng 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 0–2 tháng: bang_khop"
+   },
+   "TC-IMCI-LIEU-79": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 1 tháng, 4 kg: dòng 2",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 0–2 tháng: bang_khop"
+   },
+   "TC-IMCI-LIEU-80": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa nhập cân nặng và tuổi: hiện cả bảng, không chọn dòng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 0–2 tháng: bang_chua_nhap"
+   },
+   "TC-IMCI-LIEU-81": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ 6 tuổi: ngoài phạm vi IMCI, không tra",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": ""
+   },
+   "TC-IMCI-LIEU-82": {
+    "loai": "Không điển hình",
+    "mo_ta": "0,5 tháng nhưng 4,2 kg: tuổi dòng 1, cân nặng dòng 2: báo lệch",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ 0–2 tháng: bang_lech"
+   }
+  }
  }
 }

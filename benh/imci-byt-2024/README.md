@@ -15,6 +15,8 @@ Bộ thẻ NẾU → THÌ soạn từ hai tài liệu của Bộ Y tế:
 |---|---|
 | `the.json` | Gói dữ liệu: nguồn, 12 bước, 306 thẻ. |
 | `the.csv` | Cùng 306 thẻ, mở được bằng Excel. Xuất tự động từ `the.json`, không sửa tay. |
+| `lieu.json` | 20 mục của Máy tính liều (`?benh=imci#lieu`). Mỗi mục trỏ về thẻ nguồn. |
+| `ca_kiem_thu.json` | 82 ca kiểm thử liều; chạy tự động mỗi lần dựng trang. |
 
 | Bước | Mã thẻ | Số thẻ |
 |---|---|---|
@@ -79,7 +81,26 @@ Mã hai chữ (QT, SS...) là thẻ từ Hướng dẫn triển khai. Mã ba ch�
 - **Trang 17 (Phác đồ C, bù dịch sốc sốt xuất huyết):** lớp chữ của PDF bị xáo trộn, toàn bộ thẻ PBD-07 đến PBD-12 chép theo ảnh trang.
 - Thẻ cũ có đuôi “(tiêu chuẩn xếp vào từng phân loại: xem cuốn Phác đồ)”: nay đã nối sang thẻ tiêu chuẩn tương ứng ở mục thẻ liên quan.
 
+## Máy tính liều
+
+Người dùng nhập **tuổi theo tháng** và **cân nặng**; trang tô dòng tương ứng của bảng in trong Phác đồ. Nguyên tắc:
+
+- Chỉ tra bảng, không tự tính. Nhãn dòng, tên cột, từng ô và mọi mốc số trong `lieu.json` đều phải là chữ của thẻ nguồn; `kiem_tra_benh.py` kiểm điều này.
+- Không nội suy, không ngoại suy: giá trị nằm ngoài mọi dòng thì báo “ngoài bảng”.
+- Giữ đúng mốc như bản in. Ví dụ bảng Amoxicillin in “14 – < 19 kg” nên trẻ đúng 19 kg không thuộc dòng nào; bảng Salbutamol khí dung in “< 5 kg” và “> 5 kg” nên trẻ đúng 5 kg không thuộc dòng nào.
+- Cân nặng và tuổi rơi vào hai dòng khác nhau: báo lệch, hiện cả hai dòng, không tự chọn. Riêng bảng ORS phác đồ B lấy theo cân nặng vì thẻ PBD-04 ghi “Chỉ dùng tuổi của trẻ khi không biết cân nặng”.
+- Tuổi từ 5 tuổi trở lên: báo ngoài phạm vi IMCI [IMCI tr.4].
+- Gentamycin trẻ 0–2 tháng: bảng chia theo ngày tuổi (< 7 ngày, ≥ 7 ngày); trang hiện cả hai cột, không tự chọn.
+- Hai mục tính theo kg (số có trong thẻ): Paracetamol 10 - 15 mg/kg/lần (PTH-21) và ước tính ORS = cân nặng × 75 ml (PBD-04).
+
+| Kiểu | Mục |
+|---|---|
+| Tra bảng | Amoxicillin, ORS phác đồ B, dịch uống thêm phác đồ A, kẽm, sắt, vitamin A, Salbutamol (khí dung, viên), Ampicillin + Gentamicin tiêm bắp, kháng sinh tả, DHA - PPQ, Chloroquin, Primaquin, Artesunat; trẻ 0–2 tháng: Ampixillin, Gentamycin, kháng sinh uống |
+| Tính theo kg | Paracetamol; ước tính ORS phác đồ B |
+| Chỉ hiện chữ thẻ | Chọn thuốc sốt rét, Mebendazole, phòng hạ đường huyết |
+
+**Chưa đưa vào máy tính, chờ bác sĩ xác nhận bản in:** Quinin (PTH-25), bảng RUTF/HEBI (PDD-03, PDD-22), Cotrimoxazole và Ciprofloxacin cho lỵ (PTH-03, bảng không ghi hàm lượng viên).
+
 ## Chưa làm
 
-- **Đánh giá ca** (nhập dấu hiệu, máy gợi ý phân loại) và **Máy tính liều** theo cân nặng/tuổi: chưa có. Cần chủ dự án duyệt phương án trước khi làm.
-- Ca kiểm thử: chưa soạn, sẽ soạn cùng phần Đánh giá ca (điển hình, ngưỡng biên, thiếu dữ liệu, ngoài phạm vi).
+- **Đánh giá ca** (nhập dấu hiệu, máy gợi ý phân loại): chưa có. Làm ở giai đoạn 2 (trẻ 2 tháng–5 tuổi) và 3 (trẻ 0–2 tháng).

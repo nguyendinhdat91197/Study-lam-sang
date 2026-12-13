@@ -1,0 +1,867 @@
+[
+ {
+  "ma": "L-AMOX",
+  "ten": "Amoxicillin uống: viêm phổi hoặc viêm tai cấp",
+  "hoat_chat": "amoxicillin",
+  "the_nguon": "PTH-02",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "bang",
+    "the": "PTH-02",
+    "cot": [
+     "Viên 250 mg",
+     "Xi rô 250 mg"
+    ],
+    "dong": [
+     {
+      "nhan": "2 tháng – < 12 tháng (4 – < 10 kg)",
+      "thang_tu": 2,
+      "thang_duoi": 12,
+      "can_tu": 4,
+      "can_duoi": 10,
+      "o": [
+       "1 viên/lần",
+       "5 ml/lần"
+      ]
+     },
+     {
+      "nhan": "12 tháng – < 36 tháng (10 – < 14 kg)",
+      "thang_tu": 12,
+      "thang_duoi": 36,
+      "can_tu": 10,
+      "can_duoi": 14,
+      "o": [
+       "2 viên/lần",
+       "10 ml/lần"
+      ]
+     },
+     {
+      "nhan": "36 tháng – < 5 tuổi (14 – < 19 kg)",
+      "thang_tu": 36,
+      "thang_duoi": 60,
+      "can_tu": 14,
+      "can_duoi": 19,
+      "o": [
+       "3 viên/lần",
+       "15 ml/lần"
+      ]
+     }
+    ],
+    "cach_dung": "chia 2 lần, trong 5 ngày"
+   }
+  ]
+ },
+ {
+  "ma": "L-PARA",
+  "ten": "Paracetamol: sốt cao hoặc đau tai",
+  "hoat_chat": "paracetamol",
+  "the_nguon": "PTH-21",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "theo_can",
+    "the": "PTH-21",
+    "min": 10,
+    "max": 15,
+    "don_vi": "mg/kg/lần",
+    "don_vi_kq": "mg/lần",
+    "cach_dung": "6 giờ 1 lần cho đến khi hết sốt cao và hết đau tai"
+   }
+  ]
+ },
+ {
+  "ma": "L-ORSB",
+  "ten": "ORS phác đồ B: lượng uống trong 4 giờ đầu",
+  "hoat_chat": "ORS",
+  "the_nguon": "PBD-04",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "bang",
+    "the": "PBD-04",
+    "cot": [
+     "lượng ORS cho uống trong 4 giờ đầu"
+    ],
+    "dong": [
+     {
+      "nhan": "< 6 kg (dưới 4 tháng)",
+      "can_duoi": 6,
+      "thang_duoi": 4,
+      "o": [
+       "200 - 400 ml"
+      ]
+     },
+     {
+      "nhan": "6 - < 10 kg (4 - < 12 tháng)",
+      "can_tu": 6,
+      "can_duoi": 10,
+      "thang_tu": 4,
+      "thang_duoi": 12,
+      "o": [
+       "400 - 700 ml"
+      ]
+     },
+     {
+      "nhan": "10 - < 12 kg (12 tháng đến < 2 tuổi)",
+      "can_tu": 10,
+      "can_duoi": 12,
+      "thang_tu": 12,
+      "thang_duoi": 24,
+      "o": [
+       "700 - 900 ml"
+      ]
+     },
+     {
+      "nhan": "12 - 19 kg (2 đến dưới 5 tuổi)",
+      "can_tu": 12,
+      "can_den": 19,
+      "thang_tu": 24,
+      "thang_duoi": 60,
+      "o": [
+       "900 - 1400 ml"
+      ]
+     }
+    ],
+    "nhan": "Theo bảng",
+    "uu_tien_can": "Chỉ dùng tuổi của trẻ khi không biết cân nặng"
+   },
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "nhan": "Ước tính theo cân nặng",
+    "kieu": "theo_can",
+    "the": "PBD-04",
+    "min": 75,
+    "max": 75,
+    "don_vi": "ml/kg",
+    "don_vi_kq": "ml"
+   }
+  ]
+ },
+ {
+  "ma": "L-ORSA",
+  "ten": "Phác đồ A: lượng dịch uống thêm sau mỗi lần đi phân lỏng",
+  "hoat_chat": "ORS",
+  "the_nguon": "PBD-03",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "bang",
+    "the": "PBD-03",
+    "cot": [
+     "lượng dịch cần cho trẻ uống thêm"
+    ],
+    "dong": [
+     {
+      "nhan": "Dưới 2 tuổi",
+      "thang_duoi": 24,
+      "o": [
+       "50 đến 100 ml sau mỗi lần đi phân lỏng"
+      ]
+     },
+     {
+      "nhan": "Từ 2 tuổi trở lên",
+      "thang_tu": 24,
+      "o": [
+       "100 đến 200 ml sau mỗi lần đi phân lỏng"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ma": "L-KEM",
+  "ten": "Kẽm",
+  "hoat_chat": "kẽm",
+  "the_nguon": "PTH-11",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "bang",
+    "the": "PTH-11",
+    "cot": [
+     "Kẽm (tính theo mg kẽm nguyên tố)"
+    ],
+    "dong": [
+     {
+      "nhan": "dưới 6 tháng",
+      "thang_duoi": 6,
+      "o": [
+       "10 mg/ngày"
+      ]
+     },
+     {
+      "nhan": "6 tháng - < 5 tuổi",
+      "thang_tu": 6,
+      "thang_duoi": 60,
+      "o": [
+       "20 mg/ngày"
+      ]
+     }
+    ],
+    "cach_dung": "Uống mỗi ngày 1 liều trong 14 ngày"
+   }
+  ]
+ },
+ {
+  "ma": "L-SAT",
+  "ten": "Viên sắt",
+  "hoat_chat": "sắt",
+  "the_nguon": "PTH-10",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "bang",
+    "the": "PTH-10",
+    "cot": [
+     "Sắt (tính theo mg sắt nguyên tố)"
+    ],
+    "dong": [
+     {
+      "nhan": "4 - < 6 kg (2 - < 4 tháng)",
+      "can_tu": 4,
+      "can_duoi": 6,
+      "thang_tu": 2,
+      "thang_duoi": 4,
+      "o": [
+       "15 mg/ngày"
+      ]
+     },
+     {
+      "nhan": "6 - < 10 kg (4 - < 12 tháng)",
+      "can_tu": 6,
+      "can_duoi": 10,
+      "thang_tu": 4,
+      "thang_duoi": 12,
+      "o": [
+       "20 mg/ngày"
+      ]
+     },
+     {
+      "nhan": "10 - 19 kg (12 tháng - < 5 tuổi)",
+      "can_tu": 10,
+      "can_den": 19,
+      "thang_tu": 12,
+      "thang_duoi": 60,
+      "o": [
+       "30 mg/ngày"
+      ]
+     }
+    ],
+    "cach_dung": "Uống mỗi ngày 1 liều trong 14 ngày"
+   }
+  ]
+ },
+ {
+  "ma": "L-VITA",
+  "ten": "Vitamin A",
+  "hoat_chat": "vitamin A",
+  "the_nguon": "PTH-09",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "bang",
+    "the": "PTH-09",
+    "cot": [
+     "Vitamin A viên nang 100.000 đv"
+    ],
+    "dong": [
+     {
+      "nhan": "6 - < 12 tháng",
+      "thang_tu": 6,
+      "thang_duoi": 12,
+      "o": [
+       "1 viên/liều"
+      ]
+     },
+     {
+      "nhan": "12 tháng - < 5 tuổi",
+      "thang_tu": 12,
+      "thang_duoi": 60,
+      "o": [
+       "2 viên/liều"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ma": "L-SALB",
+  "ten": "Salbutamol: xử trí khò khè",
+  "hoat_chat": "salbutamol",
+  "the_nguon": "PTH-13",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "bang",
+    "the": "PTH-13",
+    "cot": [
+     "Salbutamol ống 2,5 mg"
+    ],
+    "dong": [
+     {
+      "nhan": "trẻ 2 - < 3 tháng tuổi (< 5 kg)",
+      "thang_tu": 2,
+      "thang_duoi": 3,
+      "can_duoi": 5,
+      "o": [
+       "1/2 ống/lần"
+      ]
+     },
+     {
+      "nhan": "trẻ 3 tháng - 5 tuổi (> 5 kg)",
+      "thang_tu": 3,
+      "thang_den": 60,
+      "can_tren": 5,
+      "o": [
+       "1 ống/lần"
+      ]
+     }
+    ],
+    "nhan": "Khí dung"
+   },
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "bang",
+    "the": "PTH-13",
+    "cot": [
+     "viên 2 mg",
+     "viên 4 mg"
+    ],
+    "dong": [
+     {
+      "nhan": "< 10 kg (2 - < 12 tháng)",
+      "can_duoi": 10,
+      "thang_tu": 2,
+      "thang_duoi": 12,
+      "o": [
+       "1/2 viên/lần",
+       "1/4 viên/lần"
+      ]
+     },
+     {
+      "nhan": "10 - 19 kg (12 tháng - < 5 tuổi)",
+      "can_tu": 10,
+      "can_den": 19,
+      "thang_tu": 12,
+      "thang_duoi": 60,
+      "o": [
+       "1 viên/lần",
+       "1/2 viên/lần"
+      ]
+     }
+    ],
+    "nhan": "Viên uống",
+    "cach_dung": "ngày uống 3 lần"
+   }
+  ]
+ },
+ {
+  "ma": "L-TIEM",
+  "ten": "Ampicillin và Gentamicin tiêm bắp trước khi chuyển gấp",
+  "hoat_chat": "ampicillin; gentamicin",
+  "the_nguon": "PTH-20",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "bang",
+    "the": "PTH-20",
+    "cot": [
+     "Ampicilin 50 mg/kg/lần, ống 1000 mg thêm 4,7 ml nước cất = 5 ml (200 mg/ml)",
+     "Gentamicin 7,5 mg/kg/lần/ngày, ống 2 ml chứa 80 mg thêm 6 ml nước cất = 8 ml (10 mg/ml)"
+    ],
+    "dong": [
+     {
+      "nhan": "4 - < 6 kg (2 - < 4 tháng)",
+      "can_tu": 4,
+      "can_duoi": 6,
+      "thang_tu": 2,
+      "thang_duoi": 4,
+      "o": [
+       "1,25 ml/lần",
+       "3,8 ml/lần"
+      ]
+     },
+     {
+      "nhan": "6 - < 8 kg (4 - < 9 tháng)",
+      "can_tu": 6,
+      "can_duoi": 8,
+      "thang_tu": 4,
+      "thang_duoi": 9,
+      "o": [
+       "1,75 ml/lần",
+       "5,3 ml/lần"
+      ]
+     },
+     {
+      "nhan": "8 - < 10 kg (9 - < 12 tháng)",
+      "can_tu": 8,
+      "can_duoi": 10,
+      "thang_tu": 9,
+      "thang_duoi": 12,
+      "o": [
+       "2,25 ml/lần",
+       "6,8 ml/lần"
+      ]
+     },
+     {
+      "nhan": "10 - < 14 kg (12 tháng - < 3 tuổi)",
+      "can_tu": 10,
+      "can_duoi": 14,
+      "thang_tu": 12,
+      "thang_duoi": 36,
+      "o": [
+       "3 ml/lần",
+       "9 ml/lần"
+      ]
+     },
+     {
+      "nhan": "14 - 19 kg (3 - < 5 tuổi)",
+      "can_tu": 14,
+      "can_den": 19,
+      "thang_tu": 36,
+      "thang_duoi": 60,
+      "o": [
+       "4 ml/lần",
+       "12,5 ml/lần"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ma": "L-TA",
+  "ten": "Kháng sinh đối với tả",
+  "hoat_chat": "azithromycin; erythromycin",
+  "the_nguon": "PTH-04",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "bang",
+    "the": "PTH-04",
+    "cot": [
+     "Azithromycin viên 250 mg, uống 1 lần duy nhất (20 mg/kg/ngày)",
+     "Erythromycin viên 250 mg, 3 lần 1 ngày, trong 3 ngày (50 mg/kg/ngày)"
+    ],
+    "dong": [
+     {
+      "nhan": "12 - 19 kg (2 tuổi - < 5 tuổi)",
+      "can_tu": 12,
+      "can_den": 19,
+      "thang_tu": 24,
+      "thang_duoi": 60,
+      "o": [
+       "1 viên",
+       "1 viên/lần"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ma": "L-SR",
+  "ten": "Chọn thuốc sốt rét theo phân loại và ký sinh trùng",
+  "hoat_chat": "thuốc sốt rét",
+  "the_nguon": "PTH-05",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "the",
+    "the": "PTH-05"
+   }
+  ]
+ },
+ {
+  "ma": "L-DHA",
+  "ten": "DHA - PPQ",
+  "hoat_chat": "dihydroartemisinin-piperaquin",
+  "the_nguon": "PTH-06",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "bang",
+    "the": "PTH-06",
+    "cot": [
+     "DHA - PPQ trong 3 ngày"
+    ],
+    "dong": [
+     {
+      "nhan": "< 8 kg",
+      "can_duoi": 8,
+      "o": [
+       "1/2 viên mỗi ngày"
+      ]
+     },
+     {
+      "nhan": "8 - < 17 kg",
+      "can_tu": 8,
+      "can_duoi": 17,
+      "o": [
+       "1 viên mỗi ngày"
+      ]
+     },
+     {
+      "nhan": "17 - < 25 kg",
+      "can_tu": 17,
+      "can_duoi": 25,
+      "o": [
+       "1½ viên mỗi ngày"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ma": "L-CHLO",
+  "ten": "Chloroquin viên 250 mg (150 mg bazơ)",
+  "hoat_chat": "chloroquin",
+  "the_nguon": "PTH-07",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "bang",
+    "the": "PTH-07",
+    "cot": [
+     "ngày 1",
+     "ngày 2",
+     "ngày 3"
+    ],
+    "dong": [
+     {
+      "nhan": "Dưới 1 tuổi",
+      "thang_duoi": 12,
+      "o": [
+       "1/2 viên",
+       "1/2 viên",
+       "1/4 viên"
+      ]
+     },
+     {
+      "nhan": "1-5 tuổi",
+      "thang_tu": 12,
+      "thang_den": 60,
+      "o": [
+       "1 viên",
+       "1 viên",
+       "1/2 viên"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ma": "L-PRIM",
+  "ten": "Primaquin viên 13,2 mg",
+  "hoat_chat": "primaquin",
+  "the_nguon": "PTH-08",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "bang",
+    "the": "PTH-08",
+    "cot": [
+     "P. falciparum / P. knowlesi / P. malariae, điều trị 1 lần",
+     "P. vivax / P. ovale, điều trị 14 ngày"
+    ],
+    "dong": [
+     {
+      "nhan": "6 tháng - dưới 3 tuổi",
+      "thang_tu": 6,
+      "thang_duoi": 36,
+      "o": [
+       "1/2 viên uống 1 lần",
+       "1/4 viên/ngày x 14 ngày"
+      ]
+     },
+     {
+      "nhan": "3 tuổi - dưới 5 tuổi",
+      "thang_tu": 36,
+      "thang_duoi": 60,
+      "o": [
+       "1 viên uống 1 lần",
+       "1/2 viên/lần/ngày x 14 ngày"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ma": "L-ARTE",
+  "ten": "Artesunat tiêm bắp, lọ 60 mg",
+  "hoat_chat": "artesunat",
+  "the_nguon": "PTH-24",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "bang",
+    "the": "PTH-24",
+    "cot": [
+     "ngày thứ nhất liều thứ nhất",
+     "liều giờ thứ 12",
+     "những ngày sau"
+    ],
+    "dong": [
+     {
+      "nhan": "Dưới 1 tuổi",
+      "thang_duoi": 12,
+      "o": [
+       "2 ml",
+       "2 ml",
+       "2 ml"
+      ]
+     },
+     {
+      "nhan": "1 đến 5 tuổi",
+      "thang_tu": 12,
+      "thang_den": 60,
+      "o": [
+       "4 ml",
+       "4 ml",
+       "4 ml"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ma": "L-MEBE",
+  "ten": "Mebendazole",
+  "hoat_chat": "mebendazole",
+  "the_nguon": "PTH-12",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "the",
+    "the": "PTH-12"
+   }
+  ]
+ },
+ {
+  "ma": "L-HDH",
+  "ten": "Phòng hạ đường huyết",
+  "hoat_chat": "sữa mẹ; nước đường",
+  "the_nguon": "PTH-22; PSS-38",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 2 tháng–5 tuổi",
+    "kieu": "the",
+    "the": "PTH-22"
+   },
+   {
+    "doi_tuong": "Trẻ 0–2 tháng",
+    "kieu": "the",
+    "the": "PSS-38"
+   }
+  ]
+ },
+ {
+  "ma": "L-AMP0",
+  "ten": "Trẻ 0–2 tháng: Ampixillin tiêm bắp liều đầu",
+  "hoat_chat": "ampicillin",
+  "the_nguon": "PSS-35",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 0–2 tháng",
+    "kieu": "bang",
+    "the": "PSS-35",
+    "cot": [
+     "Ampixillin liều 50 mg/kg"
+    ],
+    "dong": [
+     {
+      "nhan": "1 - < 1,5 kg",
+      "can_tu": 1,
+      "can_duoi": 1.5,
+      "o": [
+       "0,4 ml"
+      ]
+     },
+     {
+      "nhan": "1,5 - < 2 kg",
+      "can_tu": 1.5,
+      "can_duoi": 2,
+      "o": [
+       "0,5 ml"
+      ]
+     },
+     {
+      "nhan": "2 - < 2,5 kg",
+      "can_tu": 2,
+      "can_duoi": 2.5,
+      "o": [
+       "0,6 ml"
+      ]
+     },
+     {
+      "nhan": "2,5 - < 3 kg",
+      "can_tu": 2.5,
+      "can_duoi": 3,
+      "o": [
+       "0,7 ml"
+      ]
+     },
+     {
+      "nhan": "3 - < 3,5 kg",
+      "can_tu": 3,
+      "can_duoi": 3.5,
+      "o": [
+       "0,8 ml"
+      ]
+     },
+     {
+      "nhan": "3,5 - < 4 kg",
+      "can_tu": 3.5,
+      "can_duoi": 4,
+      "o": [
+       "1 ml"
+      ]
+     },
+     {
+      "nhan": "4,0 - 4,5 kg",
+      "can_tu": 4,
+      "can_den": 4.5,
+      "o": [
+       "1,1 ml"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ma": "L-GEN0",
+  "ten": "Trẻ 0–2 tháng: Gentamycin tiêm bắp liều đầu",
+  "hoat_chat": "gentamicin",
+  "the_nguon": "PSS-36",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 0–2 tháng",
+    "kieu": "bang",
+    "the": "PSS-36",
+    "cot": [
+     "Trẻ < 7 ngày tuổi, liều 5 mg/kg",
+     "Trẻ ≥ 7 ngày tuổi, liều 7,5 mg/kg"
+    ],
+    "dong": [
+     {
+      "nhan": "1 - < 1,5 kg",
+      "can_tu": 1,
+      "can_duoi": 1.5,
+      "o": [
+       "0,6 ml",
+       "0,9 ml"
+      ]
+     },
+     {
+      "nhan": "1,5 - < 2 kg",
+      "can_tu": 1.5,
+      "can_duoi": 2,
+      "o": [
+       "0,9 ml",
+       "1,3 ml"
+      ]
+     },
+     {
+      "nhan": "2 - < 2,5 kg",
+      "can_tu": 2,
+      "can_duoi": 2.5,
+      "o": [
+       "1,1 ml",
+       "1,7 ml"
+      ]
+     },
+     {
+      "nhan": "2,5 - < 3 kg",
+      "can_tu": 2.5,
+      "can_duoi": 3,
+      "o": [
+       "1,4 ml",
+       "2,0 ml"
+      ]
+     },
+     {
+      "nhan": "3 - < 3,5 kg",
+      "can_tu": 3,
+      "can_duoi": 3.5,
+      "o": [
+       "1,6 ml",
+       "2,4 ml"
+      ]
+     },
+     {
+      "nhan": "3,5 - < 4 kg",
+      "can_tu": 3.5,
+      "can_duoi": 4,
+      "o": [
+       "1,9 ml",
+       "2,8 ml"
+      ]
+     },
+     {
+      "nhan": "4,0 - 4,5 kg",
+      "can_tu": 4,
+      "can_den": 4.5,
+      "o": [
+       "2,1 ml",
+       "3,2 ml"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ma": "L-KS0",
+  "ten": "Trẻ 0–2 tháng: kháng sinh uống cho nhiễm khuẩn tại chỗ",
+  "hoat_chat": "cotrimoxazole; amoxicillin",
+  "the_nguon": "PSS-40",
+  "nhom": [
+   {
+    "doi_tuong": "Trẻ 0–2 tháng",
+    "kieu": "bang",
+    "the": "PSS-40",
+    "cot": [
+     "Cotrimoxazole: viên người lớn hàm lượng đơn (80 mg trimethoprim + 400 mg sulphamethoxazole)",
+     "Cotrimoxazole: siro (40 mg trimethoprim + 200 mg sulphamethoxazole)",
+     "Amoxicillin: viên 250 mg",
+     "Amoxicillin: siro 125 trong 5 ml"
+    ],
+    "dong": [
+     {
+      "nhan": "trẻ < 1 tháng (< 4 kg)",
+      "thang_duoi": 1,
+      "can_duoi": 4,
+      "o": [
+       "cột viên để trống",
+       "1,25 ml",
+       "1/4 viên",
+       "2,5 ml"
+      ]
+     },
+     {
+      "nhan": "trẻ 1 - 2 tháng (4 - < 6 kg)",
+      "thang_tu": 1,
+      "thang_den": 2,
+      "can_tu": 4,
+      "can_duoi": 6,
+      "o": [
+       "1/4 viên",
+       "2,5 ml",
+       "1/2 viên",
+       "5 ml"
+      ]
+     }
+    ],
+    "cach_dung": "2 lần một ngày, trong 5 ngày"
+   }
+  ]
+ }
+]

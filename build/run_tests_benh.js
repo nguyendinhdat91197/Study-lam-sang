@@ -11,7 +11,7 @@ for (const [ma, P] of Object.entries(w.__BENH || {})) {
   for (const tc of P.ca_kiem_thu) {
     if (tc.lieu) {   // ca kiểm thử liều (engine/lieu.js)
       const muc = (P.lieu || []).find(x => x.ma === tc.lieu), m = tc.mong_doi, sai = [];
-      const o = muc ? w.ClinicalDose.tinh(P, muc, {tuoi: tc.tuoi, can: tc.can}) : null;
+      const o = muc ? w.ClinicalDose.tinh(P, muc, {tuoi: tc.tuoi !== undefined ? tc.tuoi : tc.tuoi_thang !== undefined ? tc.tuoi_thang / 12 : undefined, can: tc.can}) : null;
       if (!o) sai.push('không có mục liều ' + tc.lieu);
       else {
         if (o.ket !== m.ket) sai.push(`ket: ${o.ket}, mong đợi ${m.ket}`);

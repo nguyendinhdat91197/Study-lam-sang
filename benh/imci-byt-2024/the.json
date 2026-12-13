@@ -22,7 +22,13 @@
    "Trẻ 2 tháng–5 tuổi"
   ],
   "quy_tac_tuoi": [],
-  "chan_trang": "Công cụ hỗ trợ học tập và tra cứu, không thay quyết định lâm sàng. Thẻ tóm tắt từ cuốn Phác đồ IMCI (tháng 3/2020, ký hiệu PĐ) và Hướng dẫn triển khai IMCI (Quyết định 2341/QĐ-BYT năm 2024, ký hiệu IMCI), ghi trang PDF. Nội dung chưa được thẩm định chuyên môn."
+  "chan_trang": "Công cụ hỗ trợ học tập và tra cứu, không thay quyết định lâm sàng. Thẻ tóm tắt từ cuốn Phác đồ IMCI (tháng 3/2020, ký hiệu PĐ) và Hướng dẫn triển khai IMCI (Quyết định 2341/QĐ-BYT năm 2024, ký hiệu IMCI), ghi trang PDF. Nội dung chưa được thẩm định chuyên môn.",
+  "pham_vi_tuoi": {
+   "duoi": 5,
+   "nguon": "[IMCI tr.4]",
+   "thong_bao": "Xử trí lồng ghép chăm sóc trẻ bệnh (IMCI) áp dụng cho trẻ từ 0 đến dưới 5 tuổi [IMCI tr.4]."
+  },
+  "tuoi_thang": true
  },
  "buoc": [
   {
