@@ -19,7 +19,12 @@
   "dong_nguon": "Theo Hướng dẫn chẩn đoán, điều trị bệnh tay chân miệng (Quyết định 292/QĐ-BYT ngày 06/02/2024)",
   "nhom_doi_tuong": [],
   "quy_tac_tuoi": [],
-  "chan_trang": "Công cụ hỗ trợ học tập và tra cứu, không thay quyết định lâm sàng. Thẻ tóm tắt từ Hướng dẫn chẩn đoán, điều trị bệnh tay chân miệng (Quyết định 292/QĐ-BYT năm 2024), ghi trang của bản PDF chuyển từ file Word. Nội dung chưa được thẩm định chuyên môn."
+  "chan_trang": "Công cụ hỗ trợ học tập và tra cứu, không thay quyết định lâm sàng. Thẻ tóm tắt từ Hướng dẫn chẩn đoán, điều trị bệnh tay chân miệng (Quyết định 292/QĐ-BYT năm 2024), ghi trang của bản PDF chuyển từ file Word. Nội dung chưa được thẩm định chuyên môn.",
+  "pham_vi_tuoi": {
+   "nguon": "[TCM tr.6]",
+   "thong_bao": "Bệnh gặp ở mọi lứa tuổi nhưng thường gặp ở trẻ dưới 5 tuổi [TCM tr.6]; hướng dẫn không giới hạn tuổi. Ngưỡng huyết áp khi phân độ ghi theo tháng tuổi."
+  },
+  "tuoi_thang": true
  },
  "buoc": [
   {

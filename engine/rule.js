@@ -3,14 +3,14 @@
 // Ba trạng thái: true (Có), false (Không), null (chưa đủ dữ liệu). Ô không có giá trị KHÔNG bao giờ được tính là Không.
 // Kiểu nhóm: ANY (≥ 1), ALL (tất cả), ATLEAST2 (≥ 2), DEM (số phần tử Có nằm trong [dem_tu, dem_den]),
 // UU_TIEN (lấy phần tử đầu tiên đã có dữ liệu theo thứ tự dòng, vd số đo nhiệt độ trước, sờ sau; mọi phần tử đều chưa có thì chưa đủ dữ liệu).
-// Tùy chọn của một dòng: phu_dinh (đảo Có/Không; chưa đủ dữ liệu vẫn là chưa đủ) và mốc tuổi tính bằng tháng thang_tu (≥), thang_duoi (<), thang_den (≤):
+// Tùy chọn của một dòng: phu_dinh (đảo Có/Không; chưa đủ dữ liệu vẫn là chưa đủ) và mốc tuổi tính bằng tháng thang_tu (≥), thang_tren (>), thang_duoi (<), thang_den (≤):
 // dòng có mốc tuổi chỉ áp dụng cho trẻ trong khoảng đó; chưa nhập tuổi thì dòng là chưa đủ dữ liệu, ngoài khoảng thì dòng là Không.
 window.ClinicalRules = (() => {
   const OP = {'>': (a, b) => a > b, '<': (a, b) => a < b, '≥': (a, b) => a >= b, '≤': (a, b) => a <= b};
   const code1 = s => (String(s || '').match(/\b[A-Z]{2,3}-\d{2}\b/) || [null])[0];
   const uniq = a => a.filter((x, i) => a.findIndex(y => y.dau_hieu === x.dau_hieu) === i);
   function make(S, DR, v, ctx = {}) {
-    const T = Number.isFinite(ctx.thang) ? ctx.thang : null, MT = ['thang_tu', 'thang_duoi', 'thang_den'];
+    const T = Number.isFinite(ctx.thang) ? ctx.thang : null, MT = ['thang_tu', 'thang_tren', 'thang_duoi', 'thang_den'];
     const dao = (r, x) => r.phu_dinh && x !== null ? !x : x;
     const RID = new Set(DR.map(r => r.rule_id));
     const atom = (r, x) => {
@@ -29,7 +29,7 @@ window.ClinicalRules = (() => {
         const raw = v[r.phan_tu];
         if (MT.some(k => r[k] != null)) {
           if (T === null) return {r, x: null, raw, can_tuoi: true};
-          if (!((r.thang_tu == null || T >= r.thang_tu) && (r.thang_duoi == null || T < r.thang_duoi) && (r.thang_den == null || T <= r.thang_den))) return {r, x: false, raw, ngoai_tuoi: true};
+          if (!((r.thang_tu == null || T >= r.thang_tu) && (r.thang_tren == null || T > r.thang_tren) && (r.thang_duoi == null || T < r.thang_duoi) && (r.thang_den == null || T <= r.thang_den))) return {r, x: false, raw, ngoai_tuoi: true};
         }
         const x = dao(r, atom(r, raw));
         const mid = x === null && typeof raw === 'number' && Number.isFinite(raw);

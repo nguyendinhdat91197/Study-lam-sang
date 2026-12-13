@@ -1,0 +1,282 @@
+[
+ {
+  "ma": "L-PARA",
+  "ten": "Paracetamol hạ sốt, giảm đau (độ 1, 2a)",
+  "hoat_chat": "paracetamol",
+  "the_nguon": "DT-02; DT-10",
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "theo_can",
+    "the": "DT-02",
+    "min": 10,
+    "max": 15,
+    "don_vi": "mg/lần",
+    "cach_dung": "mỗi 4 - 6 giờ",
+    "nhan": "Uống hoặc đặt hậu môn"
+   },
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "the",
+    "the": "DT-10",
+    "nhan": "Tổng liều tối đa mỗi ngày"
+   }
+  ]
+ },
+ {
+  "ma": "L-IBU",
+  "ten": "Ibuprofen hạ sốt",
+  "hoat_chat": "ibuprofen",
+  "the_nguon": "DT-02; DT-10",
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "theo_can",
+    "the": "DT-02",
+    "min": 5,
+    "max": 10,
+    "don_vi": "mg/lần",
+    "cach_dung": "mỗi 6 - 8 giờ",
+    "nhan": "Ibuprofen"
+   },
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "the",
+    "the": "DT-10",
+    "nhan": "Tổng liều tối đa mỗi ngày, không dùng Aspirin"
+   }
+  ]
+ },
+ {
+  "ma": "L-PHENO-U",
+  "ten": "Phenobarbital uống (độ 2a)",
+  "hoat_chat": "phenobarbital",
+  "the_nguon": "DT-09",
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "theo_can",
+    "the": "DT-09",
+    "min": 5,
+    "max": 7,
+    "don_vi": "mg/ngày",
+    "cach_dung": "chia 2 lần"
+   }
+  ]
+ },
+ {
+  "ma": "L-PHENO-TM",
+  "ten": "Phenobarbital truyền tĩnh mạch (độ 2b, độ 3)",
+  "hoat_chat": "phenobarbital",
+  "the_nguon": "DT-14; HS-01",
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "theo_can",
+    "the": "DT-14",
+    "min": 10,
+    "max": 20,
+    "don_vi": "mg/lần",
+    "cach_dung": "truyền tĩnh mạch trong 30 phút. Lặp lại sau 8-12 giờ khi cần (tổng liều không quá 40mg/kg/ngày)"
+   }
+  ]
+ },
+ {
+  "ma": "L-IVIG",
+  "ten": "Immunoglobulin truyền tĩnh mạch (độ 2b nhóm 2, độ 3, độ 4)",
+  "hoat_chat": "immunoglobulin",
+  "the_nguon": "HS-03; DT-15; HS-23; XV-07",
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "theo_can",
+    "the": "HS-03",
+    "min": 1,
+    "max": 1,
+    "don_vi": "g",
+    "cach_dung": "truyền tĩnh mạch chậm trong 6 - 12 giờ, dùng 1 liều duy nhất"
+   },
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "the",
+    "the": "XV-07",
+    "nhan": "Trẻ thừa cân, béo phì: dùng cân nặng hiệu chỉnh"
+   }
+  ]
+ },
+ {
+  "ma": "L-PARA-TM",
+  "ten": "Paracetamol truyền tĩnh mạch (hạ sốt tích cực, độ 3)",
+  "hoat_chat": "paracetamol",
+  "the_nguon": "HS-08",
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "theo_can",
+    "the": "HS-08",
+    "min": 10,
+    "max": 15,
+    "don_vi": "mg/lần",
+    "cach_dung": "truyền tĩnh mạch chậm trong 15 phút"
+   }
+  ]
+ },
+ {
+  "ma": "L-MP",
+  "ten": "Methyl prednisolone (sốt cao thất bại mọi biện pháp, đang thở máy)",
+  "hoat_chat": "methylprednisolone",
+  "the_nguon": "HS-09",
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "theo_can",
+    "the": "HS-09",
+    "min": 10,
+    "max": 10,
+    "don_vi": "mg/lần",
+    "cach_dung": "truyền tĩnh mạch chậm trong 30 phút x 2 lần/ngày"
+   }
+  ]
+ },
+ {
+  "ma": "L-COGIAT",
+  "ten": "Cắt cơn co giật",
+  "hoat_chat": "midazolam, diazepam",
+  "the_nguon": "HS-10",
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "theo_can",
+    "the": "HS-10",
+    "min": 0.15,
+    "max": 0.15,
+    "don_vi": "mg/lần",
+    "cach_dung": "lặp lại sau 10 phút nếu còn co giật (tối đa 3 lần)",
+    "nhan": "Midazolam"
+   },
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "theo_can",
+    "the": "HS-10",
+    "min": 0.2,
+    "max": 0.3,
+    "don_vi": "mg/lần",
+    "cach_dung": "lặp lại sau 10 phút nếu còn co giật (tối đa 3 lần)",
+    "nhan": "Diazepam"
+   }
+  ]
+ },
+ {
+  "ma": "L-ANTHAN",
+  "ten": "An thần khi đặt nội khí quản (độ 4)",
+  "hoat_chat": "midazolam, diazepam, fentanyl",
+  "the_nguon": "HS-15",
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "theo_can",
+    "the": "HS-15",
+    "min": 0.1,
+    "max": 0.1,
+    "don_vi": "mg",
+    "cach_dung": "(TM)",
+    "nhan": "Midazolam"
+   },
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "theo_can",
+    "the": "HS-15",
+    "min": 0.2,
+    "max": 0.2,
+    "don_vi": "mg",
+    "cach_dung": "(TMC)",
+    "nhan": "Diazepam"
+   },
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "theo_can",
+    "the": "HS-15",
+    "min": 1,
+    "max": 2,
+    "don_vi": "mcg",
+    "cach_dung": "Không dùng Ketamin",
+    "nhan": "Fentanyl"
+   }
+  ]
+ },
+ {
+  "ma": "L-DICH",
+  "ten": "Test dịch truyền khi sốc không phù phổi (độ 4)",
+  "hoat_chat": "Ringer lactat, NaCl 0,9%",
+  "the_nguon": "HS-19",
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "theo_can",
+    "the": "HS-19",
+    "min": 5,
+    "max": 5,
+    "don_vi": "ml",
+    "cach_dung": "LR/NS 5ml/kg/15phút"
+   }
+  ]
+ },
+ {
+  "ma": "L-VANMACH",
+  "ten": "Thuốc vận mạch và thuốc tim (độ 3, độ 4)",
+  "hoat_chat": "dobutamin, milrinone, adrenaline, noradrenaline",
+  "the_nguon": "HS-04; HS-05; HS-06; HS-07; HS-21",
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "the",
+    "the": "HS-04",
+    "nhan": "Dobutamin"
+   },
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "the",
+    "the": "HS-05",
+    "nhan": "Milrinone"
+   },
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "the",
+    "the": "HS-06",
+    "nhan": "Giảm liều Milrinone"
+   },
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "the",
+    "the": "HS-07",
+    "nhan": "Ngưng Milrinone"
+   },
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "the",
+    "the": "HS-21",
+    "nhan": "Còn sốc"
+   }
+  ]
+ },
+ {
+  "ma": "L-CNHC",
+  "ten": "Cân nặng hiệu chỉnh ở trẻ thừa cân, béo phì (Phụ lục 2)",
+  "hoat_chat": "",
+  "the_nguon": "XV-07; XV-08",
+  "nhom": [
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "the",
+    "the": "XV-07",
+    "nhan": "Khi nào dùng"
+   },
+   {
+    "doi_tuong": "Tất cả",
+    "kieu": "the",
+    "the": "XV-08",
+    "nhan": "Bảng theo tuổi"
+   }
+  ]
+ }
+]

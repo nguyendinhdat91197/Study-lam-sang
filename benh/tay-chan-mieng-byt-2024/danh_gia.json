@@ -1,0 +1,370 @@
+[
+ {
+  "ma": "PD",
+  "ten": "Phân độ lâm sàng bệnh tay chân miệng",
+  "mo_ta": "Xét từ độ nặng nhất xuống theo phiếu Phụ lục 1 (PD-09). Mạch nhập khi trẻ không sốt. Ngưỡng huyết áp theo tháng tuổi: cần nhập tuổi.",
+  "the_nguon": "PD-03; PD-04; PD-05; PD-06; PD-07; PD-08; PD-09",
+  "mo_khi": "R-MO",
+  "khi_dong": "Chưa chẩn đoán bệnh tay chân miệng: không phân độ",
+  "nhom_nhap": [
+   {
+    "ten": "Chẩn đoán (NB-08, NB-09)",
+    "dau_hieu": [
+     "T-CD"
+    ]
+   },
+   {
+    "ten": "Độ 4: suy hô hấp tuần hoàn nặng (PD-08)",
+    "dau_hieu": [
+     "T-NGUNGTHO",
+     "T-TIMTAI",
+     "T-PHUPHOI",
+     "T-KHONGMACH",
+     "T-SPO2",
+     "T-HATT",
+     "T-HIEUAP"
+    ]
+   },
+   {
+    "ten": "Độ 3: rối loạn thần kinh thực vật nặng (PD-07)",
+    "dau_hieu": [
+     "T-MACH",
+     "T-THO",
+     "T-DABONG"
+    ]
+   },
+   {
+    "ten": "Độ 2b nhóm 2 (PD-06)",
+    "dau_hieu": [
+     "T-THATDIEU",
+     "T-NHANCAU",
+     "T-YEULIET",
+     "T-LIETSO",
+     "T-TANGTL",
+     "T-TRIGIAC",
+     "T-KDU"
+    ]
+   },
+   {
+    "ten": "Giật mình (PD-04, PD-05)",
+    "dau_hieu": [
+     "T-GMKHAM",
+     "T-GMBS",
+     "T-GM30",
+     "T-NGUGA"
+    ]
+   },
+   {
+    "ten": "Sốt và triệu chứng kèm (PD-04)",
+    "dau_hieu": [
+     "T-NHIET",
+     "T-SOTNGAY",
+     "T-NON",
+     "T-LUDU",
+     "T-KHONGU",
+     "T-QUAY"
+    ]
+   },
+   {
+    "ten": "Độ 1 (PD-03)",
+    "dau_hieu": [
+     "T-BAN",
+     "T-LOET"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-D4",
+    "ten": "ĐỘ 4: TAY CHÂN MIỆNG SUY HÔ HẤP TUẦN HOÀN NẶNG",
+    "the": "PD-08",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Nơi điều trị",
+      "the": [
+       "PT-04"
+      ]
+     },
+     {
+      "ten": "Hồi sức",
+      "the": [
+       "HS-02",
+       "HS-15",
+       "HS-16",
+       "HS-17",
+       "HS-18",
+       "HS-19",
+       "HS-20",
+       "HS-21",
+       "HS-22",
+       "HS-23",
+       "HS-24",
+       "HS-12"
+      ]
+     },
+     {
+      "ten": "Theo dõi",
+      "the": [
+       "HS-25"
+      ]
+     },
+     {
+      "ten": "Theo phiếu Phụ lục 1",
+      "the": [
+       "HS-26"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-D3",
+    "ten": "ĐỘ 3: TAY CHÂN MIỆNG BIẾN CHỨNG RỐI LOẠN THẦN KINH THỰC VẬT NẶNG",
+    "the": "PD-07",
+    "khan": true,
+    "ghi_chu": "Một số trường hợp có thể xuất hiện mạch chậm, cần đánh giá thêm về huyết áp và tri giác (PD-07).",
+    "xu_tri": [
+     {
+      "ten": "Nơi điều trị",
+      "the": [
+       "PT-04"
+      ]
+     },
+     {
+      "ten": "Hồi sức",
+      "the": [
+       "HS-01",
+       "HS-02",
+       "HS-03",
+       "HS-04",
+       "HS-05",
+       "HS-08",
+       "HS-10",
+       "HS-11",
+       "HS-12"
+      ]
+     },
+     {
+      "ten": "Theo dõi",
+      "the": [
+       "HS-14",
+       "HS-06",
+       "HS-07"
+      ]
+     },
+     {
+      "ten": "Theo phiếu Phụ lục 1",
+      "the": [
+       "HS-26"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-D2B2",
+    "ten": "ĐỘ 2b NHÓM 2: BIẾN CHỨNG THẦN KINH NẶNG",
+    "the": "PD-06",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Nơi điều trị",
+      "the": [
+       "PT-03"
+      ]
+     },
+     {
+      "ten": "Điều trị",
+      "the": [
+       "DT-13",
+       "DT-14",
+       "DT-15",
+       "DT-17"
+      ]
+     },
+     {
+      "ten": "Theo dõi",
+      "the": [
+       "DT-18"
+      ]
+     },
+     {
+      "ten": "Theo phiếu Phụ lục 1",
+      "the": [
+       "HS-27"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-D2B1",
+    "ten": "ĐỘ 2b NHÓM 1: BIẾN CHỨNG THẦN KINH NẶNG",
+    "the": "PD-05",
+    "khan": true,
+    "xu_tri": [
+     {
+      "ten": "Nơi điều trị",
+      "the": [
+       "PT-03"
+      ]
+     },
+     {
+      "ten": "Điều trị",
+      "the": [
+       "DT-13",
+       "DT-14",
+       "DT-16"
+      ]
+     },
+     {
+      "ten": "Theo dõi",
+      "the": [
+       "DT-18"
+      ]
+     },
+     {
+      "ten": "Theo phiếu Phụ lục 1",
+      "the": [
+       "HS-27"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-D2A",
+    "ten": "ĐỘ 2a: BIẾN CHỨNG THẦN KINH",
+    "the": "PD-04",
+    "xu_tri": [
+     {
+      "ten": "Nơi điều trị",
+      "the": [
+       "PT-02"
+      ]
+     },
+     {
+      "ten": "Điều trị",
+      "the": [
+       "DT-08",
+       "DT-09",
+       "DT-10"
+      ]
+     },
+     {
+      "ten": "Theo dõi",
+      "the": [
+       "DT-11",
+       "DT-12"
+      ]
+     },
+     {
+      "ten": "Theo phiếu Phụ lục 1",
+      "the": [
+       "HS-27"
+      ]
+     }
+    ]
+   },
+   {
+    "rule_id": "R-D1",
+    "ten": "ĐỘ 1: TAY CHÂN MIỆNG KHÔNG CÓ BIẾN CHỨNG",
+    "the": "PD-03",
+    "xu_tri": [
+     {
+      "ten": "Nơi điều trị",
+      "the": [
+       "PT-02",
+       "DT-04"
+      ]
+     },
+     {
+      "ten": "Điều trị",
+      "the": [
+       "DT-01",
+       "DT-02",
+       "DT-03"
+      ]
+     },
+     {
+      "ten": "Tái khám",
+      "the": [
+       "DT-05",
+       "DT-06"
+      ]
+     },
+     {
+      "ten": "Theo phiếu Phụ lục 1",
+      "the": [
+       "HS-27"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "Không khớp độ nào: không có phát ban, loét miệng hay dấu hiệu độ 2–4",
+   "the": "NB-06",
+   "ghi_chu": "Đối chiếu thể không điển hình (NB-06). Trang không tự xếp độ."
+  }
+ },
+ {
+  "ma": "NC",
+  "ten": "Yếu tố nguy cơ diễn tiến nặng ở trẻ độ 2a",
+  "mo_ta": "Trẻ độ 2a có ≥ 1 yếu tố thì nằm phòng theo dõi bệnh nhân nặng (DT-12).",
+  "the_nguon": "DT-12",
+  "mo_khi": "R-NC-MO",
+  "khi_dong": "Trẻ không ở độ 2a: bảng này không áp dụng",
+  "nhom_nhap": [
+   {
+    "ten": "Phân độ",
+    "dau_hieu": [
+     "T-DO2A"
+    ]
+   },
+   {
+    "ten": "Lâm sàng (DT-12)",
+    "dau_hieu": [
+     "T-LIBI",
+     "T-SOTNGAY",
+     "T-NHIET",
+     "T-GM72",
+     "T-NON"
+    ]
+   },
+   {
+    "ten": "Xét nghiệm (DT-12)",
+    "dau_hieu": [
+     "T-DH",
+     "T-BC",
+     "T-TC"
+    ]
+   }
+  ],
+  "muc": [
+   {
+    "rule_id": "R-NC",
+    "ten": "CÓ YẾU TỐ NGUY CƠ: NẰM PHÒNG THEO DÕI BỆNH NHÂN NẶNG",
+    "the": "DT-12",
+    "xu_tri": [
+     {
+      "ten": "Theo dõi",
+      "the": [
+       "DT-12",
+       "DT-11"
+      ]
+     }
+    ]
+   }
+  ],
+  "khi_khong_muc": {
+   "ten": "Không có yếu tố nguy cơ nào trong danh sách DT-12",
+   "the": "DT-11",
+   "xu_tri": [
+    {
+     "ten": "Theo dõi",
+     "the": [
+      "DT-11"
+     ]
+    }
+   ]
+  }
+ }
+]

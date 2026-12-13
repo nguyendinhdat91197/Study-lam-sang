@@ -1963,5 +1963,704 @@
     "ket_qua": "Bảng này không dùng cho tuổi đã nhập"
    }
   }
+ },
+ "tcm": {
+  "tong": 99,
+  "dat": 99,
+  "ca": {
+   "TC-TCM-PD-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Phát ban tay chân miệng, mọi dấu hiệu khác Không, sinh hiệu bình thường: độ 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 1: TAY CHÂN MIỆNG KHÔNG CÓ BIẾN CHỨNG"
+   },
+   "TC-TCM-PD-02": {
+    "loai": "Điển hình",
+    "mo_ta": "Chỉ loét miệng: độ 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 1: TAY CHÂN MIỆNG KHÔNG CÓ BIẾN CHỨNG"
+   },
+   "TC-TCM-PD-03": {
+    "loai": "Điển hình",
+    "mo_ta": "Bệnh sử giật mình 1 lần/30 phút, không giật mình lúc khám: độ 2a",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 2a: BIẾN CHỨNG THẦN KINH"
+   },
+   "TC-TCM-PD-04": {
+    "loai": "Điển hình",
+    "mo_ta": "Sốt 39,5°C kèm nôn ói nhiều: độ 2a",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 2a: BIẾN CHỨNG THẦN KINH"
+   },
+   "TC-TCM-PD-05": {
+    "loai": "Điển hình",
+    "mo_ta": "Sốt 3 ngày kèm lừ đừ: độ 2a",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 2a: BIẾN CHỨNG THẦN KINH"
+   },
+   "TC-TCM-PD-06": {
+    "loai": "Điển hình",
+    "mo_ta": "Giật mình ghi nhận lúc khám: độ 2b nhóm 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 2b NHÓM 1: BIẾN CHỨNG THẦN KINH NẶNG"
+   },
+   "TC-TCM-PD-07": {
+    "loai": "Điển hình",
+    "mo_ta": "Bệnh sử giật mình 3 lần/30 phút: độ 2b nhóm 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 2b NHÓM 1: BIẾN CHỨNG THẦN KINH NẶNG"
+   },
+   "TC-TCM-PD-08": {
+    "loai": "Điển hình",
+    "mo_ta": "Bệnh sử giật mình kèm ngủ gà: độ 2b nhóm 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 2b NHÓM 1: BIẾN CHỨNG THẦN KINH NẶNG"
+   },
+   "TC-TCM-PD-09": {
+    "loai": "Điển hình",
+    "mo_ta": "Bệnh sử giật mình kèm mạch 140 (không sốt): độ 2b nhóm 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 2b NHÓM 1: BIẾN CHỨNG THẦN KINH NẶNG"
+   },
+   "TC-TCM-PD-10": {
+    "loai": "Điển hình",
+    "mo_ta": "Nhóm 1 và sốt 39°C không đáp ứng thuốc hạ sốt: độ 2b nhóm 2",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 2b NHÓM 2: BIẾN CHỨNG THẦN KINH NẶNG"
+   },
+   "TC-TCM-PD-11": {
+    "loai": "Điển hình",
+    "mo_ta": "Đi loạng choạng (thất điều): độ 2b nhóm 2",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 2b NHÓM 2: BIẾN CHỨNG THẦN KINH NẶNG"
+   },
+   "TC-TCM-PD-12": {
+    "loai": "Điển hình",
+    "mo_ta": "Mạch 160 (không sốt): độ 2b nhóm 2",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 2b NHÓM 2: BIẾN CHỨNG THẦN KINH NẶNG"
+   },
+   "TC-TCM-PD-13": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Mạch 180 (không sốt): độ 3",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 3: TAY CHÂN MIỆNG BIẾN CHỨNG RỐI LOẠN THẦN KINH THỰC VẬT NẶNG"
+   },
+   "TC-TCM-PD-14": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Trẻ 30 tháng, HA tâm thu 120: độ 3",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 3: TAY CHÂN MIỆNG BIẾN CHỨNG RỐI LOẠN THẦN KINH THỰC VẬT NẶNG"
+   },
+   "TC-TCM-PD-15": {
+    "loai": "Cấp cứu",
+    "mo_ta": "SpO₂ 93%: độ 3",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 3: TAY CHÂN MIỆNG BIẾN CHỨNG RỐI LOẠN THẦN KINH THỰC VẬT NẶNG"
+   },
+   "TC-TCM-PD-16": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Da nổi bông, vã mồ hôi, chi lạnh: độ 3",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 3: TAY CHÂN MIỆNG BIẾN CHỨNG RỐI LOẠN THẦN KINH THỰC VẬT NẶNG"
+   },
+   "TC-TCM-PD-17": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Ngưng thở: độ 4",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 4: TAY CHÂN MIỆNG SUY HÔ HẤP TUẦN HOÀN NẶNG"
+   },
+   "TC-TCM-PD-18": {
+    "loai": "Cấp cứu",
+    "mo_ta": "SpO₂ 90%: độ 4",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 4: TAY CHÂN MIỆNG SUY HÔ HẤP TUẦN HOÀN NẶNG"
+   },
+   "TC-TCM-PD-19": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Trẻ 8 tháng, HA tâm thu 65: tụt HA, độ 4",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 4: TAY CHÂN MIỆNG SUY HÔ HẤP TUẦN HOÀN NẶNG"
+   },
+   "TC-TCM-PD-20": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Hiệu áp 20 mmHg (HA kẹp): độ 4",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 4: TAY CHÂN MIỆNG SUY HÔ HẤP TUẦN HOÀN NẶNG"
+   },
+   "TC-TCM-PD-21": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Mạch không bắt được, HA không đo được: độ 4 ngay, không chờ ô khác",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 4: TAY CHÂN MIỆNG SUY HÔ HẤP TUẦN HOÀN NẶNG"
+   },
+   "TC-TCM-PD-22": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Giật mình đúng 2 lần/30 phút (≥ 2): độ 2b nhóm 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 2b NHÓM 1: BIẾN CHỨNG THẦN KINH NẶNG"
+   },
+   "TC-TCM-PD-23": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Giật mình kèm mạch đúng 130 (cần > 130): không phải nhóm 1, độ 2a",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 2a: BIẾN CHỨNG THẦN KINH"
+   },
+   "TC-TCM-PD-24": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Mạch đúng 150 (cần > 150), không giật mình: độ 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 1: TAY CHÂN MIỆNG KHÔNG CÓ BIẾN CHỨNG"
+   },
+   "TC-TCM-PD-25": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Mạch đúng 170: chưa đủ độ 3 (> 170), đủ 2b nhóm 2 (> 150)",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 2b NHÓM 2: BIẾN CHỨNG THẦN KINH NẶNG"
+   },
+   "TC-TCM-PD-26": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Sốt đúng 39°C (bản in “trên 39°C”), sốt 1 ngày, kèm nôn: không đủ 2a, độ 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 1: TAY CHÂN MIỆNG KHÔNG CÓ BIẾN CHỨNG"
+   },
+   "TC-TCM-PD-27": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Sốt đúng 2 ngày (cần trên 2 ngày): độ 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 1: TAY CHÂN MIỆNG KHÔNG CÓ BIẾN CHỨNG"
+   },
+   "TC-TCM-PD-28": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Nhóm 1, sốt 38,9°C không đáp ứng: chưa tới 39°C, vẫn nhóm 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 2b NHÓM 1: BIẾN CHỨNG THẦN KINH NẶNG"
+   },
+   "TC-TCM-PD-29": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "SpO₂ đúng 94% (cần < 94%): độ 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 1: TAY CHÂN MIỆNG KHÔNG CÓ BIẾN CHỨNG"
+   },
+   "TC-TCM-PD-30": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "SpO₂ đúng 92%: không độ 4 (< 92%), là độ 3 (< 94%)",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 3: TAY CHÂN MIỆNG BIẾN CHỨNG RỐI LOẠN THẦN KINH THỰC VẬT NẶNG"
+   },
+   "TC-TCM-PD-31": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Trẻ 11 tháng, HA tâm thu đúng 100 (≥ 100): độ 3",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 3: TAY CHÂN MIỆNG BIẾN CHỨNG RỐI LOẠN THẦN KINH THỰC VẬT NẶNG"
+   },
+   "TC-TCM-PD-32": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Trẻ 12 tháng, HA tâm thu 100 (ngưỡng 12–< 24 tháng là ≥ 110): độ 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 1: TAY CHÂN MIỆNG KHÔNG CÓ BIẾN CHỨNG"
+   },
+   "TC-TCM-PD-33": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Trẻ 23 tháng, HA tâm thu đúng 110: độ 3",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 3: TAY CHÂN MIỆNG BIẾN CHỨNG RỐI LOẠN THẦN KINH THỰC VẬT NẶNG"
+   },
+   "TC-TCM-PD-34": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Trẻ 24 tháng, HA tâm thu 110 (ngưỡng ≥ 24 tháng là ≥ 115): độ 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 1: TAY CHÂN MIỆNG KHÔNG CÓ BIẾN CHỨNG"
+   },
+   "TC-TCM-PD-35": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Hiệu áp đúng 25 mmHg (≤ 25): độ 4",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 4: TAY CHÂN MIỆNG SUY HÔ HẤP TUẦN HOÀN NẶNG"
+   },
+   "TC-TCM-PD-36": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Trẻ 11 tháng, HA tâm thu đúng 70 (tụt khi < 70): không tụt, độ 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 1: TAY CHÂN MIỆNG KHÔNG CÓ BIẾN CHỨNG"
+   },
+   "TC-TCM-PD-37": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Trẻ 13 tháng, HA tâm thu 75 (< 80 ở trẻ > 12 tháng): độ 4",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 4: TAY CHÂN MIỆNG SUY HÔ HẤP TUẦN HOÀN NẶNG"
+   },
+   "TC-TCM-PD-38": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Trẻ đúng 12 tháng, HA tâm thu 75: bản in không nêu ngưỡng tụt HA cho trẻ đúng 12 tháng; trang không kết luận độ 4, báo chưa loại trừ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 1: TAY CHÂN MIỆNG KHÔNG CÓ BIẾN CHỨNG"
+   },
+   "TC-TCM-PD-39": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Trẻ đúng 12 tháng, HA tâm thu 65: dưới 70 nên tụt theo cả hai ngưỡng, độ 4",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 4: TAY CHÂN MIỆNG SUY HÔ HẤP TUẦN HOÀN NẶNG"
+   },
+   "TC-TCM-PD-40": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa đo huyết áp: kết luận độ 1 kèm cảnh báo chưa loại trừ độ 3, độ 4",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 1: TAY CHÂN MIỆNG KHÔNG CÓ BIẾN CHỨNG"
+   },
+   "TC-TCM-PD-41": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Có HA tâm thu 120 nhưng chưa nhập tuổi: chưa loại trừ độ 3, độ 4",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 1: TAY CHÂN MIỆNG KHÔNG CÓ BIẾN CHỨNG"
+   },
+   "TC-TCM-PD-42": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Có giật mình nhưng chưa hỏi số lần: chưa loại trừ 2b nhóm 1 và 2a",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 1: TAY CHÂN MIỆNG KHÔNG CÓ BIẾN CHỨNG"
+   },
+   "TC-TCM-PD-43": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Nhóm 1, sốt 39,5°C, chưa biết đáp ứng thuốc hạ sốt: nhóm 1, chưa loại trừ nhóm 2",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 2b NHÓM 1: BIẾN CHỨNG THẦN KINH NẶNG"
+   },
+   "TC-TCM-PD-44": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa khai thác ngưng thở và phát ban, các ô khác Không: chưa đủ dữ liệu, không suy ra độ 1",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-TCM-PD-45": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa trả lời đã chẩn đoán tay chân miệng hay chưa: chưa phân độ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ thông tin để biết có dùng bảng này không"
+   },
+   "TC-TCM-PD-46": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Sốt 39,5°C, chưa hỏi nôn, lừ đừ, khó ngủ, quấy khóc: chưa loại trừ 2a",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 1: TAY CHÂN MIỆNG KHÔNG CÓ BIẾN CHỨNG"
+   },
+   "TC-TCM-PD-47": {
+    "loai": "Không điển hình",
+    "mo_ta": "Đã chẩn đoán nhưng không phát ban, không loét miệng, không dấu hiệu độ 2–4: không tự xếp độ, đối chiếu thể không điển hình",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không khớp độ nào: không có phát ban, loét miệng hay dấu hiệu độ 2–4"
+   },
+   "TC-TCM-PD-48": {
+    "loai": "Không điển hình",
+    "mo_ta": "Không phát ban, không loét miệng nhưng yếu chi: độ 2b nhóm 2",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 2b NHÓM 2: BIẾN CHỨNG THẦN KINH NẶNG"
+   },
+   "TC-TCM-PD-49": {
+    "loai": "Không điển hình",
+    "mo_ta": "Sốt 39,5°C nhưng không nôn, không lừ đừ, không khó ngủ, không quấy khóc: không đủ 2a",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "ĐỘ 1: TAY CHÂN MIỆNG KHÔNG CÓ BIẾN CHỨNG"
+   },
+   "TC-TCM-PD-50": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Chưa chẩn đoán bệnh tay chân miệng: bảng không áp dụng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa chẩn đoán bệnh tay chân miệng: không phân độ"
+   },
+   "TC-TCM-NC-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Độ 2a, không yếu tố nguy cơ nào: theo dõi như DT-11",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không có yếu tố nguy cơ nào trong danh sách DT-12"
+   },
+   "TC-TCM-NC-02": {
+    "loai": "Điển hình",
+    "mo_ta": "Li bì: nằm phòng theo dõi bệnh nhân nặng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ YẾU TỐ NGUY CƠ: NẰM PHÒNG THEO DÕI BỆNH NHÂN NẶNG"
+   },
+   "TC-TCM-NC-03": {
+    "loai": "Điển hình",
+    "mo_ta": "Bạch cầu 18 G/L: có yếu tố nguy cơ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ YẾU TỐ NGUY CƠ: NẰM PHÒNG THEO DÕI BỆNH NHÂN NẶNG"
+   },
+   "TC-TCM-NC-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Sốt đúng 3 ngày (cần trên 3 ngày): không phải yếu tố nguy cơ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không có yếu tố nguy cơ nào trong danh sách DT-12"
+   },
+   "TC-TCM-NC-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đường huyết đúng 8,9 mmol/L (cần > 8,9): không phải yếu tố nguy cơ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không có yếu tố nguy cơ nào trong danh sách DT-12"
+   },
+   "TC-TCM-NC-06": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Tiểu cầu 401 G/L: có yếu tố nguy cơ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "CÓ YẾU TỐ NGUY CƠ: NẰM PHÒNG THEO DÕI BỆNH NHÂN NẶNG"
+   },
+   "TC-TCM-NC-07": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Sốt đúng 39°C (cần > 39°C): không phải yếu tố nguy cơ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không có yếu tố nguy cơ nào trong danh sách DT-12"
+   },
+   "TC-TCM-NC-08": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa có bạch cầu, tiểu cầu, các yếu tố khác Không: chưa đủ dữ liệu",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-TCM-NC-09": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Trẻ không ở độ 2a: bảng không áp dụng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Trẻ không ở độ 2a: bảng này không áp dụng"
+   },
+   "TC-TCM-LIEU-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Paracetamol hạ sốt, giảm đau (độ 1, 2a): Trẻ 10 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Uống hoặc đặt hậu môn: tinh 100–150; Tổng liều tối đa mỗi ngày: the"
+   },
+   "TC-TCM-LIEU-02": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Paracetamol hạ sốt, giảm đau (độ 1, 2a): Cân nặng lẻ 12,5 kg: tính đúng, không làm tròn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Uống hoặc đặt hậu môn: tinh 125–187.5; Tổng liều tối đa mỗi ngày: the"
+   },
+   "TC-TCM-LIEU-03": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Paracetamol hạ sốt, giảm đau (độ 1, 2a): Chưa nhập cân nặng: không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Uống hoặc đặt hậu môn: can_can_nang; Tổng liều tối đa mỗi ngày: the"
+   },
+   "TC-TCM-LIEU-04": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Paracetamol hạ sốt, giảm đau (độ 1, 2a): Cân nặng 0 kg (không hợp lệ): không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Uống hoặc đặt hậu môn: can_can_nang; Tổng liều tối đa mỗi ngày: the"
+   },
+   "TC-TCM-LIEU-05": {
+    "loai": "Điển hình",
+    "mo_ta": "Ibuprofen hạ sốt: Trẻ 10 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ibuprofen: tinh 50–100; Tổng liều tối đa mỗi ngày, không dùng Aspirin: the"
+   },
+   "TC-TCM-LIEU-06": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Ibuprofen hạ sốt: Cân nặng lẻ 12,5 kg: tính đúng, không làm tròn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ibuprofen: tinh 62.5–125; Tổng liều tối đa mỗi ngày, không dùng Aspirin: the"
+   },
+   "TC-TCM-LIEU-07": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Ibuprofen hạ sốt: Chưa nhập cân nặng: không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ibuprofen: can_can_nang; Tổng liều tối đa mỗi ngày, không dùng Aspirin: the"
+   },
+   "TC-TCM-LIEU-08": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Ibuprofen hạ sốt: Cân nặng 0 kg (không hợp lệ): không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ibuprofen: can_can_nang; Tổng liều tối đa mỗi ngày, không dùng Aspirin: the"
+   },
+   "TC-TCM-LIEU-09": {
+    "loai": "Điển hình",
+    "mo_ta": "Phenobarbital uống (độ 2a): Trẻ 10 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: tinh 50–70"
+   },
+   "TC-TCM-LIEU-10": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Phenobarbital uống (độ 2a): Cân nặng lẻ 12,5 kg: tính đúng, không làm tròn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: tinh 62.5–87.5"
+   },
+   "TC-TCM-LIEU-11": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Phenobarbital uống (độ 2a): Chưa nhập cân nặng: không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: can_can_nang"
+   },
+   "TC-TCM-LIEU-12": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Phenobarbital uống (độ 2a): Cân nặng 0 kg (không hợp lệ): không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: can_can_nang"
+   },
+   "TC-TCM-LIEU-13": {
+    "loai": "Điển hình",
+    "mo_ta": "Phenobarbital truyền tĩnh mạch (độ 2b, độ 3): Trẻ 10 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: tinh 100–200"
+   },
+   "TC-TCM-LIEU-14": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Phenobarbital truyền tĩnh mạch (độ 2b, độ 3): Cân nặng lẻ 12,5 kg: tính đúng, không làm tròn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: tinh 125–250"
+   },
+   "TC-TCM-LIEU-15": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Phenobarbital truyền tĩnh mạch (độ 2b, độ 3): Chưa nhập cân nặng: không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: can_can_nang"
+   },
+   "TC-TCM-LIEU-16": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Phenobarbital truyền tĩnh mạch (độ 2b, độ 3): Cân nặng 0 kg (không hợp lệ): không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: can_can_nang"
+   },
+   "TC-TCM-LIEU-17": {
+    "loai": "Điển hình",
+    "mo_ta": "Immunoglobulin truyền tĩnh mạch (độ 2b nhóm 2, độ 3, độ 4): Trẻ 10 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: tinh 10–10; Trẻ thừa cân, béo phì: dùng cân nặng hiệu chỉnh: the"
+   },
+   "TC-TCM-LIEU-18": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Immunoglobulin truyền tĩnh mạch (độ 2b nhóm 2, độ 3, độ 4): Cân nặng lẻ 12,5 kg: tính đúng, không làm tròn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: tinh 12.5–12.5; Trẻ thừa cân, béo phì: dùng cân nặng hiệu chỉnh: the"
+   },
+   "TC-TCM-LIEU-19": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Immunoglobulin truyền tĩnh mạch (độ 2b nhóm 2, độ 3, độ 4): Chưa nhập cân nặng: không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: can_can_nang; Trẻ thừa cân, béo phì: dùng cân nặng hiệu chỉnh: the"
+   },
+   "TC-TCM-LIEU-20": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Immunoglobulin truyền tĩnh mạch (độ 2b nhóm 2, độ 3, độ 4): Cân nặng 0 kg (không hợp lệ): không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: can_can_nang; Trẻ thừa cân, béo phì: dùng cân nặng hiệu chỉnh: the"
+   },
+   "TC-TCM-LIEU-21": {
+    "loai": "Điển hình",
+    "mo_ta": "Paracetamol truyền tĩnh mạch (hạ sốt tích cực, độ 3): Trẻ 10 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: tinh 100–150"
+   },
+   "TC-TCM-LIEU-22": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Paracetamol truyền tĩnh mạch (hạ sốt tích cực, độ 3): Cân nặng lẻ 12,5 kg: tính đúng, không làm tròn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: tinh 125–187.5"
+   },
+   "TC-TCM-LIEU-23": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Paracetamol truyền tĩnh mạch (hạ sốt tích cực, độ 3): Chưa nhập cân nặng: không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: can_can_nang"
+   },
+   "TC-TCM-LIEU-24": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Paracetamol truyền tĩnh mạch (hạ sốt tích cực, độ 3): Cân nặng 0 kg (không hợp lệ): không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: can_can_nang"
+   },
+   "TC-TCM-LIEU-25": {
+    "loai": "Điển hình",
+    "mo_ta": "Methyl prednisolone (sốt cao thất bại mọi biện pháp, đang thở máy): Trẻ 10 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: tinh 100–100"
+   },
+   "TC-TCM-LIEU-26": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Methyl prednisolone (sốt cao thất bại mọi biện pháp, đang thở máy): Cân nặng lẻ 12,5 kg: tính đúng, không làm tròn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: tinh 125–125"
+   },
+   "TC-TCM-LIEU-27": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Methyl prednisolone (sốt cao thất bại mọi biện pháp, đang thở máy): Chưa nhập cân nặng: không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: can_can_nang"
+   },
+   "TC-TCM-LIEU-28": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Methyl prednisolone (sốt cao thất bại mọi biện pháp, đang thở máy): Cân nặng 0 kg (không hợp lệ): không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: can_can_nang"
+   },
+   "TC-TCM-LIEU-29": {
+    "loai": "Điển hình",
+    "mo_ta": "Cắt cơn co giật: Trẻ 10 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Midazolam: tinh 1.5–1.5; Diazepam: tinh 2–3"
+   },
+   "TC-TCM-LIEU-30": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Cắt cơn co giật: Cân nặng lẻ 12,5 kg: tính đúng, không làm tròn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Midazolam: tinh 1.875–1.875; Diazepam: tinh 2.5–3.75"
+   },
+   "TC-TCM-LIEU-31": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Cắt cơn co giật: Chưa nhập cân nặng: không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Midazolam: can_can_nang; Diazepam: can_can_nang"
+   },
+   "TC-TCM-LIEU-32": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Cắt cơn co giật: Cân nặng 0 kg (không hợp lệ): không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Midazolam: can_can_nang; Diazepam: can_can_nang"
+   },
+   "TC-TCM-LIEU-33": {
+    "loai": "Điển hình",
+    "mo_ta": "An thần khi đặt nội khí quản (độ 4): Trẻ 10 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Midazolam: tinh 1–1; Diazepam: tinh 2–2; Fentanyl: tinh 10–20"
+   },
+   "TC-TCM-LIEU-34": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "An thần khi đặt nội khí quản (độ 4): Cân nặng lẻ 12,5 kg: tính đúng, không làm tròn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Midazolam: tinh 1.25–1.25; Diazepam: tinh 2.5–2.5; Fentanyl: tinh 12.5–25"
+   },
+   "TC-TCM-LIEU-35": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "An thần khi đặt nội khí quản (độ 4): Chưa nhập cân nặng: không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Midazolam: can_can_nang; Diazepam: can_can_nang; Fentanyl: can_can_nang"
+   },
+   "TC-TCM-LIEU-36": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "An thần khi đặt nội khí quản (độ 4): Cân nặng 0 kg (không hợp lệ): không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Midazolam: can_can_nang; Diazepam: can_can_nang; Fentanyl: can_can_nang"
+   },
+   "TC-TCM-LIEU-37": {
+    "loai": "Điển hình",
+    "mo_ta": "Test dịch truyền khi sốc không phù phổi (độ 4): Trẻ 10 kg",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: tinh 50–50"
+   },
+   "TC-TCM-LIEU-38": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Test dịch truyền khi sốc không phù phổi (độ 4): Cân nặng lẻ 12,5 kg: tính đúng, không làm tròn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: tinh 62.5–62.5"
+   },
+   "TC-TCM-LIEU-39": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Test dịch truyền khi sốc không phù phổi (độ 4): Chưa nhập cân nặng: không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: can_can_nang"
+   },
+   "TC-TCM-LIEU-40": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Test dịch truyền khi sốc không phù phổi (độ 4): Cân nặng 0 kg (không hợp lệ): không ra số",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tất cả: can_can_nang"
+   }
+  }
  }
 }

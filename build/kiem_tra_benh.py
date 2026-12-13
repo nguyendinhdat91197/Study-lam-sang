@@ -71,7 +71,7 @@ if any(k in pack for k in ['dau_hieu', 'quy_tac', 'danh_gia', 'ca_kiem_thu']):
                 sv = str(int(th)) if float(th).is_integer() else str(th).replace('.', ',')
                 if not re.search(r'(?<![\d,])' + re.escape(sv) + r'(?![\d,])', txt): err.append(f'{w}: ngưỡng {sv} không có trong chữ của thẻ nguồn')
             elif op not in ('Có', None): err.append(f'{w}: toán tử {op} không hợp lệ')
-        for k in ('thang_tu', 'thang_duoi', 'thang_den'):   # mốc tuổi (tháng) của dòng phải có trong chữ thẻ nguồn; mốc in bằng năm thì tháng = năm × 12
+        for k in ('thang_tu', 'thang_tren', 'thang_duoi', 'thang_den'):   # mốc tuổi (tháng) của dòng phải có trong chữ thẻ nguồn; mốc in bằng năm thì tháng = năm × 12
             m = r.get(k)
             if m is None: continue
             so = lambda x: re.search(r'(?<![\d,])' + str(int(x)) + r'(?![\d,])', txt)

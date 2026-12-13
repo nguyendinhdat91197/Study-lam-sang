@@ -8,7 +8,7 @@ Bộ thẻ NẾU → THÌ soạn từ **Hướng dẫn chẩn đoán, điều tr
 
 | File | Nội dung |
 |---|---|
-| `the.json` | Gói dữ liệu: nguồn, 6 bước, 87 thẻ. |
+| `the.json` | Gói dữ liệu: nguồn, 6 bước, 87 thẻ; `cau_hinh` có tuổi theo tháng. |
 | `the.csv` | Cùng 87 thẻ, mở được bằng Excel. Xuất lại tự động từ `the.json`, không sửa tay. |
 
 | Bước | Mã | Số thẻ |
@@ -77,14 +77,31 @@ python3 -I build/kiem_tra_benh.py benh/tay-chan-mieng-byt-2024/the.json "TCM=quy
 
 Lần chạy gần nhất: Đạt, 87 thẻ, mọi con số khớp trang nguồn (7 thẻ phụ lục đối chiếu bằng mắt).
 
+## Đánh giá ca và Máy tính liều
+
+| File | Nội dung |
+|---|---|
+| `dau_hieu.json` | 36 ô nhập (Có / Không / Chưa khai thác, hoặc số đo), mỗi ô trỏ về thẻ nguồn. |
+| `quy_tac.json` | 63 dòng quy tắc. Mọi ngưỡng số và mốc tháng tuổi đều có trong chữ thẻ nguồn (máy kiểm). |
+| `danh_gia.json` | 2 bảng: **Phân độ lâm sàng** (độ 4 → 3 → 2b nhóm 2 → 2b nhóm 1 → 2a → 1, theo PD-03 đến PD-08) và **Yếu tố nguy cơ ở trẻ độ 2a** (DT-12). Mỗi độ kèm danh sách thẻ xử trí. |
+| `lieu.json` | 12 mục Máy tính liều: Paracetamol uống và truyền, Ibuprofen, Phenobarbital uống và truyền, Immunoglobulin, Methyl prednisolone, cắt cơn co giật, an thần đặt nội khí quản, test dịch truyền (tính theo cân nặng); thuốc vận mạch và cân nặng hiệu chỉnh (hiện chữ thẻ). |
+| `ca_kiem_thu.json` | 99 ca: 50 ca phân độ, 9 ca yếu tố nguy cơ, 40 ca liều. `sh build/dung.sh` chạy lại tất cả; hiện đạt 99/99. |
+
+Nguyên tắc: ô chưa khai thác không tính là Không. Độ nặng hơn còn thiếu dữ liệu thì kết luận độ nhẹ hơn kèm cảnh báo "chưa loại trừ". Chưa trả lời "đã chẩn đoán tay chân miệng" thì không phân độ.
+
+Giả định của người soạn, chờ bác sĩ xác minh:
+
+1. **Độ 2a, mục sốt:** câu "Sốt trên 39°C hay sốt trên 2 ngày kèm nôn ói nhiều, lừ đừ, khó ngủ, quấy khóc vô cớ" được hiểu là (sốt trên 39°C **hoặc** sốt trên 2 ngày) **và** có ít nhất 1 triệu chứng kèm. Phụ lục 1 đảo thứ tự hai vế sốt nên em chọn cách hiểu chung cho cả hai bản in. Hệ quả: sốt 39,5°C mà không có triệu chứng kèm thì không xếp 2a.
+2. **Mạch khi trẻ sốt:** ô mạch là "mạch khi trẻ không sốt". Trang không tự quy đổi theo quy tắc 10 nhịp mỗi 1°C, chỉ chép quy tắc đó vào ghi chú ô.
+3. **Ngưỡng dùng chữ văn bản chính**, không dùng Phụ lục 1 khi hai bản khác nhau (sốt "trên 39°C", HA "≥").
+4. **Trẻ đúng 12 tháng, tụt HA:** bản in không nêu ngưỡng. Trang chỉ kết luận khi HA tâm thu dưới 70 (tụt theo cả hai ngưỡng) hoặc từ 80 trở lên; từ 70 đến 79 thì báo chưa loại trừ độ 4.
+5. **Không có phát ban, loét miệng và không có dấu hiệu độ 2–4:** trang không tự xếp độ 1, chỉ đưa về thẻ thể không điển hình (NB-06).
+6. **Ghép thẻ xử trí theo từng độ** là sắp xếp của người soạn.
+7. **Liều:** chỉ nhân theo cân nặng, không cắt theo tổng liều tối đa mỗi ngày (40 mg/kg/ngày, 60 mg/kg/ngày); tổng liều tối đa hiện bằng chữ thẻ. Không tự dùng cân nặng hiệu chỉnh; bảng Phụ lục 2 hiện để người dùng tự tra.
+
+Bộ máy quy tắc có thêm mốc tuổi `thang_tren` (lớn hơn, không gồm bằng), dùng cho "trẻ > 12 tháng".
+
 ## Ca kiểm thử còn thiếu
 
-Bộ này chưa có `danh_gia.json` (Đánh giá ca: phân độ), `lieu.json` (Máy tính liều) hay `ca_kiem_thu.json`. Khi làm, cần đủ:
-
-- **Điển hình:** độ 1; độ 2a (giật mình < 2 lần/30 phút); 2b nhóm 1; 2b nhóm 2; độ 3; độ 4.
-- **Ngưỡng biên:** giật mình đúng 2 lần/30 phút; mạch đúng 130, 150, 170; sốt đúng 39°C; SpO₂ đúng 94% và 92%; HA tâm thu đúng ngưỡng theo tháng tuổi (trẻ 11, 12, 23, 24 tháng); hiệu áp đúng 25 mmHg.
-- **Mạch khi sốt:** trẻ sốt > 38°C, quy đổi mạch theo 10 nhịp mỗi 1°C.
-- **Cấp cứu:** ngưng thở; sốc; phù phổi cấp.
-- **Phân tuyến:** độ 1 ở trẻ dưới 12 tháng tại trạm y tế; độ 2a có bệnh phối hợp tại bệnh viện huyện.
-- **Thiếu dữ liệu:** chưa đo HA ở trẻ mạch nhanh; chưa có SpO₂.
-- **Liều theo cân nặng:** Paracetamol, Ibuprofen (kèm tổng liều tối đa), Phenobarbital, Immunoglobulin (trẻ thừa cân dùng bảng Phụ lục 2), Dobutamin, Milrinone.
+- Chỉ định đặt nội khí quản (HS-02), lọc máu liên tục (HS-12), ECMO (HS-24), tiêu chuẩn xuất viện (XV-02, XV-03): chưa có bảng đánh giá.
+- Phân tuyến (PT-02 đến PT-05): chưa có bảng chọn theo tuyến.

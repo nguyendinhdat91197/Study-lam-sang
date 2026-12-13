@@ -1,0 +1,326 @@
+[
+ {
+  "sign_id": "T-CD",
+  "ten": "Đã chẩn đoán bệnh tay chân miệng (ca lâm sàng hoặc xét nghiệm xác định)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "NB-08; NB-09",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-BAN",
+  "ten": "Phát ban tay chân miệng (phỏng nước lòng bàn tay, lòng bàn chân, gối, mông)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-03",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-LOET",
+  "ten": "Loét miệng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-03",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-GMBS",
+  "ten": "Bệnh sử có giật mình",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-04; PD-05",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-GM30",
+  "ten": "Số lần giật mình trong 30 phút (theo bệnh sử)",
+  "kieu": "so",
+  "don_vi": "lần/30 phút",
+  "the_nguon": "PD-04; PD-05",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-GMKHAM",
+  "ten": "Giật mình ghi nhận lúc khám",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-04; PD-05",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-NGUGA",
+  "ten": "Ngủ gà",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-05",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-NHIET",
+  "ten": "Nhiệt độ cao nhất",
+  "kieu": "so",
+  "don_vi": "°C",
+  "the_nguon": "PD-04; PD-06; DT-12",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-SOTNGAY",
+  "ten": "Số ngày sốt",
+  "kieu": "so",
+  "don_vi": "ngày",
+  "the_nguon": "PD-04; DT-12",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-NON",
+  "ten": "Nôn ói nhiều",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-04; DT-12",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-LUDU",
+  "ten": "Lừ đừ",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-04",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-KHONGU",
+  "ten": "Khó ngủ",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-04",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-QUAY",
+  "ten": "Quấy khóc vô cớ",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-04",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-KDU",
+  "ten": "Sốt không đáp ứng với thuốc hạ sốt",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-06",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-MACH",
+  "ten": "Mạch (khi trẻ không sốt)",
+  "kieu": "so",
+  "don_vi": "lần/phút",
+  "the_nguon": "PD-05; PD-06; PD-07",
+  "ghi_chu": "Nhập mạch khi trẻ không sốt. Trẻ sốt > 38°C thì mạch tăng mỗi 10 nhịp khi thân nhiệt tăng 1°C (PD-05, PD-06, PD-07); trang không tự quy đổi.",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-THATDIEU",
+  "ten": "Thất điều: run chi, run người, đi loạng choạng",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-06",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-NHANCAU",
+  "ten": "Rung giật nhãn cầu, lác mắt",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-06",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-YEULIET",
+  "ten": "Yếu chi hoặc liệt chi",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-06",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-LIETSO",
+  "ten": "Liệt thần kinh sọ: nuốt sặc, thay đổi giọng nói",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-06",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-TANGTL",
+  "ten": "Tăng trương lực cơ",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-06",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-TRIGIAC",
+  "ten": "Rối loạn tri giác (Glasgow < 10 hoặc mức P thang điểm AVPU)",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-06",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-HATT",
+  "ten": "Huyết áp tâm thu",
+  "kieu": "so",
+  "don_vi": "mmHg",
+  "the_nguon": "PD-07; PD-08",
+  "ghi_chu": "Ngưỡng theo tháng tuổi; cần nhập tuổi. Trẻ đúng 12 tháng: bản in ghi tụt HA “< 70mmHg (trẻ <12 tháng), < 80mmHg (trẻ > 12 tháng)”, không nêu ngưỡng cho trẻ đúng 12 tháng; trang chỉ kết luận khi HA dưới 70 (tụt theo cả hai ngưỡng) hoặc từ 80 trở lên (không tụt theo cả hai ngưỡng).",
+  "khai_niem": "DH.HA-TAM-THU"
+ },
+ {
+  "sign_id": "T-THO",
+  "ten": "Thở nhanh, khó thở, thở rít",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-07",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-SPO2",
+  "ten": "SpO₂",
+  "kieu": "so",
+  "don_vi": "%",
+  "the_nguon": "PD-07; PD-08",
+  "ghi_chu": null,
+  "khai_niem": "DH.SPO2"
+ },
+ {
+  "sign_id": "T-DABONG",
+  "ten": "Da nổi bông (vân tím), vã mồ hôi, chi lạnh",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-07",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-NGUNGTHO",
+  "ten": "Ngưng thở, rối loạn nhịp thở",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-08",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-TIMTAI",
+  "ten": "Tím tái",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-08",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-PHUPHOI",
+  "ten": "Phù phổi cấp",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-08",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-KHONGMACH",
+  "ten": "Mạch không bắt được, HA không đo được",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "PD-08",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-HIEUAP",
+  "ten": "Hiệu áp (HA tâm thu trừ HA tâm trương)",
+  "kieu": "so",
+  "don_vi": "mmHg",
+  "the_nguon": "PD-08",
+  "ghi_chu": null,
+  "khai_niem": "DH.HIEU-AP"
+ },
+ {
+  "sign_id": "T-DO2A",
+  "ten": "Trẻ đã được phân độ 2a",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "DT-12",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-LIBI",
+  "ten": "Li bì",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "DT-12",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-GM72",
+  "ten": "Còn biểu hiện giật mình trong 24 - 72 giờ trước đó",
+  "kieu": "tri",
+  "don_vi": null,
+  "the_nguon": "DT-12",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-DH",
+  "ten": "Đường huyết",
+  "kieu": "so",
+  "don_vi": "mmol/L",
+  "the_nguon": "DT-12; NB-10",
+  "ghi_chu": "Bản in ghi “> 160 mg% (8,9 mmol/L)”; nhập theo mmol/L.",
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-BC",
+  "ten": "Bạch cầu",
+  "kieu": "so",
+  "don_vi": "G/L",
+  "the_nguon": "DT-12; NB-10",
+  "ghi_chu": null,
+  "khai_niem": null
+ },
+ {
+  "sign_id": "T-TC",
+  "ten": "Tiểu cầu",
+  "kieu": "so",
+  "don_vi": "G/L",
+  "the_nguon": "DT-12; NB-10",
+  "ghi_chu": null,
+  "khai_niem": null
+ }
+]
