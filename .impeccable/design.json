@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T10:30:00Z",
+  "title": "Design System: Thẻ lâm sàng theo bệnh",
+  "extensions": {
+    "colorMeta": {
+      "clinic-shell": {
+        "role": "primary",
+        "displayName": "Clinic Shell",
+        "canonical": "light-dark(#0f4c81, #0a243e)",
+        "tonalRamp": ["#072138", "#0b355b", "#0f4c81", "#1d65a3", "#4186c0", "#76add9", "#b3d3ed", "#e8f2fa"]
+      },
+      "medical-blue": {
+        "role": "primary",
+        "displayName": "Medical Blue",
+        "canonical": "light-dark(#155994, #60a5fa)",
+        "tonalRamp": ["#092742", "#0f3f69", "#155994", "#2874b5", "#4c94d1", "#80b6e4", "#b8d7f2", "#eaf4fc"]
+      },
+      "medical-blue-deep": {
+        "role": "primary",
+        "displayName": "Medical Blue Deep",
+        "canonical": "light-dark(#0f4473, #93c5fd)",
+        "tonalRamp": ["#061d32", "#0a3052", "#0f4473", "#1f5f97", "#4381b8", "#78a9d4", "#b4d1eb", "#e7f1fa"]
+      },
+      "ice-blue-tint": {
+        "role": "primary",
+        "displayName": "Ice-Blue Tint",
+        "canonical": "light-dark(#ecf4fc, #152840)",
+        "tonalRamp": ["#0e1f33", "#183352", "#254c78", "#3d6da1", "#6593c4", "#98bae0", "#cadff5", "#ecf4fc"]
+      },
+      "ice-blue-border": {
+        "role": "primary",
+        "displayName": "Ice-Blue Border",
+        "canonical": "light-dark(#bdd7ef, #28496e)",
+        "tonalRamp": ["#112233", "#1e3a57", "#2e5780", "#4777a6", "#6f9bc7", "#99bce0", "#bdd7ef", "#e8f2fb"]
+      },
+      "alert-red": {
+        "role": "secondary",
+        "displayName": "Alert Red",
+        "canonical": "light-dark(#c81e1e, #f87171)",
+        "tonalRamp": ["#450a0a", "#781212", "#a31818", "#c81e1e", "#e04848", "#ee8080", "#f7b8b8", "#fdeaea"]
+      },
+      "alert-red-ink": {
+        "role": "secondary",
+        "displayName": "Alert Red Ink",
+        "canonical": "light-dark(#991b1b, #fecaca)",
+        "tonalRamp": ["#3d0a0a", "#6b1212", "#991b1b", "#bd3333", "#d65d5d", "#e89292", "#f4c3c3", "#fcedee"]
+      },
+      "alert-red-tint": {
+        "role": "secondary",
+        "displayName": "Alert Red Tint",
+        "canonical": "light-dark(#fef2f2, #2a1418)",
+        "tonalRamp": ["#2a1418", "#4d2025", "#753137", "#a14c52", "#c77479", "#e2a2a6", "#f5d0d2", "#fef2f2"]
+      },
+      "alert-red-border": {
+        "role": "secondary",
+        "displayName": "Alert Red Border",
+        "canonical": "light-dark(#f3b4b4, #7f252c)",
+        "tonalRamp": ["#381114", "#5f1c22", "#872930", "#ae454c", "#cc6f74", "#e39a9d", "#f3b4b4", "#fceaea"]
+      },
+      "caution-amber": {
+        "role": "tertiary",
+        "displayName": "Caution Amber",
+        "canonical": "light-dark(#925103, #fbbf24)",
+        "tonalRamp": ["#381e02", "#633603", "#925103", "#b96d0f", "#d79033", "#e8b66c", "#f4d8ab", "#fcf3e3"]
+      },
+      "caution-amber-ink": {
+        "role": "tertiary",
+        "displayName": "Caution Amber Ink",
+        "canonical": "light-dark(#7c4302, #fde68a)",
+        "tonalRamp": ["#301901", "#572e02", "#7c4302", "#a55e0d", "#c9822e", "#e0ab66", "#f1d1a2", "#fbf1df"]
+      },
+      "caution-amber-tint": {
+        "role": "tertiary",
+        "displayName": "Caution Amber Tint",
+        "canonical": "light-dark(#fffbeb, #261e10)",
+        "tonalRamp": ["#261e10", "#45361a", "#6b5426", "#967738", "#bf9d58", "#dec284", "#f3e1b6", "#fffbeb"]
+      },
+      "caution-amber-band": {
+        "role": "tertiary",
+        "displayName": "Caution Amber Band",
+        "canonical": "light-dark(#fef3c7, #332712)",
+        "tonalRamp": ["#332712", "#57421c", "#806127", "#ab8438", "#cfa95a", "#e6c983", "#f5e1ae", "#fef3c7"]
+      },
+      "caution-amber-border": {
+        "role": "tertiary",
+        "displayName": "Caution Amber Border",
+        "canonical": "light-dark(#f0cd83, #785218)",
+        "tonalRamp": ["#362409", "#5c3e10", "#855b19", "#ad7c2d", "#cda052", "#e2bd74", "#f0cd83", "#fbf1d9"]
+      },
+      "verified-emerald": {
+        "role": "tertiary",
+        "displayName": "Verified Emerald",
+        "canonical": "light-dark(#156b4e, #34d399)",
+        "tonalRamp": ["#082c20", "#0e4b37", "#156b4e", "#228b67", "#42ab86", "#75c8aa", "#b0e2cf", "#e7f7f1"]
+      },
+      "verified-emerald-tint": {
+        "role": "tertiary",
+        "displayName": "Verified Emerald Tint",
+        "canonical": "light-dark(#ecfdf5, #10261f)",
+        "tonalRamp": ["#10261f", "#1b4034", "#28614e", "#3c856d", "#5fa88f", "#8ec9b5", "#c2e7da", "#ecfdf5"]
+      },
+      "verified-emerald-border": {
+        "role": "tertiary",
+        "displayName": "Verified Emerald Border",
+        "canonical": "light-dark(#a4dec7, #1f5a46)",
+        "tonalRamp": ["#0e2920", "#184737", "#236850", "#378a6e", "#5aae91", "#82c9b0", "#a4dec7", "#e6f7f0"]
+      },
+      "clinic-paper": {
+        "role": "neutral",
+        "displayName": "Clinic Paper",
+        "canonical": "light-dark(#f4f7fb, #0d1520)",
+        "tonalRamp": ["#161e29", "#283547", "#405169", "#5e728c", "#8396b0", "#abb9cc", "#d3dce8", "#f4f7fb"]
+      },
+      "pure-card": {
+        "role": "neutral",
+        "displayName": "Pure Card",
+        "canonical": "light-dark(#ffffff, #131e2e)",
+        "tonalRamp": ["#1b2026", "#333b45", "#515b66", "#737e8a", "#98a2ad", "#bec6cf", "#e1e6eb", "#ffffff"]
+      },
+      "cool-wash": {
+        "role": "neutral",
+        "displayName": "Cool Wash",
+        "canonical": "light-dark(#eaf1f8, #19283d)",
+        "tonalRamp": ["#131f2e", "#22364f", "#365070", "#526f91", "#7691b0", "#9fb4cc", "#c7d6e6", "#eaf1f8"]
+      },
+      "slate-ink": {
+        "role": "neutral",
+        "displayName": "Slate Ink",
+        "canonical": "light-dark(#132235, #eaf0f7)",
+        "tonalRamp": ["#0c1623", "#132235", "#243954", "#3d5573", "#5e7694", "#899eb8", "#bcc9d9", "#eaf0f7"]
+      },
+      "muted-slate": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "light-dark(#4b607a, #9cb1ca)",
+        "tonalRamp": ["#16202b", "#28384a", "#3d5169", "#4b607a", "#6e849e", "#95a9c0", "#c2cfde", "#ecf0f5"]
+      },
+      "hairline-mist": {
+        "role": "neutral",
+        "displayName": "Hairline Mist",
+        "canonical": "light-dark(#d5e0ec, #23354d)",
+        "tonalRamp": ["#17222e", "#293a4f", "#3e5570", "#5a7491", "#7d96b3", "#a5b9cf", "#d5e0ec", "#eff4f9"]
+      },
+      "border-slate": {
+        "role": "neutral",
+        "displayName": "Border Slate",
+        "canonical": "light-dark(#b3c6db, #354e6e)",
+        "tonalRamp": ["#15212e", "#24374d", "#375170", "#506e91", "#718fb2", "#95afc9", "#b3c6db", "#ebf1f7"]
+      },
+      "shell-mist": {
+        "role": "neutral",
+        "displayName": "Shell Mist",
+        "canonical": "#cfe3f7",
+        "tonalRamp": ["#112133", "#1e3957", "#2f5580", "#4975a8", "#7099c9", "#9abce0", "#cfe3f7", "#edf5fd"]
+      },
+      "night-bg": {
+        "role": "neutral",
+        "displayName": "Night Background",
+        "canonical": "#0d1520",
+        "tonalRamp": ["#080d14", "#0d1520", "#192638", "#2d4059", "#485f7d", "#7287a3", "#aab8ca", "#e6ecf3"]
+      },
+      "night-surface": {
+        "role": "neutral",
+        "displayName": "Night Surface",
+        "canonical": "#131e2e",
+        "tonalRamp": ["#0b121c", "#131e2e", "#22334c", "#384e6e", "#566e8f", "#7f94b0", "#b2c0d4", "#e8eef5"]
+      },
+      "night-shell": {
+        "role": "neutral",
+        "displayName": "Night Shell",
+        "canonical": "#0a243e",
+        "tonalRamp": ["#061626", "#0a243e", "#143d66", "#255b91", "#457db5", "#76a4d1", "#b0cde8", "#e8f1fa"]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "#eaf0f7",
+        "tonalRamp": ["#141d29", "#253347", "#3b4e69", "#586d8c", "#7d92b0", "#a7b7cc", "#cfd9e6", "#eaf0f7"]
+      }
+    },
+    "typographyMeta": {
+      "metric-display": {
+        "displayName": "Metric Display",
+        "purpose": "Primary calculated dose figures (.big) and spaced-repetition counters (.otst b) using tabular monospace numerals."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Top medical shell page title (h1), scaling from 1.45rem desktop to 1.15rem at <=600px."
+      },
+      "section-title": {
+        "displayName": "Section Title",
+        "purpose": "Primary view and clinical step headings (h2), scaling from 1.25rem to 1.12rem on mobile."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Subsection headings (h3) and launcher card titles (.dcard-top b, .mod b)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Clinical NẾU/THÌ rule prose and primary reading copy with 74ch max measure on standalone paragraphs."
+      },
+      "code": {
+        "displayName": "Card Code",
+        "purpose": "Clinical card identifiers (.code, e.g., NG-01) and inline code cross-references (.lk)."
+      },
+      "label": {
+        "displayName": "Rule Band Label",
+        "purpose": "Uppercase NẾU / THÌ row markers (.k, .k.t) in the 48px card column and the BỆNH NHÂN ribbon label."
+      },
+      "caption": {
+        "displayName": "Caption & Metadata",
+        "purpose": "Form labels, card source footers (.src), helper text (.mut), and header metadata (.sub)."
+      },
+      "citation-mono": {
+        "displayName": "Citation Mono",
+        "purpose": "Right-aligned source-page chips (.page-chip), card count pills (.dcard-cnt), and patient summary pills (.pt-pill)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-sm",
+        "value": "light-dark(0 1px 2px rgba(15,44,77,.05), 0 1px 2px rgba(0,0,0,.35))",
+        "purpose": "Subtle resting lift for clinical cards, disease tiles, calculators, sticky nav bar, search input, and active mode segment."
+      },
+      {
+        "name": "shadow-md",
+        "value": "light-dark(0 4px 12px rgba(15,44,77,.08), 0 6px 18px rgba(0,0,0,.45))",
+        "purpose": "Interactive hover elevation for launcher tiles (.dcard:hover, .mod:hover) and jump-highlighted cards."
+      },
+      {
+        "name": "hit-ring",
+        "value": "0 0 0 3px var(--red-line), var(--shadow-md)",
+        "purpose": "Active highlight ring on jump-targeted clinical cards (.card.hit)."
+      },
+      {
+        "name": "sheet-up",
+        "value": "0 -8px 24px rgba(15,44,77,.18)",
+        "purpose": "Upward elevation separating the fixed mobile assessment verdict drawer (.kside at <=860px) from scrollable sign rows."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-standard",
+        "value": "cubic-bezier(.22,1,.36,1)",
+        "purpose": "Crisp exponential ease-out used across all color, border, background, shadow, progress, and chevron transitions."
+      },
+      {
+        "name": "duration-fast",
+        "value": "0.15s",
+        "purpose": "Hover and active state transitions on links, buttons, inputs, tabs, modebar segments, and interactive cards."
+      },
+      {
+        "name": "duration-chevron",
+        "value": "0.18s",
+        "purpose": "Rotation of #pt-toggle .chev when expanding or collapsing the patient context drawer."
+      },
+      {
+        "name": "duration-progress",
+        "value": "0.2s",
+        "purpose": "Width animation for quiz and spaced-repetition progress fill (.qbar i)."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "bp-tablet",
+        "value": "860px"
+      },
+      {
+        "name": "bp-rail",
+        "value": "760px"
+      },
+      {
+        "name": "bp-mobile",
+        "value": "600px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary action or pressed toggle button in calm Medical Blue with 42px touch height.",
+      "html": "<button type=\"button\" class=\"ds-btn-pri\">Lật thẻ <small>(phím cách)</small></button>",
+      "css": ".ds-btn-pri{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-weight:600;font-size:14px;min-height:42px;padding:8px 14px;border:1.5px solid #155994;border-radius:6px;background:#155994;color:#ffffff;cursor:pointer;transition:background .15s cubic-bezier(.22,1,.36,1),border-color .15s cubic-bezier(.22,1,.36,1)}.ds-btn-pri small{font-weight:500;opacity:.85}.ds-btn-pri:hover{background:#0f4473;border-color:#0f4473}.ds-btn-pri:active{background:#0b355b;border-color:#0b355b}.ds-btn-pri:focus-visible{outline:2.5px solid #155994;outline-offset:2px}.ds-btn-pri:disabled{opacity:.48;cursor:not-allowed}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Default outlined action button on pure white surface with slate border and ice-blue hover tint.",
+      "html": "<button type=\"button\" class=\"ds-btn-sec\">Xuất file kết quả (CSV)</button>",
+      "css": ".ds-btn-sec{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-weight:600;font-size:14px;min-height:42px;padding:8px 14px;border:1.5px solid #b3c6db;border-radius:6px;background:#ffffff;color:#132235;cursor:pointer;transition:background .15s cubic-bezier(.22,1,.36,1),border-color .15s cubic-bezier(.22,1,.36,1)}.ds-btn-sec:hover{border-color:#155994;background:#ecf4fc}.ds-btn-sec:active{background:#d9eaf9;border-color:#0f4473}.ds-btn-sec:focus-visible{outline:2.5px solid #155994;outline-offset:2px}.ds-btn-sec:disabled{opacity:.48;cursor:not-allowed}"
+    },
+    {
+      "name": "Reset Case Button",
+      "kind": "button",
+      "refersTo": "button-reset",
+      "description": "Compact clinical-red outlined reset button (Ca mới) for clearing ephemeral session patient parameters.",
+      "html": "<button type=\"button\" class=\"ds-btn-reset\">Ca mới</button>",
+      "css": ".ds-btn-reset{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-weight:600;font-size:13px;min-height:36px;padding:5px 11px;border:1px solid #f3b4b4;border-radius:6px;background:#ffffff;color:#991b1b;cursor:pointer;transition:background .15s cubic-bezier(.22,1,.36,1),border-color .15s cubic-bezier(.22,1,.36,1)}.ds-btn-reset:hover{background:#fef2f2;border-color:#c81e1e}.ds-btn-reset:active{background:#fde2e2;border-color:#991b1b}.ds-btn-reset:focus-visible{outline:2.5px solid #155994;outline-offset:2px}"
+    },
+    {
+      "name": "Clinical Input Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Touch-sized labeled clinical parameter input with 1.5px slate border and high-contrast focus ring.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-label\" for=\"ds-wt\">Cân nặng (kg)</label><input class=\"ds-input\" id=\"ds-wt\" type=\"number\" inputmode=\"decimal\" placeholder=\"vd 22\" value=\"22\"></div>",
+      "css": ".ds-field{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;max-width:220px}.ds-label{display:block;font-size:12.5px;color:#4b607a;font-weight:600;margin-bottom:4px}.ds-input{display:block;width:100%;box-sizing:border-box;font:400 15px/1.4 'Be Vietnam Pro',system-ui,sans-serif;padding:9px 12px;min-height:42px;border:1.5px solid #b3c6db;border-radius:6px;background:#ffffff;color:#132235;transition:border-color .15s cubic-bezier(.22,1,.36,1)}.ds-input::placeholder{color:#4b607a;opacity:.85}.ds-input:hover{border-color:#155994}.ds-input:focus-visible{outline:2.5px solid #155994;outline-offset:2px;border-color:#155994}.ds-input:active{border-color:#0f4473}"
+    },
+    {
+      "name": "Mode & Tab Navigation Bar",
+      "kind": "nav",
+      "refersTo": "shell-header",
+      "description": "Sticky unified workspace bar pairing the three-mode segmented control with horizontal section tabs.",
+      "html": "<div class=\"ds-nav-shell\"><div class=\"ds-modebar\" role=\"navigation\" aria-label=\"Chế độ làm việc\"><a class=\"ds-mode ds-mode-on\" href=\"#the\" aria-current=\"true\">Học tập</a><a class=\"ds-mode\" href=\"#kham\">Chẩn đoán</a><span class=\"ds-mode ds-mode-off\">Điều trị</span></div><div class=\"ds-tabs\" role=\"navigation\" aria-label=\"Phân hệ\"><a class=\"ds-tab\" href=\"#tong\">Tổng quan</a><a class=\"ds-tab ds-tab-on\" href=\"#the\" aria-current=\"page\">Học guideline</a><a class=\"ds-tab\" href=\"#lieu\">Máy tính</a><a class=\"ds-tab\" href=\"#duyet\">Duyệt thẻ</a></div></div>",
+      "css": ".ds-nav-shell{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 14px;background:#ffffff;border:1px solid #d5e0ec;border-radius:10px;box-shadow:0 1px 2px rgba(15,44,77,.05)}.ds-modebar{display:inline-flex;gap:3px;padding:3px;border-radius:10px;background:#eaf1f8;border:1px solid #d5e0ec}.ds-mode{font-size:13px;font-weight:600;padding:5px 12px;border-radius:7px;color:#4b607a;text-decoration:none;transition:background .15s cubic-bezier(.22,1,.36,1),color .15s cubic-bezier(.22,1,.36,1)}.ds-mode:hover{color:#132235}.ds-mode-on{background:#ffffff;color:#155994;font-weight:700;box-shadow:0 1px 2px rgba(15,44,77,.05)}.ds-mode-off{opacity:.45;cursor:not-allowed}.ds-tabs{display:flex;gap:4px;flex-wrap:wrap}.ds-tab{padding:7px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#4b607a;text-decoration:none;transition:background .15s cubic-bezier(.22,1,.36,1),color .15s cubic-bezier(.22,1,.36,1)}.ds-tab:hover{color:#132235;background:#eaf1f8}.ds-tab:active{background:#dce9f7}.ds-tab-on{color:#155994;background:#ecf4fc;font-weight:700}.ds-mode:focus-visible,.ds-tab:focus-visible{outline:2.5px solid #155994;outline-offset:2px}"
+    },
+    {
+      "name": "Safety & Filter Chips",
+      "kind": "chip",
+      "refersTo": "unvalidated-pill",
+      "description": "Amber unvalidated status pill with inline warning SVG paired with pressable audience filter chips.",
+      "html": "<div class=\"ds-chip-row\"><span class=\"ds-unval\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/><path d=\"M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z\"/></svg>Chưa thẩm định · Chỉ để học</span><button type=\"button\" class=\"ds-chip ds-chip-on\" aria-pressed=\"true\">Trẻ em</button><button type=\"button\" class=\"ds-chip\" aria-pressed=\"false\">Người lớn</button><span class=\"ds-tag-inf\">[Suy ra]</span></div>",
+      "css": ".ds-chip-row{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.ds-unval{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:#fef3c7;color:#7c4302;border:1px solid #f5d078}.ds-chip{min-height:34px;padding:4px 11px;font:600 13px/1.2 'Be Vietnam Pro',system-ui,sans-serif;border-radius:99px;border:1px solid #b3c6db;background:#ffffff;color:#132235;cursor:pointer;transition:background .15s cubic-bezier(.22,1,.36,1),border-color .15s cubic-bezier(.22,1,.36,1)}.ds-chip:hover{border-color:#155994;background:#ecf4fc}.ds-chip:active{background:#d9eaf9}.ds-chip-on{background:#155994;border-color:#155994;color:#ffffff}.ds-chip-on:hover{background:#0f4473;border-color:#0f4473}.ds-chip:focus-visible{outline:2.5px solid #155994;outline-offset:2px}.ds-tag-inf{font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;background:#fffbeb;border:1px solid #f0cd83;color:#7c4302}"
+    },
+    {
+      "name": "Clinical IF/THEN Rule Card",
+      "kind": "card",
+      "refersTo": "clinical-card",
+      "description": "Signature two-band clinical rule card with monospace code, right-aligned page chip, flush NẾU/THÌ bands, and source footer.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card-top\"><span class=\"ds-code\">DH-01</span><span class=\"ds-tag\">Tất cả</span><span class=\"ds-page-chip\">Trang BYT: tr.12</span></div><p class=\"ds-rule ds-if\"><span class=\"ds-k\">NẾU</span><span>Có ít nhất 1 dấu hiệu cảnh báo: vật vã, lừ đừ, đau bụng vùng gan, nôn nhiều, xuất huyết niêm mạc.</span></p><p class=\"ds-rule ds-then\"><span class=\"ds-k ds-kt\">THÌ</span><span>Nhập viện theo dõi sát mạch, huyết áp, Hct và chỉ định truyền dịch theo phác đồ <button type=\"button\" class=\"ds-lk\">DT-04</button>.</span></p><div class=\"ds-src\"><span>Module 04 · Phân độ</span><span>Nguồn: <strong>QĐ 3848/QĐ-BYT</strong></span><span>Trang BYT: <strong>tr.12</strong></span><span>Chưa thẩm định</span></div></article>",
+      "css": ".ds-card{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#ffffff;border:1px solid #d5e0ec;border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(15,44,77,.05);color:#132235;font-size:15.5px;line-height:1.58}.ds-card-top{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;padding:11px 15px 10px;border-bottom:1px solid #d5e0ec;background:#ffffff}.ds-code{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:15px;font-weight:600;color:#155994;letter-spacing:-.01em;font-variant-numeric:tabular-nums}.ds-tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;background:#eaf1f8;border:1px solid #d5e0ec;color:#4b607a}.ds-page-chip{margin-left:auto;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;background:#ecf4fc;border:1px solid #bdd7ef;color:#155994;font-variant-numeric:tabular-nums}.ds-rule{margin:0;padding:11px 15px;display:grid;grid-template-columns:48px 1fr;gap:4px 10px;align-items:baseline}.ds-if{background:#ffffff}.ds-then{background:#ecf4fc;border-top:1px solid #bdd7ef}.ds-k{font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#4b607a}.ds-kt{color:#155994}.ds-lk{border:0;padding:0 3px;background:none;color:#155994;font-family:'IBM Plex Mono',ui-monospace,monospace;font-weight:600;text-decoration:underline;text-underline-offset:2px;font-size:.94em;border-radius:3px;cursor:pointer}.ds-lk:hover{color:#0f4473;background:#dcebf9}.ds-lk:active{color:#0b355b}.ds-lk:focus-visible{outline:2.5px solid #155994;outline-offset:2px}.ds-src{border-top:1px solid #d5e0ec;padding:9px 15px;font-size:12.5px;color:#4b607a;display:flex;flex-wrap:wrap;gap:4px 14px;background:#f4f7fb}.ds-src strong{color:#132235;font-weight:600}"
+    },
+    {
+      "name": "Collapsible Patient Context Ribbon",
+      "kind": "custom",
+      "refersTo": "patient-ribbon",
+      "description": "Signature single-line ice-blue summary ribbon displaying active patient parameters with expand and reset actions.",
+      "html": "<div class=\"ds-pt-ribbon\"><div class=\"ds-pt-sum\"><span class=\"ds-pt-lbl\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6\"/></svg>Bệnh nhân</span><span class=\"ds-pt-pill\">7 tuổi</span><span class=\"ds-pt-pill\">22 kg</span><span class=\"ds-pt-pill ds-pt-grp\">Trẻ em</span></div><div class=\"ds-pt-act\"><button type=\"button\" class=\"ds-pt-tog\">Thông số BN <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></button><button type=\"button\" class=\"ds-pt-rst\">Ca mới</button></div></div>",
+      "css": ".ds-pt-ribbon{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#ecf4fc;border:1px solid #bdd7ef;border-radius:10px;padding:8px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap;min-height:48px}.ds-pt-sum{display:flex;align-items:center;flex-wrap:wrap;gap:6px}.ds-pt-lbl{font-weight:700;color:#155994;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;display:inline-flex;align-items:center;gap:5px}.ds-pt-pill{display:inline-flex;align-items:center;padding:2px 9px;border-radius:99px;background:#ffffff;border:1px solid #bdd7ef;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12.5px;font-weight:600;color:#132235;font-variant-numeric:tabular-nums}.ds-pt-grp{font-family:'Be Vietnam Pro',system-ui,sans-serif;color:#155994}.ds-pt-act{display:flex;align-items:center;gap:8px}.ds-pt-tog{min-height:36px;padding:5px 11px;font:600 13px/1 'Be Vietnam Pro',system-ui,sans-serif;border-radius:6px;border:1px solid #bdd7ef;background:#ffffff;color:#155994;display:inline-flex;align-items:center;gap:5px;cursor:pointer;transition:background .15s cubic-bezier(.22,1,.36,1),border-color .15s cubic-bezier(.22,1,.36,1)}.ds-pt-tog:hover{background:#eaf1f8;border-color:#155994}.ds-pt-tog:active{background:#dce9f7}.ds-pt-rst{min-height:36px;padding:5px 11px;font:600 13px/1 'Be Vietnam Pro',system-ui,sans-serif;border-radius:6px;border:1px solid #f3b4b4;background:#ffffff;color:#991b1b;cursor:pointer;transition:background .15s cubic-bezier(.22,1,.36,1),border-color .15s cubic-bezier(.22,1,.36,1)}.ds-pt-rst:hover{background:#fef2f2;border-color:#c81e1e}.ds-pt-rst:active{background:#fde2e2}.ds-pt-tog:focus-visible,.ds-pt-rst:focus-visible{outline:2.5px solid #155994;outline-offset:2px}"
+    },
+    {
+      "name": "Tri-State Clinical Sign Control",
+      "kind": "custom",
+      "refersTo": "tri-state-yes",
+      "description": "Explicit three-valued segmented control distinguishing positive (red), absent (blue), and unassessed (neutral) findings.",
+      "html": "<div class=\"ds-tri\" role=\"group\" aria-label=\"Đau bụng vùng gan\"><button type=\"button\" class=\"ds-tri-btn ds-tri-co\" aria-pressed=\"true\">Có</button><button type=\"button\" class=\"ds-tri-btn\" aria-pressed=\"false\">Không</button><button type=\"button\" class=\"ds-tri-btn\" aria-pressed=\"false\">Chưa khai thác</button></div>",
+      "css": ".ds-tri{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;display:inline-flex;border:1px solid #b3c6db;border-radius:6px;overflow:hidden;background:#f4f7fb}.ds-tri-btn{min-height:38px;padding:5px 11px;font:600 13px/1.2 'Be Vietnam Pro',system-ui,sans-serif;border:0;border-right:1px solid #d5e0ec;background:transparent;color:#4b607a;cursor:pointer;transition:background .15s cubic-bezier(.22,1,.36,1),color .15s cubic-bezier(.22,1,.36,1)}.ds-tri-btn:last-child{border-right:0}.ds-tri-btn:hover{background:#eaf1f8;color:#132235}.ds-tri-btn:active{background:#dce8f5}.ds-tri-co{background:#c81e1e;color:#ffffff;font-weight:700}.ds-tri-co:hover{background:#a31818;color:#ffffff}.ds-tri-btn:focus-visible{outline:2.5px solid #155994;outline-offset:-2px}"
+    },
+    {
+      "name": "Disease Pack Launcher Card",
+      "kind": "card",
+      "refersTo": "disease-card",
+      "description": "Home roster tile combining disease title, tabular card count pill, source citation, unvalidated status, and quick links.",
+      "html": "<article class=\"ds-dcard\"><a class=\"ds-dcard-main\" href=\"?benh=dengue#the\"><div class=\"ds-dcard-top\"><b class=\"ds-dcard-title\">Sốt xuất huyết Dengue</b><span class=\"ds-dcard-cnt\">72 thẻ</span></div><div class=\"ds-dcard-src\">QĐ 3848/QĐ-BYT</div><div class=\"ds-dcard-st\">Đã chốt nội dung, chưa thẩm định</div></a><div class=\"ds-dcard-foot\"><a class=\"ds-dlink ds-dlink-pri\" href=\"?benh=dengue#the\">Học thẻ</a><a class=\"ds-dlink\" href=\"?benh=dengue#lieu\">Máy tính liều</a><a class=\"ds-dlink\" href=\"?benh=dengue#kham\">Khám theo ca</a><a class=\"ds-dlink\" href=\"?benh=dengue#tong\">Tổng quan</a></div></article>",
+      "css": ".ds-dcard{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#ffffff;border:1px solid #d5e0ec;border-radius:14px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 1px 2px rgba(15,44,77,.05);max-width:360px;transition:border-color .15s cubic-bezier(.22,1,.36,1),box-shadow .15s cubic-bezier(.22,1,.36,1)}.ds-dcard:hover{border-color:#155994;box-shadow:0 4px 12px rgba(15,44,77,.08)}.ds-dcard-main{display:flex;flex-direction:column;gap:6px;padding:15px 16px 12px;text-decoration:none;color:#132235}.ds-dcard-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.ds-dcard-title{font-size:16px;font-weight:700;line-height:1.3;color:#132235}.ds-dcard:hover .ds-dcard-title{color:#155994}.ds-dcard-cnt{flex:none;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;background:#ecf4fc;color:#155994;border:1px solid #bdd7ef;font-variant-numeric:tabular-nums}.ds-dcard-src{font-size:13px;color:#4b607a}.ds-dcard-st{font-size:12px;color:#7c4302;font-weight:600}.ds-dcard-foot{display:flex;flex-wrap:wrap;gap:5px;padding:8px 12px;border-top:1px solid #d5e0ec;background:#f4f7fb}.ds-dlink{font-size:12px;font-weight:600;text-decoration:none;padding:4px 8px;border-radius:6px;background:#ffffff;border:1px solid #d5e0ec;color:#132235;white-space:nowrap;transition:border-color .15s cubic-bezier(.22,1,.36,1),background .15s cubic-bezier(.22,1,.36,1),color .15s cubic-bezier(.22,1,.36,1)}.ds-dlink:hover{border-color:#155994;color:#155994;background:#ecf4fc}.ds-dlink:active{background:#dcebf9}.ds-dlink-pri{background:#ecf4fc;border-color:#bdd7ef;color:#155994}.ds-dcard-main:focus-visible,.ds-dlink:focus-visible{outline:2.5px solid #155994;outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Calm Clinic Checklist",
+    "overview": "This interface treats clinical guidelines like a structured, well-lit bedside checklist rather than a crowded hospital ERP or a harsh black-and-white timetable. Soft cool-white clinic paper separates crisp white decision cards so a primary care physician on a phone or clinic monitor can enter patient parameters once, collapse the parameter drawer into a single summary ribbon, and scan `NẾU` (condition) and `THÌ` (action) rule bands with right-aligned guideline page citations in under a second.\n\nVisual restraint is a clinical safety feature. Every chromatic signal carries one unambiguous meaning: calm medical blue organizes navigation and action bands, clinical red is withheld exclusively for severe alerts, out-of-range locks, positive red-flag findings, and session reset, and warm amber marks inferred `[Suy ra]` guidance and unvalidated study status so safety disclaimers can never blend into routine chrome. Both light clinic-paper mode and a low-glare dark night-shift mode run from one static HTML file with CSS `light-dark()` tokens and zero external runtime dependencies beyond optional Google Fonts.",
+    "keyCharacteristics": [
+      "Calm medical blue, clinical red, and cool-white clinic paper with automatic and manual night-shift dark mode (`Theo máy → Sáng → Tối`).",
+      "Two-band `NẾU` / `THÌ` clinical rule cards with tabular monospace card IDs (`IBM Plex Mono`) and right-aligned source-page chips.",
+      "Single-line collapsible patient context ribbon that keeps live age, weight, height, sex, and audience pills visible without stealing card viewport space.",
+      "Explicit three-state clinical sign controls (`Có` / `Không` / `Chưa khai thác`) and full-perimeter safety banners that never soften unvalidated or `[Suy ra]` provenance.",
+      "Single-file offline resilience with crisp inline SVGs, system-font fallback stacks, and mobile-first responsive sheets and stacked tables."
+    ],
+    "rules": [
+      {
+        "name": "The Clinical Traffic-Light Separation Rule",
+        "body": "Calm medical blue (`#0f4c81` shell, `#155994` primary actions, `#ecf4fc` action bands) carries all navigation, interactive chrome, and `THÌ` guidance; unmistakable clinical red (`#c81e1e`, `#fef2f2`) is reserved strictly for severe alerts, out-of-range locks, positive red-flag findings (`Có`), rejection actions, and destructive session reset (`Ca mới`); warm amber (`#925103` / `#7c4302`, `#fffbeb` / `#fef3c7`) is reserved exclusively for `[Suy ra]` inferred cards and unvalidated status indicators; emerald (`#156b4e`, `#ecfdf5`) signals verified or approved states only. Audit test: no decorative badge, section accent, or routine CTA may borrow clinical red or safety amber.",
+        "section": "colors"
+      },
+      {
+        "name": "The Night-Shift Parity Rule",
+        "body": "Every surface, border, ink, and semantic tint is declared through CSS `light-dark()` so clinic paper (`#f4f7fb` / `#ffffff`) transitions cleanly to low-glare night-shift slate (`#0d1520` / `#131e2e`) without losing semantic hue separation or legibility.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Numerals Rule",
+        "body": "All card IDs (`.code`), page citations (`.page-chip`), calculated doses (`.big`), spaced-repetition counters (`.otst b`), and data table cells (`td`, `th`) enforce `font-variant-numeric: tabular-nums` and set numeric identifiers and doses in `IBM Plex Mono` so columns and decimal doses align cleanly during rapid scanning.",
+        "section": "typography"
+      },
+      {
+        "name": "The Quiet Paper Layering Rule",
+        "body": "Depth comes primarily from cool clinic paper (`#f4f7fb`) behind crisp white cards (`#ffffff`) framed by `1px` hairline borders (`#d5e0ec`) and whisper-soft ambient shadows (`0 1px 2px rgba(15,44,77,.05)`), lifting to `0 4px 12px rgba(15,44,77,.08)` only on interactive card hover or jump highlight—never hard offset shadows, heavy drop shadows, or glass blur.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Flush-Band Containment Rule",
+        "body": "Clinical cards and callouts use full-perimeter borders (`1px` or `1.5px`) and full-width flush horizontal bands (`NẾU` white above `THÌ` ice-blue, separated by a `1px` top border) rather than one-sided thick left accent bars or boxed pills nested inside card bodies.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Explicit Tri-State Rule",
+        "body": "Clinical sign assessments never collapse \"absent\" and \"not yet assessed\" into a single unchecked checkbox: every sign uses a three-way segmented control (`Có` red filled, `Không` blue filled, `Chưa khai thác` neutral white) so missing clinical data remains explicitly visible to the rule engine and clinician.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do separate `NẾU` and `THÌ` inside clinical cards using flush full-width horizontal bands (`#ffffff` above `#ecf4fc`, or `#fffbeb` above `#fef3c7` for `[Suy ra]` cards) separated by a `1px` hairline border.",
+      "Do align source-page citations (`.page-chip`) flush right in every card header using `IBM Plex Mono` (`12px`, `tabular-nums`) and repeat full source metadata in `.src`.",
+      "Do keep all color tokens dual-themed via CSS `light-dark()` so light clinic paper (`#f4f7fb` / `#ffffff`) and night-shift dark mode (`#0d1520` / `#131e2e`) stay legible without manual class duplication.",
+      "Do preserve full-perimeter tinted safety banners (`.warn` with `1.5px` `#f3b4b4` border on `#fef2f2`) and visible amber `.unval-pill` / `[Suy ra]` badges wherever content is unvalidated or inferred.",
+      "Do use inline SVGs (`16px` stroke `2` or `2.2`) for directional arrows, status checks, chevrons, warnings, and theme icons so the single static HTML file renders identically offline.",
+      "Do keep patient context collapsed to the single-line `.pt-ribbon` by default on disease views so clinical rules or dosing calculators appear immediately in the first viewport."
+    ],
+    "donts": [
+      "Don't use one-sided thick left accent bars on banners or cards, or nest bordered boxes inside `.c-rule` bands.",
+      "Don't apply clinical red (`#c81e1e`) or safety amber (`#925103` / `#fef3c7`) to decorative UI elements, routine navigation, or non-warning buttons.",
+      "Don't replace explicit three-state `.tri` sign controls (`Có` / `Không` / `Chưa khai thác`) with binary checkboxes that blur absent findings with unexamined signs.",
+      "Don't use hard offset shadows, glassmorphism `backdrop-filter` chrome, or emoji/Unicode glyph icons in place of inline SVGs.",
+      "Don't rely on external icon kits, remote CSS frameworks, or un-fallbackable display fonts that break in weak-network or offline clinics.",
+      "Don't soften, hide, or shrink unvalidated disclaimers, `[Suy ra]` markings, or guideline divergence warnings to make layouts look cleaner."
+    ]
+  }
+}

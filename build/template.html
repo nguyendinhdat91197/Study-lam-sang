@@ -3,232 +3,1181 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Thẻ Dengue tuyến cơ sở</title>
-<meta name="claude:search" content="Công cụ tra thẻ lâm sàng sốt xuất huyết Dengue theo QĐ 3848/QĐ-BYT, đi qua 7 bước từ nhận diện đến chuyển tuyến. Người dùng nhập tuổi, cân nặng, chiều cao để lọc thẻ theo đối tượng và tính liều paracetamol, dịch uống, dịch truyền theo cân nặng. Trang trắng đen kiểu bảng giờ tàu, chữ Archivo, điểm nhấn đỏ. Giống sổ tay phác đồ, clinical decision card, máy tính liều.">
+<title>Thẻ lâm sàng theo bệnh</title>
+<meta name="claude:search" content="Công cụ tra thẻ lâm sàng theo bệnh (Dengue, Hen GINA, IMCI, Tay chân miệng, H. pylori, Tăng huyết áp), lọc thẻ theo tuổi, cân nặng, chiều cao, giới và tính liều theo thẻ nguồn. Giao diện y tế dịu nhẹ xanh dương - đỏ - trắng, tối ưu quét nhanh trên điện thoại và máy tính.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <script>try{const t=localStorage.getItem('dengue-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f1f1f1);--mut:light-dark(#5f5f5f,#a8a8a8);--line:light-dark(#dedede,#2c2c2c);--soft:light-dark(#f4f4f4,#181818);--red:light-dark(#e4002b,#ff4a62);--redbg:light-dark(#fff0f2,#2a1015);--on:light-dark(#fff,#0e0e0e)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{
+  color-scheme:light dark;
+  --font-sans:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --font-mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+
+  --bg:light-dark(#f4f7fb,#0d1520);
+  --surface:light-dark(#ffffff,#131e2e);
+  --soft:light-dark(#eaf1f8,#19283d);
+  --ink:light-dark(#132235,#eaf0f7);
+  --mut:light-dark(#4b607a,#9cb1ca);
+  --line:light-dark(#d5e0ec,#23354d);
+  --line-strong:light-dark(#b3c6db,#354e6e);
+
+  --shell:light-dark(#0f4c81,#0a243e);
+  --shell-ink:#ffffff;
+  --shell-mut:#cfe3f7;
+  --shell-line:light-dark(rgba(255,255,255,.18),rgba(147,197,253,.18));
+  --shell-chip:light-dark(rgba(255,255,255,.12),rgba(255,255,255,.08));
+  --shell-chip-hover:light-dark(rgba(255,255,255,.22),rgba(255,255,255,.16));
+
+  --blue:light-dark(#155994,#60a5fa);
+  --blue-hover:light-dark(#0f4473,#93c5fd);
+  --blue-btn:light-dark(#155994,#2563eb);
+  --blue-btn-hover:light-dark(#0f4473,#1d4ed8);
+  --blue-soft:light-dark(#ecf4fc,#152840);
+  --blue-line:light-dark(#bdd7ef,#28496e);
+
+  --red:light-dark(#c81e1e,#f87171);
+  --red-btn:light-dark(#c81e1e,#dc2626);
+  --red-ink:light-dark(#991b1b,#fecaca);
+  --red-soft:light-dark(#fef2f2,#2a1418);
+  --red-line:light-dark(#f3b4b4,#7f252c);
+
+  --amber:light-dark(#925103,#fbbf24);
+  --amber-ink:light-dark(#7c4302,#fde68a);
+  --amber-soft:light-dark(#fffbeb,#261e10);
+  --amber-line:light-dark(#f0cd83,#785218);
+
+  --ok:light-dark(#156b4e,#34d399);
+  --ok-btn:light-dark(#156b4e,#047857);
+  --ok-soft:light-dark(#ecfdf5,#10261f);
+  --ok-line:light-dark(#a4dec7,#1f5a46);
+
+  --on:#ffffff;
+  --r-sm:6px;
+  --r-md:10px;
+  --r-lg:14px;
+  --shadow-sm:light-dark(0 1px 2px rgba(15,44,77,.05),0 1px 2px rgba(0,0,0,.35));
+  --shadow-md:light-dark(0 4px 12px rgba(15,44,77,.08),0 6px 18px rgba(0,0,0,.45));
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:120px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip;overflow-wrap:break-word}
-.band{padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-header{border-top:10px solid var(--red);padding-top:22px;padding-bottom:16px}
-h1{font-size:clamp(30px,5vw,48px);line-height:1.05;margin:0;font-weight:800;font-stretch:112%;letter-spacing:-.01em}
-.sub{color:var(--mut);margin:8px 0 0;font-size:15px}
-a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:2px}a:hover{color:var(--red)}
-.sub a{color:inherit}
-.pt{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:18px;align-items:end}
-label{display:block;font-size:13px;color:var(--mut);font-weight:600}
-input,select{display:block;width:100%;margin-top:4px;font:inherit;font-size:16px;padding:10px 12px;min-height:44px;border:2px solid var(--ink);border-radius:0;background:var(--bg);color:var(--ink)}
-input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-button{font:inherit;font-weight:700;min-height:44px;padding:8px 14px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer;border-radius:0}
-button[aria-pressed=true]{background:var(--ink);color:var(--on)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
-.chips span{font-size:13px;color:var(--mut);font-weight:600;margin-right:4px}
-.chips button{min-height:40px;padding:6px 12px;font-size:14px;font-weight:600}
-nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink)}
-nav.tabs .wrap{display:flex;gap:0;overflow-x:auto}
-nav.tabs a{flex:none;padding:14px 18px;font-weight:700;color:var(--ink);text-decoration:none;border-bottom:5px solid transparent}
-nav.tabs a[aria-current=page]{border-bottom-color:var(--red)}
-.rail{display:grid;grid-template-columns:repeat(var(--n,7),minmax(0,1fr));border-left:2px solid var(--ink);margin-top:22px;position:relative}
-.rail button{border:0;border-right:2px solid var(--ink);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);text-align:left;padding:10px 10px 12px;display:flex;flex-direction:column;gap:4px;min-height:96px;font-weight:600;font-size:14px;line-height:1.25}
-.rail b{font-size:clamp(28px,4vw,46px);line-height:1;font-weight:800;font-stretch:112%}
-.rail small{font-size:12px;font-weight:600;opacity:.75}
-.rail button[aria-pressed=true]{background:var(--ink);color:var(--on)}
-.rail button[aria-pressed=true] b{color:var(--red)}
-@media(max-width:760px){.rail{grid-template-columns:repeat(var(--n,7),118px);overflow-x:auto;scroll-snap-type:x proximity}.rail button{min-height:112px;scroll-snap-align:start;font-size:13px}.rail button span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.rail b{font-size:30px}}
-.find{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
-.find input{flex:1 1 260px}
-.note{background:var(--soft);border-left:6px solid var(--ink);padding:12px 16px;margin:18px 0 0;white-space:pre-line;font-size:15px}
-h2{font-size:clamp(24px,3.2vw,34px);line-height:1.1;margin:28px 0 6px;font-weight:800;font-stretch:112%}
-h3{font-size:19px;margin:26px 0 8px;padding-top:10px;border-top:4px solid var(--ink)}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:14px;margin-top:14px}
-.card{border:2px solid var(--ink);padding:14px 16px 12px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:120px}
-.card.inf{border-color:var(--red);background:var(--redbg)}
-.card.hit{box-shadow:0 0 0 5px var(--red)}
-.top{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
-.code{font-size:22px;font-weight:800;font-stretch:112%}
-.tag{font-size:13px;font-weight:700;padding:2px 8px;border:1.5px solid var(--ink)}
-.tag.r{border-color:var(--red);color:var(--red)}
-.src .bad,.dv .bad{color:var(--red);font-weight:700}
-.dv{border:2px solid var(--ink);padding:12px 14px;margin:12px 0}
-.dv.ok{border-color:var(--line)}
-.dv .top{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
-.dvq{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.dvq button[aria-pressed="true"]{background:var(--ink);color:var(--on)}
-.dvq button.no[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
-.dv textarea{display:block;width:100%;min-height:60px;margin-top:8px;font:inherit;font-size:16px;padding:8px 10px;border:2px solid var(--ink);border-radius:0;background:var(--bg);color:var(--ink);box-sizing:border-box}
-.dg{border-top:2px solid var(--ink);padding-top:6px;margin-top:22px}
-.dg h4{margin:16px 0 2px;font-size:15px}
-.xt{border-left:3px solid var(--ink);padding:2px 0 2px 12px;margin:10px 0}
-.xt p{margin:4px 0}
-.dgr h5{margin:18px 0 4px;font-size:15px}
+html{scroll-padding-top:116px;scrollbar-color:var(--line-strong) transparent;scrollbar-width:thin}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:400 15.5px/1.6 var(--font-sans);
+  overflow-x:clip;
+  overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased;
+  caret-color:var(--blue);
+}
+::selection{background:var(--blue-soft);color:var(--ink)}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:99px}
+
+.band{padding-inline:max(3.5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.mono,.code,.big,.page-chip,.otst b,td,th{font-variant-numeric:tabular-nums}
+.ic{width:16px;height:16px;flex:none;display:inline-block;vertical-align:-3px}
+
+/* Focus & links */
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px;transition:color .15s var(--ease)}
+a:hover{color:var(--blue-hover)}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{
+  outline:2.5px solid var(--blue);
+  outline-offset:2px;
+}
+
+/* Top medical shell header */
+header.shell{
+  background:var(--shell);
+  color:var(--shell-ink);
+  padding-top:12px;
+  padding-bottom:14px;
+  border-bottom:1px solid var(--shell-line);
+}
+header.shell a{color:var(--shell-ink)}
+header.shell a:hover{color:#ffffff}
+header.shell :focus-visible{outline-color:#93c5fd}
+
+.benhbar{
+  display:flex;
+  gap:6px;
+  margin:0 0 10px;
+  padding-bottom:2px;
+  overflow-x:auto;
+  white-space:nowrap;
+}
+.benhbar a{
+  flex:none;
+  font-size:13px;
+  font-weight:500;
+  padding:5px 11px;
+  border-radius:99px;
+  border:1px solid var(--shell-line);
+  background:var(--shell-chip);
+  color:var(--shell-ink);
+  text-decoration:none;
+  transition:background .15s var(--ease),color .15s var(--ease);
+}
+.benhbar a:hover{background:var(--shell-chip-hover)}
+.benhbar a[aria-current]{
+  background:#ffffff;
+  color:#0f3e6b;
+  border-color:#ffffff;
+  font-weight:700;
+}
+
+.hrow{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:10px;
+  flex-wrap:nowrap;
+}
+.htitle-group{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:6px 10px;
+  min-width:0;
+  flex:1 1 auto;
+}
+h1{
+  font-size:1.45rem;
+  line-height:1.2;
+  margin:0;
+  font-weight:700;
+  letter-spacing:-.02em;
+  color:var(--shell-ink);
+}
+.unval-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  font-size:12px;
+  font-weight:700;
+  padding:3px 10px;
+  border-radius:99px;
+  background:#fef3c7;
+  color:#7c4302;
+  border:1px solid #f5d078;
+  white-space:nowrap;
+}
+.unval-pill.ok{
+  background:#d1fae5;
+  color:#065f46;
+  border-color:#6ee7b7;
+}
+.sub{
+  color:var(--shell-mut);
+  margin:6px 0 0;
+  font-size:13.5px;
+  line-height:1.45;
+}
+.sub strong{color:#ffffff;font-weight:600}
+.sub a{color:#ffffff;text-decoration:underline;text-underline-offset:3px}
+
+#theme{
+  flex:none;
+  min-height:38px;
+  padding:6px 12px;
+  font-size:13px;
+  font-weight:600;
+  display:inline-flex;
+  gap:6px;
+  align-items:center;
+  border-radius:var(--r-sm);
+  border:1px solid var(--shell-line);
+  background:var(--shell-chip);
+  color:var(--shell-ink);
+  cursor:pointer;
+}
+#theme:hover{background:var(--shell-chip-hover)}
+#theme svg{width:16px;height:16px}
+
+/* Collapsible Patient Context Ribbon */
+.pt-ribbon{
+  background:var(--blue-soft);
+  border-bottom:1px solid var(--blue-line);
+}
+.pt-bar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px 12px;
+  padding:8px 0;
+  min-height:48px;
+  flex-wrap:wrap;
+}
+.pt-sum{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:6px;
+  font-size:13.5px;
+  color:var(--ink);
+  min-width:0;
+  flex:1 1 200px;
+}
+.pt-sum-lbl{
+  font-weight:700;
+  color:var(--blue);
+  font-size:12.5px;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+}
+.pt-pill{
+  display:inline-flex;
+  align-items:center;
+  padding:2px 9px;
+  border-radius:99px;
+  background:var(--surface);
+  border:1px solid var(--blue-line);
+  font-family:var(--font-mono);
+  font-size:12.5px;
+  font-weight:600;
+  color:var(--ink);
+}
+.pt-pill.grp{font-family:var(--font-sans);color:var(--blue);font-weight:600}
+.pt-empty{color:var(--mut);font-size:13px}
+.pt-actions{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex:none;
+}
+#pt-toggle{
+  min-height:36px;
+  padding:5px 11px;
+  font-size:13px;
+  font-weight:600;
+  border-radius:var(--r-sm);
+  border:1px solid var(--blue-line);
+  background:var(--surface);
+  color:var(--blue);
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+}
+#pt-toggle:hover{background:var(--soft);border-color:var(--blue)}
+#pt-toggle .chev{transition:transform .18s var(--ease)}
+#pt-toggle[aria-expanded=true] .chev{transform:rotate(180deg)}
+
+#reset{
+  min-height:36px;
+  padding:5px 11px;
+  font-size:13px;
+  font-weight:600;
+  border-radius:var(--r-sm);
+  border:1px solid var(--red-line);
+  background:var(--surface);
+  color:var(--red-ink);
+  margin-left:4px;
+}
+#reset:hover{background:var(--red-soft);border-color:var(--red)}
+
+.pt-drawer{
+  padding:4px 0 12px;
+  border-top:1px solid var(--blue-line);
+}
+.pt-drawer.collapsed{display:none}
+.pt{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+  gap:10px;
+  margin-top:8px;
+  align-items:end;
+}
+label{display:block;font-size:12.5px;color:var(--mut);font-weight:600;margin-bottom:4px}
+input,select,textarea{
+  display:block;
+  width:100%;
+  font:inherit;
+  font-size:15px;
+  padding:9px 12px;
+  min-height:42px;
+  border:1.5px solid var(--line-strong);
+  border-radius:var(--r-sm);
+  background:var(--surface);
+  color:var(--ink);
+  transition:border-color .15s var(--ease),box-shadow .15s var(--ease);
+}
+input:hover,select:hover,textarea:hover{border-color:var(--blue)}
+input::placeholder,textarea::placeholder{color:var(--mut);opacity:.85}
+select{height:auto;padding-block:9px}
+
+button{
+  font:inherit;
+  font-weight:600;
+  font-size:14px;
+  min-height:42px;
+  padding:8px 14px;
+  border:1.5px solid var(--line-strong);
+  border-radius:var(--r-sm);
+  background:var(--surface);
+  color:var(--ink);
+  cursor:pointer;
+  transition:background .15s var(--ease),border-color .15s var(--ease),color .15s var(--ease);
+}
+button:hover:not(:disabled){border-color:var(--blue);background:var(--blue-soft)}
+button[aria-pressed=true]{background:var(--blue-btn);border-color:var(--blue-btn);color:var(--on)}
+button.pri{background:var(--blue-btn);border-color:var(--blue-btn);color:var(--on)}
+button.pri:hover:not(:disabled){background:var(--blue-btn-hover);border-color:var(--blue-btn-hover)}
+button small{font-weight:500;opacity:.85}
+button:disabled{opacity:.48;cursor:not-allowed}
+
+.chips{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  margin-top:10px;
+  align-items:center;
+}
+.chips>span:first-child{font-size:12.5px;color:var(--mut);font-weight:600;margin-right:2px}
+.chips button{
+  min-height:34px;
+  padding:4px 11px;
+  font-size:13px;
+  font-weight:600;
+  border-radius:99px;
+  border-width:1px;
+}
+.cainfo{margin:8px 0 0;font-size:12.5px;color:var(--mut);line-height:1.45}
+
+/* Unified Sticky Navigation Bar (Modes + Tabs) */
+.nav-shell{
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:var(--surface);
+  border-bottom:1px solid var(--line);
+  padding-top:8px;
+  padding-bottom:8px;
+  box-shadow:var(--shadow-sm);
+}
+.nav-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px 16px;
+}
+nav.modes{flex:none;padding:0}
+nav.modes .modebar{
+  display:inline-flex;
+  gap:3px;
+  align-items:center;
+  padding:3px;
+  border-radius:var(--r-md);
+  background:var(--soft);
+  border:1px solid var(--line);
+  white-space:nowrap;
+}
+.modes span.l{display:none}
+.modes a,.modes span.off{
+  font-size:13px;
+  font-weight:600;
+  padding:5px 12px;
+  border-radius:7px;
+  color:var(--mut);
+  text-decoration:none;
+  transition:background .15s var(--ease),color .15s var(--ease);
+}
+.modes a:hover{color:var(--ink)}
+.modes a[aria-current]{
+  background:var(--surface);
+  color:var(--blue);
+  font-weight:700;
+  box-shadow:var(--shadow-sm);
+}
+.modes span.off{opacity:.45;cursor:not-allowed}
+
+nav.tabs{flex:1 1 auto;min-width:0;overflow:hidden}
+nav.tabs .tabbar{display:flex;gap:4px;overflow-x:auto;white-space:nowrap}
+nav.tabs a{
+  flex:none;
+  padding:7px 12px;
+  border-radius:var(--r-sm);
+  font-size:14px;
+  font-weight:600;
+  color:var(--mut);
+  text-decoration:none;
+  transition:background .15s var(--ease),color .15s var(--ease);
+}
+nav.tabs a:hover{color:var(--ink);background:var(--soft)}
+nav.tabs a[aria-current=page]{
+  color:var(--blue);
+  background:var(--blue-soft);
+  font-weight:700;
+}
+
+/* Headings & prose */
+main{padding-top:16px;padding-bottom:32px}
+h2{
+  font-size:1.25rem;
+  line-height:1.28;
+  margin:28px 0 10px;
+  font-weight:700;
+  letter-spacing:-.015em;
+  color:var(--ink);
+}
+section>h2:first-child{margin-top:8px}
+h3{
+  font-size:1.03rem;
+  line-height:1.35;
+  margin:22px 0 8px;
+  padding-top:14px;
+  border-top:1px solid var(--line);
+  font-weight:700;
+  color:var(--ink);
+}
+h4{font-size:.95rem;margin:16px 0 6px;font-weight:700;color:var(--ink)}
+p{margin:8px 0;max-width:74ch}
+.mut{color:var(--mut);font-size:13.5px}
+
+/* Step rail */
+.rail{
+  display:grid;
+  grid-template-columns:repeat(var(--n,7),minmax(0,1fr));
+  gap:8px;
+  margin-top:10px;
+}
+.rail button{
+  border:1px solid var(--line);
+  border-radius:var(--r-md);
+  background:var(--surface);
+  text-align:left;
+  padding:10px 11px;
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+  min-height:84px;
+  font-weight:600;
+  font-size:13px;
+  line-height:1.3;
+  box-shadow:var(--shadow-sm);
+}
+.rail b{
+  font-family:var(--font-mono);
+  font-size:1.15rem;
+  line-height:1;
+  font-weight:700;
+  color:var(--blue);
+}
+.rail small{font-size:12px;font-weight:500;color:var(--mut);margin-top:auto}
+.rail button[aria-pressed=true]{
+  background:var(--blue-btn);
+  border-color:var(--blue-btn);
+  color:#ffffff;
+}
+.rail button[aria-pressed=true] b{color:#ffffff}
+.rail button[aria-pressed=true] small{color:rgba(255,255,255,.85)}
+
+/* Search bar */
+.find{
+  display:flex;
+  gap:8px;
+  margin-top:14px;
+  flex-wrap:wrap;
+  align-items:center;
+}
+.find input{
+  flex:1 1 260px;
+  padding-left:14px;
+  box-shadow:var(--shadow-sm);
+}
+
+/* Callout banners: full border + tint (no one-sided bar) */
+.note{
+  background:var(--blue-soft);
+  border:1px solid var(--blue-line);
+  border-radius:var(--r-md);
+  padding:12px 15px;
+  margin:14px 0 0;
+  white-space:pre-line;
+  font-size:14px;
+  color:var(--ink);
+  max-width:none;
+}
+.warn{
+  background:var(--red-soft);
+  border:1.5px solid var(--red-line);
+  border-radius:var(--r-md);
+  color:var(--ink);
+  padding:12px 15px;
+  margin-top:12px;
+  font-size:14px;
+  line-height:1.55;
+}
+.warn strong{color:var(--red-ink)}
+
+/* Clinical Cards: NẾU / THÌ split bands, full border, right-aligned source page */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));
+  gap:14px;
+  margin-top:14px;
+}
+.card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  box-shadow:var(--shadow-sm);
+  scroll-margin-top:120px;
+}
+.card.inf{
+  border-color:var(--amber-line);
+  background:var(--amber-soft);
+}
+.card.hit{
+  border-color:var(--red);
+  box-shadow:0 0 0 3px var(--red-line),var(--shadow-md);
+}
+.card .top{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px 8px;
+  align-items:center;
+  padding:11px 15px 10px;
+  border-bottom:1px solid var(--line);
+  background:var(--surface);
+}
+.card.inf .top{
+  background:var(--amber-soft);
+  border-bottom-color:var(--amber-line);
+}
+.code{
+  font-family:var(--font-mono);
+  font-size:15px;
+  font-weight:600;
+  color:var(--blue);
+  letter-spacing:-.01em;
+}
+.card.inf .code{color:var(--amber-ink)}
+.tag{
+  font-size:12px;
+  font-weight:600;
+  padding:2px 8px;
+  border-radius:99px;
+  background:var(--soft);
+  border:1px solid var(--line);
+  color:var(--mut);
+}
+.tag.r{background:var(--red-soft);border-color:var(--red-line);color:var(--red-ink)}
+.tag.f{background:var(--amber-soft);border-color:var(--amber-line);color:var(--amber-ink);font-weight:700}
+.page-chip{
+  margin-left:auto;
+  font-family:var(--font-mono);
+  font-size:12px;
+  font-weight:600;
+  padding:2px 8px;
+  border-radius:var(--r-sm);
+  background:var(--blue-soft);
+  border:1px solid var(--blue-line);
+  color:var(--blue);
+  white-space:nowrap;
+}
+.card.inf .page-chip{
+  background:var(--surface);
+  border-color:var(--amber-line);
+  color:var(--amber-ink);
+}
+.stp{font-size:12.5px;color:var(--mut);font-weight:500}
+
+/* Flush NẾU / THÌ bands inside .card (no nested boxes!) */
+.card p{margin:0;max-width:none}
+.c-rule{
+  padding:11px 15px;
+  display:grid;
+  grid-template-columns:48px 1fr;
+  gap:4px 10px;
+  align-items:baseline;
+  line-height:1.58;
+}
+.c-if{background:var(--surface)}
+.card.inf .c-if{background:transparent}
+.c-then{
+  background:var(--blue-soft);
+  border-top:1px solid var(--blue-line);
+}
+.card.inf .c-then{
+  background:light-dark(#fef3c7,#332712);
+  border-top-color:var(--amber-line);
+}
+.k{
+  font-size:11.5px;
+  font-weight:700;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+  color:var(--mut);
+  display:block;
+  margin-bottom:2px;
+}
+.c-rule .k{margin-bottom:0}
+.k.t{color:var(--blue)}
+.card.inf .k.t{color:var(--amber-ink)}
+.c-meta-pad{padding:8px 15px;border-top:1px solid var(--line);font-size:13.5px}
+.card.inf .c-meta-pad{border-top-color:var(--amber-line)}
+
+/* Generic card paragraphs when card is used in Simulation/Decisions */
+.card>.top+p:not(.c-rule){padding:12px 15px 6px}
+.card>p:not(.c-rule):not(.c-meta-pad){padding:6px 15px}
+.card>ul{margin:6px 0 12px;padding-left:34px;padding-right:15px}
+.card>details{padding:8px 15px;border-top:1px solid var(--line)}
+
+.src{
+  border-top:1px solid var(--line);
+  padding:9px 15px;
+  font-size:12.5px;
+  color:var(--mut);
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px 14px;
+  background:var(--bg);
+  margin-top:auto;
+}
+.card.inf .src{border-top-color:var(--amber-line)}
+.src strong{color:var(--ink);font-weight:600}
+.src .bad,.dv .bad{color:var(--red-ink);font-weight:700}
+
+.lk{
+  border:0;
+  padding:0 3px;
+  min-height:0;
+  background:none;
+  color:var(--blue);
+  font-family:var(--font-mono);
+  font-weight:600;
+  text-decoration:underline;
+  text-underline-offset:2px;
+  font-size:.94em;
+  border-radius:3px;
+}
+.lk:hover{color:var(--blue-hover);background:var(--blue-soft)}
+
+details{font-size:14px}
+summary{cursor:pointer;font-weight:600;padding:4px 0;color:var(--blue)}
+.empty{
+  padding:24px;
+  border:1.5px dashed var(--line-strong);
+  border-radius:var(--r-md);
+  background:var(--surface);
+  color:var(--mut);
+  margin-top:14px;
+}
+
+/* Home Launcher & Disease Cards */
+.home-quick{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+  padding:16px;
+  margin-top:6px;
+  box-shadow:var(--shadow-sm);
+  display:grid;
+  grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);
+  gap:14px 18px;
+  align-items:end;
+}
+.home-quick-tools{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+}
+.tool-btn{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  padding:10px 12px;
+  border-radius:var(--r-md);
+  border:1px solid var(--blue-line);
+  background:var(--blue-soft);
+  color:var(--blue);
+  text-decoration:none;
+  font-weight:700;
+  font-size:13.5px;
+  min-height:44px;
+  transition:background .15s var(--ease),border-color .15s var(--ease);
+}
+.tool-btn:hover{background:var(--blue-btn);color:#ffffff;border-color:var(--blue-btn)}
+.tool-btn small{display:block;font-weight:500;font-size:12px;opacity:.85}
+
+.mods{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));
+  gap:12px;
+  margin-top:12px;
+}
+.mod{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+  padding:14px 16px;
+  text-decoration:none;
+  color:var(--ink);
+  position:relative;
+  min-height:112px;
+  box-shadow:var(--shadow-sm);
+  transition:border-color .15s var(--ease),box-shadow .15s var(--ease),background .15s var(--ease);
+}
+.mod b{font-size:16px;font-weight:700;padding-right:28px;color:var(--ink)}
+.mod span{font-size:13.5px;color:var(--mut);line-height:1.45}
+.mod i{position:absolute;top:14px;right:14px;font-style:normal;color:var(--blue);display:inline-flex}
+.mod:hover{border-color:var(--blue);background:var(--blue-soft);box-shadow:var(--shadow-md)}
+.mod:hover b{color:var(--blue)}
+
+/* Disease card on Home with direct quick links */
+.dcard{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+  box-shadow:var(--shadow-sm);
+  transition:border-color .15s var(--ease),box-shadow .15s var(--ease);
+}
+.dcard:hover{border-color:var(--blue);box-shadow:var(--shadow-md)}
+.dcard-main{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  padding:15px 16px 12px;
+  text-decoration:none;
+  color:var(--ink);
+  flex:1;
+}
+.dcard-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.dcard-top b{font-size:16px;font-weight:700;color:var(--ink);line-height:1.3}
+.dcard:hover .dcard-top b{color:var(--blue)}
+.dcard-cnt{
+  flex:none;
+  font-family:var(--font-mono);
+  font-size:12px;
+  font-weight:600;
+  padding:2px 8px;
+  border-radius:99px;
+  background:var(--blue-soft);
+  color:var(--blue);
+  border:1px solid var(--blue-line);
+}
+.dcard-src{font-size:13px;color:var(--mut)}
+.dcard-st{font-size:12px;color:var(--amber-ink);font-weight:600}
+.dcard-foot{
+  display:flex;
+  flex-wrap:wrap;
+  gap:5px;
+  padding:8px 12px;
+  border-top:1px solid var(--line);
+  background:var(--bg);
+}
+.dcard-foot a{
+  font-size:12px;
+  font-weight:600;
+  text-decoration:none;
+  padding:4px 8px;
+  border-radius:var(--r-sm);
+  background:var(--surface);
+  border:1px solid var(--line);
+  color:var(--ink);
+  white-space:nowrap;
+}
+.dcard-foot a:hover{border-color:var(--blue);color:var(--blue);background:var(--blue-soft)}
+.dcard-foot a.pri-link{background:var(--blue-soft);border-color:var(--blue-line);color:var(--blue)}
+
+/* Calculators, Tables, Rows */
+.grid2{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));
+  gap:16px;
+  margin-top:14px;
+}
+.calc{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+  padding:16px 18px;
+  box-shadow:var(--shadow-sm);
+}
+.calc h3{margin-top:0;border-top:0;padding-top:0;color:var(--blue)}
+.big{
+  font-family:var(--font-mono);
+  font-size:1.75rem;
+  font-weight:600;
+  line-height:1.15;
+  color:var(--blue);
+  margin:6px 0 8px;
+}
+.big-sm{font-size:1.35rem}
+.big small{font-family:var(--font-sans);font-size:14px;font-weight:500;color:var(--mut)}
+.row{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:4px 16px;
+  padding:8px 0;
+  border-bottom:1px solid var(--line);
+  font-size:14.5px;
+}
+.row:last-child{border-bottom:0}
+.row .v{font-family:var(--font-mono);font-weight:600;color:var(--ink)}
+
+.scroll{overflow-x:auto;margin-top:8px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:9px 11px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th{background:var(--soft);font-size:13px;font-weight:700;color:var(--ink);border-bottom:1px solid var(--line-strong)}
+tr.dchon td{background:var(--blue-soft);color:var(--ink);font-weight:600}
+tr.dchon td a{color:var(--blue)}
+
+/* Clinical Assessment & Case Exam */
+.kgrid{
+  display:grid;
+  grid-template-columns:minmax(0,1.4fr) minmax(310px,1fr);
+  gap:20px;
+  margin-top:16px;
+  align-items:start;
+}
+.kside{
+  order:2;
+  position:sticky;
+  top:68px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+  padding:16px 18px;
+  max-height:calc(100vh - 84px);
+  overflow:auto;
+  box-shadow:var(--shadow-sm);
+}
+.kmain{order:1}
+.kg{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+  padding:14px 16px;
+  margin-bottom:14px;
+  box-shadow:var(--shadow-sm);
+}
+.kg>h3{margin-top:0;border-top:0;padding-top:0}
+.kq{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px 16px;
+  padding:10px 0;
+  border-bottom:1px solid var(--line);
+}
+.kq:last-child{border-bottom:0}
+.kq>div:first-child{flex:1 1 250px}
+.kq input{max-width:150px;margin-top:0}
+
+/* Explicit tri-state segmented control */
+.tri{
+  display:inline-flex;
+  border:1px solid var(--line-strong);
+  border-radius:var(--r-sm);
+  overflow:hidden;
+  background:var(--bg);
+}
+.tri button{
+  min-height:38px;
+  padding:5px 11px;
+  font-size:13px;
+  border:0;
+  border-right:1px solid var(--line);
+  border-radius:0;
+  background:transparent;
+  color:var(--mut);
+}
+.tri button:last-child{border-right:0}
+.tri button:hover:not(:disabled){background:var(--soft);color:var(--ink)}
+.tri button[data-x=chua][aria-pressed=true]{background:var(--surface);color:var(--ink);font-weight:700}
+.tri button[data-x=khong][aria-pressed=true]{background:var(--blue-btn);color:#ffffff;font-weight:700}
+.tri button[data-x=co][aria-pressed=true]{background:var(--red-btn);color:#ffffff;font-weight:700}
+
+.kres{
+  background:var(--blue-soft);
+  border:1.5px solid var(--blue-line);
+  border-radius:var(--r-md);
+  padding:12px 14px;
+  margin-top:10px;
+}
+.kres.sev{
+  background:var(--red-soft);
+  border-color:var(--red-line);
+}
+.kres.sev .big{color:var(--red-ink)}
+.kres .big{font-size:1.35rem;font-family:var(--font-sans);font-weight:700;margin:4px 0}
+ul.kl{margin:6px 0;padding-left:18px}
+ul.kl li{margin:4px 0}
+ul.kl .lk{text-align:left}
+.kside h3{font-size:15px;margin:14px 0 4px;padding-top:10px}
+.kbar{display:none}
+
+.dg{margin-top:18px}
+.dg h4{margin:14px 0 4px;font-size:14.5px;color:var(--blue)}
+.dgr{
+  background:var(--bg);
+  border:1px solid var(--line);
+  border-radius:var(--r-md);
+  padding:12px 14px;
+  margin-top:14px;
+}
+.dgr h5{margin:14px 0 4px;font-size:14px}
+.xt{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--r-sm);
+  padding:8px 12px;
+  margin:8px 0;
+}
+.xt p{margin:4px 0;max-width:none}
 .chonl{display:flex;flex-direction:column;gap:8px;margin:8px 0 14px}
 .chonl button{text-align:left;padding:10px 14px;font-weight:400;line-height:1.45;min-height:44px}
-.dgr{border:2px solid var(--ink);padding:10px 14px;margin-top:14px}
-.dvbar{display:flex;gap:8px;flex-wrap:wrap;align-items:end;margin:12px 0}
-.dvbar>div{flex:1 1 180px}
-.tag.f{background:var(--red);border-color:var(--red);color:#fff}
-.stp{font-size:13px;color:var(--mut)}
-.k{font-size:13px;font-weight:800;color:var(--mut);display:block}
-.k.t{color:var(--red)}
-.card p{margin:0}
-.src{border-top:1px solid var(--line);padding-top:8px;font-size:14px;color:var(--mut);display:flex;flex-wrap:wrap;gap:4px 14px}
-.src strong{color:var(--ink)}
-.lk{border:0;padding:0 2px;min-height:0;background:none;color:var(--red);font-weight:800;text-decoration:underline;font-size:inherit}
-details{font-size:14px}
-summary{cursor:pointer;font-weight:700;padding:4px 0}
-.empty{padding:24px;border:2px dashed var(--line);color:var(--mut);margin-top:14px}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:18px}
-.calc{border:2px solid var(--ink);padding:16px;margin-top:14px}
-.calc h3{margin-top:0;border-top:0;padding-top:0}
-tr.dchon td{background:var(--ink);color:var(--bg)}tr.dchon td a{color:inherit}tr.dchon td .mut{color:inherit;opacity:.8}
-.big{font-size:clamp(28px,4.5vw,44px);font-weight:800;font-stretch:112%;line-height:1.05}
-.big small{font-size:16px;font-weight:600;color:var(--mut);font-stretch:100%}
-.row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:8px 0;border-bottom:1px solid var(--line)}
-.row:last-child{border-bottom:0}
-.row .v{font-weight:800}
-.warn{border:2px solid var(--red);color:var(--ink);background:var(--redbg);padding:10px 12px;margin-top:10px;font-size:15px}
-.mut{color:var(--mut);font-size:14px}
-.scroll{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
-th{border-bottom:2px solid var(--ink);font-size:14px}
-footer{margin-top:40px;padding-top:16px;padding-bottom:40px;border-top:2px solid var(--ink);color:var(--mut);font-size:14px}
-.kgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(300px,1fr);gap:22px;margin-top:16px;align-items:start}
-.kside{order:2;position:sticky;top:64px;border:2px solid var(--ink);padding:14px 16px;max-height:calc(100vh - 80px);overflow:auto}
-.kmain{order:1}
-@media(max-width:860px){.kgrid{grid-template-columns:1fr}}
-.kq{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding:10px 0;border-bottom:1px solid var(--line)}
-.kq > div:first-child{flex:1 1 260px}
-.kq input{max-width:160px;margin-top:0}
-.tri{display:flex;gap:0}
-.tri button{min-height:44px;padding:6px 10px;font-size:14px;margin-left:-2px}
-.tri button[data-x=chua][aria-pressed=true]{background:var(--soft);color:var(--ink)}
-.tri button[data-x=co][aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
-.kres{border-left:6px solid var(--ink);padding:4px 0 4px 12px;margin-top:10px}
-.kres.sev{border-left-color:var(--red)}
-.kres .big{font-size:clamp(22px,3vw,30px)}
-ul.kl{margin:6px 0;padding-left:18px}ul.kl li{margin:4px 0}ul.kl .lk{text-align:left}
-.kside h3{font-size:16px;margin:16px 0 4px}
-.simopts{display:flex;flex-direction:column;gap:8px;margin:8px 0}
-.simopt{text-align:left;min-height:44px;padding:8px 12px}
-.simopt.ok{border-color:var(--ink);background:var(--soft)}
-.simopt.bad{border-color:var(--red);background:var(--redbg)}
-.simopt:disabled{opacity:1;cursor:default}
-.simfb{border-left:6px solid var(--ink);padding:4px 0 4px 12px;margin:10px 0}
-.simfb.bad{border-left-color:var(--red)}
-.simstep{border-top:1px solid var(--line);padding-top:12px;margin-top:16px}
-/* Cuộn ngang: mờ mép bên nào còn nội dung (lớp fl/fr do JS gắn) */
-.sx{scrollbar-width:none}.sx::-webkit-scrollbar{display:none}
-.sx.fr{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 48px),transparent)}
-.sx.fl{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(to left,#000 calc(100% - 48px),transparent)}
-.sx.fl.fr{-webkit-mask-image:linear-gradient(to right,transparent,#000 48px,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(to right,transparent,#000 48px,#000 calc(100% - 48px),transparent)}
-select{height:auto;padding-block:11px}
-.kbar{display:none}
-@media(max-width:600px){
-  header{padding-top:16px;padding-bottom:12px}
-  .sub{font-size:14px;margin-top:6px}
-  .pt{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
-  .pt input{padding:8px 10px}
-  .sexc{grid-column:span 2}
-  .chips{flex-wrap:nowrap;overflow-x:auto;margin-top:10px;padding-bottom:2px}
-  .chips button{flex:none}
-  .chips span{flex:none}
-  .lg{display:none}
-  nav.tabs a{padding:12px 14px}
+
+/* Review (#v-duyet) */
+.dv{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+  padding:14px 16px;
+  margin:12px 0;
+  box-shadow:var(--shadow-sm);
 }
+.dv.ok{border-color:var(--ok-line);background:var(--ok-soft)}
+.dv .top{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.dvq{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.dvq button[aria-pressed=true]{background:var(--ok-btn);border-color:var(--ok-btn);color:#ffffff}
+.dvq button.no[aria-pressed=true]{background:var(--red-btn);border-color:var(--red-btn);color:#ffffff}
+.dv textarea{min-height:64px;margin-top:8px}
+.dvbar{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:12px 0}
+.dvbar>div{flex:1 1 180px}
+
+/* Simulation, Quiz, Spaced Repetition */
+.sims{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:14px;margin-top:14px}
+.simopts{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+.simopt{text-align:left;min-height:44px;padding:10px 14px;line-height:1.5;font-weight:500}
+.simopt.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ink)}
+.simopt.bad{border-color:var(--red);background:var(--red-soft);color:var(--ink)}
+.simopt:disabled{opacity:1;cursor:default}
+.simopt .from{display:block;font-weight:400;font-size:13px;color:var(--mut);margin-top:4px}
+.simfb{
+  background:var(--ok-soft);
+  border:1px solid var(--ok-line);
+  border-radius:var(--r-md);
+  padding:12px 14px;
+  margin:10px 0;
+}
+.simfb.bad{background:var(--red-soft);border-color:var(--red-line)}
+.simstep{border-top:1px solid var(--line);padding-top:14px;margin-top:18px}
+
+.qset{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:14px}
+.qset>div{flex:1 1 220px}
+.qset>div:last-child:has(button){flex:0 0 auto}
+.qbar{height:6px;background:var(--soft);border-radius:99px;overflow:hidden;margin-top:14px}
+.qbar i{display:block;height:100%;background:var(--blue);border-radius:99px;transition:width .2s var(--ease)}
+.qcard{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+  padding:18px;
+  margin-top:12px;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  box-shadow:var(--shadow-sm);
+}
+.qcard.inf{border-color:var(--amber-line);background:var(--amber-soft)}
+.qcard .tag{align-self:flex-start}
+.qq{margin:0 0 6px;font-size:17px;line-height:1.55;max-width:none}
+.qact{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.qrev{border-top:1px solid var(--line);padding:12px 0;display:flex;flex-direction:column;gap:6px}
+.qrev p{margin:0;max-width:none}
+
+.otst{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+  overflow:hidden;
+  margin-top:14px;
+  box-shadow:var(--shadow-sm);
+}
+.otst div{padding:14px;border-right:1px solid var(--line)}
+.otst div:last-child{border-right:0}
+.otst b{display:block;font-family:var(--font-mono);font-size:1.75rem;font-weight:600;line-height:1.1;color:var(--blue)}
+.otst span{font-size:13px;color:var(--mut);font-weight:500}
+
+/* Symptom chips */
+.tv{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0 4px}
+.tv button{min-height:36px;padding:5px 12px;font-size:13.5px;font-weight:600;border-radius:99px;border-width:1px}
+.toc{display:flex;flex-wrap:wrap;gap:6px 12px;margin:12px 0}
+.toc a{font-size:13.5px;font-weight:600}
+
+/* Horizontal scroll fade */
+.sx{scrollbar-width:none}.sx::-webkit-scrollbar{display:none}
+.sx.fr{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent)}
+.sx.fl{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to left,#000 calc(100% - 36px),transparent)}
+.sx.fl.fr{-webkit-mask-image:linear-gradient(to right,transparent,#000 36px,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to right,transparent,#000 36px,#000 calc(100% - 36px),transparent)}
+
+footer{
+  margin-top:40px;
+  padding-top:18px;
+  padding-bottom:44px;
+  border-top:1px solid var(--line);
+  color:var(--mut);
+  font-size:13.5px;
+}
+[hidden]{display:none!important}
+
+/* Responsive */
 @media(max-width:860px){
-  .kside{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:6;max-height:none;padding:0;border-width:2px 0 0;background:var(--bg);box-shadow:0 -6px 18px rgba(0,0,0,.18)}
-  .kbar{display:flex;width:100%;border:0;justify-content:space-between;align-items:center;gap:10px;text-align:left;padding:10px 16px;min-height:60px;background:var(--bg)}
-  .kbar.sev{border-left:8px solid var(--red)}
-  .kbar b{font-size:17px;line-height:1.2;font-weight:800}
-  .kbar small{display:block;font-size:13px;font-weight:600;color:var(--mut)}
-  .kbar i{font-style:normal;font-size:14px;flex:none;border:2px solid var(--ink);padding:4px 10px}
+  .nav-inner{flex-direction:column;align-items:stretch;gap:8px}
+  nav.modes{padding:0}
+  nav.modes .modebar{width:100%;display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+  nav.tabs a{padding:6px 10px;font-size:13.5px}
+  .home-quick{grid-template-columns:1fr;padding:12px}
+  .kgrid{grid-template-columns:1fr;padding-bottom:84px}
+  .kside{
+    position:fixed;left:0;right:0;bottom:0;top:auto;z-index:30;
+    max-height:none;padding:0;border-radius:var(--r-lg) var(--r-lg) 0 0;
+    border-width:1px 0 0;background:var(--surface);
+    box-shadow:0 -8px 24px rgba(15,44,77,.18);
+  }
+  .kbar{
+    display:flex;width:100%;border:0;border-radius:var(--r-lg) var(--r-lg) 0 0;
+    justify-content:space-between;align-items:center;gap:10px;
+    text-align:left;padding:10px 16px;min-height:60px;background:var(--surface);
+  }
+  .kbar.sev{background:var(--red-soft)}
+  .kbar b{font-size:15.5px;line-height:1.25;font-weight:700;color:var(--ink)}
+  .kbar.sev b{color:var(--red-ink)}
+  .kbar small{display:block;font-size:12.5px;font-weight:500;color:var(--mut)}
+  .kbar i{font-style:normal;font-size:13px;font-weight:600;flex:none;border:1px solid var(--line-strong);border-radius:var(--r-sm);padding:4px 10px;color:var(--blue)}
   .kside #kres{display:none;max-height:min(70vh,calc(100vh - 140px));overflow:auto;padding:0 16px 16px;border-top:1px solid var(--line)}
   .kside.open #kres{display:block}
-  .kgrid{padding-bottom:84px}
 }
-.qset{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:16px}.qset>div{flex:1 1 220px}.qset>div:last-child:has(button){flex:0 0 auto}
-.qbar{height:8px;background:var(--soft);margin-top:14px}.qbar i{display:block;height:100%;background:var(--red)}
-.qcard{border:2px solid var(--ink);padding:16px;margin-top:10px;display:flex;flex-direction:column;gap:6px}.qcard.inf{border-color:var(--red);background:var(--redbg)}.qcard .tag{align-self:flex-start}
-.qq{margin:0 0 6px;font-size:18px;line-height:1.5}
-.simopt .from{display:block;font-weight:400;font-size:14px;color:var(--mut);opacity:1;margin-top:4px}
-.qact{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-button.pri{background:var(--ink);color:var(--on)}button small{font-weight:600;opacity:.7}
-button:disabled{opacity:.45;cursor:default}
-.qrev{border-top:1px solid var(--line);padding:10px 0;display:flex;flex-direction:column;gap:6px}.qrev p{margin:0}
-.otst{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:2px solid var(--ink);margin-top:16px}.otst div{padding:12px;border-right:1px solid var(--line)}.otst div:last-child{border-right:0}.otst b{display:block;font-size:clamp(26px,4vw,40px);font-weight:800;font-stretch:112%;line-height:1}.otst span{font-size:13px;color:var(--mut);font-weight:600}
-@media(max-width:600px){.otst{grid-template-columns:repeat(2,minmax(0,1fr))}.otst div:nth-child(2){border-right:0}.otst div:nth-child(-n+2){border-bottom:1px solid var(--line)}.qq{font-size:17px}}
-.modes{border-bottom:1px solid var(--ink)}
-.modes .wrap{display:flex;gap:8px;align-items:center;padding-top:8px;padding-bottom:8px;overflow-x:auto;white-space:nowrap}
-.modes span.l{font-size:13px;color:var(--mut);font-weight:600}
-.modes a,.modes span.off{font-size:14px;font-weight:700;padding:6px 14px;border:2px solid var(--ink);color:var(--ink);text-decoration:none}
-.modes a[aria-current]{background:var(--ink);color:var(--on)}
-.modes span.off{opacity:.45;border-style:dashed}
-.cainfo{margin:10px 0 0;font-size:13px}
-.tv{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
-.tv button{min-height:40px;padding:6px 12px;font-size:14px;font-weight:600}
-.benhbar{display:flex;gap:6px;margin:0 0 10px;overflow-x:auto;white-space:nowrap}
-.benhbar a{flex:none;font-size:13px;padding:4px 10px;border:1px solid var(--ink);color:var(--ink);text-decoration:none}
-.benhbar a[aria-current]{background:var(--ink);color:var(--on);font-weight:600}
-.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px;margin-top:12px}
-.mod{display:flex;flex-direction:column;gap:6px;border:2px solid var(--ink);padding:14px 16px 12px;text-decoration:none;color:var(--ink);position:relative;min-height:120px}
-.mod b{font-size:19px;font-weight:800;font-stretch:112%;padding-right:28px}.mod span{font-size:14px;color:var(--mut);line-height:1.45}
-.mod i{position:absolute;top:10px;right:14px;font-style:normal;font-size:22px;font-weight:800;color:var(--red)}
-.mod:hover{background:var(--ink);color:var(--on)}.mod:hover span{color:inherit;opacity:.8}
-.hrow{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
-#theme{flex:none;min-height:40px;padding:6px 12px;font-size:14px;display:flex;gap:6px;align-items:center}
-#theme svg{width:18px;height:18px}
-[hidden]{display:none!important}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700}.stack td:empty{display:none}}
+@media(max-width:760px){
+  .rail{display:flex;overflow-x:auto;scroll-snap-type:x proximity;gap:6px;padding-bottom:2px;margin-top:6px}
+  .rail button{flex:0 0 124px;min-height:60px;padding:7px 9px;scroll-snap-align:start;font-size:12px;gap:2px}
+  .rail b{font-size:1rem}
+  .rail button span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+}
+@media(max-width:600px){
+  header.shell{padding-top:8px;padding-bottom:8px}
+  .benhbar{margin-bottom:6px}
+  h1{font-size:1.15rem}
+  .sub{font-size:12.5px;margin-top:4px}
+  .lg{display:none}
+  .pt-bar{flex-wrap:nowrap;padding:5px 0;min-height:42px;gap:6px}
+  .pt-sum{flex:1 1 auto;overflow-x:auto;flex-wrap:nowrap;white-space:nowrap}
+  .pt-empty{display:none}
+  #pt-toggle,#reset{min-height:32px;padding:4px 9px;font-size:12.5px}
+  #reset{margin-left:0}
+  .nav-shell{padding-top:6px;padding-bottom:6px}
+  .nav-inner{gap:5px}
+  main{padding-top:10px}
+  h2{font-size:1.12rem;margin:14px 0 8px}
+  .find{margin-top:8px}
+  .find input{min-height:38px;padding:7px 11px;font-size:14px}
+  .pt{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
+  .chips button,.chips>span{flex:none}
+  .home-quick-tools{grid-template-columns:1fr 1fr}
+  .tool-btn{padding:8px 10px;font-size:13px}
+  .tool-btn small{display:none}
+  .c-rule{grid-template-columns:1fr;gap:3px;padding:9px 13px}
+  .card .top{padding:9px 13px}
+  .otst{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .otst div:nth-child(2){border-right:0}
+  .otst div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  table{font-size:13px}
+  .stack thead{display:none}
+  .stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+  .stack td{display:flow-root;border:0;padding:3px 10px;padding-inline-start:8.5em;text-align:start}
+  .stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;font-weight:600;color:var(--mut)}
+  .stack td:empty{display:none}
+}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<header class="band"><div class="wrap">
+<header class="shell band"><div class="wrap">
   <nav class="benhbar sx" id="benhbar" aria-label="Chọn bệnh" hidden></nav>
-  <div class="hrow"><h1 id="h1">Thẻ Dengue tuyến cơ sở</h1><button type="button" id="theme" aria-label="Đổi nền sáng tối"></button></div>
-  <p class="sub" id="meta">Theo QĐ 3848/QĐ-BYT ngày 08/12/2026.</p>
-  <div class="pt" id="ptbox">
-    <div data-in="age"><label for="age">Tuổi (năm)</label><input id="age" type="number" inputmode="decimal" min="0" max="120" step="any" placeholder="vd 7"></div>
-    <div data-in="wt"><label for="wt">Cân nặng (kg)</label><input id="wt" type="number" inputmode="decimal" min="0" max="300" step="any" placeholder="vd 22"></div>
-    <div data-in="ht"><label for="ht">Chiều cao (cm)</label><input id="ht" type="number" inputmode="decimal" min="0" max="250" step="any" placeholder="người lớn"></div>
-    <div class="sexc" data-in="sex"><label for="sex">Giới</label><select id="sex"><option value="">Chưa chọn</option><option value="nu">Nữ</option><option value="nam">Nam</option></select></div>
-    <div class="rs"><button id="reset" type="button">Ca mới</button></div>
+  <div class="hrow">
+    <div class="htitle-group">
+      <h1 id="h1">Thẻ lâm sàng theo bệnh</h1>
+      <span class="unval-pill" id="unval-pill"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>Chưa thẩm định · Chỉ để học</span>
+    </div>
+    <button type="button" id="theme" aria-label="Đổi nền sáng tối"></button>
   </div>
-  <div class="chips sx" id="who"><span>Đối tượng:</span></div>
-  <p class="mut cainfo" id="cainfo"></p>
+  <p class="sub" id="meta">Theo QĐ 3848/QĐ-BYT ngày 08/12/2026.</p>
 </div></header>
 
-<nav class="modes band" aria-label="Chế độ làm việc"><div class="wrap sx" id="modebar"></div></nav>
+<section class="pt-ribbon band" id="ptwrap" aria-label="Thông số bệnh nhân"><div class="wrap">
+  <div class="pt-bar" id="ptbar">
+    <div class="pt-sum sx" id="ptsum"></div>
+    <div class="pt-actions">
+      <button type="button" id="pt-toggle" aria-expanded="false" aria-controls="ptdrawer"><span>Thông số BN</span><svg class="ic chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <button id="reset" type="button">Ca mới</button>
+    </div>
+  </div>
+  <div class="pt-drawer" id="ptdrawer">
+    <div class="pt" id="ptbox">
+      <div data-in="age"><label for="age">Tuổi (năm)</label><input id="age" type="number" inputmode="decimal" min="0" max="120" step="any" placeholder="vd 7"></div>
+      <div data-in="wt"><label for="wt">Cân nặng (kg)</label><input id="wt" type="number" inputmode="decimal" min="0" max="300" step="any" placeholder="vd 22"></div>
+      <div data-in="ht"><label for="ht">Chiều cao (cm)</label><input id="ht" type="number" inputmode="decimal" min="0" max="250" step="any" placeholder="người lớn"></div>
+      <div class="sexc" data-in="sex"><label for="sex">Giới</label><select id="sex"><option value="">Chưa chọn</option><option value="nu">Nữ</option><option value="nam">Nam</option></select></div>
+    </div>
+    <div class="chips sx" id="who"><span>Đối tượng:</span></div>
+    <p class="cainfo" id="cainfo"></p>
+  </div>
+</div></section>
 
-<nav class="tabs band" aria-label="Phân hệ"><div class="wrap sx" id="tabbar">
-  <a href="#tong" id="t-tong">Tổng quan</a>
-  <a href="#the" id="t-the">Học guideline</a>
-  <a href="#danhgia" id="t-danhgia">Đánh giá ca</a>
-  <a href="#kham" id="t-kham">Khám theo ca</a>
-  <a href="#dieutri" id="t-dieutri">Thẻ điều trị</a>
-  <a href="#lieu" id="t-lieu">Máy tính</a>
-  <a href="#mophong" id="t-mophong">Mô phỏng<span class="lg"> ca bệnh</span></a>
-  <a href="#kiemtra" id="t-kiemtra">Kiểm tra</a>
-  <a href="#ontap" id="t-ontap">Ôn tập</a>
-  <a href="#duyet" id="t-duyet">Duyệt thẻ</a>
-  <a href="#bang" id="t-bang">Nguồn<span class="lg"> tài liệu</span></a>
-</div></nav>
+<div class="nav-shell band" id="navshell"><div class="wrap nav-inner">
+  <nav class="modes" aria-label="Chế độ làm việc"><div class="modebar sx" id="modebar"></div></nav>
+  <nav class="tabs" aria-label="Phân hệ"><div class="tabbar sx" id="tabbar">
+    <a href="#tong" id="t-tong">Tổng quan</a>
+    <a href="#the" id="t-the">Học guideline</a>
+    <a href="#danhgia" id="t-danhgia">Đánh giá ca</a>
+    <a href="#kham" id="t-kham">Khám theo ca</a>
+    <a href="#dieutri" id="t-dieutri">Thẻ điều trị</a>
+    <a href="#lieu" id="t-lieu">Máy tính</a>
+    <a href="#mophong" id="t-mophong">Mô phỏng<span class="lg"> ca bệnh</span></a>
+    <a href="#kiemtra" id="t-kiemtra">Kiểm tra</a>
+    <a href="#ontap" id="t-ontap">Ôn tập</a>
+    <a href="#duyet" id="t-duyet">Duyệt thẻ</a>
+    <a href="#bang" id="t-bang">Nguồn<span class="lg"> tài liệu</span></a>
+  </div></nav>
+</div></div>
 
 <main class="band"><div class="wrap">
   <section id="v-chon" hidden></section>
   <section id="v-tong" hidden></section>
   <section id="v-the">
     <div class="rail sx" id="rail"></div>
-    <div class="find"><input id="q" type="search" placeholder="Tìm trong mọi thẻ: mã, triệu chứng, xử trí (gõ không dấu cũng được)" aria-label="Tìm thẻ"><button id="clr" type="button" hidden>Xóa tìm</button></div>
+    <div class="find"><input id="q" type="search" placeholder="Tìm mã thẻ, triệu chứng, xử trí (không dấu)..." aria-label="Tìm thẻ"><button id="clr" type="button" hidden>Xóa tìm</button></div>
     <div id="stepbox"></div>
   </section>
   <section id="v-danhgia" hidden></section>
@@ -284,13 +1233,17 @@ const CFG = BID === 'dengue' ? {
 }))(D.cau_hinh);
 const TT = ['Đã thẩm định', 'Nháp chờ duyệt', 'Cần sửa', 'Đề nghị bỏ'];
 const tomTat = list => TT.map(t => [t, list.filter(c => c.trang_thai === t).length]).filter(x => x[1]).map(([t, n]) => `${n} ${t.toLowerCase()}`).join(' · ');
-const BENH_LIST = [{ma: 'dengue', ten: 'Sốt xuất huyết Dengue', nguon: 'QĐ 3848/QĐ-BYT', so: DENGUE.the.length, trang_thai: (n => n ? `Đã chốt nội dung, ${n}/${DENGUE.the.length} thẻ đã thẩm định` : 'Đã chốt nội dung, chưa thẩm định')(DENGUE.the.filter(c => c.tham_dinh_nguoi).length)},
-  ...Object.values(BENH).map(p => ({ma: p.benh.ma, ten: p.benh.ten, nguon: p.cau_hinh.nguon_ngan, so: p.the.length, trang_thai: tomTat(p.the), pham_vi: p.benh.pham_vi}))];
+const BENH_LIST = [{ma: 'dengue', ten: 'Sốt xuất huyết Dengue', nguon: 'QĐ 3848/QĐ-BYT', so: DENGUE.the.length, co_lieu: true, tab_ca: 'kham', ten_ca: 'Khám theo ca', trang_thai: (n => n ? `Đã chốt nội dung, ${n}/${DENGUE.the.length} thẻ đã thẩm định` : 'Đã chốt nội dung, chưa thẩm định')(DENGUE.the.filter(c => c.tham_dinh_nguoi).length)},
+  ...Object.values(BENH).map(p => ({ma: p.benh.ma, ten: p.benh.ten, nguon: p.cau_hinh.nguon_ngan, so: p.the.length, co_lieu: !!(p.lieu && p.lieu.length), tab_ca: (p.danh_gia && p.danh_gia.length) ? 'danhgia' : '', ten_ca: 'Đánh giá ca', trang_thai: tomTat(p.the), pham_vi: p.benh.pham_vi}))];
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();
 const nf = (x, d=0) => Number.isFinite(x) ? x.toLocaleString('vi-VN',{maximumFractionDigits:d}) : '–';
 const num = v => { if (v === null || v === undefined || v === '') return NaN; return Number(String(v).replace(',', '.')); };
+const SVG_ARR = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>';
+const SVG_BACK = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>';
+const SVG_OK = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+const SVG_NO = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
 
 const cards = D.the;
 const byCode = Object.fromEntries(cards.map(c => [c.ma_the, c]));
@@ -337,10 +1290,30 @@ function badInput(p){
 }
 const isChild = p => okA(p.A) ? p.A < 16 : null; // trẻ em < 16 tuổi [BYT tr.41]
 
+function ptDrawerSet(open){
+  const dr = $('#ptdrawer'), tg = $('#pt-toggle'); if (!dr || !tg) return;
+  dr.classList.toggle('collapsed', !open);
+  tg.setAttribute('aria-expanded', String(open));
+  const sp = tg.querySelector('span'); if (sp) sp.textContent = open ? 'Thu gọn' : 'Thông số BN';
+  if (open && typeof edges === 'function') edges($('#who'));
+}
+function ptSync(){
+  const el = $('#ptsum'); if (!el || HOME) return;
+  const pills = [];
+  const aRaw = $('#age')?.value, wRaw = $('#wt')?.value, hRaw = $('#ht')?.value, sRaw = $('#sex')?.value;
+  if (aRaw !== '' && Number.isFinite(num(aRaw))) pills.push(`<span class="pt-pill">${esc(aRaw)} ${TUOI_THANG ? 'tháng' : 'tuổi'}</span>`);
+  if (wRaw !== '' && Number.isFinite(num(wRaw))) pills.push(`<span class="pt-pill">${esc(wRaw)} kg</span>`);
+  if (hRaw !== '' && Number.isFinite(num(hRaw))) pills.push(`<span class="pt-pill">${esc(hRaw)} cm</span>`);
+  if (sRaw) pills.push(`<span class="pt-pill grp">${sRaw === 'nu' ? 'Nữ' : 'Nam'}</span>`);
+  [...st.who].forEach(g => pills.push(`<span class="pt-pill grp">${esc(g)}</span>`));
+  el.innerHTML = `<span class="pt-sum-lbl"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6"/></svg>Bệnh nhân</span>` + (pills.length ? pills.join('') : '<span class="pt-empty">Chưa nhập thông số — hiện mọi thẻ</span>');
+}
+
 function whoChips(){
   $('#who').innerHTML = '<span>Đối tượng:</span>' + GROUPS.map(g => `<button type="button" data-g="${esc(g)}" aria-pressed="${st.who.has(g)}">${esc(g)}</button>`).join('') + '<span class="mut" id="whohint"></span>';
   $('#whohint').textContent = st.who.size ? 'Hiện thẻ "Tất cả" và thẻ của đối tượng đã chọn' : 'Chưa chọn: hiện mọi thẻ';
   $('#who').hidden = HOME || !GROUPS.length;   // bệnh không chia nhóm đối tượng: ẩn cả hàng
+  ptSync();
   if (typeof edges === 'function') edges($('#who'));
 }
 $('#who').addEventListener('click', e => {
@@ -368,15 +1341,16 @@ function cardHTML(c, showStep){
     <div class="top"><span class="code">${esc(c.ma_the)}</span>
       ${inf ? `<span class="tag f">${esc(c.nhan_suy_ra || '[Suy ra]')}</span>` : ''}
       <span class="tag">${esc(c.doi_tuong || 'Tất cả')}</span>
-      ${showStep ? `<span class="stp">Bước ${esc(c.buoc)} · ${esc(c.ten_buoc)}</span>` : ''}</div>
-    <p><span class="k">NẾU</span>${linkCodes(c.neu)}</p>
-    <p><span class="k t">THÌ</span>${linkCodes(c.thi)}</p>
-    ${rel.length ? `<p class="mut">Thẻ liên quan: ${rel.map(r => byCode[r] ? `<button type="button" class="lk" data-go="${esc(r)}">${esc(r)}</button>` : esc(r)).join(' ')}</p>` : ''}
-    <div class="src">${c.module && modTen[c.module] ? `<span>Module ${esc(c.module)} · ${esc(modTen[c.module])}</span>` : ''}<span>Nguồn: <strong>${esc(c.nguon)}</strong></span>${c.trang_byt ? `<span>${CFG.nhan_trang}: <strong>${esc(c.trang_byt)}</strong></span>` : ''}<span${c.trang_thai === 'Cần sửa' || c.trang_thai === 'Đề nghị bỏ' ? ' class="bad"' : ''}>${esc(c.trang_thai)}${c.tham_dinh_nguoi ? `${BID === 'dengue' ? ' · Đã thẩm định' : ''}: ${esc(c.tham_dinh_nguoi)}, ${esc(c.tham_dinh_ngay)}` : ''}${c.duyet_y_kien ? ` · Ý kiến bác sĩ: ${esc(c.duyet_y_kien)}` : ''}</span></div>
+      ${showStep ? `<span class="stp">Bước ${esc(c.buoc)} · ${esc(c.ten_buoc)}</span>` : ''}
+      ${c.trang_byt ? `<span class="page-chip">${esc(CFG.nhan_trang)}: ${esc(c.trang_byt)}</span>` : ''}</div>
+    <p class="c-rule c-if"><span class="k">NẾU</span><span>${linkCodes(c.neu)}</span></p>
+    <p class="c-rule c-then"><span class="k t">THÌ</span><span>${linkCodes(c.thi)}</span></p>
+    ${rel.length ? `<p class="mut c-meta-pad">Thẻ liên quan: ${rel.map(r => byCode[r] ? `<button type="button" class="lk" data-go="${esc(r)}">${esc(r)}</button>` : esc(r)).join(' ')}</p>` : ''}
     ${bietDuocHTML(c.ma_the)}
-    ${c.ghi_chu_duyet ? `<p class="mut">Ghi chú duyệt: ${esc(c.ghi_chu_duyet)}</p>` : ''}
-    ${inf ? `<p class="mut">Nội dung do mình suy luận, không có trong hướng dẫn của BYT; BYT chỉ nêu tên bệnh cần phân biệt [BYT tr.14].</p>` : ''}
+    ${c.ghi_chu_duyet ? `<p class="mut c-meta-pad">Ghi chú duyệt: ${esc(c.ghi_chu_duyet)}</p>` : ''}
+    ${inf ? `<p class="mut c-meta-pad">Nội dung do mình suy luận, không có trong hướng dẫn của BYT; BYT chỉ nêu tên bệnh cần phân biệt [BYT tr.14].</p>` : ''}
     ${d.map(q => `<details><summary>Quyết định ${esc(q.ma)} (chốt ${esc(q.ngay_chot)})</summary>${esc(q.noi_dung)}</details>`).join('')}
+    <div class="src">${c.module && modTen[c.module] ? `<span>Module ${esc(c.module)} · ${esc(modTen[c.module])}</span>` : ''}<span>Nguồn: <strong>${esc(c.nguon)}</strong></span>${c.trang_byt ? `<span>${CFG.nhan_trang}: <strong>${esc(c.trang_byt)}</strong></span>` : ''}<span${c.trang_thai === 'Cần sửa' || c.trang_thai === 'Đề nghị bỏ' ? ' class="bad"' : ''}>${esc(c.trang_thai)}${c.tham_dinh_nguoi ? `${BID === 'dengue' ? ' · Đã thẩm định' : ''}: ${esc(c.tham_dinh_nguoi)}, ${esc(c.tham_dinh_ngay)}` : ''}${c.duyet_y_kien ? ` · Ý kiến bác sĩ: ${esc(c.duyet_y_kien)}` : ''}</span></div>
   </article>`;
 }
 const whoOf = c => String(c.doi_tuong || 'Tất cả').split(/;\s*/).map(x => x.trim()).filter(Boolean);
@@ -392,8 +1366,8 @@ $('#rail').addEventListener('click', e => { const b = e.target.closest('button[d
 // Vùng cuộn ngang: gắn lớp fl/fr khi bên trái/phải còn nội dung bị che
 function edges(el){ if (!el) return; const m = el.scrollWidth - el.clientWidth; el.classList.toggle('fl', m > 1 && el.scrollLeft > 2); el.classList.toggle('fr', m > 1 && el.scrollLeft < m - 2); }
 function centerIn(el, item){ if (!el || !item || el.scrollWidth <= el.clientWidth) return; el.scrollLeft = item.offsetLeft - (el.clientWidth - item.offsetWidth) / 2; edges(el); }
-for (const id of ['rail', 'tabbar', 'who']) { const el = document.getElementById(id); el.addEventListener('scroll', () => edges(el), {passive: true}); }
-window.addEventListener('resize', () => ['rail', 'tabbar', 'who'].forEach(id => edges(document.getElementById(id))));
+for (const id of ['benhbar', 'ptsum', 'rail', 'tabbar', 'who']) { const el = document.getElementById(id); if (el) el.addEventListener('scroll', () => edges(el), {passive: true}); }
+window.addEventListener('resize', () => ['benhbar', 'ptsum', 'rail', 'tabbar', 'who'].forEach(id => edges(document.getElementById(id))));
 function renderCards(){
   railHTML(); centerIn($('#rail'), $('#rail button[aria-pressed=true]')); edges($('#rail'));
   $('#clr').hidden = !st.q;
@@ -451,7 +1425,7 @@ function renderLieuBenh(){
     const tag = i => [g.da_can && i === g.dong_can ? 'theo cân nặng' : '', g.da_tuoi && i === g.dong_tuoi ? 'theo tuổi' : ''].filter(Boolean);
     const chon = g.ket === 'bang_khop' ? [g.theo === 'tuoi' ? g.dong_tuoi : g.dong_can] : g.ket === 'bang_lech' ? [g.dong_can, g.dong_tuoi].filter(i => i >= 0) : [];
     let h = '';
-    if (g.ket === 'bang_khop') { const d = g.dong[chon[0]]; h += `<div class="big" style="font-size:clamp(20px,2.6vw,28px)">${g.cot.length === 1 ? esc(d.o[0]) : esc(d.nhan)}</div><div class="row"><span>Dòng của bảng</span><span class="v">${esc(d.nhan)} · chọn theo ${g.theo === 'ca_hai' ? 'cân nặng và tuổi (cùng một dòng)' : g.theo === 'can' ? 'cân nặng' : 'tuổi'}</span></div>`;
+    if (g.ket === 'bang_khop') { const d = g.dong[chon[0]]; h += `<div class="big big-sm">${g.cot.length === 1 ? esc(d.o[0]) : esc(d.nhan)}</div><div class="row"><span>Dòng của bảng</span><span class="v">${esc(d.nhan)} · chọn theo ${g.theo === 'ca_hai' ? 'cân nặng và tuổi (cùng một dòng)' : g.theo === 'can' ? 'cân nặng' : 'tuổi'}</span></div>`;
       if (g.theo === 'can' && g.da_tuoi && g.dong_tuoi !== g.dong_can) h += `<div class="warn" style="white-space:normal"><strong>Tuổi rơi vào dòng khác${g.dong_tuoi >= 0 ? ` (${esc(g.dong[g.dong_tuoi].nhan)})` : ' hoặc ngoài bảng'}.</strong> Lấy dòng theo cân nặng vì thẻ nguồn ghi: “${esc(g.uu_tien_can)}”.</div>`;
       else if (thieu.length) h += `<p class="mut">Chưa nhập ${thieu.join(' và ')} nên chưa đối chiếu được chiều còn lại của bảng.</p>`; }
     else if (g.ket === 'bang_lech') h += `<div class="warn" style="white-space:normal"><strong>Cân nặng và tuổi không rơi vào cùng một dòng (${esc(da)}).</strong> ${g.dong_can < 0 ? 'Cân nặng nằm ngoài bảng. ' : ''}${g.dong_tuoi < 0 ? 'Tuổi nằm ngoài bảng. ' : ''}Thẻ nguồn không nêu ưu tiên bên nào; trang không tự chọn. Bác sĩ quyết định.</div>`;
@@ -636,7 +1610,7 @@ const MODS = {the: ['Học guideline', `Thẻ theo ${steps.length} bước, lọ
 const CHE_DO = [['hoc', 'Học tập', ['the','lieu','mophong','kiemtra','ontap','duyet','bang']], ['chan', 'Chẩn đoán', ['danhgia','kham']], ['dieu', 'Điều trị', ['dieutri']]];
 const cheDoCua = v => (CHE_DO.find(m => m[2].includes(v)) || CHE_DO[0])[0];
 let cheDo = 'hoc';
-const modTiles = () => CHE_DO.map(([k, ten, vs]) => { const co = vs.filter(v => CFG.views.includes(v)); return co.length ? `<h3>Chế độ ${esc(ten)}</h3><div class="mods">${co.map(v => `<a class="mod" href="#${v}"><b>${esc(MODS[v][0])}</b><span>${esc(MODS[v][1])}</span><i aria-hidden="true">→</i></a>`).join('')}</div>` : ''; }).join('');
+const modTiles = () => CHE_DO.map(([k, ten, vs]) => { const co = vs.filter(v => CFG.views.includes(v)); return co.length ? `<h3>Chế độ ${esc(ten)}</h3><div class="mods">${co.map(v => `<a class="mod" href="#${v}"><b>${esc(MODS[v][0])}</b><span>${esc(MODS[v][1])}</span><i aria-hidden="true">${SVG_ARR}</i></a>`).join('')}</div>` : ''; }).join('');
 function modeBar(){
   $('#modebar').innerHTML = '<span class="l">Chế độ:</span>' + CHE_DO.map(([k, ten, vs]) => { const dau = vs.find(v => CFG.views.includes(v));
     return dau ? `<a href="#${dau}" data-cd="${k}"${k === cheDo ? ' aria-current="true"' : ''}>${esc(ten)}</a>` : `<span class="off" title="Bệnh này chưa có công cụ cho chế độ ${esc(ten)}">${esc(ten)}</span>`; }).join('');
@@ -746,7 +1720,7 @@ function ccThuocKq(){
     }
     o.ghi_chu.forEach(x => h += `<p class="mut">${esc(x)}</p>`);
     if (e.benh === 'dengue') h += `<p class="mut">Bảng thuốc ${esc(e.muc.the_nguon)}${e.muc.ghi_chu_nguon ? `: ${esc(e.muc.ghi_chu_nguon)}` : ''}</p>`;
-    h += `<p><a href="?benh=${esc(e.benh)}#${e.benh === 'dengue' ? 'lieu' : 'lieu'}">Mở Máy tính của ${esc(e.ten_benh)} →</a></p></div>`;
+    h += `<p><a href="?benh=${esc(e.benh)}#${e.benh === 'dengue' ? 'lieu' : 'lieu'}">Mở Máy tính của ${esc(e.ten_benh)} ${SVG_ARR}</a></p></div>`;
   }
   el.innerHTML = h + '</div>';
 }
@@ -800,13 +1774,35 @@ function renderChon(){
     $('#tvq').addEventListener('input', e => { tv.q = e.target.value; tvList(); });
     $('#tvlist').addEventListener('click', e => { const b = e.target.closest('button[data-tv]'); if (!b) return; tv.ma = b.dataset.tv; tvList(); tvKq(); $('#tvkq').scrollIntoView?.({block: 'start'}); });
   }, 0);
-  $('#v-chon').innerHTML = `<h2>Chọn bệnh</h2><p class="mut">Mỗi bệnh có bộ thẻ riêng theo tài liệu nguồn ghi trên ô.</p><div class="mods">${BENH_LIST.map(b => `<a class="mod" href="?benh=${esc(b.ma)}#tong"><b>${esc(b.ten)}</b><span>${b.so} thẻ · ${esc(b.nguon)}<br>${esc(b.trang_thai)}</span><i aria-hidden="true">→</i></a>`).join('')}</div>
-  <h2>Tra cứu chung giữa các bệnh</h2><p class="mut">Đặt các hướng dẫn cạnh nhau và chỉ ra chỗ khác nhau. Mỗi hướng dẫn giữ nguyên số của mình, kèm thẻ nguồn.</p>
-  <div class="mods"><a class="mod" href="?cong_cu=thuoc"><b>Tra theo thuốc</b><span>Nhập tuổi, cân nặng một lần, chọn thuốc (vd Paracetamol): xem liều theo từng bệnh cạnh nhau</span><i aria-hidden="true">→</i></a><a class="mod" href="?cong_cu=nguong"><b>Ngưỡng theo tuổi</b><span>Huyết áp, mạch, nhịp thở, mốc sốt, cân nặng hiệu chỉnh theo từng hướng dẫn</span><i aria-hidden="true">→</i></a></div>
-  <h2>Hoặc bắt đầu từ triệu chứng</h2>
+  $('#v-chon').innerHTML = `<div class="home-quick">
+    <div>
+      <label for="tvq">Tra nhanh theo triệu chứng, dấu hiệu hoặc xét nghiệm</label>
+      <input id="tvq" type="search" placeholder="vd sốt, khó thở, SpO2, đau bụng..." autocomplete="off">
+    </div>
+    <div class="home-quick-tools">
+      <a class="tool-btn" href="?cong_cu=thuoc"><span>Tra theo thuốc<small>So liều giữa các bệnh</small></span>${SVG_ARR}</a>
+      <a class="tool-btn" href="?cong_cu=nguong"><span>Ngưỡng theo tuổi<small>HA, mạch, nhịp thở, sốt</small></span>${SVG_ARR}</a>
+    </div>
+  </div>
+  <h2>Chọn bệnh (${BENH_LIST.length} bộ thẻ)</h2>
+  <p class="mut">Mỗi bộ thẻ bám sát tài liệu nguồn ghi trên ô. Bấm vào bệnh để mở thẳng danh sách thẻ, hoặc chọn nhanh công cụ bên dưới.</p>
+  <div class="mods">${BENH_LIST.map(b => `<article class="dcard">
+    <a class="dcard-main" href="?benh=${esc(b.ma)}#the">
+      <div class="dcard-top"><b>${esc(b.ten)}</b><span class="dcard-cnt">${b.so} thẻ</span></div>
+      <div class="dcard-src">${esc(b.nguon)}</div>
+      <div class="dcard-st">${esc(b.trang_thai)}</div>
+    </a>
+    <div class="dcard-foot">
+      <a class="pri-link" href="?benh=${esc(b.ma)}#the">Học thẻ</a>
+      ${b.co_lieu ? `<a href="?benh=${esc(b.ma)}#lieu">Máy tính liều</a>` : ''}
+      ${b.tab_ca ? `<a href="?benh=${esc(b.ma)}#${esc(b.tab_ca)}">${esc(b.ten_ca)}</a>` : ''}
+      <a href="?benh=${esc(b.ma)}#tong">Tổng quan</a>
+    </div>
+  </article>`).join('')}</div>
+  <h2>Bắt đầu từ triệu chứng &amp; dấu hiệu</h2>
   <p class="mut">Chọn một triệu chứng, dấu hiệu hay xét nghiệm để xem thẻ nào trong hệ thống nhắc tới nó. Liên kết do người soạn lập theo từ khóa, chưa qua thẩm định.</p>
-  <p><label for="tvq">Tìm trong thư viện</label><br><input id="tvq" type="search" placeholder="vd sốt, khó thở, SpO2" autocomplete="off"></p>
-  <div id="tvlist"></div><div id="tvkq" aria-live="polite"></div>`;
+  <div id="tvkq" aria-live="polite"></div>
+  <div id="tvlist"></div>`;
 }
 function renderTong(){
   if (BID !== 'dengue') return renderTongBenh();
@@ -1000,7 +1996,7 @@ function dgResult(dg){
   else if (o.xem_tiep.length) h += `<h4>Thẻ nên xem tiếp</h4><ul class="kl">${o.xem_tiep.filter(c => byCode[c]).map(c => `<li>${go(c)} ${esc(byCode[c].neu)}</li>`).join('')}</ul>`;
   o.ghi_chu.forEach(x => h += `<p class="mut">${esc(x)}</p>`);
   // Bảng sơ bộ có bộ bệnh đầy đủ (vd IMCI → Tay chân miệng, Dengue): nút sang phân độ chi tiết; tuổi, cân nặng đi theo hồ sơ ca
-  if (dg.chi_tiet && o.ket === 'muc') { const ct = dg.chi_tiet; h += `<div class="note" style="white-space:normal"><p><a data-chitiet="${esc(ct.benh)}" href="?benh=${esc(ct.benh)}#${esc(ct.tab)}"><strong>${esc(ct.nhan)} →</strong></a></p><p class="mut">Tuổi và cân nặng đã nhập đi theo sang trang kia. Dấu hiệu Có/Không cần khám lại theo tiêu chuẩn của bộ đó, vì mỗi tài liệu định nghĩa dấu hiệu khác nhau; ô chưa khám vẫn là Chưa khai thác.</p></div>`; }
+  if (dg.chi_tiet && o.ket === 'muc') { const ct = dg.chi_tiet; h += `<div class="note" style="white-space:normal"><p><a data-chitiet="${esc(ct.benh)}" href="?benh=${esc(ct.benh)}#${esc(ct.tab)}"><strong>${esc(ct.nhan)} ${SVG_ARR}</strong></a></p><p class="mut">Tuổi và cân nặng đã nhập đi theo sang trang kia. Dấu hiệu Có/Không cần khám lại theo tiêu chuẩn của bộ đó, vì mỗi tài liệu định nghĩa dấu hiệu khác nhau; ô chưa khám vẫn là Chưa khai thác.</p></div>`; }
   h += `<p class="mut">${esc(o.trang_thai)} Kết quả không dùng xác suất phần trăm.${o.ket === 'chua_du' ? ' Ô Chưa khai thác không được tính là Không.' : ''}</p>`;
   $('#dgr-' + dg.ma).innerHTML = h;
   // Đã nhập tuổi: ẩn bảng của nhóm tuổi khác (kết quả "ngoai_nhom"), chỉ hiện bảng của đúng nhóm
@@ -1028,7 +2024,7 @@ $('#v-danhgia').addEventListener('click', e => {
   const ch = e.target.closest('button[data-chon]');
   if (ch) { dgChon[ch.dataset.chon] = dgChon[ch.dataset.chon] === ch.dataset.c ? undefined : ch.dataset.c; const dg = (D.danh_gia || []).find(x => x.ma === ch.dataset.chon); dgRun(dg); document.querySelector(`#dgr-${dg.ma} button[data-c="${ch.dataset.c}"]`)?.focus(); return; }
   const j = e.target.closest('button[data-jump]');
-  if (j) { if (j.dataset.jump === '__tuoi') { $('#age').scrollIntoView({block: 'center'}); $('#age').focus(); return; } const el = document.querySelector(`#v-danhgia [data-sign="${j.dataset.jump}"]`); if (el) { el.scrollIntoView({block: 'center'}); (el.querySelector('input,button') || el).focus(); } return; }
+  if (j) { if (j.dataset.jump === '__tuoi') { ptDrawerSet(true); $('#age').scrollIntoView({block: 'center'}); $('#age').focus(); return; } const el = document.querySelector(`#v-danhgia [data-sign="${j.dataset.jump}"]`); if (el) { el.scrollIntoView({block: 'center'}); (el.querySelector('input,button') || el).focus(); } return; }
   const t = e.target.closest('button[data-tri]'); if (!t) return;
   const id = t.dataset.tri, x = t.dataset.x;
   if (x === 'chua') delete dgv[id]; else dgv[id] = x === 'co';
@@ -1099,9 +2095,9 @@ function khamResult(){
   const kb = $('#kbar');
   if (kb) { const open = kb.getAttribute('aria-expanded') === 'true';
     kb.className = 'kbar' + (severe ? ' sev' : '');
-    kb.innerHTML = `<span><small>Phân độ hiện tại</small><b>${esc(o.muc)}</b>${o.can_kham.length ? `<small>Còn thiếu ${o.can_kham.length} mục để kết luận</small>` : ''}</span><i>${open ? 'Thu gọn ▼' : 'Chi tiết ▲'}</i>`; }
+    kb.innerHTML = `<span><small>Phân độ hiện tại</small><b>${esc(o.muc)}</b>${o.can_kham.length ? `<small>Còn thiếu ${o.can_kham.length} mục để kết luận</small>` : ''}</span><i>${open ? 'Thu gọn' : 'Chi tiết'}</i>`; }
 }
-function kbarOpen(on){ const kb = $('#kbar'); if (!kb) return; kb.setAttribute('aria-expanded', String(on)); kb.closest('.kside').classList.toggle('open', on); const i = kb.querySelector('i'); if (i) i.textContent = on ? 'Thu gọn ▼' : 'Chi tiết ▲'; }
+function kbarOpen(on){ const kb = $('#kbar'); if (!kb) return; kb.setAttribute('aria-expanded', String(on)); kb.closest('.kside').classList.toggle('open', on); const i = kb.querySelector('i'); if (i) i.textContent = on ? 'Thu gọn' : 'Chi tiết'; }
 function renderKham(){
   if (!$('#kres')) {
     const G = khamSigns();
@@ -1162,7 +2158,7 @@ function renderMophong(){
     return;
   }
   const c = simCases().find(x => x.case_id === sim.id), steps = simSteps(sim.id);
-  let h = head + `<p><button type="button" id="simback">← Danh sách ca</button></p><div class="card"><div class="top"><strong>${esc(c.tieu_de)}</strong>${simDraftNote(c)}</div><p>${esc(c.gioi_thieu)}</p><p class="mut">${esc(c.tuoi)} tuổi, ${esc(c.gioi || '')}</p></div>`;
+  let h = head + `<p><button type="button" id="simback">${SVG_BACK} Danh sách ca</button></p><div class="card"><div class="top"><strong>${esc(c.tieu_de)}</strong>${simDraftNote(c)}</div><p>${esc(c.gioi_thieu)}</p><p class="mut">${esc(c.tuoi)} tuổi, ${esc(c.gioi || '')}</p></div>`;
   steps.slice(0, sim.moc + 1).forEach((st, i) => {
     const pick = sim.chon[i], ans = splitCodes(st.dap_an), done = pick !== undefined;
     h += `<section class="simstep" aria-label="Mốc ${esc(st.moc)}"><h3>Mốc ${esc(st.moc)}. ${esc(st.tieu_de_moc)}</h3><p>${esc(st.dien_bien)}</p><p><strong>${esc(st.cau_hoi)}</strong></p><div class="simopts" role="group" aria-label="Lựa chọn mốc ${esc(st.moc)}">`;
@@ -1240,7 +2236,7 @@ function renderKiemtra(){
   box.innerHTML = head + `<div class="qbar" role="progressbar" aria-valuemin="0" aria-valuemax="${N}" aria-valuenow="${quiz.i + 1}" aria-label="Tiến độ"><i style="width:${(quiz.i + (done ? 1 : 0)) / N * 100}%"></i></div>
   <p class="stp">Câu ${quiz.i + 1}/${N} · Bước ${esc(c.buoc)}. ${esc(c.ten_buoc)}${c.doi_tuong && c.doi_tuong !== 'Tất cả' ? ` · ${esc(c.doi_tuong)}` : ''}</p>
   <div class="qcard"><span class="k">NẾU</span><p class="qq">${esc(c.neu)}</p><span class="k t">Theo thẻ, THÌ gì?</span></div>
-  <div class="simopts" role="group" aria-label="Chọn đáp án">${q.opts.map((o, i) => { const cls = !done ? '' : o === q.code ? ' ok' : o === p ? ' bad' : ''; return `<button type="button" class="simopt${cls}" data-qpick="${esc(o)}"${done ? ' disabled' : ''}><b>${'ABCD'[i]}.</b> ${esc(byCode[o].thi)}${done && o === q.code ? ' <strong>✓ Đúng theo thẻ</strong>' : done && o === p ? ' <strong>✗ Bạn chọn</strong>' : ''}${done && o !== q.code ? `<small class="from">Đây là THÌ của thẻ ${esc(o)}, khi: ${esc(byCode[o].neu)}</small>` : ''}</button>`; }).join('')}</div>
+  <div class="simopts" role="group" aria-label="Chọn đáp án">${q.opts.map((o, i) => { const cls = !done ? '' : o === q.code ? ' ok' : o === p ? ' bad' : ''; return `<button type="button" class="simopt${cls}" data-qpick="${esc(o)}"${done ? ' disabled' : ''}><b>${'ABCD'[i]}.</b> ${esc(byCode[o].thi)}${done && o === q.code ? ` <strong>${SVG_OK} Đúng theo thẻ</strong>` : done && o === p ? ` <strong>${SVG_NO} Bạn chọn</strong>` : ''}${done && o !== q.code ? `<small class="from">Đây là THÌ của thẻ ${esc(o)}, khi: ${esc(byCode[o].neu)}</small>` : ''}</button>`; }).join('')}</div>
   ${done ? `<div class="simfb${p === q.code ? '' : ' bad'}" tabindex="-1"><strong>${p === q.code ? 'Đúng.' : 'Chưa đúng.'}</strong> <div class="src">${srcLine(c)}</div></div>
   <p><button type="button" id="qz-next">${quiz.i + 1 < N ? 'Câu tiếp' : 'Xem kết quả'}</button></p>` : '<p class="mut">Phím tắt: A, B, C, D.</p>'}
   <p><button type="button" class="lk" id="qz-quit">Dừng bài, về chọn phạm vi</button></p>`;
@@ -1331,6 +2327,7 @@ document.title = TIEU_DE;
 if (BENH_LIST.length > 1) {
   $('#benhbar').hidden = false;
   $('#benhbar').innerHTML = `<a href="./"${HOME && !CC ? ' aria-current="page"' : ''}>Tất cả bệnh</a>` + BENH_LIST.map(b => `<a href="?benh=${esc(b.ma)}#tong"${!HOME && b.ma === BID ? ' aria-current="page"' : ''}>${esc(b.ten)}</a>`).join('') + [['thuoc', 'Tra theo thuốc'], ['nguong', 'Ngưỡng theo tuổi']].map(([k, t]) => `<a href="?cong_cu=${k}"${CC === k ? ' aria-current="page"' : ''}>${t}</a>`).join('');
+  centerIn($('#benhbar'), $('#benhbar a[aria-current]')); edges($('#benhbar'));
 }
 function show(v){
   $('#v-chon').hidden = true;
@@ -1352,16 +2349,22 @@ function show(v){
   if (v === 'dieutri') renderDieutri();
 }
 const route = () => show(VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'tong');
-if (HOME) { // Trang chủ: chỉ hiện ô chọn bệnh
-  ['#ptbox', '#who'].forEach(q => $(q).hidden = true);
+if (HOME) { // Trang chủ: chỉ hiện ô chọn bệnh và công cụ tra cứu nhanh
+  ['#ptwrap', '#navshell', '#ptbox', '#who'].forEach(q => { const el = $(q); if (el) el.hidden = true; });
   document.querySelector('nav.tabs').hidden = true; document.querySelector('nav.modes').hidden = true; $('#cainfo').hidden = true;
   $('#meta').textContent = CC ? `So sánh ${BENH_LIST.length} bộ hướng dẫn. Mỗi số ghi thẻ nguồn.` : `${BENH_LIST.length} bệnh. Mỗi thẻ ghi rõ trang tài liệu nguồn.`;
   $('#v-the').hidden = true;
+} else {
+  const tdAll = cards.length > 0 && cards.every(daThamDinh);
+  const pill = $('#unval-pill');
+  if (pill && tdAll) { pill.classList.add('ok'); pill.textContent = 'Đã thẩm định'; }
+  $('#pt-toggle')?.addEventListener('click', () => ptDrawerSet($('#ptdrawer').classList.contains('collapsed')));
+  ptDrawerSet(false);
 }
 window.addEventListener('hashchange', () => { if (HOME) location.reload(); else route(); });
 
-['age','wt','ht','sex'].forEach(id => $('#' + id).addEventListener('input', () => { CA.datNhan(ca, id, id === 'age' && TUOI_THANG && $('#age').value !== '' ? String(num($('#age').value) / 12) : $('#' + id).value); if (id === 'age') { autoWho(); renderCards(); } ca.nhom[BID] = [...st.who]; CA.ghi(ca); if (!$('#v-dieutri').hidden) renderDieutri(); if (!$('#v-lieu').hidden) renderLieu(); if (id === 'age' && !$('#v-kham').hidden) renderKham(); if (id === 'age' && !$('#v-danhgia').hidden) renderDanhgia(); }));
-$('#reset').addEventListener('click', () => { CA.xoa(); ca = CA.rong(); ['age','wt','ht'].forEach(id => $('#' + id).value = ''); $('#sex').value = ''; st.who.clear(); st.q=''; $('#q').value=''; st.hit=null; st.step=1; whoChips(); renderCards(); khamReset(); if (!$('#v-lieu').hidden) renderLieu(); });
+['age','wt','ht','sex'].forEach(id => $('#' + id).addEventListener('input', () => { CA.datNhan(ca, id, id === 'age' && TUOI_THANG && $('#age').value !== '' ? String(num($('#age').value) / 12) : $('#' + id).value); if (id === 'age') { autoWho(); renderCards(); } ca.nhom[BID] = [...st.who]; CA.ghi(ca); ptSync(); if (!$('#v-dieutri').hidden) renderDieutri(); if (!$('#v-lieu').hidden) renderLieu(); if (id === 'age' && !$('#v-kham').hidden) renderKham(); if (id === 'age' && !$('#v-danhgia').hidden) renderDanhgia(); }));
+$('#reset').addEventListener('click', () => { CA.xoa(); ca = CA.rong(); ['age','wt','ht'].forEach(id => $('#' + id).value = ''); $('#sex').value = ''; st.who.clear(); st.q=''; $('#q').value=''; st.hit=null; st.step=1; whoChips(); ptSync(); renderCards(); khamReset(); if (!$('#v-lieu').hidden) renderLieu(); });
 
 // --- Nền sáng/tối: Theo máy → Sáng → Tối; lựa chọn lưu ở localStorage của trình duyệt
 {
@@ -1387,7 +2390,7 @@ if (!HOME) {
   (ca.nhom[BID] || []).filter(g => GROUPS.includes(g)).forEach(g => st.who.add(g));
   autoWho();
 }
-whoChips(); renderCards(); caInfo();
+whoChips(); ptSync(); renderCards(); caInfo();
 if (HOME) { CC ? renderCongCu() : renderChon(); $('#v-chon').hidden = false; } else route();
 { const t = new URLSearchParams(location.search).get('the'); if (!HOME && t && byCode[t]) go(t); }   // link từ lối vào theo triệu chứng: mở thẳng một thẻ
 window.__D = D; window.__NGUONG_DENGUE = NGUONG_DENGUE; window.__BENH = BENH; window.__BIETDUOC = BIETDUOC; window.__evalF = evalF;
