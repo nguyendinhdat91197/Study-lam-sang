@@ -1,0 +1,21 @@
+[
+ {"sign_id": "H-LOET", "ten": "Đã biết loét dạ dày tá tràng", "kieu": "tri", "don_vi": null, "the_nguon": "CD-02", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "H-UTDD", "ten": "Ung thư dạ dày", "kieu": "tri", "don_vi": null, "the_nguon": "CD-02", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "H-ONONG", "ten": "Ợ nóng", "kieu": "tri", "don_vi": null, "the_nguon": "CD-02", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "H-KHOTIEU", "ten": "Khó tiêu", "kieu": "tri", "don_vi": null, "the_nguon": "CD-02; CD-03", "ghi_chu": "Chỉ có buồn nôn hoặc triệu chứng kiểu ruột kích thích (đau bụng lan tỏa, thay đổi đại tiện) thì không tính là khó tiêu (CD-05).", "khai_niem": null},
+ {"sign_id": "H-TMTS", "ten": "Thiếu máu thiếu sắt không rõ nguyên nhân", "kieu": "tri", "don_vi": null, "the_nguon": "CD-07", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "H-ITP", "ten": "Xuất huyết giảm tiểu cầu vô căn (ITP)", "kieu": "tri", "don_vi": null, "the_nguon": "CD-07", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "H-NSAID", "ten": "Dùng NSAID hoặc aspirin dài hạn", "kieu": "tri", "don_vi": null, "the_nguon": "CD-07", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "H-VDDTM", "ten": "Viêm dạ dày tự miễn", "kieu": "tri", "don_vi": null, "the_nguon": "CD-07", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "H-NTB1", "ten": "Người thân bậc 1 bị ung thư dạ dày", "kieu": "tri", "don_vi": null, "the_nguon": "CD-07; CD-08", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "H-CUNGNHA", "ten": "Sống cùng nhà với người đang nhiễm H. pylori", "kieu": "tri", "don_vi": null, "the_nguon": "CD-07; CD-08", "ghi_chu": "ACG: người lớn sống cùng nhà (CD-07); AGA: cân nhắc tầm soát (CD-08).", "khai_niem": null},
+ {"sign_id": "H-NHAPCU", "ten": "Nhập cư thế hệ thứ nhất từ vùng có tỷ lệ mới mắc ung thư dạ dày cao", "kieu": "tri", "don_vi": null, "the_nguon": "CD-08", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "H-UTDT", "ten": "Hội chứng ung thư di truyền", "kieu": "tri", "don_vi": null, "the_nguon": "CD-08", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "H-TEST", "ten": "Định làm test hơi thở urê hoặc test kháng nguyên phân", "kieu": "tri", "don_vi": null, "the_nguon": "XN-01", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "H-PPI", "ten": "Đang dùng hoặc mới ngưng PPI", "kieu": "tri", "don_vi": null, "the_nguon": "XN-02; TD-02", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "H-PPI-TUAN", "ten": "Số tuần từ liều PPI cuối cùng", "kieu": "so", "don_vi": "tuần", "the_nguon": "XN-02; TD-02", "ghi_chu": "Đang dùng thì nhập 0.", "khai_niem": null},
+ {"sign_id": "H-KS", "ten": "Đang dùng hoặc mới ngưng kháng sinh hoặc bismuth", "kieu": "tri", "don_vi": null, "the_nguon": "XN-02; TD-02", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "H-KS-TUAN", "ten": "Số tuần từ liều kháng sinh hoặc bismuth cuối cùng", "kieu": "so", "don_vi": "tuần", "the_nguon": "XN-02; TD-02", "ghi_chu": "Đang dùng thì nhập 0.", "khai_niem": null},
+ {"sign_id": "H-XONG", "ten": "Đã xong đợt điều trị diệt H. pylori", "kieu": "tri", "don_vi": null, "the_nguon": "TD-01", "ghi_chu": null, "khai_niem": null},
+ {"sign_id": "H-TD-TUAN", "ten": "Số tuần từ khi xong điều trị diệt H. pylori", "kieu": "so", "don_vi": "tuần", "the_nguon": "TD-01", "ghi_chu": null, "khai_niem": null}
+]
