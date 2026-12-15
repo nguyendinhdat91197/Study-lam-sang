@@ -10,5 +10,6 @@
  {"ma": "TC.KHO-KHE", "ten": "Khò khè", "tu_khoa": ["khò khè"]},
  {"ma": "TC.KHO-THO", "ten": "Khó thở", "tu_khoa": ["khó thở"]},
  {"ma": "TC.NANG-NGUC", "ten": "Nặng ngực", "tu_khoa": ["nặng ngực"]},
- {"ma": "TC.HO", "ten": "Ho", "tu_khoa": ["ho"]}
+ {"ma": "TC.HO", "ten": "Ho", "tu_khoa": ["ho"]},
+ {"ma": "TC.KHO-TIEU", "ten": "Khó tiêu", "tu_khoa": ["khó tiêu"]}
 ]
