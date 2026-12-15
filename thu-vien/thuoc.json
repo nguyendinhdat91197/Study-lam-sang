@@ -30,7 +30,7 @@
  {"ma": "T.DIAZEPAM", "ten": "Diazepam", "tu_khoa": ["diazepam"]},
  {"ma": "T.AMOXICILLIN", "ten": "Amoxicillin", "tu_khoa": ["amoxicillin", "amoxicilin"]},
  {"ma": "T.CLARITHROMYCIN", "ten": "Clarithromycin", "tu_khoa": ["clarithromycin"]},
- {"ma": "T.METRONIDAZOLE", "ten": "Metronidazole", "tu_khoa": ["metronidazole"]},
+ {"ma": "T.METRONIDAZOLE", "ten": "Metronidazole", "tu_khoa": ["re:(?i)metronidazole?"]},
  {"ma": "T.TETRACYCLINE", "ten": "Tetracycline", "tu_khoa": ["tetracycline"]},
  {"ma": "T.BISMUTH", "ten": "Bismuth (muối bismuth)", "tu_khoa": ["bismuth"]},
  {"ma": "T.LEVOFLOXACIN", "ten": "Levofloxacin", "tu_khoa": ["levofloxacin"]},
@@ -39,5 +39,15 @@
  {"ma": "T.DOXYCYCLINE", "ten": "Doxycycline", "tu_khoa": ["doxycycline"]},
  {"ma": "T.ESOMEPRAZOLE", "ten": "Esomeprazole", "tu_khoa": ["esomeprazole"]},
  {"ma": "T.RABEPRAZOLE", "ten": "Rabeprazole", "tu_khoa": ["rabeprazole"]},
- {"ma": "T.AZITHROMYCIN", "ten": "Azithromycin", "tu_khoa": ["azithromycin"]}
+ {"ma": "T.AZITHROMYCIN", "ten": "Azithromycin", "tu_khoa": ["azithromycin"]},
+ {"ma": "T.VITAMIN-A", "ten": "Vitamin A", "tu_khoa": ["vitamin A"]},
+ {"ma": "T.CEFOTAXIME", "ten": "Cefotaxime", "tu_khoa": ["cefotaxim"]},
+ {"ma": "T.CEFTRIAXONE", "ten": "Ceftriaxone", "tu_khoa": ["ceftriaxon"]},
+ {"ma": "T.VANCOMYCIN", "ten": "Vancomycin", "tu_khoa": ["vancomycin"]},
+ {"ma": "T.HYDROCORTISONE", "ten": "Hydrocortisone", "tu_khoa": ["hydrocortisone"]},
+ {"ma": "T.TACROLIMUS", "ten": "Tacrolimus", "tu_khoa": ["tacrolimus"]},
+ {"ma": "T.PIMECROLIMUS", "ten": "Pimecrolimus", "tu_khoa": ["pimecrolimus"]},
+ {"ma": "T.CYCLOSPORINE", "ten": "Cyclosporine", "tu_khoa": ["cyclosporine"]},
+ {"ma": "T.LORATADINE", "ten": "Loratadine", "tu_khoa": ["re:(?i)(?<!des)loratadin"]},
+ {"ma": "T.DESLORATADINE", "ten": "Desloratadine", "tu_khoa": ["desloratadin"]}
 ]
