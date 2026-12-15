@@ -103,6 +103,21 @@
     "M-SOTCAO",
     "SS-SOSOT"
    ],
+   "soi": [
+    "NB-01",
+    "NB-02",
+    "NB-03",
+    "NB-04",
+    "NB-05",
+    "CD-04",
+    "CD-05",
+    "CD-07",
+    "CD-08",
+    "PD-05",
+    "DT-07",
+    "DT-09",
+    "DT-12"
+   ],
    "tcm": [
     "NB-03",
     "NB-04",
@@ -169,6 +184,12 @@
     "N-NON",
     "X-NONMAU"
    ],
+   "soi": [
+    "SL-01",
+    "SL-04",
+    "CD-08",
+    "PD-04"
+   ],
    "tcm": [
     "NB-05",
     "PD-04",
@@ -193,6 +214,21 @@
     "PB-03",
     "PB-08",
     "S-BAN"
+   ],
+   "soi": [
+    "NB-01",
+    "NB-02",
+    "NB-03",
+    "NB-04",
+    "NB-05",
+    "CD-02",
+    "CD-03",
+    "CD-05",
+    "CD-07",
+    "PD-08",
+    "DT-10",
+    "DP-01",
+    "DP-03"
    ],
    "tcm": [
     "NB-06",
@@ -267,6 +303,9 @@
     "X-MAUMUI",
     "X-XHDA"
    ],
+   "soi": [
+    "PD-08"
+   ],
    "tcm": [
     "NB-16"
    ],
@@ -324,6 +363,10 @@
     "X-LIBI",
     "SS-VATVA"
    ],
+   "soi": [
+    "SL-01",
+    "PD-05"
+   ],
    "tcm": [
     "PD-04",
     "DT-06",
@@ -360,6 +403,9 @@
     "PKL-02",
     "PKL-03",
     "PTV-09"
+   ],
+   "soi": [
+    "PD-04"
    ],
    "ish": [
     "DB-10"
@@ -441,6 +487,11 @@
     "H-HO",
     "M-KHOTHO"
    ],
+   "soi": [
+    "SL-01",
+    "PD-01",
+    "DT-17"
+   ],
    "tcm": [
     "PD-02",
     "PD-07",
@@ -497,6 +548,12 @@
     "H-HO",
     "S-HO"
    ],
+   "soi": [
+    "NB-02",
+    "NB-03",
+    "NB-05",
+    "CD-05"
+   ],
    "ish": [
     "DB-18"
    ]
@@ -515,6 +572,28 @@
    ]
   }
  },
+ "TC.NGUA": {
+  "ten": "Ngứa",
+  "loai": "trieu_chung",
+  "dung_trong": {
+   "soi": [
+    "CD-07"
+   ],
+   "vdcd": [
+    "NB-03",
+    "NB-04",
+    "NB-05",
+    "CD-02",
+    "CD-03",
+    "CD-04",
+    "PD-01",
+    "DN-01",
+    "DN-02",
+    "DN-04",
+    "DT-08"
+   ]
+  }
+ },
  "BC.DICH-TE": {
   "ten": "Dịch tễ (sống hoặc đến vùng có dịch, có người xung quanh mắc)",
   "loai": "boi_canh",
@@ -525,6 +604,9 @@
     "NG-05",
     "NG-06",
     "S-VUNGDICH"
+   ],
+   "soi": [
+    "NB-05"
    ]
   }
  },
@@ -545,6 +627,12 @@
     "DG-04",
     "NL-17",
     "DB-01"
+   ],
+   "soi": [
+    "SL-02",
+    "SL-03",
+    "DT-06",
+    "DP-05"
    ],
    "tha": [
     "DO-02",
@@ -625,6 +713,11 @@
    ],
    "hen": [
     "DG-05"
+   ],
+   "vdcd": [
+    "NB-02",
+    "NB-04",
+    "NB-05"
    ]
   }
  },
@@ -678,11 +771,18 @@
    "imci": [
     "PDD-21"
    ],
+   "soi": [
+    "SL-03",
+    "PT-01"
+   ],
    "tha": [
     "DB-20"
    ],
    "ish": [
     "DG-04"
+   ],
+   "vdcd": [
+    "NB-02"
    ]
   }
  },
@@ -842,6 +942,9 @@
     "XN-08",
     "XN-09"
    ],
+   "soi": [
+    "NB-05"
+   ],
    "tcm": [
     "HS-24",
     "HS-25",
@@ -873,6 +976,13 @@
     "PD-03",
     "E-SUYHH"
    ],
+   "soi": [
+    "CD-01",
+    "DT-11",
+    "DT-16",
+    "DT-23",
+    "DT-25"
+   ],
    "tcm": [
     "NB-06",
     "NB-12",
@@ -888,6 +998,11 @@
    "dengue": [
     "PD-03",
     "E-TRIGIAC"
+   ],
+   "soi": [
+    "SL-04",
+    "PT-02",
+    "PT-03"
    ],
    "tcm": [
     "PD-06",
@@ -1025,6 +1140,9 @@
     "PKL-11",
     "PKL-19"
    ],
+   "soi": [
+    "PD-07"
+   ],
    "tcm": [
     "PD-02",
     "PD-05",
@@ -1065,6 +1183,9 @@
     "DB-06",
     "DB-18",
     "CC-03"
+   ],
+   "vdcd": [
+    "CD-04"
    ]
   }
  },
@@ -1082,6 +1203,13 @@
     "KP-11",
     "KP-12",
     "K-SPO2"
+   ],
+   "soi": [
+    "DT-17",
+    "DT-18",
+    "DT-19",
+    "PT-02",
+    "PT-03"
    ],
    "tcm": [
     "PD-02",
@@ -1107,6 +1235,9 @@
   "dung_trong": {
    "dengue": [
     "CL-01"
+   ],
+   "soi": [
+    "CD-01"
    ],
    "tcm": [
     "NB-10",
@@ -1156,6 +1287,9 @@
    ],
    "hp": [
     "CD-11"
+   ],
+   "soi": [
+    "CD-01"
    ],
    "tcm": [
     "NB-10",
@@ -1272,6 +1406,12 @@
    "dengue": [
     "CL-03",
     "CL-04"
+   ],
+   "soi": [
+    "CD-02",
+    "CD-03",
+    "CD-06",
+    "DP-05"
    ],
    "tcm": [
     "NB-14"
@@ -1396,6 +1536,9 @@
    "hen": [
     "KP-10"
    ],
+   "soi": [
+    "CD-01"
+   ],
    "tcm": [
     "NB-11"
    ],
@@ -1437,6 +1580,10 @@
     "PTM-05",
     "PTH-21",
     "PKL-11"
+   ],
+   "soi": [
+    "DT-07",
+    "DT-12"
    ],
    "tcm": [
     "DT-02",
@@ -1480,6 +1627,10 @@
   "dung_trong": {
    "dengue": [
     "thuoc:Aspirin, ibuprofen, diclofenac và NSAID khác"
+   ],
+   "soi": [
+    "DT-07",
+    "DT-12"
    ],
    "tcm": [
     "DT-02",
@@ -1578,6 +1729,15 @@
     "KP-07",
     "KP-08",
     "KP-09"
+   ],
+   "soi": [
+    "DT-17",
+    "DT-18",
+    "DT-19",
+    "DT-21",
+    "DT-24",
+    "PT-01",
+    "PT-03"
    ],
    "tcm": [
     "DT-13",
@@ -1745,6 +1905,12 @@
   "ten": "Immunoglobulin truyền tĩnh mạch (IVIG)",
   "loai": "thuoc",
   "dung_trong": {
+   "soi": [
+    "DT-23",
+    "DT-24",
+    "DT-25",
+    "DP-05"
+   ],
    "tcm": [
     "DT-15",
     "DT-16",
@@ -1754,6 +1920,9 @@
     "HS-27",
     "HS-28",
     "XV-07"
+   ],
+   "vdcd": [
+    "CD-04"
    ]
   }
  },
@@ -1806,6 +1975,9 @@
   "ten": "Diazepam",
   "loai": "thuoc",
   "dung_trong": {
+   "soi": [
+    "DT-24"
+   ],
    "tcm": [
     "HS-10",
     "HS-15",
@@ -1832,6 +2004,12 @@
     "PHO-07",
     "PTA-05",
     "PTH-02"
+   ],
+   "soi": [
+    "DT-12",
+    "DT-14",
+    "DT-15",
+    "DT-21"
    ]
   }
  },
@@ -1877,6 +2055,9 @@
     "DT-04",
     "LI-04",
     "LI-07"
+   ],
+   "soi": [
+    "DT-15"
    ]
   }
  },
@@ -1934,6 +2115,12 @@
    ],
    "hp": [
     "TD-04"
+   ],
+   "soi": [
+    "DT-13",
+    "DT-14",
+    "DT-21",
+    "DT-22"
    ]
   }
  },
@@ -2003,6 +2190,133 @@
    ]
   }
  },
+ "T.VITAMIN-A": {
+  "ten": "Vitamin A",
+  "loai": "thuoc",
+  "dung_trong": {
+   "imci": [
+    "SO-09",
+    "SO-10",
+    "SO-11",
+    "SO-12",
+    "PSO-18",
+    "PSO-20",
+    "PSO-22",
+    "PSO-24",
+    "PTH-09"
+   ],
+   "soi": [
+    "SL-01",
+    "SL-02",
+    "SL-03",
+    "DT-01",
+    "DT-04",
+    "DT-05",
+    "DT-06",
+    "DT-11"
+   ]
+  }
+ },
+ "T.CEFOTAXIME": {
+  "ten": "Cefotaxime",
+  "loai": "thuoc",
+  "dung_trong": {
+   "soi": [
+    "DT-14",
+    "DT-21"
+   ]
+  }
+ },
+ "T.CEFTRIAXONE": {
+  "ten": "Ceftriaxone",
+  "loai": "thuoc",
+  "dung_trong": {
+   "soi": [
+    "DT-14",
+    "DT-21"
+   ]
+  }
+ },
+ "T.VANCOMYCIN": {
+  "ten": "Vancomycin",
+  "loai": "thuoc",
+  "dung_trong": {
+   "soi": [
+    "DT-21",
+    "DT-22"
+   ]
+  }
+ },
+ "T.HYDROCORTISONE": {
+  "ten": "Hydrocortisone",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hen": [
+    "DB-09"
+   ],
+   "vdcd": [
+    "DT-01"
+   ]
+  }
+ },
+ "T.TACROLIMUS": {
+  "ten": "Tacrolimus",
+  "loai": "thuoc",
+  "dung_trong": {
+   "tha": [
+    "TP-17"
+   ],
+   "vdcd": [
+    "DT-02",
+    "DT-03",
+    "DT-06"
+   ]
+  }
+ },
+ "T.PIMECROLIMUS": {
+  "ten": "Pimecrolimus",
+  "loai": "thuoc",
+  "dung_trong": {
+   "vdcd": [
+    "DT-02",
+    "DT-03",
+    "DT-06"
+   ]
+  }
+ },
+ "T.CYCLOSPORINE": {
+  "ten": "Cyclosporine",
+  "loai": "thuoc",
+  "dung_trong": {
+   "tha": [
+    "TP-17"
+   ],
+   "ish": [
+    "DB-06"
+   ],
+   "vdcd": [
+    "DT-04"
+   ]
+  }
+ },
+ "T.LORATADINE": {
+  "ten": "Loratadine",
+  "loai": "thuoc",
+  "dung_trong": {
+   "vdcd": [
+    "DT-08"
+   ]
+  }
+ },
+ "T.DESLORATADINE": {
+  "ten": "Desloratadine",
+  "loai": "thuoc",
+  "dung_trong": {
+   "vdcd": [
+    "DT-08"
+   ]
+  }
+ },
  "NT.NSAID": {
   "ten": "Thuốc kháng viêm không steroid (NSAID)",
   "loai": "nhom_thuoc",
@@ -2045,6 +2359,21 @@
    ],
    "imci": [
     "PTH-16"
+   ],
+   "soi": [
+    "DT-02",
+    "DT-14",
+    "DT-24"
+   ],
+   "vdcd": [
+    "DN-02",
+    "DN-03",
+    "DT-01",
+    "DT-02",
+    "DT-03",
+    "DT-04",
+    "DT-05",
+    "DT-06"
    ]
   }
  },
@@ -2254,6 +2583,9 @@
     "TE-08",
     "DB-09",
     "KP-05"
+   ],
+   "vdcd": [
+    "DT-04"
    ]
   }
  },
