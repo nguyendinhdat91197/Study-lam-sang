@@ -19,7 +19,11 @@
   "dong_nguon": "Theo bài tổng quan State-of-the-Art Review: H. pylori, Clinical Infectious Diseases 2026 (bản tiếng Anh, dịch tóm tắt)",
   "nhom_doi_tuong": [],
   "quy_tac_tuoi": [],
-  "chan_trang": "Công cụ hỗ trợ học tập và tra cứu, không thay quyết định lâm sàng. Thẻ dịch tóm tắt từ bài tổng quan H. pylori, Clin Infect Dis 2026 (doi 10.1093/cid/ciag692), ghi trang PDF. Đây là bài tổng quan, không phải guideline. Nội dung chưa được thẩm định chuyên môn."
+  "chan_trang": "Công cụ hỗ trợ học tập và tra cứu, không thay quyết định lâm sàng. Thẻ dịch tóm tắt từ bài tổng quan H. pylori, Clin Infect Dis 2026 (doi 10.1093/cid/ciag692), ghi trang PDF. Đây là bài tổng quan, không phải guideline. Nội dung chưa được thẩm định chuyên môn.",
+  "pham_vi_tuoi": {
+   "nguon": "[CID tr.1, tr.3, tr.4]",
+   "thong_bao": "Bài tổng quan không nêu mốc tuổi áp dụng; các ca minh họa đều là người lớn. Trẻ em xem bộ H. pylori trẻ em (ESPGHAN/NASPGHAN 2024)."
+  }
  },
  "buoc": [
   {

@@ -25,6 +25,8 @@ Những điểm hai nguồn nói khác nhau (không phải bản mới thay bả
 |---|---|
 | `the.json` | Gói dữ liệu: nguồn, 6 bước, 43 thẻ. |
 | `the.csv` | Cùng 43 thẻ, mở bằng Excel. Xuất tự động từ `the.json`. |
+| `dau_hieu.json`, `quy_tac.json`, `danh_gia.json` | Tab Đánh giá ca: 19 ô nhập, 3 bảng đánh giá ghép từ thẻ nguồn. |
+| `ca_kiem_thu.json` | 35 ca kiểm thử, chạy tự động mỗi lần dựng trang. |
 
 | Bước | Mã | Số thẻ |
 |---|---|---|
@@ -66,14 +68,24 @@ Những điểm hai nguồn nói khác nhau (không phải bản mới thay bả
 3. **XN-03** ghi "IDSA không khuyến cáo xét nghiệm huyết thanh" đúng như câu của bài (bài dẫn hướng dẫn IDSA/ASM 2024).
 4. Gán module do người soạn làm; CD-03 (khó tiêu > 60 tuổi nội soi) đặt ở 06, có thể xem là 08.
 
-## Ca kiểm thử cần có (chưa làm, chờ giai đoạn C)
+## Đánh giá ca và ca kiểm thử
 
-| Loại | Ca |
-|---|---|
-| Điển hình | Người lớn loét tá tràng, chưa điều trị, không dị ứng → 4 thuốc có bismuth 14 ngày, test xác nhận ≥ 4 tuần sau |
-| Không điển hình | Buồn nôn, đau bụng lan tỏa, thay đổi đại tiện, không khó tiêu → không xét nghiệm |
-| Nguy cơ cao | Khó tiêu, 65 tuổi → nội soi; người thân bậc 1 ung thư dạ dày → tầm soát |
-| Bệnh đồng mắc | Dị ứng penicillin; đang dùng thuốc kéo dài QTc; đang bệnh cấp tính → hoãn điều trị |
-| Thiếu dữ liệu | Không rõ tiền sử kháng sinh, không rõ vùng nhiễm |
-| Thất bại | Thất bại 3 phác đồ → làm rõ tuân thủ, kháng sinh đồ, cân nhắc giám sát nội soi |
-| Ngoài phạm vi | Trẻ em → chuyển sang bộ ESPGHAN 2024 |
+Xem tại `?benh=hpl#danhgia` (chế độ Chẩn đoán). Mọi mốc số lấy từ chữ thẻ nguồn; `build/kiem_tra_benh.py` chặn nếu ngưỡng không có trong thẻ.
+
+| Bảng | Mức xét theo thứ tự | Thẻ nguồn | Số ca |
+|---|---|---|---|
+| CD. Chỉ định xét nghiệm hoặc tầm soát | Khó tiêu và trên 60 tuổi → nội soi; có triệu chứng → xét nghiệm; nhóm ACG; nhóm AGA; không khớp mục nào | CD-02, CD-03, CD-07, CD-08 | 14 |
+| CB. Chuẩn bị test hơi thở urê, kháng nguyên phân | Ngưng PPI < 2 tuần hoặc kháng sinh, bismuth < 4 tuần → hoãn; còn lại → làm test | XN-01, XN-02 | 11 |
+| TD. Thời điểm test xác nhận diệt trừ | < 4 tuần sau điều trị → chưa làm; chưa ngưng thuốc đủ lâu → hoãn; còn lại → làm test | TD-01, TD-02 | 10 |
+
+Mỗi bảng đủ 4 loại ca bắt buộc (Điển hình, Ngưỡng biên, Thiếu dữ liệu, Ngoài phạm vi), thêm ca Bệnh đồng mắc. Ngưỡng biên kiểm đúng mốc: 60 tuổi (chưa "trên 60") so với 60,5 và 61 tuổi; PPI 2 tuần so với 1,9; kháng sinh 4 tuần so với 3,5; sau điều trị 4 tuần so với 3,9.
+
+**Giả định của người soạn, chờ bác sĩ xác minh:**
+
+1. Thứ tự xét: nội soi (CD-03) trước xét nghiệm có triệu chứng (CD-02), rồi mới tới nhóm tầm soát. Nguồn không nêu thứ tự.
+2. "Trên 60 tuổi" hiểu là > 60 (đúng 60 tuổi chưa tính).
+3. Ngưng PPI đúng 2 tuần, kháng sinh hay bismuth đúng 4 tuần, xong điều trị đúng 4 tuần được tính là đủ ("for 2 weeks", "a minimum of 4 weeks").
+4. Bảng CD chưa đưa mục AGA "có thể cả một số nhóm chủng tộc, sắc tộc khác" vì không cụ thể.
+5. Bài không nêu phạm vi tuổi nên trang không chặn theo tuổi. Ca "Ngoài phạm vi" của bảng CD là người không khớp chỉ định nào trong tài liệu (ca minh họa 58 tuổi, tr.1–2); bảng CB và TD là trường hợp bảng không áp dụng (làm xét nghiệm huyết thanh; đang trong đợt điều trị).
+
+Chưa có bảng cho chọn phác đồ và xử trí thất bại: nguồn nêu các yếu tố cân nhắc (Bảng 1, Hình 2) chứ không nêu quy tắc chọn, nên để thẻ hiển thị, không ghép thành quy tắc.

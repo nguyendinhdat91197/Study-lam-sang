@@ -341,6 +341,257 @@
    }
   }
  },
+ "hpl": {
+  "tong": 35,
+  "dat": 35,
+  "ca": {
+   "TC-HPL-CD-01": {
+    "loai": "Điển hình",
+    "mo_ta": "45 tuổi, khó tiêu, không yếu tố nào khác: xét nghiệm chẩn đoán",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Có triệu chứng: xét nghiệm chẩn đoán H. pylori"
+   },
+   "TC-HPL-CD-02": {
+    "loai": "Điển hình",
+    "mo_ta": "35 tuổi, đã biết loét dạ dày tá tràng (ca minh họa tr.3): xét nghiệm chẩn đoán",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Có triệu chứng: xét nghiệm chẩn đoán H. pylori"
+   },
+   "TC-HPL-CD-03": {
+    "loai": "Điển hình",
+    "mo_ta": "65 tuổi, khó tiêu: nội soi dạ dày tá tràng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Khó tiêu ở người trên 60 tuổi: nội soi dạ dày tá tràng (EGD)"
+   },
+   "TC-HPL-CD-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đúng 60 tuổi, khó tiêu: chưa \"trên 60 tuổi\", chỉ xét nghiệm chẩn đoán",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Có triệu chứng: xét nghiệm chẩn đoán H. pylori"
+   },
+   "TC-HPL-CD-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "61 tuổi, khó tiêu: trên 60 tuổi, nội soi",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Khó tiêu ở người trên 60 tuổi: nội soi dạ dày tá tràng (EGD)"
+   },
+   "TC-HPL-CD-06": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "60 tuổi 6 tháng, khó tiêu: đã trên 60 tuổi, nội soi",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Khó tiêu ở người trên 60 tuổi: nội soi dạ dày tá tràng (EGD)"
+   },
+   "TC-HPL-CD-07": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Khó tiêu, chưa nhập tuổi: kết luận xét nghiệm nhưng cảnh báo chưa loại trừ mức nội soi",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Có triệu chứng: xét nghiệm chẩn đoán H. pylori"
+   },
+   "TC-HPL-CD-08": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa hỏi mục nào: không được kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-HPL-CD-09": {
+    "loai": "Điển hình",
+    "mo_ta": "50 tuổi, không triệu chứng, mẹ bị ung thư dạ dày: nhóm tầm soát ACG",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Thuộc nhóm ACG khuyến cáo tầm soát"
+   },
+   "TC-HPL-CD-10": {
+    "loai": "Điển hình",
+    "mo_ta": "55 tuổi, không triệu chứng, dùng aspirin dài hạn: nhóm tầm soát ACG",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Thuộc nhóm ACG khuyến cáo tầm soát"
+   },
+   "TC-HPL-CD-11": {
+    "loai": "Điển hình",
+    "mo_ta": "40 tuổi, không triệu chứng, nhập cư thế hệ thứ nhất từ vùng ung thư dạ dày cao: nhóm tầm soát AGA",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Thuộc nhóm AGA khuyến cáo tầm soát"
+   },
+   "TC-HPL-CD-12": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Nhập cư vùng nguy cơ, không triệu chứng, chưa hỏi nhóm ACG: kết luận AGA kèm cảnh báo",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Thuộc nhóm AGA khuyến cáo tầm soát"
+   },
+   "TC-HPL-CD-13": {
+    "loai": "Bệnh đồng mắc",
+    "mo_ta": "70 tuổi, loét dạ dày tá tràng và dùng NSAID dài hạn, không khó tiêu: mức có triệu chứng được xét trước",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Có triệu chứng: xét nghiệm chẩn đoán H. pylori"
+   },
+   "TC-HPL-CD-14": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "58 tuổi, chỉ buồn nôn, đau bụng lan tỏa, thay đổi đại tiện (ca minh họa tr.1–2): không khớp chỉ định nào",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không khớp chỉ định xét nghiệm hay tầm soát nào tài liệu nêu"
+   },
+   "TC-HPL-CB-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Không dùng PPI, kháng sinh hay bismuth: làm test được",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Đã ngưng thuốc đủ thời gian tài liệu nêu: có thể làm test"
+   },
+   "TC-HPL-CB-02": {
+    "loai": "Điển hình",
+    "mo_ta": "Đang uống PPI: hoãn test",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa ngưng thuốc đủ lâu: hoãn test (dễ âm tính giả)"
+   },
+   "TC-HPL-CB-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Ngưng PPI đúng 2 tuần: đủ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Đã ngưng thuốc đủ thời gian tài liệu nêu: có thể làm test"
+   },
+   "TC-HPL-CB-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Ngưng PPI 1,9 tuần: chưa đủ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa ngưng thuốc đủ lâu: hoãn test (dễ âm tính giả)"
+   },
+   "TC-HPL-CB-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Ngưng kháng sinh đúng 4 tuần: đủ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Đã ngưng thuốc đủ thời gian tài liệu nêu: có thể làm test"
+   },
+   "TC-HPL-CB-06": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Ngưng bismuth 3,5 tuần: chưa đủ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa ngưng thuốc đủ lâu: hoãn test (dễ âm tính giả)"
+   },
+   "TC-HPL-CB-07": {
+    "loai": "Bệnh đồng mắc",
+    "mo_ta": "Vừa dùng kháng sinh cho nhiễm trùng khác 1 tuần trước, đã ngưng PPI 3 tuần: hoãn test",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa ngưng thuốc đủ lâu: hoãn test (dễ âm tính giả)"
+   },
+   "TC-HPL-CB-08": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Có dùng PPI nhưng chưa rõ ngưng bao lâu: không kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-HPL-CB-09": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Ngưng PPI mới 1 tuần, chưa hỏi kháng sinh: đã đủ để hoãn test",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa ngưng thuốc đủ lâu: hoãn test (dễ âm tính giả)"
+   },
+   "TC-HPL-CB-10": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa biết sẽ làm test gì: chưa dùng bảng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ thông tin để biết có dùng bảng này không"
+   },
+   "TC-HPL-CB-11": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Định làm xét nghiệm huyết thanh: bảng không áp dụng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không làm test hơi thở urê hay test kháng nguyên phân: bảng này không áp dụng. Xét nghiệm huyết thanh không được khuyến cáo (XN-03)."
+   },
+   "TC-HPL-TD-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Xong điều trị 6 tuần, không dùng PPI, kháng sinh, bismuth: làm test xác nhận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Đủ điều kiện làm test xác nhận diệt trừ (nội soi, test hơi thở urê hoặc test kháng nguyên phân)"
+   },
+   "TC-HPL-TD-02": {
+    "loai": "Điển hình",
+    "mo_ta": "Xong điều trị 2 tuần: chưa làm test",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ 4 tuần sau điều trị: chưa làm test xác nhận"
+   },
+   "TC-HPL-TD-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Xong điều trị đúng 4 tuần: đủ thời gian",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Đủ điều kiện làm test xác nhận diệt trừ (nội soi, test hơi thở urê hoặc test kháng nguyên phân)"
+   },
+   "TC-HPL-TD-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Xong điều trị 3,9 tuần: chưa đủ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ 4 tuần sau điều trị: chưa làm test xác nhận"
+   },
+   "TC-HPL-TD-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đủ 8 tuần, ngưng PPI đúng 2 tuần: làm test được",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Đủ điều kiện làm test xác nhận diệt trừ (nội soi, test hơi thở urê hoặc test kháng nguyên phân)"
+   },
+   "TC-HPL-TD-06": {
+    "loai": "Điển hình",
+    "mo_ta": "Đủ 6 tuần nhưng vẫn uống PPI duy trì: hoãn test",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa ngưng thuốc đủ lâu: hoãn test xác nhận"
+   },
+   "TC-HPL-TD-07": {
+    "loai": "Bệnh đồng mắc",
+    "mo_ta": "Đủ 8 tuần, vừa dùng kháng sinh cho viêm phổi 2 tuần trước: hoãn test",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa ngưng thuốc đủ lâu: hoãn test xác nhận"
+   },
+   "TC-HPL-TD-08": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa rõ xong điều trị bao lâu, đang uống PPI: hoãn test, cảnh báo chưa loại trừ mức \"chưa đủ 4 tuần\"",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa ngưng thuốc đủ lâu: hoãn test xác nhận"
+   },
+   "TC-HPL-TD-09": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Xong điều trị 6 tuần, chưa hỏi thuốc đang dùng: không kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-HPL-TD-10": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Đang trong đợt điều trị: bảng không áp dụng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa xong đợt điều trị: chưa làm test xác nhận diệt trừ"
+   }
+  }
+ },
  "hp": {
   "tong": 25,
   "dat": 25,
