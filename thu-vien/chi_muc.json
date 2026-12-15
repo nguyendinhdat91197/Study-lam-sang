@@ -153,6 +153,9 @@
     "S-NONNHIEU",
     "S-XHNM"
    ],
+   "hpl": [
+    "CD-05"
+   ],
    "imci": [
     "NH-01",
     "PNH-01",
@@ -228,6 +231,9 @@
     "S-XHNM",
     "S-XHNANG",
     "thuoc:Aspirin, ibuprofen, diclofenac và NSAID khác"
+   ],
+   "hpl": [
+    "CD-07"
    ],
    "hp": [
     "CD-11",
@@ -341,6 +347,9 @@
     "PD-02",
     "NV-04",
     "S-DAUBUNG"
+   ],
+   "hpl": [
+    "CD-05"
    ],
    "hp": [
     "CD-03",
@@ -489,6 +498,18 @@
    ],
    "ish": [
     "DB-18"
+   ]
+  }
+ },
+ "TC.KHO-TIEU": {
+  "ten": "Khó tiêu",
+  "loai": "trieu_chung",
+  "dung_trong": {
+   "hpl": [
+    "CD-02",
+    "CD-03",
+    "CD-04",
+    "CD-05"
    ]
   }
  },
@@ -648,6 +669,9 @@
     "DG-12",
     "NT-07",
     "NL-16"
+   ],
+   "hpl": [
+    "TB-05"
    ],
    "imci": [
     "PDD-21"
@@ -1124,6 +1148,9 @@
     "CL-11",
     "I-HCT"
    ],
+   "hpl": [
+    "CD-07"
+   ],
    "hp": [
     "CD-11"
    ],
@@ -1428,6 +1455,9 @@
    "hen": [
     "NT-10",
     "DB-07"
+   ],
+   "hpl": [
+    "CD-07"
    ],
    "tcm": [
     "DT-10"
@@ -1783,6 +1813,12 @@
   "ten": "Amoxicillin",
   "loai": "thuoc",
   "dung_trong": {
+   "hpl": [
+    "DT-03",
+    "DT-07",
+    "TB-05",
+    "TB-08"
+   ],
    "hp": [
     "LI-03"
    ],
@@ -1799,6 +1835,16 @@
   "ten": "Clarithromycin",
   "loai": "thuoc",
   "dung_trong": {
+   "hpl": [
+    "DT-01",
+    "DT-03",
+    "DT-04",
+    "DT-07",
+    "DT-08",
+    "DT-12",
+    "TB-05",
+    "TB-08"
+   ],
    "hp": [
     "XN-06",
     "DT-01",
@@ -1815,6 +1861,14 @@
   "ten": "Metronidazole",
   "loai": "thuoc",
   "dung_trong": {
+   "hpl": [
+    "DT-01",
+    "DT-03",
+    "DT-07",
+    "DT-11",
+    "TB-05",
+    "TB-08"
+   ],
    "hp": [
     "DT-04",
     "LI-04",
@@ -1826,6 +1880,12 @@
   "ten": "Tetracycline",
   "loai": "thuoc",
   "dung_trong": {
+   "hpl": [
+    "DT-07",
+    "DT-12",
+    "TB-05",
+    "TB-08"
+   ],
    "hp": [
     "DT-09",
     "LI-06"
@@ -1839,6 +1899,13 @@
   "ten": "Bismuth (muối bismuth)",
   "loai": "thuoc",
   "dung_trong": {
+   "hpl": [
+    "XN-02",
+    "DT-01",
+    "DT-07",
+    "DT-08",
+    "TD-02"
+   ],
    "hp": [
     "XN-04",
     "XN-05",
@@ -1848,6 +1915,85 @@
     "LI-01",
     "LI-06",
     "TD-05"
+   ]
+  }
+ },
+ "T.LEVOFLOXACIN": {
+  "ten": "Levofloxacin",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hpl": [
+    "DT-03",
+    "DT-07"
+   ],
+   "hp": [
+    "TD-04"
+   ]
+  }
+ },
+ "T.VONOPRAZAN": {
+  "ten": "Vonoprazan",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hpl": [
+    "DT-07",
+    "DT-11"
+   ]
+  }
+ },
+ "T.RIFABUTIN": {
+  "ten": "Rifabutin",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hpl": [
+    "DT-07",
+    "TB-05",
+    "TB-08"
+   ]
+  }
+ },
+ "T.DOXYCYCLINE": {
+  "ten": "Doxycycline",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hpl": [
+    "DT-12"
+   ]
+  }
+ },
+ "T.ESOMEPRAZOLE": {
+  "ten": "Esomeprazole",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hpl": [
+    "DT-10",
+    "TB-03"
+   ],
+   "hp": [
+    "LI-02"
+   ]
+  }
+ },
+ "T.RABEPRAZOLE": {
+  "ten": "Rabeprazole",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hpl": [
+    "DT-10",
+    "TB-03"
+   ]
+  }
+ },
+ "T.AZITHROMYCIN": {
+  "ten": "Azithromycin",
+  "loai": "thuoc",
+  "dung_trong": {
+   "hpl": [
+    "TB-02"
+   ],
+   "imci": [
+    "QT-07",
+    "PTH-04"
    ]
   }
  },
@@ -1862,6 +2008,9 @@
    "hen": [
     "NT-10",
     "DB-07"
+   ],
+   "hpl": [
+    "CD-07"
    ],
    "tha": [
     "TP-17"
@@ -2105,6 +2254,17 @@
   "ten": "Thuốc ức chế bơm proton (PPI)",
   "loai": "nhom_thuoc",
   "dung_trong": {
+   "hpl": [
+    "CD-04",
+    "XN-02",
+    "DT-06",
+    "DT-07",
+    "DT-10",
+    "TD-02",
+    "TB-01",
+    "TB-02",
+    "TB-03"
+   ],
    "hp": [
     "XN-04",
     "DT-02",

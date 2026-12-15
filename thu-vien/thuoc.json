@@ -32,5 +32,12 @@
  {"ma": "T.CLARITHROMYCIN", "ten": "Clarithromycin", "tu_khoa": ["clarithromycin"]},
  {"ma": "T.METRONIDAZOLE", "ten": "Metronidazole", "tu_khoa": ["metronidazole"]},
  {"ma": "T.TETRACYCLINE", "ten": "Tetracycline", "tu_khoa": ["tetracycline"]},
- {"ma": "T.BISMUTH", "ten": "Bismuth (muối bismuth)", "tu_khoa": ["bismuth"]}
+ {"ma": "T.BISMUTH", "ten": "Bismuth (muối bismuth)", "tu_khoa": ["bismuth"]},
+ {"ma": "T.LEVOFLOXACIN", "ten": "Levofloxacin", "tu_khoa": ["levofloxacin"]},
+ {"ma": "T.VONOPRAZAN", "ten": "Vonoprazan", "tu_khoa": ["vonoprazan"]},
+ {"ma": "T.RIFABUTIN", "ten": "Rifabutin", "tu_khoa": ["rifabutin"]},
+ {"ma": "T.DOXYCYCLINE", "ten": "Doxycycline", "tu_khoa": ["doxycycline"]},
+ {"ma": "T.ESOMEPRAZOLE", "ten": "Esomeprazole", "tu_khoa": ["esomeprazole"]},
+ {"ma": "T.RABEPRAZOLE", "ten": "Rabeprazole", "tu_khoa": ["rabeprazole"]},
+ {"ma": "T.AZITHROMYCIN", "ten": "Azithromycin", "tu_khoa": ["azithromycin"]}
 ]
