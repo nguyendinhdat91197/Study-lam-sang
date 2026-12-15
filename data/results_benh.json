@@ -2396,6 +2396,292 @@
    }
   }
  },
+ "soi": {
+  "tong": 40,
+  "dat": 40,
+  "ca": {
+   "TC-SOI-CD-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Trẻ 3 tuổi sốt, ho, chảy mũi, phát ban, IgM dương tính: xác định",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chẩn đoán xác định sởi"
+   },
+   "TC-SOI-CD-02": {
+    "loai": "Điển hình",
+    "mo_ta": "Sốt, viêm kết mạc, hạt Koplik, chưa có xét nghiệm (đã làm, âm tính lần 1): ca lâm sàng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ca bệnh sởi lâm sàng"
+   },
+   "TC-SOI-CD-03": {
+    "loai": "Điển hình",
+    "mo_ta": "Sốt, ho, chảy mũi, chưa ban, tiếp xúc anh trai bị sởi 10 ngày trước, chưa có kết quả xét nghiệm: ca nghi ngờ, cảnh báo chưa loại trừ xác định",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ca bệnh nghi ngờ mắc sởi"
+   },
+   "TC-SOI-CD-04": {
+    "loai": "Điển hình",
+    "mo_ta": "Sốt, ho, sống trong vùng dịch, xét nghiệm âm tính, chưa ban: ca nghi ngờ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ca bệnh nghi ngờ mắc sởi"
+   },
+   "TC-SOI-CD-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Sốt, ho, tiếp xúc đúng 7 ngày trước, không vùng dịch: ca nghi ngờ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ca bệnh nghi ngờ mắc sởi"
+   },
+   "TC-SOI-CD-06": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Sốt, ho, tiếp xúc 6 ngày trước, không vùng dịch: ngoài khoảng 7–21 ngày, không đủ tiêu chuẩn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không đủ tiêu chuẩn ca nghi ngờ, ca lâm sàng hay ca xác định: cân nhắc chẩn đoán phân biệt"
+   },
+   "TC-SOI-CD-07": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Sốt, ho, tiếp xúc đúng 21 ngày trước: ca nghi ngờ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Ca bệnh nghi ngờ mắc sởi"
+   },
+   "TC-SOI-CD-08": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Sốt, ho, tiếp xúc 22 ngày trước: ngoài khoảng, không đủ tiêu chuẩn",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không đủ tiêu chuẩn ca nghi ngờ, ca lâm sàng hay ca xác định: cân nhắc chẩn đoán phân biệt"
+   },
+   "TC-SOI-CD-09": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa hỏi mục nào: không kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-SOI-CD-10": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Sốt, ho, có tiếp xúc nhưng chưa rõ bao nhiêu ngày, chưa ban, chưa xét nghiệm, chưa hỏi vùng dịch: không kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-SOI-CD-11": {
+    "loai": "Không điển hình",
+    "mo_ta": "Người lớn sốt cao, phát ban không điển hình, không ho, không viêm kết mạc, PCR dương tính, không yếu tố dịch tễ: không đủ ca nghi ngờ hay lâm sàng nên bảng không kết luận xác định (xem thể không điển hình NB-04)",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không đủ tiêu chuẩn ca nghi ngờ, ca lâm sàng hay ca xác định: cân nhắc chẩn đoán phân biệt"
+   },
+   "TC-SOI-CD-12": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Sốt và phát ban kèm ngứa, không ho, không viêm kết mạc, không dịch tễ, xét nghiệm âm tính: chẩn đoán phân biệt",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không đủ tiêu chuẩn ca nghi ngờ, ca lâm sàng hay ca xác định: cân nhắc chẩn đoán phân biệt"
+   },
+   "TC-SOI-SL-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Trẻ 3 tuổi sởi, không dấu hiệu cảnh báo, không nhóm nguy cơ: điều trị ngoại trú",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không có dấu hiệu cảnh báo, không thuộc nhóm nguy cơ cao: điều trị ngoại trú"
+   },
+   "TC-SOI-SL-02": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Trẻ 2 tuổi sởi, co giật: nhập viện",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Có dấu hiệu cảnh báo: nhập viện, điều trị nội trú"
+   },
+   "TC-SOI-SL-03": {
+    "loai": "Cấp cứu",
+    "mo_ta": "Trẻ 1 tuổi sởi, thở rít do viêm thanh quản, chưa hỏi các dấu hiệu khác: nhập viện ngay",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Có dấu hiệu cảnh báo: nhập viện, điều trị nội trú"
+   },
+   "TC-SOI-SL-04": {
+    "loai": "Điển hình",
+    "mo_ta": "Trẻ 4 tuổi sởi, đục giác mạc: nhập viện",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Có dấu hiệu cảnh báo: nhập viện, điều trị nội trú"
+   },
+   "TC-SOI-SL-05": {
+    "loai": "Điển hình",
+    "mo_ta": "Phụ nữ 28 tuổi mang thai mắc sởi, không dấu hiệu nặng: cân nhắc nhập viện",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không có dấu hiệu nặng nhưng thuộc nhóm nguy cơ cao: cân nhắc nhập viện theo dõi biến chứng"
+   },
+   "TC-SOI-SL-06": {
+    "loai": "Điển hình",
+    "mo_ta": "Trẻ 5 tháng đang bú mẹ mắc sởi, không dấu hiệu nặng: cân nhắc nhập viện",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không có dấu hiệu nặng nhưng thuộc nhóm nguy cơ cao: cân nhắc nhập viện theo dõi biến chứng"
+   },
+   "TC-SOI-SL-07": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Người 20 tuổi, không dấu hiệu nặng, không nhóm nguy cơ khác: chưa \"trên 20 tuổi\", điều trị ngoại trú",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không có dấu hiệu cảnh báo, không thuộc nhóm nguy cơ cao: điều trị ngoại trú"
+   },
+   "TC-SOI-SL-08": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Người 21 tuổi, không dấu hiệu nặng: người lớn trên 20 tuổi, cân nhắc nhập viện",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không có dấu hiệu nặng nhưng thuộc nhóm nguy cơ cao: cân nhắc nhập viện theo dõi biến chứng"
+   },
+   "TC-SOI-SL-09": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Người 20 tuổi 6 tháng: đã trên 20 tuổi, cân nhắc nhập viện",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không có dấu hiệu nặng nhưng thuộc nhóm nguy cơ cao: cân nhắc nhập viện theo dõi biến chứng"
+   },
+   "TC-SOI-SL-10": {
+    "loai": "Bệnh đồng mắc",
+    "mo_ta": "Trẻ 3 tuổi nhiễm HIV mắc sởi, kèm mất nước: dấu hiệu cảnh báo được xét trước nhóm nguy cơ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Có dấu hiệu cảnh báo: nhập viện, điều trị nội trú"
+   },
+   "TC-SOI-SL-11": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Mắc sởi, không dấu hiệu nặng, không nhóm nguy cơ khác, chưa nhập tuổi: không kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-SOI-SL-12": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Có thai, chưa hỏi dấu hiệu cảnh báo: cân nhắc nhập viện kèm cảnh báo chưa loại trừ mức nặng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không có dấu hiệu nặng nhưng thuộc nhóm nguy cơ cao: cân nhắc nhập viện theo dõi biến chứng"
+   },
+   "TC-SOI-SL-13": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa biết có phải sởi không: chưa dùng bảng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ thông tin để biết có dùng bảng này không"
+   },
+   "TC-SOI-SL-14": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Không phải sởi hay nghi sởi: bảng không áp dụng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không phải người bệnh sởi hay nghi sởi: bảng này không áp dụng"
+   },
+   "TC-SOI-DP-01": {
+    "loai": "Điển hình",
+    "mo_ta": "Trẻ 2 tuổi khỏe, chưa tiêm vắc xin sởi, phơi nhiễm 24 giờ trước: tiêm vắc xin",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tiêm vắc xin sởi trong vòng 72 giờ"
+   },
+   "TC-SOI-DP-02": {
+    "loai": "Điển hình",
+    "mo_ta": "Trẻ 15 tháng khỏe, đã tiêm 1 mũi cách 6 tháng, phơi nhiễm 48 giờ: tiêm vắc xin",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tiêm vắc xin sởi trong vòng 72 giờ"
+   },
+   "TC-SOI-DP-03": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Phơi nhiễm đúng 72 giờ: còn trong khoảng, tiêm vắc xin",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tiêm vắc xin sởi trong vòng 72 giờ"
+   },
+   "TC-SOI-DP-04": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Phơi nhiễm 73 giờ: quá 72 giờ",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không thuộc nhóm tài liệu nêu tiêm vắc xin sau phơi nhiễm"
+   },
+   "TC-SOI-DP-05": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Trẻ đúng 9 tháng: chưa \"> 9 tháng\"",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không thuộc nhóm tài liệu nêu tiêm vắc xin sau phơi nhiễm"
+   },
+   "TC-SOI-DP-06": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Trẻ 10 tháng: trên 9 tháng, tiêm vắc xin",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tiêm vắc xin sởi trong vòng 72 giờ"
+   },
+   "TC-SOI-DP-07": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đã tiêm 1 mũi đúng 28 ngày trước: chưa \"trên 28 ngày\"",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không thuộc nhóm tài liệu nêu tiêm vắc xin sau phơi nhiễm"
+   },
+   "TC-SOI-DP-08": {
+    "loai": "Ngưỡng biên",
+    "mo_ta": "Đã tiêm 1 mũi 29 ngày trước: tiêm vắc xin",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Tiêm vắc xin sởi trong vòng 72 giờ"
+   },
+   "TC-SOI-DP-09": {
+    "loai": "Bệnh đồng mắc",
+    "mo_ta": "Trẻ 3 tuổi suy giảm miễn dịch (không phải tiền sử khỏe mạnh), chưa tiêm: không thuộc nhóm tiêm vắc xin, xem Immune Globulin",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không thuộc nhóm tài liệu nêu tiêm vắc xin sau phơi nhiễm"
+   },
+   "TC-SOI-DP-10": {
+    "loai": "Điển hình",
+    "mo_ta": "Đã tiêm đủ 2 mũi: không thuộc nhóm tiêm sau phơi nhiễm",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không thuộc nhóm tài liệu nêu tiêm vắc xin sau phơi nhiễm"
+   },
+   "TC-SOI-DP-11": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Phơi nhiễm 24 giờ, chưa tiêm, chưa nhập tuổi: không kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-SOI-DP-12": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Phơi nhiễm, chưa rõ bao nhiêu giờ: không kết luận",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ dữ liệu để kết luận"
+   },
+   "TC-SOI-DP-13": {
+    "loai": "Thiếu dữ liệu",
+    "mo_ta": "Chưa xác định có phơi nhiễm hay không: chưa dùng bảng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Chưa đủ thông tin để biết có dùng bảng này không"
+   },
+   "TC-SOI-DP-14": {
+    "loai": "Ngoài phạm vi",
+    "mo_ta": "Không phơi nhiễm: bảng không áp dụng",
+    "status": "Đạt",
+    "detail": "",
+    "ket_qua": "Không có phơi nhiễm sởi: bảng này không áp dụng"
+   }
+  }
+ },
  "tcm": {
   "tong": 174,
   "dat": 174,

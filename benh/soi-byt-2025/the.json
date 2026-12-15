@@ -19,7 +19,11 @@
   "dong_nguon": "Theo Hướng dẫn chẩn đoán và điều trị bệnh Sởi, Bộ Y tế, Quyết định 1019/QĐ-BYT ngày 26/3/2025",
   "nhom_doi_tuong": [],
   "quy_tac_tuoi": [],
-  "chan_trang": "Công cụ hỗ trợ học tập và tra cứu, không thay quyết định lâm sàng. Thẻ tóm tắt từ Hướng dẫn chẩn đoán và điều trị bệnh Sởi (QĐ 1019/QĐ-BYT ngày 26/3/2025), ghi trang PDF. Nội dung chưa được thẩm định chuyên môn."
+  "chan_trang": "Công cụ hỗ trợ học tập và tra cứu, không thay quyết định lâm sàng. Thẻ tóm tắt từ Hướng dẫn chẩn đoán và điều trị bệnh Sởi (QĐ 1019/QĐ-BYT ngày 26/3/2025), ghi trang PDF. Nội dung chưa được thẩm định chuyên môn.",
+  "pham_vi_tuoi": {
+   "nguon": "[BYT tr.6]",
+   "thong_bao": "Văn bản không giới hạn tuổi áp dụng: bệnh thường gặp ở trẻ dưới 3 tuổi, người lớn chưa tiêm hoặc tiêm không đầy đủ cũng có nguy cơ mắc."
+  }
  },
  "buoc": [
   {

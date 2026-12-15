@@ -14,6 +14,8 @@ Bộ `benh/imci-byt-2024/` đã có phần phân loại sởi cho trẻ 2 tháng
 |---|---|
 | `the.json` | Gói dữ liệu: nguồn, 7 bước, 60 thẻ. |
 | `the.csv` | Cùng 60 thẻ, mở bằng Excel. Xuất tự động từ `the.json`. |
+| `dau_hieu.json`, `quy_tac.json`, `danh_gia.json` | Tab Đánh giá ca: 29 ô nhập, 3 bảng đánh giá ghép từ thẻ nguồn. |
+| `ca_kiem_thu.json` | 40 ca kiểm thử, chạy tự động mỗi lần dựng trang. |
 
 Quy ước trang: `[BYT tr.X]` là trang X của file PDF 21 trang. Trang 1 là trang ký số, nên số in ở đầu trang bằng X − 1.
 
@@ -49,7 +51,23 @@ Quy ước trang: `[BYT tr.X]` là trang X của file PDF 21 trang. Trang 1 là 
 | 11 Theo dõi | 2 |
 | 12 Kết thúc, dự phòng | 7 |
 
+## Đánh giá ca và ca kiểm thử
+
+| Bảng | Thẻ nguồn | Số ca |
+|---|---|---|
+| CD: Chẩn đoán ca bệnh (xác định, lâm sàng, nghi ngờ) | CD-04, CD-05, CD-06 | 12 |
+| SL: Nhập viện hay điều trị ngoại trú (Phụ lục 1) | SL-01, SL-02 | 14 |
+| DP: Tiêm vắc xin sởi sau phơi nhiễm | DP-03, DP-04 | 14 |
+
+Mỗi bảng có đủ các loại ca: điển hình, ngưỡng biên, thiếu dữ liệu, ngoài phạm vi; thêm ca cấp cứu, bệnh đồng mắc, không điển hình.
+
+Giả định của người soạn khi ghép quy tắc (cần bác sĩ xác nhận):
+1. "Viêm long đường hô hấp trên" gộp thành một ô: ho hoặc chảy nước mũi.
+2. Khoảng tiếp xúc "trong vòng 7–21 ngày" tính cả hai đầu (7 và 21 ngày đều tính), đếm đến lúc khởi bệnh.
+3. "Người lớn trên 20 tuổi", "> 9 tháng tuổi", "trên 28 ngày" hiểu là lớn hơn hẳn (đúng 20 tuổi, đúng 9 tháng, đúng 28 ngày thì chưa tính). "Trong vòng 72 giờ" tính cả 72 giờ.
+4. Chẩn đoán xác định cần là ca nghi ngờ hoặc ca lâm sàng kèm xét nghiệm dương tính (đúng chữ CD-06). Ca không điển hình có PCR dương tính nhưng không đủ tiêu chuẩn ca nghi ngờ hay lâm sàng thì bảng không kết luận, chuyển sang chẩn đoán phân biệt và thẻ thể không điển hình (NB-04).
+5. Chưa đưa vào quy tắc: yếu tố nguy cơ diễn tiến nặng SL-03 (danh sách khác với SL-02) và chỉ định Immune Globulin DP-05.
+
 ## Có thể làm tiếp (chờ chủ dự án đồng ý)
 
 - Bảng tính liều (`lieu.json`) cho các liều có trong nguồn: vitamin A theo tháng tuổi, paracetamol, ibuprofen, diazepam, metronidazol, NaCl 3%, mannitol 20%, IVIG.
-- Tab Đánh giá ca kèm ca kiểm thử: ca nghi ngờ, ca lâm sàng, ca xác định, dấu hiệu cảnh báo cần nhập viện, nhóm nguy cơ cao.
