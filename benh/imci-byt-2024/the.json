@@ -103,10 +103,14 @@
    "the_lien_quan": "QT-02; QT-04",
    "nguon": "[IMCI tr.4]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.4",
-   "module": "01"
+   "module": "01",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "c4d6587ee3",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "QT-02",
@@ -118,10 +122,14 @@
    "the_lien_quan": "SS-01; NH-01",
    "nguon": "[IMCI tr.5; tr.11]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.5; tr.11",
-   "module": "01"
+   "module": "01",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "54b214a04c",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "QT-03",
@@ -133,10 +141,14 @@
    "the_lien_quan": "QT-04; TV-05",
    "nguon": "[IMCI tr.5; tr.6]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.5; tr.6",
-   "module": "03"
+   "module": "03",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "d80cc73a86",
+   "ghi_chu_duyet": "Khớp QĐ 2341 tr.5-6 (lưu ý Bảng kiểm 1 tr.14 ghi hỏi tuổi theo 'ngày' cho trẻ 0-2 tháng)."
   },
   {
    "ma_the": "QT-04",
@@ -148,10 +160,14 @@
    "the_lien_quan": "QT-05",
    "nguon": "[IMCI tr.4]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.4",
-   "module": "01"
+   "module": "01",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "c2fb7321f1",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "QT-05",
@@ -163,10 +179,14 @@
    "the_lien_quan": "QT-06",
    "nguon": "[IMCI tr.5]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.5",
-   "module": "08"
+   "module": "08",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "6c145077ed",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "QT-06",
@@ -178,10 +198,14 @@
    "the_lien_quan": "TV-01",
    "nguon": "[IMCI tr.5]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.5",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "5cb8e9f41f",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "QT-07",
@@ -193,11 +217,15 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.28; tr.29]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.28; tr.29",
    "module": "10",
-   "loai": "Thông tin"
+   "loai": "Thông tin",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "e65546bc9d",
+   "ghi_chu_duyet": "Khớp QĐ 2341 Bảng kiểm 12 tr.28-29 (tài liệu giám sát không nêu liều)."
   },
   {
    "ma_the": "SS-01",
@@ -209,10 +237,14 @@
    "the_lien_quan": "SS-02; SS-04",
    "nguon": "[IMCI tr.6]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.6",
-   "module": "02"
+   "module": "02",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "b88cd9f9ea",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-02",
@@ -224,10 +256,14 @@
    "the_lien_quan": "SS-03",
    "nguon": "[IMCI tr.14]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.14",
-   "module": "04"
+   "module": "04",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "90df654a4f",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-03",
@@ -239,10 +275,14 @@
    "the_lien_quan": "SS-04; SS-05; PSS-02",
    "nguon": "[IMCI tr.6; tr.14]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.6; tr.14",
-   "module": "08"
+   "module": "08",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "7c5e0a237d",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-04",
@@ -254,10 +294,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.14]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.14",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "151464a879",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-05",
@@ -269,10 +313,14 @@
    "the_lien_quan": "SS-06",
    "nguon": "[IMCI tr.14]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.14",
-   "module": "12"
+   "module": "12",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "1d335a97e0",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-06",
@@ -284,10 +332,14 @@
    "the_lien_quan": "SS-07; SS-11; SS-15; SS-19",
    "nguon": "[IMCI tr.6; tr.14]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.6; tr.14",
-   "module": "03"
+   "module": "03",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "adf40c3b80",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-07",
@@ -299,10 +351,14 @@
    "the_lien_quan": "SS-08; SS-09; SS-10; PSS-07; PSS-09",
    "nguon": "[IMCI tr.15]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.15",
-   "module": "04"
+   "module": "04",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "ec29c9148e",
+   "ghi_chu_duyet": "Khớp Bảng kiểm 2 tr.15 QĐ 2341 (mục 3 bản scan in nhầm 'cẳn chân', mục 5.b ghi đúng 'cẳng chân')."
   },
   {
    "ma_the": "SS-08",
@@ -314,10 +370,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.15]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.15",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "d6aa110b46",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-09",
@@ -330,10 +390,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.15]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.15",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "c57fa63380",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-10",
@@ -345,10 +409,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.15]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.15",
-   "module": "12"
+   "module": "12",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "faad5ef655",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-11",
@@ -360,10 +428,14 @@
    "the_lien_quan": "SS-12; SS-13; SS-14; PSS-14; PSS-16",
    "nguon": "[IMCI tr.16]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.16",
-   "module": "04"
+   "module": "04",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "0ba599e18c",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-12",
@@ -375,10 +447,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.16]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.16",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "60e7d4b1e6",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-13",
@@ -391,10 +467,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.16]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.16",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "c22e7a79bc",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-14",
@@ -406,10 +486,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.16]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.16",
-   "module": "12"
+   "module": "12",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "bbca1d24ae",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-15",
@@ -421,10 +505,14 @@
    "the_lien_quan": "SS-16; SS-17; SS-18; PSS-21; PSS-23",
    "nguon": "[IMCI tr.17]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.17",
-   "module": "04"
+   "module": "04",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "9549eeb31b",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-16",
@@ -436,10 +524,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.17]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.17",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "91f415029a",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-17",
@@ -451,10 +543,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.17]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.17",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "e545a9bc78",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-18",
@@ -467,10 +563,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.17]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.17",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "40258cb016",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-19",
@@ -482,10 +582,14 @@
    "the_lien_quan": "SS-20",
    "nguon": "[IMCI tr.18]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.18",
-   "module": "03"
+   "module": "03",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "a603828d3a",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-20",
@@ -497,10 +601,14 @@
    "the_lien_quan": "SS-21; SS-22; PSS-28; PSS-29",
    "nguon": "[IMCI tr.18]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.18",
-   "module": "04"
+   "module": "04",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "e1a49c01f7",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-21",
@@ -513,10 +621,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.18]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.18",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "6df212f04f",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-22",
@@ -528,10 +640,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.18]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.18",
-   "module": "12"
+   "module": "12",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "328fa78fc3",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SS-23",
@@ -543,10 +659,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.6]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.6",
-   "module": "12"
+   "module": "12",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "a24d32c2a7",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "PSS-01",
@@ -1404,10 +1524,14 @@
    "the_lien_quan": "NH-02; NH-03",
    "nguon": "[IMCI tr.7; tr.13]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.7; tr.13",
-   "module": "02"
+   "module": "02",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "f0c30d5731",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "NH-02",
@@ -1419,10 +1543,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.19]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.19",
-   "module": "02"
+   "module": "02",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "5188e4f7c9",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "NH-03",
@@ -1434,10 +1562,14 @@
    "the_lien_quan": "HO-01; TC-01; SO-01; DD-01",
    "nguon": "[IMCI tr.7]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.7",
-   "module": "03"
+   "module": "03",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "6f0bcea412",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "NH-04",
@@ -1449,10 +1581,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.19]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.19",
-   "module": "04"
+   "module": "04",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "b76de52b86",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "NH-05",
@@ -1464,10 +1600,14 @@
    "the_lien_quan": "NH-06",
    "nguon": "[IMCI tr.7]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.7",
-   "module": "08"
+   "module": "08",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "436401b843",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "NH-06",
@@ -1479,10 +1619,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.7]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.7",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "3565cafb68",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "PNH-01",
@@ -1571,10 +1715,14 @@
    "the_lien_quan": "HO-02",
    "nguon": "[IMCI tr.22]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.22",
-   "module": "04"
+   "module": "04",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "2e9548455a",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "HO-02",
@@ -1586,10 +1734,14 @@
    "the_lien_quan": "HO-03; HO-04; HO-05; PHO-02; PHO-04; PHO-06",
    "nguon": "[IMCI tr.22]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.22",
-   "module": "08"
+   "module": "08",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "fac03c864a",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "HO-03",
@@ -1601,10 +1753,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.22]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.22",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "a014eb9707",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "HO-04",
@@ -1787,10 +1943,14 @@
    "the_lien_quan": "TC-02",
    "nguon": "[IMCI tr.23]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.23",
-   "module": "04"
+   "module": "04",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "6e88844149",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "TC-02",
@@ -1802,10 +1962,14 @@
    "the_lien_quan": "TC-03; TC-04; TC-05; TC-06; TC-07; TC-08; PTC-02; PTC-04; PTC-08; PTC-12",
    "nguon": "[IMCI tr.23]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.23",
-   "module": "08"
+   "module": "08",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "e0afa623b3",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "TC-03",
@@ -1817,10 +1981,11 @@
    "the_lien_quan": "PTC-03",
    "nguon": "[IMCI tr.23]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Cần sửa",
    "doi_chieu_mat": "",
    "trang": "tr.23",
-   "module": "09"
+   "module": "09",
+   "ghi_chu_duyet": "Bảng kiểm 9 mục 10.a (QĐ 2341 tr.23 PDF / tr.20 bản in) in trùng 'Nếu có phân loại bệnh nặng khác' ở cả hai nhánh (nhánh bù dịch Phác đồ C thiếu chữ 'không'). Cần bác sĩ đối chiếu cuốn Phác đồ. (BS. Đạt (AI kiểm chứng nguồn), 2026-12-16)"
   },
   {
    "ma_the": "TC-04",
@@ -1832,10 +1997,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.23]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.23",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "7432be8de1",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "TC-05",
@@ -1848,10 +2017,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.23]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.23",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "c9e28582bf",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "TC-06",
@@ -1863,10 +2036,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.23]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.23",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "7db43c1c0a",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "TC-07",
@@ -1895,10 +2072,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.23]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.23",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "09b494de31",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "PTC-01",
@@ -2292,10 +2473,14 @@
    "the_lien_quan": "SO-02; SO-08; SO-13",
    "nguon": "[IMCI tr.24]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Trang quét tr.24, dòng tiêu đề bảng kiểm 10: nhiệt độ ≥ 37,5 °C (máy nhận dạng chữ đọc sai ký hiệu ≥, đã xem ảnh trang)",
    "trang": "tr.24",
-   "module": "04"
+   "module": "04",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "14d917ea83",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-02",
@@ -2307,10 +2492,14 @@
    "the_lien_quan": "SO-03; SO-04; SO-05; SO-06; SO-07; PSO-04; PSO-06; PSO-08; PSO-12",
    "nguon": "[IMCI tr.24]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.24",
-   "module": "08"
+   "module": "08",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "49ed7559ea",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-03",
@@ -2322,10 +2511,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.24]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Trang quét tr.24: Paracetamol nếu nhiệt độ ≥ 38,5 °C (máy nhận dạng chữ đọc sai ký hiệu ≥, đã xem ảnh trang)",
    "trang": "tr.24",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "80762feaf8",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-04",
@@ -2338,10 +2531,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.24]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Trang quét tr.24: Paracetamol nếu nhiệt độ ≥ 38,5 °C (máy nhận dạng chữ đọc sai ký hiệu ≥, đã xem ảnh trang)",
    "trang": "tr.24",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "8d98ac0327",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-05",
@@ -2354,10 +2551,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.24]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Trang quét tr.24: Paracetamol nếu nhiệt độ ≥ 38,5 °C (máy nhận dạng chữ đọc sai ký hiệu ≥, đã xem ảnh trang)",
    "trang": "tr.24",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "13620456d5",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-06",
@@ -2369,10 +2570,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.25]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.25",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "424e63d128",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-07",
@@ -2385,10 +2590,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.25]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.25",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "4f85b92820",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-08",
@@ -2400,10 +2609,14 @@
    "the_lien_quan": "SO-09; SO-10; SO-11; SO-12; PSO-17; PSO-19; PSO-21",
    "nguon": "[IMCI tr.25]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.25",
-   "module": "04"
+   "module": "04",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "17d617eae9",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-09",
@@ -2415,10 +2628,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.25]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.25",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "bab2b115dc",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-10",
@@ -2431,10 +2648,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.25]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.25",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "917f9392c3",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-11",
@@ -2447,10 +2668,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.25]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.25",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "60e1019db8",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-12",
@@ -2462,10 +2687,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.25]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.25",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "95b56b8ce7",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-13",
@@ -2477,10 +2706,14 @@
    "the_lien_quan": "SO-14",
    "nguon": "[IMCI tr.26]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.26",
-   "module": "04"
+   "module": "04",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "80964be5c0",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-14",
@@ -2492,10 +2725,14 @@
    "the_lien_quan": "SO-15; SO-16; SO-17; SO-18; PSO-27; PSO-29; PSO-31",
    "nguon": "[IMCI tr.26]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.26",
-   "module": "08"
+   "module": "08",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "6b44a26a32",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-15",
@@ -2507,10 +2744,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.26]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.26",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "133bd3a0bd",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-16",
@@ -2522,10 +2763,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.26]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.26",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "f7c6766e0d",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-17",
@@ -2538,10 +2783,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.26]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.26",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "1beb6ca6d2",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "SO-18",
@@ -2554,10 +2803,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.26]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.26",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "d95ea77807",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "PSO-01",
@@ -3333,10 +3586,14 @@
    "the_lien_quan": "DD-02; DD-03",
    "nguon": "[IMCI tr.20]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.20",
-   "module": "04"
+   "module": "04",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "08fef6f308",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DD-02",
@@ -3348,10 +3605,14 @@
    "the_lien_quan": "DD-03",
    "nguon": "[IMCI tr.20]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.20",
-   "module": "04"
+   "module": "04",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "8780711b33",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DD-03",
@@ -3363,10 +3624,14 @@
    "the_lien_quan": "DD-04; DD-05; DD-06; DD-07; DD-08; DD-09; DD-10; PDD-04; PDD-06; PDD-08; PDD-13; PDD-15",
    "nguon": "[IMCI tr.20; tr.21]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.20; tr.21",
-   "module": "08"
+   "module": "08",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "35f2871417",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DD-04",
@@ -3378,10 +3643,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.20]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.20",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "1bf4a4a383",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DD-05",
@@ -3394,10 +3663,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.20]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.20",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "8eac2692e5",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DD-06",
@@ -3410,10 +3683,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.20]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.20",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "e4724bda90",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DD-07",
@@ -3426,10 +3703,14 @@
    "the_lien_quan": "TV-03",
    "nguon": "[IMCI tr.21]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.21",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "f42cf89219",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DD-08",
@@ -3441,10 +3722,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.21]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.21",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "7cfcd3b1cb",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DD-09",
@@ -3457,10 +3742,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.21]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.21",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "e303f60858",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DD-10",
@@ -3472,10 +3761,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.21]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.21",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "4225b56ca9",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "PDD-01",
@@ -4550,10 +4843,14 @@
    "the_lien_quan": "TV-04; TV-05",
    "nguon": "[IMCI tr.5]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.5",
-   "module": "12"
+   "module": "12",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "b9ad284d55",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "TV-02",
@@ -4565,10 +4862,14 @@
    "the_lien_quan": "TV-03",
    "nguon": "[IMCI tr.27]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.27",
-   "module": "03"
+   "module": "03",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "2cdd9fbee3",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "TV-03",
@@ -4580,10 +4881,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.27]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.27",
-   "module": "12"
+   "module": "12",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "693c08ee73",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "TV-04",
@@ -4595,10 +4900,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.27]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.27",
-   "module": "12"
+   "module": "12",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "b60c485501",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "TV-05",
@@ -4610,10 +4919,14 @@
    "the_lien_quan": "",
    "nguon": "[IMCI tr.5]",
    "nguon_loai": "IMCI",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "",
    "trang": "tr.5",
-   "module": "11"
+   "module": "11",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "575f595635",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "PTV-01",

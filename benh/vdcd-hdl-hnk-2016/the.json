@@ -64,11 +64,15 @@
    "the_lien_quan": "NB-02",
    "nguon": "[VDCD tr.3]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 4–5",
    "trang": "tr.3",
    "module": "01",
-   "loai": "Thông tin"
+   "loai": "Thông tin",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "125da291fb",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "NB-02",
@@ -80,11 +84,15 @@
    "the_lien_quan": "NB-01",
    "nguon": "[VDCD tr.3]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 4–5",
    "trang": "tr.3",
    "module": "01",
-   "loai": "Thông tin"
+   "loai": "Thông tin",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "f06501d527",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "NB-03",
@@ -96,10 +104,14 @@
    "the_lien_quan": "NB-04; NB-05; NB-06",
    "nguon": "[VDCD tr.3]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 4–5",
    "trang": "tr.3",
-   "module": "01"
+   "module": "01",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "518d21ac8b",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "NB-04",
@@ -111,10 +123,14 @@
    "the_lien_quan": "NB-05",
    "nguon": "[VDCD tr.3, tr.4]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 4–5, 6–7",
    "trang": "tr.3, tr.4",
-   "module": "01"
+   "module": "01",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "79390a34b5",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "NB-05",
@@ -126,10 +142,14 @@
    "the_lien_quan": "NB-04; NB-06",
    "nguon": "[VDCD tr.4]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 6–7",
    "trang": "tr.4",
-   "module": "01"
+   "module": "01",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "0562b8050d",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "NB-06",
@@ -141,10 +161,14 @@
    "the_lien_quan": "NB-05",
    "nguon": "[VDCD tr.4]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 6–7",
    "trang": "tr.4",
-   "module": "01"
+   "module": "01",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "cf2267669e",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "NB-07",
@@ -156,10 +180,14 @@
    "the_lien_quan": "CD-01",
    "nguon": "[VDCD tr.4]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 6–7",
    "trang": "tr.4",
-   "module": "06"
+   "module": "06",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "f7454e64bf",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "CD-01",
@@ -171,11 +199,12 @@
    "the_lien_quan": "CD-02; CD-03",
    "nguon": "[VDCD tr.4]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Cần sửa",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 6–7",
    "trang": "tr.4",
    "module": "07",
-   "loai": "Tiêu chuẩn"
+   "loai": "Tiêu chuẩn",
+   "ghi_chu_duyet": "Bản in gốc tr.4 in nhầm 'Hanifin và Raika (1980)' trong khi TL tham khảo 14 tr.10 và CD-02, CD-03 ghi đúng 'Rajka'. Đề nghị chỉnh thành 'Rajka' (chú thích bản in ghi 'Raika'). (BS. Đạt (AI kiểm chứng nguồn), 2026-12-16)"
   },
   {
    "ma_the": "CD-02",
@@ -187,11 +216,15 @@
    "the_lien_quan": "CD-01; CD-03",
    "nguon": "[VDCD tr.4]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 6–7",
    "trang": "tr.4",
    "module": "07",
-   "loai": "Tiêu chuẩn"
+   "loai": "Tiêu chuẩn",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "74705898e8",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "CD-03",
@@ -203,11 +236,15 @@
    "the_lien_quan": "CD-01; CD-02",
    "nguon": "[VDCD tr.4, tr.5]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 6–7, 8–9",
    "trang": "tr.4, tr.5",
    "module": "07",
-   "loai": "Tiêu chuẩn"
+   "loai": "Tiêu chuẩn",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "0b812c8188",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "CD-04",
@@ -219,10 +256,14 @@
    "the_lien_quan": "CD-01",
    "nguon": "[VDCD tr.5]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 8–9",
    "trang": "tr.5",
-   "module": "05"
+   "module": "05",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "050c3eeba3",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "PD-01",
@@ -234,11 +275,15 @@
    "the_lien_quan": "PD-02",
    "nguon": "[VDCD tr.5]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 8–9",
    "trang": "tr.5",
    "module": "08",
-   "loai": "Tiêu chuẩn"
+   "loai": "Tiêu chuẩn",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "5072fca817",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "PD-02",
@@ -250,11 +295,15 @@
    "the_lien_quan": "PD-01; DT-07",
    "nguon": "[VDCD tr.5]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 8–9",
    "trang": "tr.5",
    "module": "08",
-   "loai": "Tiêu chuẩn"
+   "loai": "Tiêu chuẩn",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "f02567c0f8",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "PD-03",
@@ -266,10 +315,14 @@
    "the_lien_quan": "DT-08; NV-01",
    "nguon": "[VDCD tr.5]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 8–9",
    "trang": "tr.5",
-   "module": "07"
+   "module": "07",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "02fa579df7",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DN-01",
@@ -281,10 +334,14 @@
    "the_lien_quan": "DN-02; DN-04; DT-01",
    "nguon": "[VDCD tr.5, tr.6]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 8–9, 10–11",
    "trang": "tr.5, tr.6",
-   "module": "09"
+   "module": "09",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "9c9799ea1d",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DN-02",
@@ -296,10 +353,14 @@
    "the_lien_quan": "DN-03",
    "nguon": "[VDCD tr.6]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 10–11",
    "trang": "tr.6",
-   "module": "10"
+   "module": "10",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "1e731ecf05",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DN-03",
@@ -311,10 +372,14 @@
    "the_lien_quan": "DN-02; DN-04",
    "nguon": "[VDCD tr.6]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 10–11",
    "trang": "tr.6",
-   "module": "10"
+   "module": "10",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "0101d8d49d",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DN-04",
@@ -326,10 +391,14 @@
    "the_lien_quan": "DN-05",
    "nguon": "[VDCD tr.6]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 10–11",
    "trang": "tr.6",
-   "module": "12"
+   "module": "12",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "210d337f2b",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DN-05",
@@ -341,11 +410,15 @@
    "the_lien_quan": "DN-04",
    "nguon": "[VDCD tr.6]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 10–11",
    "trang": "tr.6",
    "module": "12",
-   "loai": "Định hướng"
+   "loai": "Định hướng",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "a9685d9c4f",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DT-01",
@@ -357,10 +430,14 @@
    "the_lien_quan": "DT-02; DT-03; DT-05",
    "nguon": "[VDCD tr.6, tr.7]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 10–11, 12–13",
    "trang": "tr.6, tr.7",
-   "module": "10"
+   "module": "10",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "671244dbfc",
+   "ghi_chu_duyet": "Khớp bản 2016; lưu ý mục 6.2.3 (tr.6) nêu thể nhẹ không nên dùng corticoid bôi nhưng Hình 3 (tr.7) cho phép dùng corticoid nhẹ; tài liệu 2016 chưa cập nhật thuốc sinh học/JAKi."
   },
   {
    "ma_the": "DT-02",
@@ -372,10 +449,14 @@
    "the_lien_quan": "DT-01; DT-03",
    "nguon": "[VDCD tr.7]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 12–13",
    "trang": "tr.7",
-   "module": "10"
+   "module": "10",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "4067bb85d0",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DT-03",
@@ -387,10 +468,14 @@
    "the_lien_quan": "DT-02",
    "nguon": "[VDCD tr.7]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 12–13",
    "trang": "tr.7",
-   "module": "10"
+   "module": "10",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "a71a6afd01",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DT-04",
@@ -402,10 +487,14 @@
    "the_lien_quan": "NV-01",
    "nguon": "[VDCD tr.7]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 12–13",
    "trang": "tr.7",
-   "module": "10"
+   "module": "10",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "4c267fba59",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DT-05",
@@ -417,11 +506,15 @@
    "the_lien_quan": "DT-01",
    "nguon": "[VDCD tr.7]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 12–13",
    "trang": "tr.7",
    "module": "10",
-   "loai": "Thông tin"
+   "loai": "Thông tin",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "5b296899c0",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DT-06",
@@ -433,11 +526,15 @@
    "the_lien_quan": "PD-02; DT-01; DT-02",
    "nguon": "[VDCD tr.7]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 12–13",
    "trang": "tr.7",
    "module": "10",
-   "loai": "Định hướng"
+   "loai": "Định hướng",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "8eb92a1b6b",
+   "ghi_chu_duyet": "Khớp bản 2016 (chưa có thuốc sinh học hay ức chế JAK)."
   },
   {
    "ma_the": "DT-07",
@@ -449,10 +546,14 @@
    "the_lien_quan": "PD-03; NV-01",
    "nguon": "[VDCD tr.7]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 12–13",
    "trang": "tr.7",
-   "module": "10"
+   "module": "10",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "105d3db659",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "DT-08",
@@ -464,10 +565,14 @@
    "the_lien_quan": "DN-04",
    "nguon": "[VDCD tr.7]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 12–13",
    "trang": "tr.7",
-   "module": "10"
+   "module": "10",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "8fecba889f",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "NV-01",
@@ -479,10 +584,14 @@
    "the_lien_quan": "DT-04; DT-07",
    "nguon": "[VDCD tr.8]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 14–15",
    "trang": "tr.8",
-   "module": "08"
+   "module": "08",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "e3481b5305",
+   "ghi_chu_duyet": ""
   },
   {
    "ma_the": "NV-02",
@@ -494,10 +603,14 @@
    "the_lien_quan": "DN-03",
    "nguon": "[VDCD tr.8]",
    "nguon_loai": "VDCD",
-   "trang_thai": "Nháp chờ duyệt",
+   "trang_thai": "Đã thẩm định",
    "doi_chieu_mat": "Đọc từ ảnh trang PDF (file không có lớp chữ); trang in 14–15",
    "trang": "tr.8",
-   "module": "12"
+   "module": "12",
+   "tham_dinh_nguoi": "BS. Đạt (AI kiểm chứng nguồn)",
+   "tham_dinh_ngay": "2026-12-16",
+   "tham_dinh_ma": "c0b5eefd11",
+   "ghi_chu_duyet": ""
   }
  ]
 }
