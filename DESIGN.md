@@ -1,12 +1,12 @@
 ---
 name: "Thẻ lâm sàng theo bệnh"
-description: "Calm medical blue-red-white clinical checklist workbench for offline Vietnamese primary care guideline lookup, patient-filtered rules, and dosing."
+description: "Calm medical teal-red-white clinical checklist workbench for offline Vietnamese primary care guideline lookup, patient-filtered rules, and dosing."
 colors:
-  clinic-shell: "#0f4c81"
-  medical-blue: "#155994"
-  medical-blue-deep: "#0f4473"
-  ice-blue-tint: "#ecf4fc"
-  ice-blue-border: "#bdd7ef"
+  clinic-shell: "#0a6c8f"
+  medical-blue: "#0a6c8f"
+  medical-blue-deep: "#08566f"
+  ice-blue-tint: "#e9f6fa"
+  ice-blue-border: "#b5dceb"
   alert-red: "#c81e1e"
   alert-red-ink: "#991b1b"
   alert-red-tint: "#fef2f2"
@@ -19,18 +19,18 @@ colors:
   verified-emerald: "#156b4e"
   verified-emerald-tint: "#ecfdf5"
   verified-emerald-border: "#a4dec7"
-  clinic-paper: "#f4f7fb"
+  clinic-paper: "#f5f8fa"
   pure-card: "#ffffff"
-  cool-wash: "#eaf1f8"
-  slate-ink: "#132235"
-  muted-slate: "#4b607a"
-  hairline-mist: "#d5e0ec"
-  border-slate: "#b3c6db"
+  cool-wash: "#edf3f6"
+  slate-ink: "#102a36"
+  muted-slate: "#4a6170"
+  hairline-mist: "#d7e3ea"
+  border-slate: "#b4c8d3"
   shell-mist: "#cfe3f7"
-  night-bg: "#0d1520"
-  night-surface: "#131e2e"
-  night-shell: "#0a243e"
-  night-ink: "#eaf0f7"
+  night-bg: "#0e1a22"
+  night-surface: "#13222c"
+  night-shell: "#13222c"
+  night-ink: "#e8f1f5"
 typography:
   metric-display:
     fontFamily: "IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace"
@@ -208,14 +208,14 @@ Visual restraint is a clinical safety feature. Every chromatic signal carries on
 - Single-file offline resilience with crisp inline SVGs, system-font fallback stacks, and mobile-first responsive sheets and stacked tables.
 
 ## Colors
-A calm, high-legibility medical palette anchored in deep clinic navy and cool white paper, reserving red for clinical danger and amber strictly for inference and unvalidated safety gates. All `:root` tokens adapt between light and dark night-shift themes via CSS `light-dark()` (shipped values refined slightly from the initial direction brief for stronger contrast and tonal cohesion, such as `#0f4c81` shell, `#155994` primary blue, `#f4f7fb` paper, `#925103` amber, and `#0d1520` dark canvas).
+A calm, high-legibility medical palette anchored in deep clinic navy and cool white paper, reserving red for clinical danger and amber strictly for inference and unvalidated safety gates. All `:root` tokens adapt between light and dark night-shift themes via CSS `light-dark()` (shipped values refined slightly from the initial direction brief for stronger contrast and tonal cohesion, such as `#0a6c8f` shell, `#0a6c8f` primary blue, `#f5f8fa` paper, `#925103` amber, and `#0e1a22` dark canvas).
 
 ### Primary
-- **Clinic Shell** (`#0f4c81`, dark `#0a243e`, `--shell`): Top medical header bar housing disease switcher pills, page title, safety pill, and theme toggle.
-- **Medical Blue** (`#155994`, dark `#60a5fa` for links/text and `#2563eb` for filled buttons, `--blue` / `--blue-btn`): Primary CTAs, pressed filter chips, active step rail buttons, links, card codes, calculated dose readouts, and keyboard focus rings.
-- **Medical Blue Deep** (`#0f4473`, dark `#93c5fd` hover text / `#1d4ed8` hover fill, `--blue-hover` / `--blue-btn-hover`): Hover state for primary buttons and links.
-- **Ice-Blue Tint** (`#ecf4fc`, dark `#152840`, `--blue-soft`): Collapsible patient context ribbon background, flush `THÌ` action bands inside clinical cards, active tab pills, informational `.note` banners, highlighted table rows (`.dchon`), and quick tool buttons.
-- **Ice-Blue Border** (`#bdd7ef`, dark `#28496e`, `--blue-line`): Perimeter and divider borders for the patient ribbon, `THÌ` bands, `.page-chip`, `.note`, `.kres`, and `.tool-btn`.
+- **Clinic Shell** (`#0a6c8f`, dark `#13222c`, `--shell`): Top medical header bar housing disease switcher pills, page title, safety pill, and theme toggle.
+- **Medical Blue** (`#0a6c8f`, dark `#60a5fa` for links/text and `#2563eb` for filled buttons, `--blue` / `--blue-btn`): Primary CTAs, pressed filter chips, active step rail buttons, links, card codes, calculated dose readouts, and keyboard focus rings.
+- **Medical Blue Deep** (`#08566f`, dark `#93c5fd` hover text / `#1d4ed8` hover fill, `--blue-hover` / `--blue-btn-hover`): Hover state for primary buttons and links.
+- **Ice-Blue Tint** (`#e9f6fa`, dark `#152840`, `--blue-soft`): Collapsible patient context ribbon background, flush `THÌ` action bands inside clinical cards, active tab pills, informational `.note` banners, highlighted table rows (`.dchon`), and quick tool buttons.
+- **Ice-Blue Border** (`#b5dceb`, dark `#28496e`, `--blue-line`): Perimeter and divider borders for the patient ribbon, `THÌ` bands, `.page-chip`, `.note`, `.kres`, and `.tool-btn`.
 
 ### Secondary
 - **Alert Red** (`#c81e1e`, dark `#f87171` accents / `#dc2626` button fills, `--red` / `--red-btn`): Positive clinical findings (`Có` in `.tri`), rejection decisions (`Cần sửa` / `Bỏ` in review), jump-highlighted card borders (`.card.hit`), and invalid simulation choices.
@@ -230,18 +230,18 @@ A calm, high-legibility medical palette anchored in deep clinic navy and cool wh
 - **Verified Emerald** (`#156b4e`, dark `#34d399` accents / `#047857` button fills, `--ok` / `--ok-btn`), **Verified Emerald Tint** (`#ecfdf5`, dark `#10261f`, `--ok-soft`), & **Verified Emerald Border** (`#a4dec7`, dark `#1f5a46`, `--ok-line`): Strictly reserved for physician-approved states (`.unval-pill.ok`), saved review items (`.dv.ok`, `Đồng ý` pressed), and correct quiz/simulation answers (`.simopt.ok`, `.simfb`).
 
 ### Neutral
-- **Clinic Paper** (`#f4f7fb`, `--bg`) & **Night Background** (`#0d1520`, `--bg` dark): Primary page canvas and subtle card/disease-card footer wells (`.src`, `.dcard-foot`, `.dgr`, `.tri`).
-- **Pure Card** (`#ffffff`, `--surface` / `--on` / `--shell-ink`) & **Night Surface** (`#131e2e`, `--surface` dark): Elevated card containers, inputs, sticky nav bar, assessment sidebars, and crisp white text on solid dark/primary fills.
-- **Cool Wash** (`#eaf1f8`, dark `#19283d`, `--soft`): Table headers (`th`), modebar track, neutral tags (`.tag`), progress bar tracks (`.qbar`), and subtle hover fills.
-- **Slate Ink** (`#132235`, `--ink`) & **Night Ink** (`#eaf0f7`, `--ink` dark): Primary body copy, headings, and table values.
-- **Muted Slate** (`#4b607a`, dark `#9cb1ca`, `--mut`): Secondary metadata, labels, source footers, inactive tabs, and placeholder copy.
-- **Hairline Mist** (`#d5e0ec`, dark `#23354d`, `--line`) & **Border Slate** (`#b3c6db`, dark `#354e6e`, `--line-strong`): Card perimeters and internal dividers (`--line`), and interactive control borders, dashed empty states, and scrollbar thumbs (`--line-strong`).
-- **Shell Mist** (`#cfe3f7`, `--shell-mut`) & **Night Shell** (`#0a243e`, `--shell` dark): Secondary header metadata text and night-shift header chrome; translucent header chips use `rgba(255,255,255,.12)` resting and `.22` hover in light mode (`.08` / `.16` in dark mode).
+- **Clinic Paper** (`#f5f8fa`, `--bg`) & **Night Background** (`#0e1a22`, `--bg` dark): Primary page canvas and subtle card/disease-card footer wells (`.src`, `.dcard-foot`, `.dgr`, `.tri`).
+- **Pure Card** (`#ffffff`, `--surface` / `--on` / `--shell-ink`) & **Night Surface** (`#13222c`, `--surface` dark): Elevated card containers, inputs, sticky nav bar, assessment sidebars, and crisp white text on solid dark/primary fills.
+- **Cool Wash** (`#edf3f6`, dark `#19283d`, `--soft`): Table headers (`th`), modebar track, neutral tags (`.tag`), progress bar tracks (`.qbar`), and subtle hover fills.
+- **Slate Ink** (`#102a36`, `--ink`) & **Night Ink** (`#e8f1f5`, `--ink` dark): Primary body copy, headings, and table values.
+- **Muted Slate** (`#4a6170`, dark `#9cb1ca`, `--mut`): Secondary metadata, labels, source footers, inactive tabs, and placeholder copy.
+- **Hairline Mist** (`#d7e3ea`, dark `#23354d`, `--line`) & **Border Slate** (`#b4c8d3`, dark `#354e6e`, `--line-strong`): Card perimeters and internal dividers (`--line`), and interactive control borders, dashed empty states, and scrollbar thumbs (`--line-strong`).
+- **Shell Mist** (`#cfe3f7`, `--shell-mut`) & **Night Shell** (`#13222c`, `--shell` dark): Secondary header metadata text and night-shift header chrome; translucent header chips use `rgba(255,255,255,.12)` resting and `.22` hover in light mode (`.08` / `.16` in dark mode).
 
 ### Named Rules
-**The Clinical Traffic-Light Separation Rule.** Calm medical blue (`#0f4c81` shell, `#155994` primary actions, `#ecf4fc` action bands) carries all navigation, interactive chrome, and `THÌ` guidance; unmistakable clinical red (`#c81e1e`, `#fef2f2`) is reserved strictly for severe alerts, out-of-range locks, positive red-flag findings (`Có`), rejection actions, and destructive session reset (`Ca mới`); warm amber (`#925103` / `#7c4302`, `#fffbeb` / `#fef3c7`) is reserved exclusively for `[Suy ra]` inferred cards and unvalidated status indicators; emerald (`#156b4e`, `#ecfdf5`) signals verified or approved states only. Audit test: no decorative badge, section accent, or routine CTA may borrow clinical red or safety amber.
+**The Clinical Traffic-Light Separation Rule.** Calm medical blue (`#0a6c8f` shell, `#0a6c8f` primary actions, `#e9f6fa` action bands) carries all navigation, interactive chrome, and `THÌ` guidance; unmistakable clinical red (`#c81e1e`, `#fef2f2`) is reserved strictly for severe alerts, out-of-range locks, positive red-flag findings (`Có`), rejection actions, and destructive session reset (`Ca mới`); warm amber (`#925103` / `#7c4302`, `#fffbeb` / `#fef3c7`) is reserved exclusively for `[Suy ra]` inferred cards and unvalidated status indicators; emerald (`#156b4e`, `#ecfdf5`) signals verified or approved states only. Audit test: no decorative badge, section accent, or routine CTA may borrow clinical red or safety amber.
 
-**The Night-Shift Parity Rule.** Every surface, border, ink, and semantic tint is declared through CSS `light-dark()` so clinic paper (`#f4f7fb` / `#ffffff`) transitions cleanly to low-glare night-shift slate (`#0d1520` / `#131e2e`) without losing semantic hue separation or legibility.
+**The Night-Shift Parity Rule.** Every surface, border, ink, and semantic tint is declared through CSS `light-dark()` so clinic paper (`#f5f8fa` / `#ffffff`) transitions cleanly to low-glare night-shift slate (`#0e1a22` / `#13222c`) without losing semantic hue separation or legibility.
 
 ## Typography
 **Display & Body Font:** `Be Vietnam Pro` (`'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif`, loaded at weights 400, 500, 600, 700), chosen for clear Vietnamese diacritic stacking at compact mobile sizes and crisp clinical neutrality with graceful offline fallback.
@@ -285,7 +285,7 @@ A responsive single-column-to-adaptive-grid workbench centered in a `1180px` max
 **Spacing Rhythm:** Anchored on compact clinical steps (`4px`, `6px`, `8px`, `12px`, `14px`, `16px`, `20px`, `28px`, `40px`), keeping touch targets at `>=42px` for primary buttons/inputs (`36px`–`38px` for compact ribbon/chip/tri-state controls).
 
 ## Elevation & Depth
-Flat-leaning tonal layering with whisper-quiet ambient shadows. Cards rise off cool clinic paper (`#f4f7fb`) through crisp white fill (`#ffffff`), `1px` structural hairlines (`#d5e0ec`), and minimal downward shadows rather than heavy drop shadows or frosted-glass blurs.
+Flat-leaning tonal layering with whisper-quiet ambient shadows. Cards rise off cool clinic paper (`#f5f8fa`) through crisp white fill (`#ffffff`), `1px` structural hairlines (`#d7e3ea`), and minimal downward shadows rather than heavy drop shadows or frosted-glass blurs.
 
 **Shadow Vocabulary:**
 - **Subtle Resting Lift (`--shadow-sm`):** `0 1px 2px rgba(15,44,77,.05)` in light mode (`0 1px 2px rgba(0,0,0,.35)` in dark mode) — applied to `.card`, `.dcard`, `.mod`, `.calc`, `.kside`, `.kg`, `.dv`, `.qcard`, `.otst`, `.rail button`, `.home-quick`, `.find input`, sticky `.nav-shell`, and the active segment in `.modes`.
@@ -294,7 +294,7 @@ Flat-leaning tonal layering with whisper-quiet ambient shadows. Cards rise off c
 - **Focus Ring:** `2.5px solid var(--blue)` with `2px` offset on all focusable elements (`#93c5fd` inside `header.shell`).
 
 ### Named Rules
-**The Quiet Paper Layering Rule.** Depth comes primarily from cool clinic paper (`#f4f7fb`) behind crisp white cards (`#ffffff`) framed by `1px` hairline borders (`#d5e0ec`) and whisper-soft ambient shadows (`0 1px 2px rgba(15,44,77,.05)`), lifting to `0 4px 12px rgba(15,44,77,.08)` only on interactive card hover or jump highlight—never hard offset shadows, heavy drop shadows, or glass blur.
+**The Quiet Paper Layering Rule.** Depth comes primarily from cool clinic paper (`#f5f8fa`) behind crisp white cards (`#ffffff`) framed by `1px` hairline borders (`#d7e3ea`) and whisper-soft ambient shadows (`0 1px 2px rgba(15,44,77,.05)`), lifting to `0 4px 12px rgba(15,44,77,.08)` only on interactive card hover or jump highlight—never hard offset shadows, heavy drop shadows, or glass blur.
 
 ## Shapes
 Gentle, utilitarian corner radii in three explicit tiers plus full pills, paired with full-perimeter `1px` or `1.5px` borders that separate clinical units cleanly without brutalist heaviness.
@@ -312,21 +312,21 @@ Gentle, utilitarian corner radii in three explicit tiers plus full pills, paired
 
 ### Buttons
 Crisp, touch-ready controls (`min-height: 42px`, `6px` radius, `1.5px` border, `8px 14px` padding, `14px` weight 600) with clear filled-vs-outlined hierarchy.
-- **Primary (`button.pri` & pressed toggles `button[aria-pressed=true]`):** Filled Medical Blue (`#155994`, dark `#2563eb`) with pure white text (`#ffffff`); hover shifts to Medical Blue Deep (`#0f4473`, dark `#1d4ed8`).
-- **Secondary (default `button`):** Pure Card (`#ffffff`) fill, `1.5px` Border Slate (`#b3c6db`) perimeter, Slate Ink (`#132235`) text; hover shifts border to Medical Blue and fill to Ice-Blue Tint (`#ecf4fc`).
+- **Primary (`button.pri` & pressed toggles `button[aria-pressed=true]`):** Filled Medical Blue (`#0a6c8f`, dark `#2563eb`) with pure white text (`#ffffff`); hover shifts to Medical Blue Deep (`#08566f`, dark `#1d4ed8`).
+- **Secondary (default `button`):** Pure Card (`#ffffff`) fill, `1.5px` Border Slate (`#b4c8d3`) perimeter, Slate Ink (`#102a36`) text; hover shifts border to Medical Blue and fill to Ice-Blue Tint (`#e9f6fa`).
 - **Session Reset (`#reset` / `Ca mới`):** Compact (`36px` height, `5px 11px` padding, `13px`), white surface with Alert Red Border (`#f3b4b4`) and Alert Red Ink (`#991b1b`); hover tints to Alert Red Tint (`#fef2f2`) and solid Alert Red border.
 - **Inline Card Link Button (`.lk`):** Borderless monospace (`IBM Plex Mono`, 600, underlined) in Medical Blue; hover adds Ice-Blue Tint pill (`3px` radius).
 - **States:** Focus uses a `2.5px` Medical Blue outline (`2px` offset); disabled sets `opacity: 0.48` and `cursor: not-allowed` (except locked `.simopt:disabled` after answering, which holds `opacity: 1`).
 
 ### Inputs
 High-contrast form controls sized for clinical precision on touchscreens (`min-height: 42px`, `15px` body font, `9px 12px` padding, `6px` radius).
-- **Resting:** Pure Card fill (`#ffffff`), `1.5px solid` Border Slate (`#b3c6db`), Slate Ink text, Muted Slate (`0.85` opacity) placeholder, top `12.5px` 600 label (`4px` gap).
-- **Hover / Focus:** Hover shifts border to Medical Blue (`#155994`); `:focus-visible` shows the `2.5px` Medical Blue focus ring. Numeric inputs use `inputmode="decimal"`.
+- **Resting:** Pure Card fill (`#ffffff`), `1.5px solid` Border Slate (`#b4c8d3`), Slate Ink text, Muted Slate (`0.85` opacity) placeholder, top `12.5px` 600 label (`4px` gap).
+- **Hover / Focus:** Hover shifts border to Medical Blue (`#0a6c8f`); `:focus-visible` shows the `2.5px` Medical Blue focus ring. Numeric inputs use `inputmode="decimal"`.
 
 ### Navigation
 A two-tier header and sticky workspace navigation bar that separates global disease switching from within-disease modes and tabs.
-- **Medical Shell Header (`header.shell`):** Deep Clinic Shell (`#0f4c81`, dark `#0a243e`) with horizontally scrollable translucent pill links (`.benhbar a`, active pill turns crisp `#ffffff` with `#0f3e6b` bold text), `h1` title paired with `.unval-pill` safety badge, and compact `#theme` cycle button (`38px` height).
-- **Sticky Mode & Tab Bar (`.nav-shell`):** White surface with bottom hairline and `--shadow-sm`. Left side holds `.modebar` segmented control (`Học tập`, `Chẩn đoán`, `Điều trị`) on Cool Wash (`#eaf1f8`) with an elevated white active segment in Medical Blue; disabled modes render at `0.45` opacity. Right side holds scrollable `.tabs` (`7px 12px`, `6px` radius) whose active `aria-current="page"` link fills with Ice-Blue Tint (`#ecf4fc`) and bold Medical Blue text.
+- **Medical Shell Header (`header.shell`):** Deep Clinic Shell (`#0a6c8f`, dark `#13222c`) with horizontally scrollable translucent pill links (`.benhbar a`, active pill turns crisp `#ffffff` with `#0f3e6b` bold text), `h1` title paired with `.unval-pill` safety badge, and compact `#theme` cycle button (`38px` height).
+- **Sticky Mode & Tab Bar (`.nav-shell`):** White surface with bottom hairline and `--shadow-sm`. Left side holds `.modebar` segmented control (`Học tập`, `Chẩn đoán`, `Điều trị`) on Cool Wash (`#edf3f6`) with an elevated white active segment in Medical Blue; disabled modes render at `0.45` opacity. Right side holds scrollable `.tabs` (`7px 12px`, `6px` radius) whose active `aria-current="page"` link fills with Ice-Blue Tint (`#e9f6fa`) and bold Medical Blue text.
 
 ### Chips & Badges
 Compact pill indicators distinguishing audience filters, source page citations, and clinical safety status.
@@ -337,7 +337,7 @@ Compact pill indicators distinguishing audience filters, source page citations, 
 
 ### Cards & Callouts
 Scannable clinical rule containers and full-perimeter banners with zero nested card boxes.
-- **Clinical IF/THEN Rule Card (`.card`, Signature Component):** `14px` radius, `1px` hairline border, `--shadow-sm`, `overflow: hidden`. Anatomy from top to bottom: (1) `.top` header (`11px 15px 10px`) with monospace `.code`, optional `[Suy ra]` tag, audience `.tag`, and right-aligned `.page-chip`; (2) `.c-rule.c-if` white band (`grid-template-columns: 48px 1fr`) carrying uppercase `NẾU` label and condition prose; (3) `.c-rule.c-then` flush Ice-Blue Tint band (`1px` Ice-Blue top border) carrying blue `THÌ` label and action prose; (4) optional `.c-meta-pad` rows and `<details>` expanders; (5) `.src` footer on Clinic Paper (`#f4f7fb`) listing module, source document, page, and review status.
+- **Clinical IF/THEN Rule Card (`.card`, Signature Component):** `14px` radius, `1px` hairline border, `--shadow-sm`, `overflow: hidden`. Anatomy from top to bottom: (1) `.top` header (`11px 15px 10px`) with monospace `.code`, optional `[Suy ra]` tag, audience `.tag`, and right-aligned `.page-chip`; (2) `.c-rule.c-if` white band (`grid-template-columns: 48px 1fr`) carrying uppercase `NẾU` label and condition prose; (3) `.c-rule.c-then` flush Ice-Blue Tint band (`1px` Ice-Blue top border) carrying blue `THÌ` label and action prose; (4) optional `.c-meta-pad` rows and `<details>` expanders; (5) `.src` footer on Clinic Paper (`#f5f8fa`) listing module, source document, page, and review status.
 - **Inferred Card Variant (`.card.inf`):** Shifts perimeter and dividers to Caution Amber Border (`#f0cd83`), surface to Caution Amber Tint (`#fffbeb`), `THÌ` band to Caution Amber Band (`#fef3c7`), and card code/page chip to Caution Amber Ink (`#7c4302`).
 - **Jump Highlight State (`.card.hit`):** Alert Red border plus `0 0 0 3px var(--red-line), var(--shadow-md)` halo.
 - **Disease Pack Launcher Card (`.dcard`, Signature Component):** `14px` radius white tile with clickable `.dcard-main` (bold title, monospace `.dcard-cnt` card count pill, source line, amber unvalidated status) and tinted `.dcard-foot` bar of direct quick links (`Học thẻ`, `Máy tính liều`, `Khám theo ca` / `Đánh giá ca`, `Tổng quan`). Hover borders Medical Blue and lifts to `--shadow-md`.
@@ -351,7 +351,7 @@ A full-width Ice-Blue Tint strip (`.pt-ribbon`) directly below the shell header 
 ### Tri-State Clinical Sign Control (Signature Component)
 A 3-option segmented control (`.tri`) built for deterministic three-valued clinical rule evaluation (`true` / `false` / `undefined`).
 - **Anatomy:** `6px` rounded frame (`1px` Border Slate) on Clinic Paper containing three equal-height (`38px`) segments separated by `1px` hairlines (`Có`, `Không`, `Chưa khai thác`).
-- **Active States:** `Có` fills Alert Red (`#c81e1e`) with white bold text; `Không` fills Medical Blue (`#155994`) with white bold text; `Chưa khai thác` rests on Pure Card (`#ffffff`) with Slate Ink bold text.
+- **Active States:** `Có` fills Alert Red (`#c81e1e`) with white bold text; `Không` fills Medical Blue (`#0a6c8f`) with white bold text; `Chưa khai thác` rests on Pure Card (`#ffffff`) with Slate Ink bold text.
 
 ### Named Rules
 **The Explicit Tri-State Rule.** Clinical sign assessments never collapse "absent" and "not yet assessed" into a single unchecked checkbox: every sign uses a three-way segmented control (`Có` red filled, `Không` blue filled, `Chưa khai thác` neutral white) so missing clinical data remains explicitly visible to the rule engine and clinician.
@@ -359,9 +359,9 @@ A 3-option segmented control (`.tri`) built for deterministic three-valued clini
 ## Do's and Don'ts
 
 ### Do:
-- **Do** separate `NẾU` and `THÌ` inside clinical cards using flush full-width horizontal bands (`#ffffff` above `#ecf4fc`, or `#fffbeb` above `#fef3c7` for `[Suy ra]` cards) separated by a `1px` hairline border.
+- **Do** separate `NẾU` and `THÌ` inside clinical cards using flush full-width horizontal bands (`#ffffff` above `#e9f6fa`, or `#fffbeb` above `#fef3c7` for `[Suy ra]` cards) separated by a `1px` hairline border.
 - **Do** align source-page citations (`.page-chip`) flush right in every card header using `IBM Plex Mono` (`12px`, `tabular-nums`) and repeat full source metadata in `.src`.
-- **Do** keep all color tokens dual-themed via CSS `light-dark()` so light clinic paper (`#f4f7fb` / `#ffffff`) and night-shift dark mode (`#0d1520` / `#131e2e`) stay legible without manual class duplication.
+- **Do** keep all color tokens dual-themed via CSS `light-dark()` so light clinic paper (`#f5f8fa` / `#ffffff`) and night-shift dark mode (`#0e1a22` / `#13222c`) stay legible without manual class duplication.
 - **Do** preserve full-perimeter tinted safety banners (`.warn` with `1.5px` `#f3b4b4` border on `#fef2f2`) and visible amber `.unval-pill` / `[Suy ra]` badges wherever content is unvalidated or inferred.
 - **Do** use inline SVGs (`16px` stroke `2` or `2.2`) for directional arrows, status checks, chevrons, warnings, and theme icons so the single static HTML file renders identically offline.
 - **Do** keep patient context collapsed to the single-line `.pt-ribbon` by default on disease views so clinical rules or dosing calculators appear immediately in the first viewport.
@@ -373,3 +373,13 @@ A 3-option segmented control (`.tri`) built for deterministic three-valued clini
 - **Don't** use hard offset shadows, glassmorphism `backdrop-filter` chrome, or emoji/Unicode glyph icons in place of inline SVGs.
 - **Don't** rely on external icon kits, remote CSS frameworks, or un-fallbackable display fonts that break in weak-network or offline clinics.
 - **Don't** soften, hide, or shrink unvalidated disclaimers, `[Suy ra]` markings, or guideline divergence warnings to make layouts look cleaner.
+
+## Cập nhật 18/12/2026: làm lại giao diện theo skill UI/UX Pro Max
+
+Nguồn hướng dẫn: skill `ui-ux-pro-max` (github.com/nextlevelbuilder/ui-ux-pro-max-skill), nhóm sản phẩm "Medical Clinic / Healthcare App": phong cách Accessible & Ethical + Minimalism, màu xanh y tế + đỏ cảnh báo, font Be Vietnam Pro, vùng bấm tối thiểu 44px, tương phản đạt WCAG AA.
+
+- Màu chính chuyển từ xanh navy sang xanh ngọc y tế `#0a6c8f` (tương phản 5,9:1 trên nền trắng); đỏ, hổ phách, xanh lá giữ vai trò cũ.
+- Thanh đầu trang chuyển sang nền sáng, có dải màu 4px trên cùng và biểu tượng thẻ y tế.
+- Trang chủ: ô tra triệu chứng lớn (56px) có câu hỏi dẫn "Bệnh nhân có biểu hiện gì?", hai ô công cụ có biểu tượng, tổng số thẻ cạnh tiêu đề.
+- Thẻ bệnh: viền trên màu trạng thái, nút "Học thẻ" nổi bật, các nút xếp lưới 2 cột cao 40px.
+- Chữ thân 16px; ô nhập, nút, tab cao tối thiểu 44px; ô nhập có vòng sáng khi đang gõ.
