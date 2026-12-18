@@ -15,27 +15,27 @@
   --font-sans:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
   --font-mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
 
-  --bg:light-dark(#f4f7fb,#0d1520);
-  --surface:light-dark(#ffffff,#131e2e);
-  --soft:light-dark(#eaf1f8,#19283d);
-  --ink:light-dark(#132235,#eaf0f7);
-  --mut:light-dark(#4b607a,#9cb1ca);
-  --line:light-dark(#d5e0ec,#23354d);
-  --line-strong:light-dark(#b3c6db,#354e6e);
+  --bg:light-dark(#f5f8fa,#0e1a22);
+  --surface:light-dark(#ffffff,#13222c);
+  --soft:light-dark(#edf3f6,#1a2d39);
+  --ink:light-dark(#102a36,#e8f1f5);
+  --mut:light-dark(#4a6170,#9fb4c0);
+  --line:light-dark(#d7e3ea,#233846);
+  --line-strong:light-dark(#b4c8d3,#35505f);
 
-  --shell:light-dark(#0f4c81,#0a243e);
-  --shell-ink:#ffffff;
-  --shell-mut:#cfe3f7;
-  --shell-line:light-dark(rgba(255,255,255,.18),rgba(147,197,253,.18));
-  --shell-chip:light-dark(rgba(255,255,255,.12),rgba(255,255,255,.08));
-  --shell-chip-hover:light-dark(rgba(255,255,255,.22),rgba(255,255,255,.16));
+  --shell:var(--surface);
+  --shell-ink:var(--ink);
+  --shell-mut:var(--mut);
+  --shell-line:var(--line);
+  --shell-chip:var(--soft);
+  --shell-chip-hover:var(--blue-soft);
 
-  --blue:light-dark(#155994,#60a5fa);
-  --blue-hover:light-dark(#0f4473,#93c5fd);
-  --blue-btn:light-dark(#155994,#2563eb);
-  --blue-btn-hover:light-dark(#0f4473,#1d4ed8);
-  --blue-soft:light-dark(#ecf4fc,#152840);
-  --blue-line:light-dark(#bdd7ef,#28496e);
+  --blue:light-dark(#0a6c8f,#5cc4e6);
+  --blue-hover:light-dark(#08566f,#8fd8f0);
+  --blue-btn:light-dark(#0a6c8f,#0c7fa6);
+  --blue-btn-hover:light-dark(#08566f,#0a6c8f);
+  --blue-soft:light-dark(#e9f6fa,#123444);
+  --blue-line:light-dark(#b5dceb,#24566b);
 
   --red:light-dark(#c81e1e,#f87171);
   --red-btn:light-dark(#c81e1e,#dc2626);
@@ -54,11 +54,12 @@
   --ok-line:light-dark(#a4dec7,#1f5a46);
 
   --on:#ffffff;
-  --r-sm:6px;
-  --r-md:10px;
-  --r-lg:14px;
-  --shadow-sm:light-dark(0 1px 2px rgba(15,44,77,.05),0 1px 2px rgba(0,0,0,.35));
-  --shadow-md:light-dark(0 4px 12px rgba(15,44,77,.08),0 6px 18px rgba(0,0,0,.45));
+  --r-sm:8px;
+  --r-md:12px;
+  --r-lg:16px;
+  --shadow-sm:light-dark(0 1px 2px rgba(16,42,54,.06),0 1px 2px rgba(0,0,0,.35));
+  --shadow-md:light-dark(0 6px 20px rgba(16,42,54,.09),0 6px 18px rgba(0,0,0,.45));
+  --tap:44px;
   --ease:cubic-bezier(.22,1,.36,1);
 }
 :root[data-theme=light]{color-scheme:light}
@@ -70,7 +71,7 @@ body{
   margin:0;
   background:var(--bg);
   color:var(--ink);
-  font:400 15.5px/1.6 var(--font-sans);
+  font:400 16px/1.6 var(--font-sans);
   overflow-x:clip;
   overflow-wrap:break-word;
   -webkit-font-smoothing:antialiased;
@@ -99,12 +100,20 @@ header.shell{
   background:var(--shell);
   color:var(--shell-ink);
   padding-top:12px;
-  padding-bottom:14px;
+  padding-bottom:12px;
   border-bottom:1px solid var(--shell-line);
+  border-top:4px solid var(--blue);
 }
-header.shell a{color:var(--shell-ink)}
-header.shell a:hover{color:#ffffff}
-header.shell :focus-visible{outline-color:#93c5fd}
+header.shell a{color:var(--blue)}
+header.shell a:hover{color:var(--blue-hover)}
+.benhbar a:hover{color:var(--blue)}
+.brand{
+  flex:none;width:36px;height:36px;border-radius:10px;
+  display:inline-grid;place-items:center;
+  background:var(--blue);color:#fff;
+}
+.brand svg{width:22px;height:22px}
+header.shell .brand,header.shell .brand:hover{color:#fff}
 
 .benhbar{
   display:flex;
@@ -118,27 +127,27 @@ header.shell :focus-visible{outline-color:#93c5fd}
   flex:none;
   font-size:13px;
   font-weight:500;
-  padding:5px 11px;
+  padding:7px 13px;
   border-radius:99px;
   border:1px solid var(--shell-line);
   background:var(--shell-chip);
-  color:var(--shell-ink);
+  color:var(--ink);
   text-decoration:none;
   transition:background .15s var(--ease),color .15s var(--ease);
 }
 .benhbar a:hover{background:var(--shell-chip-hover)}
 .benhbar a[aria-current]{
-  background:#ffffff;
-  color:#0f3e6b;
-  border-color:#ffffff;
+  background:var(--blue-btn);
+  color:#ffffff;
+  border-color:var(--blue-btn);
   font-weight:700;
 }
 
 .hrow{
   display:flex;
   justify-content:space-between;
-  align-items:flex-start;
-  gap:10px;
+  align-items:center;
+  gap:12px;
   flex-wrap:nowrap;
 }
 .htitle-group{
@@ -165,15 +174,15 @@ h1{
   font-weight:700;
   padding:3px 10px;
   border-radius:99px;
-  background:#fef3c7;
-  color:#7c4302;
-  border:1px solid #f5d078;
+  background:var(--amber-soft);
+  color:var(--amber-ink);
+  border:1px solid var(--amber-line);
   white-space:nowrap;
 }
 .unval-pill.ok{
-  background:#d1fae5;
-  color:#065f46;
-  border-color:#6ee7b7;
+  background:var(--ok-soft);
+  color:var(--ok);
+  border-color:var(--ok-line);
 }
 .sub{
   color:var(--shell-mut);
@@ -181,22 +190,22 @@ h1{
   font-size:13.5px;
   line-height:1.45;
 }
-.sub strong{color:#ffffff;font-weight:600}
-.sub a{color:#ffffff;text-decoration:underline;text-underline-offset:3px}
+.sub strong{color:var(--ink);font-weight:600}
+.sub a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 
 #theme{
   flex:none;
-  min-height:38px;
-  padding:6px 12px;
-  font-size:13px;
+  min-height:var(--tap);
+  padding:6px 14px;
+  font-size:13.5px;
   font-weight:600;
   display:inline-flex;
   gap:6px;
   align-items:center;
-  border-radius:var(--r-sm);
-  border:1px solid var(--shell-line);
-  background:var(--shell-chip);
-  color:var(--shell-ink);
+  border-radius:99px;
+  border:1px solid var(--line);
+  background:var(--surface);
+  color:var(--ink);
   cursor:pointer;
 }
 #theme:hover{background:var(--shell-chip-hover)}
@@ -257,7 +266,7 @@ h1{
   flex:none;
 }
 #pt-toggle{
-  min-height:36px;
+  min-height:40px;
   padding:5px 11px;
   font-size:13px;
   font-weight:600;
@@ -274,7 +283,7 @@ h1{
 #pt-toggle[aria-expanded=true] .chev{transform:rotate(180deg)}
 
 #reset{
-  min-height:36px;
+  min-height:40px;
   padding:5px 11px;
   font-size:13px;
   font-weight:600;
@@ -305,7 +314,7 @@ input,select,textarea{
   font:inherit;
   font-size:15px;
   padding:9px 12px;
-  min-height:42px;
+  min-height:var(--tap);
   border:1.5px solid var(--line-strong);
   border-radius:var(--r-sm);
   background:var(--surface);
@@ -313,6 +322,7 @@ input,select,textarea{
   transition:border-color .15s var(--ease),box-shadow .15s var(--ease);
 }
 input:hover,select:hover,textarea:hover{border-color:var(--blue)}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 4px var(--blue-soft)}
 input::placeholder,textarea::placeholder{color:var(--mut);opacity:.85}
 select{height:auto;padding-block:9px}
 
@@ -320,8 +330,8 @@ button{
   font:inherit;
   font-weight:600;
   font-size:14px;
-  min-height:42px;
-  padding:8px 14px;
+  min-height:var(--tap);
+  padding:8px 16px;
   border:1.5px solid var(--line-strong);
   border-radius:var(--r-sm);
   background:var(--surface);
@@ -345,7 +355,7 @@ button:disabled{opacity:.48;cursor:not-allowed}
 }
 .chips>span:first-child{font-size:12.5px;color:var(--mut);font-weight:600;margin-right:2px}
 .chips button{
-  min-height:34px;
+  min-height:38px;
   padding:4px 11px;
   font-size:13px;
   font-weight:600;
@@ -384,9 +394,9 @@ nav.modes .modebar{
 }
 .modes span.l{display:none}
 .modes a,.modes span.off{
-  font-size:13px;
+  font-size:13.5px;
   font-weight:600;
-  padding:5px 12px;
+  padding:8px 14px;
   border-radius:7px;
   color:var(--mut);
   text-decoration:none;
@@ -405,7 +415,7 @@ nav.tabs{flex:1 1 auto;min-width:0;overflow:hidden}
 nav.tabs .tabbar{display:flex;gap:4px;overflow-x:auto;white-space:nowrap}
 nav.tabs a{
   flex:none;
-  padding:7px 12px;
+  padding:10px 13px;
   border-radius:var(--r-sm);
   font-size:14px;
   font-weight:600;
@@ -418,6 +428,7 @@ nav.tabs a[aria-current=page]{
   color:var(--blue);
   background:var(--blue-soft);
   font-weight:700;
+  box-shadow:inset 0 -2px 0 var(--blue);
 }
 
 /* Headings & prose */
@@ -680,40 +691,51 @@ summary{cursor:pointer;font-weight:600;padding:4px 0;color:var(--blue)}
 
 /* Home Launcher & Disease Cards */
 .home-quick{
-  background:var(--surface);
-  border:1px solid var(--line);
+  background:linear-gradient(180deg,var(--blue-soft),var(--surface) 70%);
+  border:1px solid var(--blue-line);
   border-radius:var(--r-lg);
-  padding:16px;
-  margin-top:6px;
-  box-shadow:var(--shadow-sm);
+  padding:24px;
+  margin-top:8px;
   display:grid;
-  grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);
-  gap:14px 18px;
-  align-items:end;
+  grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);
+  gap:18px 24px;
+  align-items:center;
 }
+.home-q-lbl{font-size:1.35rem;line-height:1.25;font-weight:700;color:var(--ink);letter-spacing:-.015em;margin-bottom:12px}
+.home-q-field{position:relative}
+.home-q-field .ic{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--blue);pointer-events:none}
+.home-q-field input{min-height:56px;padding-left:48px;font-size:16px;border-radius:var(--r-md);border-color:var(--blue-line);box-shadow:var(--shadow-sm)}
+.home-q-help{margin:8px 0 0;font-size:13px;color:var(--mut)}
 .home-quick-tools{
   display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:8px;
+  grid-template-columns:1fr;
+  gap:10px;
 }
 .tool-btn{
   display:flex;
   align-items:center;
-  justify-content:space-between;
-  gap:8px;
-  padding:10px 12px;
+  gap:12px;
+  padding:12px 14px;
   border-radius:var(--r-md);
-  border:1px solid var(--blue-line);
-  background:var(--blue-soft);
-  color:var(--blue);
+  border:1px solid var(--line);
+  background:var(--surface);
+  color:var(--ink);
   text-decoration:none;
   font-weight:700;
-  font-size:13.5px;
-  min-height:44px;
+  font-size:14.5px;
+  min-height:64px;
+  box-shadow:var(--shadow-sm);
   transition:background .15s var(--ease),border-color .15s var(--ease);
 }
-.tool-btn:hover{background:var(--blue-btn);color:#ffffff;border-color:var(--blue-btn)}
-.tool-btn small{display:block;font-weight:500;font-size:12px;opacity:.85}
+.tool-btn>span{flex:1}
+.tool-btn>i{flex:none;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:var(--blue-soft);color:var(--blue)}
+.tool-btn>i svg{width:20px;height:20px}
+.tool-btn>svg{color:var(--blue)}
+.tool-btn:hover{border-color:var(--blue);background:var(--blue-soft);color:var(--ink)}
+.tool-btn small{display:block;font-weight:500;font-size:12.5px;color:var(--mut)}
+.home-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:32px}
+.home-head h2{margin:0}
+.home-head+p{margin-top:4px}
 
 .mods{
   display:grid;
@@ -746,6 +768,7 @@ summary{cursor:pointer;font-weight:600;padding:4px 0;color:var(--blue)}
 .dcard{
   background:var(--surface);
   border:1px solid var(--line);
+  border-top:3px solid var(--amber-line);
   border-radius:var(--r-lg);
   display:flex;
   flex-direction:column;
@@ -764,7 +787,7 @@ summary{cursor:pointer;font-weight:600;padding:4px 0;color:var(--blue)}
   flex:1;
 }
 .dcard-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
-.dcard-top b{font-size:16px;font-weight:700;color:var(--ink);line-height:1.3}
+.dcard-top b{font-size:17px;font-weight:700;color:var(--ink);line-height:1.3}
 .dcard:hover .dcard-top b{color:var(--blue)}
 .dcard-cnt{
   flex:none;
@@ -778,20 +801,25 @@ summary{cursor:pointer;font-weight:600;padding:4px 0;color:var(--blue)}
   border:1px solid var(--blue-line);
 }
 .dcard-src{font-size:13px;color:var(--mut)}
-.dcard-st{font-size:12px;color:var(--amber-ink);font-weight:600}
+.dcard-st{font-size:12.5px;color:var(--amber-ink);font-weight:600;display:inline-flex;align-items:center;gap:6px;margin-top:auto}
+.dcard-st::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--amber)}
 .dcard-foot{
-  display:flex;
-  flex-wrap:wrap;
-  gap:5px;
-  padding:8px 12px;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:6px;
+  padding:10px 12px;
   border-top:1px solid var(--line);
   background:var(--bg);
 }
 .dcard-foot a{
-  font-size:12px;
+  font-size:13px;
   font-weight:600;
   text-decoration:none;
-  padding:4px 8px;
+  min-height:40px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:6px 10px;
   border-radius:var(--r-sm);
   background:var(--surface);
   border:1px solid var(--line);
@@ -799,7 +827,8 @@ summary{cursor:pointer;font-weight:600;padding:4px 0;color:var(--blue)}
   white-space:nowrap;
 }
 .dcard-foot a:hover{border-color:var(--blue);color:var(--blue);background:var(--blue-soft)}
-.dcard-foot a.pri-link{background:var(--blue-soft);border-color:var(--blue-line);color:var(--blue)}
+.dcard-foot a.pri-link{background:var(--blue-btn);border-color:var(--blue-btn);color:#fff}
+.dcard-foot a.pri-link:hover{background:var(--blue-btn-hover);color:#fff}
 
 /* Calculators, Tables, Rows */
 .grid2{
@@ -1029,7 +1058,7 @@ ul.kl .lk{text-align:left}
 
 /* Symptom chips */
 .tv{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0 4px}
-.tv button{min-height:36px;padding:5px 12px;font-size:13.5px;font-weight:600;border-radius:99px;border-width:1px}
+.tv button{min-height:40px;padding:5px 12px;font-size:13.5px;font-weight:600;border-radius:99px;border-width:1px}
 .toc{display:flex;flex-wrap:wrap;gap:6px 12px;margin:12px 0}
 .toc a{font-size:13.5px;font-weight:600}
 
@@ -1055,7 +1084,8 @@ footer{
   nav.modes{padding:0}
   nav.modes .modebar{width:100%;display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
   nav.tabs a{padding:6px 10px;font-size:13.5px}
-  .home-quick{grid-template-columns:1fr;padding:12px}
+  .home-quick{grid-template-columns:1fr;padding:16px}
+  .home-q-lbl{font-size:1.15rem}
   .kgrid{grid-template-columns:1fr;padding-bottom:84px}
   .kside{
     position:fixed;left:0;right:0;bottom:0;top:auto;z-index:30;
@@ -1083,7 +1113,10 @@ footer{
   .rail button span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 }
 @media(max-width:600px){
-  header.shell{padding-top:8px;padding-bottom:8px}
+  header.shell{padding-top:8px;padding-bottom:8px;border-top-width:3px}
+  .brand{width:32px;height:32px}
+  #theme span{display:none}
+  #theme{padding:6px 12px}
   .benhbar{margin-bottom:6px}
   h1{font-size:1.15rem}
   .sub{font-size:12.5px;margin-top:4px}
@@ -1091,19 +1124,21 @@ footer{
   .pt-bar{flex-wrap:nowrap;padding:5px 0;min-height:42px;gap:6px}
   .pt-sum{flex:1 1 auto;overflow-x:auto;flex-wrap:nowrap;white-space:nowrap}
   .pt-empty{display:none}
-  #pt-toggle,#reset{min-height:32px;padding:4px 9px;font-size:12.5px}
+  #pt-toggle,#reset{min-height:40px;padding:4px 11px;font-size:13px}
   #reset{margin-left:0}
   .nav-shell{padding-top:6px;padding-bottom:6px}
   .nav-inner{gap:5px}
   main{padding-top:10px}
   h2{font-size:1.12rem;margin:14px 0 8px}
   .find{margin-top:8px}
-  .find input{min-height:38px;padding:7px 11px;font-size:14px}
+  .find input{min-height:var(--tap);padding:8px 12px;font-size:16px}
   .pt{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
   .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
   .chips button,.chips>span{flex:none}
   .home-quick-tools{grid-template-columns:1fr 1fr}
-  .tool-btn{padding:8px 10px;font-size:13px}
+  .tool-btn{padding:10px;font-size:13.5px;gap:8px;min-height:56px}
+  .tool-btn>i{width:32px;height:32px}
+  .tool-btn>svg{display:none}
   .tool-btn small{display:none}
   .c-rule{grid-template-columns:1fr;gap:3px;padding:9px 13px}
   .card .top{padding:9px 13px}
@@ -1126,6 +1161,7 @@ footer{
 <header class="shell band"><div class="wrap">
   <nav class="benhbar sx" id="benhbar" aria-label="Chọn bệnh" hidden></nav>
   <div class="hrow">
+    <a class="brand" href="./" aria-label="Về trang chủ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M12 8v6M9 11h6"/><path d="M8 17.5h8"/></svg></a>
     <div class="htitle-group">
       <h1 id="h1">Thẻ lâm sàng theo bệnh</h1>
       <span class="unval-pill" id="unval-pill"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>Chưa thẩm định · Chỉ để học</span>
@@ -1775,17 +1811,18 @@ function renderChon(){
     $('#tvlist').addEventListener('click', e => { const b = e.target.closest('button[data-tv]'); if (!b) return; tv.ma = b.dataset.tv; tvList(); tvKq(); $('#tvkq').scrollIntoView?.({block: 'start'}); });
   }, 0);
   $('#v-chon').innerHTML = `<div class="home-quick">
-    <div>
-      <label for="tvq">Tra nhanh theo triệu chứng, dấu hiệu hoặc xét nghiệm</label>
-      <input id="tvq" type="search" placeholder="vd sốt, khó thở, SpO2, đau bụng..." autocomplete="off">
+    <div class="home-search">
+      <label for="tvq" class="home-q-lbl">Bệnh nhân có biểu hiện gì?</label>
+      <div class="home-q-field"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="tvq" type="search" placeholder="Gõ triệu chứng, dấu hiệu hoặc xét nghiệm: sốt, khó thở, SpO2..." autocomplete="off"></div>
+      <p class="home-q-help">Gõ không dấu cũng được. Kết quả chỉ ra thẻ liên quan ở mọi bệnh, kèm trang tài liệu nguồn.</p>
     </div>
     <div class="home-quick-tools">
-      <a class="tool-btn" href="?cong_cu=thuoc"><span>Tra theo thuốc<small>So liều giữa các bệnh</small></span>${SVG_ARR}</a>
-      <a class="tool-btn" href="?cong_cu=nguong"><span>Ngưỡng theo tuổi<small>HA, mạch, nhịp thở, sốt</small></span>${SVG_ARR}</a>
+      <a class="tool-btn" href="?cong_cu=thuoc"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg></i><span>Tra theo thuốc<small>So liều giữa các bệnh</small></span>${SVG_ARR}</a>
+      <a class="tool-btn" href="?cong_cu=nguong"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></i><span>Ngưỡng theo tuổi<small>HA, mạch, nhịp thở, sốt</small></span>${SVG_ARR}</a>
     </div>
   </div>
-  <h2>Chọn bệnh (${BENH_LIST.length} bộ thẻ)</h2>
-  <p class="mut">Mỗi bộ thẻ bám sát tài liệu nguồn ghi trên ô. Bấm vào bệnh để mở thẳng danh sách thẻ, hoặc chọn nhanh công cụ bên dưới.</p>
+  <div class="home-head"><h2>Chọn bệnh</h2><span class="mut">${BENH_LIST.length} bộ thẻ · ${BENH_LIST.reduce((a, b) => a + (+b.so || 0), 0)} thẻ</span></div>
+  <p class="mut">Mỗi bộ thẻ bám sát tài liệu nguồn ghi trên ô. Bấm tên bệnh để mở danh sách thẻ.</p>
   <div class="mods">${BENH_LIST.map(b => `<article class="dcard">
     <a class="dcard-main" href="?benh=${esc(b.ma)}#the">
       <div class="dcard-top"><b>${esc(b.ten)}</b><span class="dcard-cnt">${b.so} thẻ</span></div>
