@@ -471,7 +471,7 @@ p{margin:8px 0;max-width:74ch}
   display:flex;
   flex-direction:column;
   gap:3px;
-  min-height:84px;
+  min-height:72px;
   font-weight:600;
   font-size:13px;
   line-height:1.3;
@@ -485,6 +485,7 @@ p{margin:8px 0;max-width:74ch}
   color:var(--blue);
 }
 .rail small{font-size:12px;font-weight:500;color:var(--mut);margin-top:auto}
+.rail button span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .rail button[aria-pressed=true]{
   background:var(--blue-btn);
   border-color:var(--blue-btn);
@@ -561,7 +562,7 @@ p{margin:8px 0;max-width:74ch}
   flex-wrap:wrap;
   gap:6px 8px;
   align-items:center;
-  padding:11px 15px 10px;
+  padding:8px 14px;
   border-bottom:1px solid var(--line);
   background:var(--surface);
 }
@@ -610,12 +611,12 @@ p{margin:8px 0;max-width:74ch}
 /* Flush NẾU / THÌ bands inside .card (no nested boxes!) */
 .card p{margin:0;max-width:none}
 .c-rule{
-  padding:11px 15px;
+  padding:8px 14px;
   display:grid;
-  grid-template-columns:48px 1fr;
-  gap:4px 10px;
+  grid-template-columns:40px 1fr;
+  gap:2px 8px;
   align-items:baseline;
-  line-height:1.58;
+  line-height:1.5;
 }
 .c-if{background:var(--surface)}
 .card.inf .c-if{background:transparent}
@@ -650,7 +651,8 @@ p{margin:8px 0;max-width:74ch}
 
 .src{
   border-top:1px solid var(--line);
-  padding:9px 15px;
+  padding:6px 14px;
+  align-items:center;
   font-size:12.5px;
   color:var(--mut);
   display:flex;
@@ -661,6 +663,26 @@ p{margin:8px 0;max-width:74ch}
 }
 .card.inf .src{border-top-color:var(--amber-line)}
 .src strong{color:var(--ink);font-weight:600}
+.src .xemdu{margin-left:auto;min-height:32px;padding:2px 12px;font-size:12.5px;border-radius:99px;border-width:1px;color:var(--blue);border-color:var(--blue-line);background:var(--surface)}
+.card>details.more{padding:6px 14px;border-top:1px solid var(--line);font-size:13.5px}
+.card>details.more summary{font-size:13px;padding:2px 0}
+.card>details.more p{margin:4px 0;color:var(--mut)}
+.card>details.bd{padding:6px 14px;border-top:1px solid var(--line)}
+.card>details.bd summary{font-size:13px;padding:2px 0}
+/* Kiểu xem Gọn: cắt chữ, lưới dày hơn */
+.kieu{display:inline-flex;padding:3px;gap:3px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--soft);flex:none}
+.kieu button{min-height:38px;padding:4px 14px;border:0;border-radius:9px;background:transparent;color:var(--mut);font-size:13.5px}
+.kieu button[aria-pressed=true]{background:var(--surface);color:var(--blue);box-shadow:var(--shadow-sm)}
+.kieu button:hover:not(:disabled){background:var(--surface)}
+#stepbox .cards{align-items:start}
+#stepbox.gon .cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:10px}
+#stepbox.gon .card:not(.mo) .c-if>span:last-child{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+#stepbox.gon .card:not(.mo) .c-then>span:last-child{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+#stepbox.gon .card{font-size:15px}
+.stepnote{white-space:normal}
+.stepnote>summary{color:var(--blue);font-size:14px}
+.stepnote>div{white-space:pre-line;margin-top:6px}
+.stepnote:not([open]){padding-block:8px}
 .src .bad,.dv .bad{color:var(--red-ink);font-weight:700}
 
 .lk{
@@ -1140,8 +1162,15 @@ footer{
   .tool-btn>i{width:32px;height:32px}
   .tool-btn>svg{display:none}
   .tool-btn small{display:none}
-  .c-rule{grid-template-columns:1fr;gap:3px;padding:9px 13px}
-  .card .top{padding:9px 13px}
+  .c-rule{grid-template-columns:34px 1fr;gap:2px 6px;padding:7px 12px}
+  .c-rule .k{font-size:10.5px}
+  .card .top{padding:7px 12px}
+  .src{padding:5px 12px}
+  .sub{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden}
+  h1{font-size:1.05rem}
+  .find{flex-wrap:nowrap}
+  .find input{flex:1 1 auto}
+  .kieu button{padding:4px 10px;min-height:36px}
   .otst{grid-template-columns:repeat(2,minmax(0,1fr))}
   .otst div:nth-child(2){border-right:0}
   .otst div:nth-child(-n+2){border-bottom:1px solid var(--line)}
@@ -1213,7 +1242,7 @@ footer{
   <section id="v-tong" hidden></section>
   <section id="v-the">
     <div class="rail sx" id="rail"></div>
-    <div class="find"><input id="q" type="search" placeholder="Tìm mã thẻ, triệu chứng, xử trí (không dấu)..." aria-label="Tìm thẻ"><button id="clr" type="button" hidden>Xóa tìm</button></div>
+    <div class="find"><input id="q" type="search" placeholder="Tìm mã thẻ, triệu chứng, xử trí (không dấu)..." aria-label="Tìm thẻ"><button id="clr" type="button" hidden>Xóa tìm</button><div class="kieu" id="kieuxem" role="group" aria-label="Kiểu xem thẻ"><button type="button" data-k="gon">Gọn</button><button type="button" data-k="du">Đầy đủ</button></div></div>
     <div id="stepbox"></div>
   </section>
   <section id="v-danhgia" hidden></section>
@@ -1381,12 +1410,15 @@ function cardHTML(c, showStep){
       ${c.trang_byt ? `<span class="page-chip">${esc(CFG.nhan_trang)}: ${esc(c.trang_byt)}</span>` : ''}</div>
     <p class="c-rule c-if"><span class="k">NẾU</span><span>${linkCodes(c.neu)}</span></p>
     <p class="c-rule c-then"><span class="k t">THÌ</span><span>${linkCodes(c.thi)}</span></p>
-    ${rel.length ? `<p class="mut c-meta-pad">Thẻ liên quan: ${rel.map(r => byCode[r] ? `<button type="button" class="lk" data-go="${esc(r)}">${esc(r)}</button>` : esc(r)).join(' ')}</p>` : ''}
-    ${bietDuocHTML(c.ma_the)}
-    ${c.ghi_chu_duyet ? `<p class="mut c-meta-pad">Ghi chú duyệt: ${esc(c.ghi_chu_duyet)}</p>` : ''}
     ${inf ? `<p class="mut c-meta-pad">Nội dung do mình suy luận, không có trong hướng dẫn của BYT; BYT chỉ nêu tên bệnh cần phân biệt [BYT tr.14].</p>` : ''}
-    ${d.map(q => `<details><summary>Quyết định ${esc(q.ma)} (chốt ${esc(q.ngay_chot)})</summary>${esc(q.noi_dung)}</details>`).join('')}
-    <div class="src">${c.module && modTen[c.module] ? `<span>Module ${esc(c.module)} · ${esc(modTen[c.module])}</span>` : ''}<span>Nguồn: <strong>${esc(c.nguon)}</strong></span>${c.trang_byt ? `<span>${CFG.nhan_trang}: <strong>${esc(c.trang_byt)}</strong></span>` : ''}<span${c.trang_thai === 'Cần sửa' || c.trang_thai === 'Đề nghị bỏ' ? ' class="bad"' : ''}>${esc(c.trang_thai)}${c.tham_dinh_nguoi ? `${BID === 'dengue' ? ' · Đã thẩm định' : ''}: ${esc(c.tham_dinh_nguoi)}, ${esc(c.tham_dinh_ngay)}` : ''}${c.duyet_y_kien ? ` · Ý kiến bác sĩ: ${esc(c.duyet_y_kien)}` : ''}</span></div>
+    ${bietDuocHTML(c.ma_the)}
+    ${(() => { const x = [
+      rel.length ? `<p>Thẻ liên quan: ${rel.map(r => byCode[r] ? `<button type="button" class="lk" data-go="${esc(r)}">${esc(r)}</button>` : esc(r)).join(' ')}</p>` : '',
+      c.module && modTen[c.module] ? `<p>Module ${esc(c.module)}: ${esc(modTen[c.module])}</p>` : '',
+      c.ghi_chu_duyet ? `<p>Ghi chú duyệt: ${esc(c.ghi_chu_duyet)}</p>` : '',
+      ...d.map(q => `<p><strong>Quyết định ${esc(q.ma)}</strong> (chốt ${esc(q.ngay_chot)}): ${esc(q.noi_dung)}</p>`)].filter(Boolean);
+      return x.length ? `<details class="more"><summary>Chi tiết${d.length ? ` · ${d.length} quyết định` : ''}${rel.length ? ` · ${rel.length} thẻ liên quan` : ''}</summary>${x.join('')}</details>` : ''; })()}
+    <div class="src"><span>Nguồn: <strong>${esc(c.nguon)}</strong></span><span${c.trang_thai === 'Cần sửa' || c.trang_thai === 'Đề nghị bỏ' ? ' class="bad"' : ''}>${esc(c.trang_thai)}${c.tham_dinh_nguoi ? `${BID === 'dengue' ? ' · Đã thẩm định' : ''}: ${esc(c.tham_dinh_nguoi)}, ${esc(c.tham_dinh_ngay)}` : ''}${c.duyet_y_kien ? ` · Ý kiến bác sĩ: ${esc(c.duyet_y_kien)}` : ''}</span><button type="button" class="xemdu" aria-expanded="false" hidden>Xem đủ</button></div>
   </article>`;
 }
 const whoOf = c => String(c.doi_tuong || 'Tất cả').split(/;\s*/).map(x => x.trim()).filter(Boolean);
@@ -1415,7 +1447,7 @@ function renderCards(){
   } else {
     const s = steps.find(x => x.buoc == st.step);
     const list = cards.filter(c => c.buoc == st.step && fits(c));
-    html = `<h2>Bước ${esc(s.buoc)}. ${esc(s.ten_buoc)}</h2>` + (s.ghi_chu ? `<div class="note">${linkCodes(s.ghi_chu)}</div>` : '');
+    html = `<h2>Bước ${esc(s.buoc)}. ${esc(s.ten_buoc)}</h2>` + (s.ghi_chu ? `<details class="note stepnote"${KIEU === 'du' ? ' open' : ''}><summary>Ghi chú của bước</summary><div>${linkCodes(s.ghi_chu)}</div></details>` : '');
     if (list.some(c => c.muc_do)) {
       const groups = [...new Set(list.map(c => c.muc_do))];
       html += groups.map(g => `<h3>${esc(g)}</h3><div class="cards">${list.filter(c => c.muc_do === g).map(c => cardHTML(c)).join('')}</div>`).join('');
@@ -1427,8 +1459,23 @@ function renderCards(){
     if (hid > 0) html += `<p class="mut">Đang ẩn ${hid} thẻ của đối tượng khác.</p>`;
   }
   $('#stepbox').innerHTML = html;
+  kieuSync();
   learnRefresh();
 }
+// Kiểu xem thẻ: "gon" cắt chữ NẾU/THÌ còn vài dòng (bấm Xem đủ để mở), "du" hiện toàn văn
+let KIEU = (() => { try { return localStorage.getItem('the-kieu') === 'du' ? 'du' : 'gon'; } catch (e) { return 'gon'; } })();
+function kieuSync(){
+  const box = document.getElementById('stepbox');
+  box.classList.toggle('gon', KIEU === 'gon');
+  for (const b of document.querySelectorAll('#kieuxem button')) b.setAttribute('aria-pressed', String(b.dataset.k === KIEU));
+  const nut = () => { for (const c of box.querySelectorAll('.card')) { const x = c.querySelector('.xemdu'); if (!x) continue;
+    if (KIEU !== 'gon') { x.hidden = true; continue; }
+    const cut = [...c.querySelectorAll('.c-rule>span:last-child')].some(t => t.scrollHeight > t.clientHeight + 1);
+    x.hidden = !cut && !c.classList.contains('mo'); } };
+  nut(); requestAnimationFrame(nut);
+}
+document.getElementById('kieuxem').addEventListener('click', e => { const b = e.target.closest('button[data-k]'); if (!b) return; KIEU = b.dataset.k; try { localStorage.setItem('the-kieu', KIEU); } catch (er) {} renderCards(); });
+document.getElementById('stepbox').addEventListener('click', e => { const x = e.target.closest('.xemdu'); if (!x) return; const c = x.closest('.card'); const mo = c.classList.toggle('mo'); x.setAttribute('aria-expanded', String(mo)); x.textContent = mo ? 'Thu gọn' : 'Xem đủ'; });
 function go(code){
   const c = byCode[code]; if (!c) return;
   location.hash = 'the';
