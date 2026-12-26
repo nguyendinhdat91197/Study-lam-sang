@@ -21,6 +21,10 @@
     "S-SOT7",
     "thuoc:Paracetamol đơn chất"
    ],
+   "copd": [
+    "PB-01",
+    "CD-05"
+   ],
    "imci": [
     "QT-07",
     "SS-01",
@@ -463,6 +467,21 @@
   "ten": "Khó thở",
   "loai": "trieu_chung",
   "dung_trong": {
+   "copd": [
+    "ND-01",
+    "ND-02",
+    "ND-04",
+    "CC-01",
+    "BS-04",
+    "PB-03",
+    "PB-04",
+    "CD-04",
+    "PT-05",
+    "DT-02",
+    "TH-03",
+    "TD-03",
+    "KT-05"
+   ],
    "hen": [
     "CD-01",
     "CD-16",
@@ -518,6 +537,16 @@
   "dung_trong": {
    "dengue": [
     "PB-01"
+   ],
+   "copd": [
+    "ND-01",
+    "ND-02",
+    "ND-04",
+    "BS-02",
+    "BS-04",
+    "PB-01",
+    "PB-02",
+    "TD-03"
    ],
    "hen": [
     "CD-01",
@@ -732,6 +761,9 @@
     "NV-03",
     "S-TUOI60"
    ],
+   "copd": [
+    "CC-03"
+   ],
    "hen": [
     "CD-16",
     "DB-06"
@@ -754,6 +786,10 @@
     "S-BENHMAN",
     "S-BENHNEN",
     "thuoc:Aspirin, clopidogrel đang dùng vì bệnh nền"
+   ],
+   "copd": [
+    "CC-03",
+    "KT-03"
    ],
    "hen": [
     "CD-16",
@@ -924,6 +960,9 @@
   "dung_trong": {
    "dengue": [
     "E-GAN"
+   ],
+   "copd": [
+    "KH-03"
    ]
   }
  },
@@ -976,6 +1015,11 @@
     "PD-03",
     "E-SUYHH"
    ],
+   "copd": [
+    "CC-01",
+    "XN-02",
+    "DT-06"
+   ],
    "soi": [
     "CD-01",
     "DT-11",
@@ -998,6 +1042,9 @@
    "dengue": [
     "PD-03",
     "E-TRIGIAC"
+   ],
+   "copd": [
+    "CC-01"
    ],
    "soi": [
     "SL-04",
@@ -1025,6 +1072,12 @@
    "dengue": [
     "PD-03",
     "E-TIM"
+   ],
+   "copd": [
+    "CC-03",
+    "PB-03",
+    "XN-02",
+    "XN-04"
    ],
    "hen": [
     "CD-16",
@@ -1081,6 +1134,9 @@
   "dung_trong": {
    "dengue": [
     "CT-07"
+   ],
+   "copd": [
+    "KT-05"
    ],
    "hen": [
     "KP-06",
@@ -1196,6 +1252,10 @@
    "dengue": [
     "NV-10",
     "CT-07"
+   ],
+   "copd": [
+    "XN-02",
+    "DT-05"
    ],
    "hen": [
     "KP-06",
@@ -1435,6 +1495,14 @@
   "ten": "Hô hấp ký (FEV1, FVC)",
   "loai": "xet_nghiem",
   "dung_trong": {
+   "copd": [
+    "XN-01",
+    "CD-01",
+    "CD-02",
+    "CD-03",
+    "PT-01",
+    "PT-02"
+   ],
    "hen": [
     "CD-03",
     "CD-04",
@@ -1532,6 +1600,9 @@
     "CL-09",
     "CL-13",
     "I-TRANDICH"
+   ],
+   "copd": [
+    "PB-04"
    ],
    "hen": [
     "KP-10"
@@ -1723,6 +1794,14 @@
   "dung_trong": {
    "dengue": [
     "NV-10"
+   ],
+   "copd": [
+    "CC-01",
+    "XN-03",
+    "DT-05",
+    "TH-04",
+    "TD-04",
+    "KT-01"
    ],
    "hen": [
     "KP-06",
@@ -2421,6 +2500,9 @@
   "ten": "Corticosteroid dạng hít (ICS)",
   "loai": "nhom_thuoc",
   "dung_trong": {
+   "copd": [
+    "DT-04"
+   ],
    "hen": [
     "CD-01",
     "CD-06",
@@ -2526,6 +2608,10 @@
   "ten": "Thuốc giãn phế quản beta-2 tác dụng dài (LABA)",
   "loai": "nhom_thuoc",
   "dung_trong": {
+   "copd": [
+    "DT-03",
+    "DT-04"
+   ],
    "hen": [
     "CD-11",
     "DG-09",
@@ -2550,6 +2636,10 @@
   "ten": "Thuốc kháng muscarinic tác dụng dài (LAMA)",
   "loai": "nhom_thuoc",
   "dung_trong": {
+   "copd": [
+    "DT-03",
+    "DT-04"
+   ],
    "hen": [
     "CD-11",
     "NL-07",
