@@ -622,6 +622,9 @@
     "NV-02",
     "S-COTHAI"
    ],
+   "dtd2": [
+    "CD-04"
+   ],
    "hen": [
     "CD-07",
     "DG-04",
@@ -669,6 +672,9 @@
     "NV-12",
     "S-BEOPHI",
     "dich_truyen:4"
+   ],
+   "dtd2": [
+    "DT-04"
    ],
    "hen": [
     "DG-04",
@@ -1026,6 +1032,11 @@
     "PD-03",
     "E-TIM"
    ],
+   "dtd2": [
+    "DT-03",
+    "DT-04",
+    "DT-07"
+   ],
    "hen": [
     "CD-16",
     "KP-09"
@@ -1236,6 +1247,9 @@
    "dengue": [
     "CL-01"
    ],
+   "dtd2": [
+    "CC-07"
+   ],
    "soi": [
     "CD-01"
    ],
@@ -1332,6 +1346,9 @@
   "dung_trong": {
    "dengue": [
     "CL-01"
+   ],
+   "dtd2": [
+    "CC-07"
    ],
    "ish": [
     "DG-03",
@@ -1674,6 +1691,9 @@
    "dengue": [
     "CT-08",
     "thuoc:Metformin, ức chế SGLT2"
+   ],
+   "dtd2": [
+    "DT-08"
    ]
   }
  },
@@ -1684,6 +1704,14 @@
    "dengue": [
     "CT-08",
     "thuoc:Metformin, ức chế SGLT2"
+   ],
+   "dtd2": [
+    "ND-01",
+    "DT-02",
+    "DT-05",
+    "TD-03",
+    "TD-04",
+    "TK-03"
    ]
   }
  },
@@ -2414,6 +2442,11 @@
    "dengue": [
     "CT-08",
     "thuoc:Metformin, ức chế SGLT2"
+   ],
+   "dtd2": [
+    "DT-03",
+    "DT-07",
+    "DT-09"
    ]
   }
  },
