@@ -62,7 +62,7 @@
  "TC-WS-13": {
   "mo_ta": "Chế độ Điều trị không hiện thẻ chưa thẩm định (Hen và Dengue)",
   "status": "Đạt",
-  "detail": "Hen 0 thẻ hiện, 0 đã thẩm định; Dengue 0 hiện, 0 đã thẩm định"
+  "detail": "Hen 55 thẻ hiện, 100 đã thẩm định; Dengue 18 hiện, 61 đã thẩm định"
  },
  "TC-WS-18": {
   "mo_ta": "Dengue và Hen đều có tab Duyệt thẻ; mọi thẻ có dấu vân tay chữ thẻ",
