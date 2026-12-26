@@ -268,6 +268,10 @@
     "S-XHNANG",
     "thuoc:Aspirin, ibuprofen, diclofenac và NSAID khác"
    ],
+   "hbv": [
+    "KH-01",
+    "KH-03"
+   ],
    "hpl": [
     "CD-07",
     "H-ITP"
@@ -755,6 +759,9 @@
     "S-BENHNEN",
     "thuoc:Aspirin, clopidogrel đang dùng vì bệnh nền"
    ],
+   "hbv": [
+    "DT-02"
+   ],
    "hen": [
     "CD-16",
     "CD-18",
@@ -924,6 +931,9 @@
   "dung_trong": {
    "dengue": [
     "E-GAN"
+   ],
+   "hbv": [
+    "KH-02"
    ]
   }
  },
@@ -998,6 +1008,9 @@
    "dengue": [
     "PD-03",
     "E-TRIGIAC"
+   ],
+   "hbv": [
+    "KH-01"
    ],
    "soi": [
     "SL-04",
@@ -1126,6 +1139,10 @@
     "CT-09",
     "dich_truyen:2"
    ],
+   "hbv": [
+    "KH-02",
+    "KH-04"
+   ],
    "hen": [
     "KP-09"
    ],
@@ -1236,6 +1253,10 @@
    "dengue": [
     "CL-01"
    ],
+   "hbv": [
+    "XN-04",
+    "KT-04"
+   ],
    "soi": [
     "CD-01"
    ],
@@ -1281,6 +1302,9 @@
     "CL-11",
     "I-HCT"
    ],
+   "hbv": [
+    "XN-04"
+   ],
    "hpl": [
     "CD-07",
     "H-ITP"
@@ -1316,6 +1340,15 @@
     "CL-08",
     "PD-03",
     "I-AST"
+   ],
+   "hbv": [
+    "XN-02",
+    "DT-03",
+    "DT-04",
+    "DT-05",
+    "DT-06",
+    "DT-07",
+    "KT-04"
    ],
    "hp": [
     "DT-01",
@@ -1406,6 +1439,9 @@
    "dengue": [
     "CL-03",
     "CL-04"
+   ],
+   "hbv": [
+    "XN-01"
    ],
    "soi": [
     "CD-02",
@@ -1504,6 +1540,11 @@
     "CL-09",
     "CL-13",
     "I-TRANDICH"
+   ],
+   "hbv": [
+    "TD-02",
+    "TD-05",
+    "KT-04"
    ],
    "tcm": [
     "NB-12",

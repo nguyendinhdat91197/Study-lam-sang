@@ -1,6 +1,6 @@
 # Thẻ lâm sàng theo bệnh (Clinical Operating System)
 
-Công cụ học và tra cứu hướng dẫn chẩn đoán, điều trị theo từng bệnh, mỗi thẻ ghi rõ trang tài liệu nguồn. Hiện có: sốt xuất huyết Dengue (QĐ 3848/QĐ-BYT), hen phế quản (Sổ tay GINA 2025), IMCI, tay chân miệng (QĐ 292/QĐ-BYT) và tăng huyết áp (AHA/ACC 2025). Toàn bộ trang là một file HTML tĩnh đã gói sẵn dữ liệu, không cần máy chủ hay cơ sở dữ liệu. Mọi dữ liệu gốc nằm trong repo này.
+Công cụ học và tra cứu hướng dẫn chẩn đoán, điều trị theo từng bệnh, mỗi thẻ ghi rõ trang tài liệu nguồn. Hiện có: sốt xuất huyết Dengue (QĐ 3848/QĐ-BYT), hen phế quản (Sổ tay GINA 2025), IMCI, tay chân miệng (QĐ 292/QĐ-BYT), tăng huyết áp (AHA/ACC 2025) và [viêm gan vi rút B](benh/hbv-byt-2026/README.md) (QĐ 1740/QĐ-BYT). Toàn bộ trang là một file HTML tĩnh đã gói sẵn dữ liệu, không cần máy chủ hay cơ sở dữ liệu. Mọi dữ liệu gốc nằm trong repo này.
 
 Kiến trúc, mô hình dữ liệu và lộ trình: xem [`docs/KIEN-TRUC.md`](docs/KIEN-TRUC.md).
 
