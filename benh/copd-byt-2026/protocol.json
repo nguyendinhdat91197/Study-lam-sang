@@ -1,0 +1,199 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "Khó thở · Nhận diện nguy hiểm",
+      "the": [
+        "CC-01",
+        "CC-02",
+        "CC-03"
+      ],
+      "tiep": [
+        "cap",
+        "nghi"
+      ]
+    },
+    "cap": {
+      "ten": "Đợt cấp · Đánh giá tại bệnh viện",
+      "the": [
+        "ND-04",
+        "BS-04",
+        "PB-04",
+        "XN-03",
+        "CC-04"
+      ],
+      "tiep": [
+        "hotro",
+        "ravien"
+      ]
+    },
+    "hotro": {
+      "ten": "Hỗ trợ hô hấp và đánh giá lại",
+      "the": [
+        "DT-05",
+        "TD-04",
+        "DT-06",
+        "TD-05"
+      ],
+      "tiep": [
+        "ravien"
+      ]
+    },
+    "nghi": {
+      "ten": "Nghi COPD · Bệnh sử và phân biệt",
+      "the": [
+        "BS-01",
+        "BS-02",
+        "KH-01",
+        "PB-01",
+        "PB-02",
+        "PB-03"
+      ],
+      "tiep": [
+        "do"
+      ]
+    },
+    "do": {
+      "ten": "Xác nhận tắc nghẽn sau giãn phế quản",
+      "the": [
+        "XN-01",
+        "CD-01",
+        "CD-02",
+        "CD-03"
+      ],
+      "tiep": [
+        "nhom",
+        "nghi"
+      ]
+    },
+    "nhom": {
+      "ten": "Đã xác nhận COPD · Phân tầng GOLD và A/B/E",
+      "the": [
+        "PT-01",
+        "PT-02",
+        "BS-03",
+        "PT-03",
+        "PT-04",
+        "PT-05",
+        "PT-06"
+      ],
+      "tiep": [
+        "a",
+        "b",
+        "e",
+        "taikham"
+      ]
+    },
+    "a": {
+      "ten": "Nhóm A · Chưa dùng thuốc duy trì",
+      "the": [
+        "DT-02",
+        "TH-01",
+        "TH-02"
+      ],
+      "tiep": [
+        "taikham"
+      ]
+    },
+    "b": {
+      "ten": "Nhóm B · Chưa dùng thuốc duy trì",
+      "the": [
+        "DT-03",
+        "TH-01"
+      ],
+      "tiep": [
+        "taikham"
+      ]
+    },
+    "e": {
+      "ten": "Nhóm E · Chưa dùng thuốc duy trì",
+      "the": [
+        "DT-04",
+        "TH-01"
+      ],
+      "tiep": [
+        "taikham"
+      ]
+    },
+    "taikham": {
+      "ten": "Đang điều trị · Kiểm tra kỹ thuật hít và đáp ứng",
+      "the": [
+        "TD-01",
+        "TD-02",
+        "TD-03",
+        "DT-07"
+      ],
+      "tiep": [
+        "nhom"
+      ]
+    },
+    "ravien": {
+      "ten": "Chuẩn bị ra viện và theo dõi",
+      "the": [
+        "KT-01",
+        "KT-02",
+        "KT-03",
+        "KT-04"
+      ],
+      "tiep": [
+        "taikham"
+      ]
+    }
+  },
+  "ca": {
+    "de": "Ca giả định đã xác nhận COPD, ít khó thở và có một đợt cấp trung bình trong năm trước. Xếp nhóm nào?",
+    "chon": [
+      "Nhóm A",
+      "Nhóm B",
+      "Nhóm E",
+      "Chưa đủ dữ liệu"
+    ],
+    "dung": 2,
+    "the": "PT-05"
+  },
+  "ma_the_nguon": {
+    "BS-01": "ade59120eb",
+    "BS-02": "19302f243c",
+    "BS-03": "871a577028",
+    "BS-04": "2f321e0d97",
+    "CC-01": "227f5e7744",
+    "CC-02": "4e813f89f5",
+    "CC-03": "6e67267335",
+    "CC-04": "ec9d8936b5",
+    "CD-01": "4a4b6aa601",
+    "CD-02": "9b7a557130",
+    "CD-03": "481eacf238",
+    "DT-02": "2488f0a1d7",
+    "DT-03": "e6b5527c6f",
+    "DT-04": "55a9d0056c",
+    "DT-05": "392f794e41",
+    "DT-06": "8176d0affb",
+    "DT-07": "982f04b524",
+    "KH-01": "258ce6c3df",
+    "KT-01": "bb3b9cec29",
+    "KT-02": "d46f183aea",
+    "KT-03": "90613f5d2f",
+    "KT-04": "1d0a582e92",
+    "ND-04": "c2ad100b23",
+    "PB-01": "c3fed8dbd6",
+    "PB-02": "b146dd8e29",
+    "PB-03": "79a1aa90c4",
+    "PB-04": "69a85cdd61",
+    "PT-01": "5c03b5db2f",
+    "PT-02": "8acabe1a63",
+    "PT-03": "8fa09d0341",
+    "PT-04": "eca1917be4",
+    "PT-05": "0375c762b4",
+    "PT-06": "0fa2ce41c2",
+    "TD-01": "d5f04a55b3",
+    "TD-02": "f0e781f40c",
+    "TD-03": "a65305e197",
+    "TD-04": "5818cb7e2c",
+    "TD-05": "488a426e27",
+    "TH-01": "762ef3eba8",
+    "TH-02": "21f77d354f",
+    "XN-01": "53953f3e98",
+    "XN-03": "aa6cc5dbdb"
+  }
+}

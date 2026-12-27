@@ -1,0 +1,142 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "Viêm gan B · Nhận diện nguy hiểm",
+      "the": [
+        "CC-01",
+        "CC-02",
+        "CC-03",
+        "CC-04"
+      ],
+      "tiep": [
+        "loc",
+        "cap",
+        "man",
+        "me"
+      ]
+    },
+    "loc": {
+      "ten": "Sàng lọc và tư vấn",
+      "the": [
+        "ND-01",
+        "ND-02",
+        "ND-03",
+        "ND-04",
+        "ND-05"
+      ],
+      "tiep": [
+        "cap",
+        "man",
+        "me"
+      ]
+    },
+    "cap": {
+      "ten": "Nghi đợt cấp · Phân biệt và theo dõi",
+      "the": [
+        "BS-01",
+        "PB-01",
+        "PB-02",
+        "XN-01",
+        "TD-01",
+        "KT-01",
+        "CD-02"
+      ],
+      "tiep": [
+        "man"
+      ]
+    },
+    "man": {
+      "ten": "Nhiễm mạn · Đánh giá xơ hóa và tải lượng",
+      "the": [
+        "XN-02",
+        "XN-03",
+        "PT-01",
+        "PT-02"
+      ],
+      "tiep": [
+        "dt"
+      ]
+    },
+    "dt": {
+      "ten": "Từ 12 tuổi · Đối chiếu các nhánh chỉ định",
+      "the": [
+        "DT-03",
+        "DT-04",
+        "DT-05",
+        "DT-06",
+        "DT-07"
+      ],
+      "tiep": [
+        "td"
+      ]
+    },
+    "td": {
+      "ten": "Theo dõi và an toàn khi ngừng thuốc",
+      "the": [
+        "TD-02",
+        "TD-03",
+        "KT-03",
+        "KT-04"
+      ],
+      "tiep": []
+    },
+    "me": {
+      "ten": "Thai kỳ · Dự phòng cho mẹ và trẻ",
+      "the": [
+        "DT-08",
+        "DT-09",
+        "TH-03",
+        "DT-10"
+      ],
+      "tiep": [
+        "man"
+      ]
+    }
+  },
+  "ca": {
+    "de": "Ca giả định có HBsAg âm tính khi nghi viêm gan B cấp. Chỉ kết quả này có loại trừ bệnh không?",
+    "chon": [
+      "Có",
+      "Không, cần lưu ý giai đoạn cửa sổ"
+    ],
+    "dung": 1,
+    "the": "XN-01"
+  },
+  "ma_the_nguon": {
+    "BS-01": "c7896af3bc",
+    "CC-01": "cca31991e8",
+    "CC-02": "2be3ae7b52",
+    "CC-03": "5e237a5d10",
+    "CC-04": "4fa36e336c",
+    "CD-02": "5fb37cfc8e",
+    "DT-03": "85866d25e9",
+    "DT-04": "65cf7f6c2b",
+    "DT-05": "a39964547c",
+    "DT-06": "026f0f4fda",
+    "DT-07": "c674ae165d",
+    "DT-08": "899ccca6dc",
+    "DT-09": "4176eb27d7",
+    "DT-10": "160fcaa1d9",
+    "KT-01": "550afbd2a9",
+    "KT-03": "b2e0bb84f3",
+    "KT-04": "cbad8d2a75",
+    "ND-01": "fca4ea3f27",
+    "ND-02": "49fb9c5c2a",
+    "ND-03": "508bbec734",
+    "ND-04": "5f9f81ea4e",
+    "ND-05": "431b87dd6c",
+    "PB-01": "f2c0457ac6",
+    "PB-02": "ee023e93aa",
+    "PT-01": "9786ba80f5",
+    "PT-02": "0935fc0016",
+    "TD-01": "31a1d737ec",
+    "TD-02": "e10b360cd3",
+    "TD-03": "b4c39c7589",
+    "TH-03": "5427b9adcb",
+    "XN-01": "f04f311fe0",
+    "XN-02": "dda07affcf",
+    "XN-03": "07e94f50e7"
+  }
+}

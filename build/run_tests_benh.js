@@ -4,6 +4,9 @@ const {JSDOM} = require('jsdom'); const fs = require('fs');
 const [page, outf] = process.argv.slice(2);
 const html = fs.readFileSync(page, 'utf8');
 const w = new JSDOM(html, {runScripts: 'dangerously', url: 'https://x.test/', pretendToBeVisual: true}).window;
+require('./test_copd')(w.__BENH.copd);
+require('./test_hbv')(w.__BENH.hbv);
+require('./test_protocol')(w);
 const out = {}; let fail = 0;
 for (const [ma, P] of Object.entries(w.__BENH || {})) {
   if (!(P.ca_kiem_thu || []).length) continue;

@@ -150,12 +150,12 @@
   "detail": "{\"nhan\":{\"age\":\"2\"},\"nhom\":{\"imci\":[]},\"so\":{},\"v\":{\"imci\":{\"M-PHONG\":true}}}"
  },
  "TC-WS-14": {
-  "mo_ta": "Mọi kết quả của lối vào triệu chứng dẫn tới thẻ có thật",
+  "mo_ta": "Liên kết triệu chứng dẫn tới thẻ hoặc quy trình có thật",
   "status": "Đạt",
-  "detail": "48 mục, 1344 liên kết; sai: không"
+  "detail": "49 mục, 867 liên kết; sai: không"
  },
  "TC-WS-15": {
-  "mo_ta": "Kết quả không có phần trăm; có ghi rõ không phải chẩn đoán phân biệt",
+  "mo_ta": "Không gán phần trăm ngoài nội dung thẻ; có ghi rõ không phải chẩn đoán phân biệt",
   "status": "Đạt",
   "detail": ""
  },

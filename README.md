@@ -1,6 +1,22 @@
 # Thẻ lâm sàng theo bệnh (Clinical Operating System)
 
-Công cụ học và tra cứu hướng dẫn chẩn đoán, điều trị theo từng bệnh, mỗi thẻ ghi rõ trang tài liệu nguồn. Hiện có: sốt xuất huyết Dengue (QĐ 3848/QĐ-BYT), hen phế quản (Sổ tay GINA 2025), IMCI, tay chân miệng (QĐ 292/QĐ-BYT) và tăng huyết áp (AHA/ACC 2025). Toàn bộ trang là một file HTML tĩnh đã gói sẵn dữ liệu, không cần máy chủ hay cơ sở dữ liệu. Mọi dữ liệu gốc nằm trong repo này.
+Công cụ học và tra cứu hướng dẫn chẩn đoán, điều trị theo từng bệnh, mỗi thẻ ghi rõ trang tài liệu nguồn. Trang có 13 bộ thẻ, trong đó có ba quy trình học theo tình huống. Toàn bộ trang là một file HTML tĩnh đã gói sẵn dữ liệu, không cần máy chủ hay cơ sở dữ liệu. Mọi dữ liệu gốc nằm trong repo này.
+
+## Học theo quy trình
+
+Chọn một bệnh trên trang chủ hoặc thêm đường dẫn bên dưới sau `index.html`. Trên điện thoại, dùng thanh dưới để chuyển giữa thẻ, quy trình và ôn tập. Chọn tên bước để chuyển chủ đề hoặc chọn nhánh tiếp theo. Nút mở thẻ đưa tới nguyên văn và nguồn. Bấm “Quay lại bước đang học” để tiếp tục.
+
+| Bộ thẻ | Đường dẫn | Phạm vi |
+|---|---|---|
+| [COPD](benh/copd-byt-2026/README.md) | `?benh=copd#protocol` | Nhận diện nguy hiểm, hô hấp ký, GOLD và A/B/E, đợt cấp, tái khám |
+| [Viêm gan B](benh/hbv-byt-2026/README.md) | `?benh=hbv#protocol` | Sàng lọc, cấp và mạn, mẹ và con |
+| [Đái tháo đường típ 2](benh/dtd2-byt-2026/README.md) | `?benh=dtd2#protocol` | Hạ glucose, xác nhận chẩn đoán, điều trị, thai kỳ |
+
+Quy trình là các nhánh đọc do người soạn kết nối, chưa được thẩm định. Mỗi bệnh có một ca giả định tự kiểm tra. Hệ thống không suy luận từ hồ sơ người bệnh, phân loại tự động hay kê đơn trong chế độ này.
+
+### Bảo trì quy trình
+
+Mỗi `protocol.json` chứa các bước bắt đầu từ `start`, danh sách mã thẻ, các bước tiếp theo và câu hỏi luyện tập. Mốc phiên bản nội dung dùng cùng hàm với duyệt thẻ (đối tượng, câu hỏi và trả lời). Khi sửa thẻ, kiểm tra lại các nhánh, nguồn và đáp án có liên quan. Sau khi rà xong, chạy `python3 build/check_protocol.py --record copd` (thay mã bệnh tương ứng), rồi `npm run build`. Việc ghi mốc không thay đổi trạng thái duyệt. Bộ kiểm thử kiểm tra liên kết hỏng, bước không thể tới và phản hồi của ca giả định.
 
 Kiến trúc, mô hình dữ liệu và lộ trình: xem [`docs/KIEN-TRUC.md`](docs/KIEN-TRUC.md).
 

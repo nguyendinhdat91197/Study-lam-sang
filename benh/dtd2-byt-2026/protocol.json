@@ -1,0 +1,136 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "Rối loạn glucose · Nhận diện cấp cứu",
+      "the": [
+        "CC-01",
+        "CC-02",
+        "CC-03",
+        "CC-06",
+        "CC-07"
+      ],
+      "tiep": [
+        "ha",
+        "xn",
+        "thai"
+      ]
+    },
+    "ha": {
+      "ten": "Hạ glucose · Phân biệt theo tri giác",
+      "the": [
+        "CC-01",
+        "CC-04",
+        "CC-05"
+      ],
+      "tiep": [
+        "td"
+      ]
+    },
+    "xn": {
+      "ten": "Ngoài thai kỳ · Xét nghiệm và xác nhận",
+      "the": [
+        "CD-01",
+        "CD-02",
+        "CD-03",
+        "CD-04",
+        "CD-05",
+        "CD-06",
+        "CD-08"
+      ],
+      "tiep": [
+        "dg"
+      ]
+    },
+    "dg": {
+      "ten": "Đã xác định típ 2 · Đánh giá toàn diện",
+      "the": [
+        "DG-01",
+        "DG-02",
+        "DG-03",
+        "DG-04",
+        "DG-05"
+      ],
+      "tiep": [
+        "dt"
+      ]
+    },
+    "dt": {
+      "ten": "Lựa chọn điều trị theo bệnh đồng mắc",
+      "the": [
+        "DT-01",
+        "DT-02",
+        "DT-03",
+        "DT-04",
+        "DT-05"
+      ],
+      "tiep": [
+        "td"
+      ]
+    },
+    "td": {
+      "ten": "Theo dõi đáp ứng",
+      "the": [
+        "TD-01",
+        "TD-02",
+        "TD-03",
+        "TD-04"
+      ],
+      "tiep": []
+    },
+    "thai": {
+      "ten": "Thai kỳ và sau sinh",
+      "the": [
+        "TK-01",
+        "TK-02",
+        "TK-03",
+        "TK-04"
+      ],
+      "tiep": []
+    }
+  },
+  "ca": {
+    "de": "Ca giả định ngoài thai kỳ, chỉ một xét nghiệm bất thường và không tăng glucose rõ ràng. Đã đủ xác nhận chưa?",
+    "chon": [
+      "Đã đủ",
+      "Cần xác nhận thêm"
+    ],
+    "dung": 1,
+    "the": "CD-05"
+  },
+  "ma_the_nguon": {
+    "CC-01": "347155ab23",
+    "CC-02": "bc8f2cfcb0",
+    "CC-03": "0df90ec869",
+    "CC-04": "c0bd4b6481",
+    "CC-05": "8c138eb7aa",
+    "CC-06": "5b86459fab",
+    "CC-07": "a0f65a7172",
+    "CD-01": "73992e2b3f",
+    "CD-02": "bd8cd88bb4",
+    "CD-03": "3d88064b31",
+    "CD-04": "897167c5e9",
+    "CD-05": "e2fd7ed905",
+    "CD-06": "b5df0c5cc7",
+    "CD-08": "2045634b6e",
+    "DG-01": "e239e9a0c6",
+    "DG-02": "1d04b8e8f0",
+    "DG-03": "5c6281a847",
+    "DG-04": "f202abc613",
+    "DG-05": "904acff0c9",
+    "DT-01": "d135b6faef",
+    "DT-02": "b3faa4eeeb",
+    "DT-03": "48271b0ab3",
+    "DT-04": "40b934b36d",
+    "DT-05": "a6841bb32d",
+    "TD-01": "6aa7090c9c",
+    "TD-02": "f89a2ad64b",
+    "TD-03": "e88e0b4600",
+    "TD-04": "0cb8882b76",
+    "TK-01": "2c34e9ca91",
+    "TK-02": "93d28c58cd",
+    "TK-03": "656aadc08e",
+    "TK-04": "a935270ec0"
+  }
+}

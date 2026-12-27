@@ -116,10 +116,31 @@ const set = (id, mo_ta, ok, detail = '') => { R[id] = {mo_ta, status: ok ? 'Đ�
   const B = {dengue: w.__D.the, ...Object.fromEntries(Object.entries(w.__BENH).map(([k, p]) => [k, p.the]))};
   setTimeout(() => {
     const nut = [...h.d.querySelectorAll('#tvlist button[data-tv]')]; const sai = []; let pt = false, so = 0;
-    for (const n of nut) { n.click(); const kq = h.d.getElementById('tvkq'); if (/\d\s*%/.test(kq.textContent.replace(/Chỉ gồm.*?mắc\./, ''))) pt = true;
-      for (const a of kq.querySelectorAll('a[href]')) { so++; const u = new URLSearchParams(a.getAttribute('href').split('#')[0].slice(1)); if (!(B[u.get('benh')] || []).some(c => c.ma_the === u.get('the'))) sai.push(a.getAttribute('href')); } }
-    set('TC-WS-14', 'Mọi kết quả của lối vào triệu chứng dẫn tới thẻ có thật', nut.length > 0 && so > 0 && !sai.length, `${nut.length} mục, ${so} liên kết; sai: ${sai.join(',') || 'không'}`);
-    set('TC-WS-15', 'Kết quả không có phần trăm; có ghi rõ không phải chẩn đoán phân biệt', !pt && /không phải chẩn đoán phân biệt/.test(h.d.getElementById('tvkq').textContent));
+    // Danh sách nút được dựng lại sau mỗi lần chọn. Luôn bấm nút đang gắn trên trang.
+    for (const n of nut) {
+      const key = n.dataset.tv;
+      h.d.querySelector('#tvlist button[data-tv="' + key + '"]').click();
+      const kq = h.d.getElementById('tvkq');
+      const copy = kq.cloneNode(true);
+      const links = copy.querySelectorAll('a[href]');
+      if (!links.length) sai.push(key);
+      for (const a of links) {
+        so++;
+        const url = new URL(a.href), id = url.searchParams.get('benh');
+        if (url.hash === '#protocol') {
+          if (!w.__BENH[id]?.protocol) sai.push(a.href);
+          continue;
+        }
+        const c = (B[id] || []).find(c => c.ma_the === url.searchParams.get('the'));
+        if (!c) sai.push(a.href);
+        // Ngưỡng phần trăm trong nguyên văn thẻ không phải xác suất chẩn đoán.
+        const text = a.closest('.row')?.lastElementChild;
+        if (c && text?.textContent === c.neu) text.remove();
+      }
+      if (/\d\s*%/.test(copy.textContent)) pt = true;
+    }
+    set('TC-WS-14', 'Liên kết triệu chứng dẫn tới thẻ hoặc quy trình có thật', nut.length > 0 && so > 0 && !sai.length, `${nut.length} mục, ${so} liên kết; sai: ${sai.join(',') || 'không'}`);
+    set('TC-WS-15', 'Không gán phần trăm ngoài nội dung thẻ; có ghi rõ không phải chẩn đoán phân biệt', !pt && /không phải chẩn đoán phân biệt/.test(h.d.getElementById('tvkq').textContent));
     const g = mo('?benh=hen&the=KP-07#the');
     set('TC-WS-16', 'Liên kết từ lối vào mở đúng thẻ', !!g.d.querySelector('#c-KP-07.hit'));
     h.nhap('tvq', 'zzzz'); set('TC-WS-17', 'Tìm không thấy thì báo rõ, không gợi ý bừa', h.d.querySelectorAll('#tvlist button').length === 0 && /Không có mục nào khớp/.test(h.txt('#tvlist')));
