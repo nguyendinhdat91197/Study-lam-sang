@@ -5,10 +5,15 @@ from pathlib import Path
 from benh_chung import ma_noi_dung
 
 for path in Path(__file__).resolve().parents[1].glob('benh/*/protocol.json'):
-    pack = json.loads(path.with_name('the.json').read_text(encoding='utf-8'))
+    if path.parent.name == 'dengue':
+        pack = {'benh': {'ma': 'dengue'}, 'the': json.loads((path.parent / 'nguon/the.json').read_text(encoding='utf-8'))}
+    else:
+        pack = json.loads(path.with_name('the.json').read_text(encoding='utf-8'))
     protocol = json.loads(path.read_text(encoding='utf-8'))
     refs = {code for node in protocol['buoc'].values() for code in node['the']}
     refs.add(protocol['ca']['the'])
+    for question in protocol['hoi']:
+        refs.update({question['the'], question['co'], question['khong']} - {'+'})
     cards = {c['ma_the']: c for c in pack['the']}
     current = {k: ma_noi_dung(cards[k]) for k in sorted(refs)}
     if sys.argv[1:] == ['--record', pack['benh']['ma']]:

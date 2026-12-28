@@ -138,5 +138,25 @@
     "XN-01": "f04f311fe0",
     "XN-02": "dda07affcf",
     "XN-03": "07e94f50e7"
-  }
+  },
+  "hoi": [
+    {
+      "cau": "Có biểu hiện suy gan cấp, bệnh não gan hoặc rối loạn đông máu nghiêm trọng?",
+      "co": "CC-01",
+      "khong": "+",
+      "the": "CC-01"
+    },
+    {
+      "cau": "Đây là tình huống dự phòng mẹ con ở thai phụ HBsAg dương tính?",
+      "co": "DT-08",
+      "khong": "+",
+      "the": "DT-08"
+    },
+    {
+      "cau": "Cần đánh giá nhiễm HBV mạn ngoài tình huống dự phòng mẹ con?",
+      "co": "XN-03",
+      "khong": "ND-03",
+      "the": "XN-03"
+    }
+  ]
 }

@@ -1,0 +1,83 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "AHA/ACC · Cấp cứu tăng huyết áp",
+      "the": [
+        "CC-01",
+        "CC-02"
+      ],
+      "tiep": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "s1": {
+      "ten": "Phân loại huyết áp người lớn",
+      "the": [
+        "DO-01",
+        "DO-02"
+      ],
+      "tiep": [
+        "s2",
+        "start"
+      ]
+    },
+    "s2": {
+      "ten": "Can thiệp lối sống",
+      "the": [
+        "LS-01",
+        "LS-02"
+      ],
+      "tiep": [
+        "s3",
+        "start"
+      ]
+    },
+    "s3": {
+      "ten": "Đối chiếu chỉ định dùng thuốc",
+      "the": [
+        "DT-01",
+        "DT-02"
+      ],
+      "tiep": [
+        "start"
+      ]
+    }
+  },
+  "ca": {
+    "de": "Người lớn tăng huyết áp có thừa cân. Can thiệp lối sống nào cần xem xét?",
+    "chon": [
+      "Bỏ qua cân nặng",
+      "Giảm cân"
+    ],
+    "dung": 1,
+    "the": "LS-01"
+  },
+  "hoi": [
+    {
+      "cau": "Nghi cấp cứu tăng huyết áp kèm tổn thương cơ quan đích cấp?",
+      "co": "CC-01",
+      "khong": "+",
+      "the": "CC-01"
+    },
+    {
+      "cau": "Đã có kết quả đo huyết áp đúng quy cách ở người lớn?",
+      "co": "DO-02",
+      "khong": "DO-01",
+      "the": "DO-01"
+    }
+  ],
+  "ma_the_nguon": {
+    "CC-01": "84507c2899",
+    "CC-02": "bca1e57bc1",
+    "DO-01": "0bf93736e8",
+    "DO-02": "243129b889",
+    "DT-01": "7a8f7d739c",
+    "DT-02": "5c1a652c0b",
+    "LS-01": "9eb0dd1b1e",
+    "LS-02": "bc4dce780f"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "ISH · Phân biệt cấp cứu",
+      "the": [
+        "CC-01",
+        "CC-02"
+      ],
+      "tiep": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "s1": {
+      "ten": "Xác nhận và phân loại huyết áp",
+      "the": [
+        "DO-01",
+        "DO-02"
+      ],
+      "tiep": [
+        "s2",
+        "start"
+      ]
+    },
+    "s2": {
+      "ten": "Bệnh sử và thăm khám",
+      "the": [
+        "DG-01",
+        "DG-02"
+      ],
+      "tiep": [
+        "s3",
+        "start"
+      ]
+    },
+    "s3": {
+      "ten": "Lối sống",
+      "the": [
+        "DT-01",
+        "DT-02"
+      ],
+      "tiep": [
+        "start"
+      ]
+    }
+  },
+  "ca": {
+    "de": "Huyết áp rất cao kèm tổn thương cơ quan cấp. Cần xem nhánh nào?",
+    "chon": [
+      "Cấp cứu tăng huyết áp",
+      "Chỉ tư vấn lối sống"
+    ],
+    "dung": 0,
+    "the": "CC-01"
+  },
+  "hoi": [
+    {
+      "cau": "Huyết áp rất cao kèm tổn thương cơ quan cấp?",
+      "co": "CC-01",
+      "khong": "+",
+      "the": "CC-01"
+    },
+    {
+      "cau": "Huyết áp rất cao, không triệu chứng và đã loại trừ tổn thương cấp?",
+      "co": "CC-02",
+      "khong": "DO-01",
+      "the": "CC-02"
+    }
+  ],
+  "ma_the_nguon": {
+    "CC-01": "f30b06bc3c",
+    "CC-02": "994df9de95",
+    "DG-01": "d82378811b",
+    "DG-02": "2629108619",
+    "DO-01": "6912c25954",
+    "DO-02": "414a56aede",
+    "DT-01": "fc389702f6",
+    "DT-02": "c04c8452cb"
+  }
+}

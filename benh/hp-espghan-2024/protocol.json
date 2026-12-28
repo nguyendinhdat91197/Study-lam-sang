@@ -1,0 +1,69 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "H. pylori ở trẻ · Mục tiêu thăm khám",
+      "the": [
+        "CD-01",
+        "CD-02"
+      ],
+      "tiep": [
+        "s1",
+        "s2"
+      ]
+    },
+    "s1": {
+      "ten": "Nội soi và sinh thiết",
+      "the": [
+        "XN-01",
+        "XN-02"
+      ],
+      "tiep": [
+        "s2",
+        "start"
+      ]
+    },
+    "s2": {
+      "ten": "Kiểm tra sau điều trị",
+      "the": [
+        "TD-01",
+        "TD-02"
+      ],
+      "tiep": [
+        "start"
+      ]
+    }
+  },
+  "ca": {
+    "de": "Trẻ có triệu chứng tiêu hóa. Mục tiêu đầu tiên là gì?",
+    "chon": [
+      "Tìm nguyên nhân triệu chứng",
+      "Chỉ tìm H. pylori"
+    ],
+    "dung": 0,
+    "the": "CD-01"
+  },
+  "hoi": [
+    {
+      "cau": "Trẻ đã hoàn thành điều trị diệt H. pylori?",
+      "co": "TD-01",
+      "khong": "+",
+      "the": "TD-01"
+    },
+    {
+      "cau": "Đã phát hiện loét hoặc trợt dạ dày, tá tràng?",
+      "co": "CD-02",
+      "khong": "CD-01",
+      "the": "CD-02"
+    }
+  ],
+  "ma_the_nguon": {
+    "CD-01": "e0f7fc6609",
+    "CD-02": "cddbcb0e91",
+    "TD-01": "9aa32f611c",
+    "TD-02": "11670378ed",
+    "XN-01": "ab68be4e93",
+    "XN-02": "32d8346929"
+  }
+}

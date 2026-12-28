@@ -1,0 +1,83 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "H. pylori ở người lớn · Chỉ định xét nghiệm",
+      "the": [
+        "CD-01",
+        "CD-02"
+      ],
+      "tiep": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "s1": {
+      "ten": "Phương pháp và chuẩn bị",
+      "the": [
+        "XN-01",
+        "XN-02"
+      ],
+      "tiep": [
+        "s2",
+        "start"
+      ]
+    },
+    "s2": {
+      "ten": "Xác nhận diệt trừ",
+      "the": [
+        "TD-01",
+        "TD-02"
+      ],
+      "tiep": [
+        "s3",
+        "start"
+      ]
+    },
+    "s3": {
+      "ten": "Phân tích thất bại",
+      "the": [
+        "TB-01",
+        "TB-02"
+      ],
+      "tiep": [
+        "start"
+      ]
+    }
+  },
+  "ca": {
+    "de": "Sau điều trị, triệu chứng đã hết. Cần kiểm tra diệt trừ không?",
+    "chon": [
+      "Chỉ dựa vào triệu chứng",
+      "Cần xét nghiệm xác nhận"
+    ],
+    "dung": 1,
+    "the": "TD-01"
+  },
+  "hoi": [
+    {
+      "cau": "Đã hoàn thành điều trị diệt H. pylori?",
+      "co": "+",
+      "khong": "CD-01",
+      "the": "TD-01"
+    },
+    {
+      "cau": "Đã xác nhận thất bại diệt trừ?",
+      "co": "TB-01",
+      "khong": "TD-01",
+      "the": "TB-01"
+    }
+  ],
+  "ma_the_nguon": {
+    "CD-01": "0fcb01a7ff",
+    "CD-02": "337507f169",
+    "TB-01": "45bee06ef8",
+    "TB-02": "c8a6cd1a3c",
+    "TD-01": "c4193c01f2",
+    "TD-02": "fd2149f64e",
+    "XN-01": "b662024186",
+    "XN-02": "68425a378d"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "Tay chân miệng · Khám biến chứng",
+      "the": [
+        "PD-01",
+        "PD-02"
+      ],
+      "tiep": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "s1": {
+      "ten": "Nhận biết bệnh",
+      "the": [
+        "NB-01",
+        "NB-02"
+      ],
+      "tiep": [
+        "s2",
+        "start"
+      ]
+    },
+    "s2": {
+      "ten": "Ưu tiên xử trí và phân tuyến",
+      "the": [
+        "PT-01",
+        "PT-02"
+      ],
+      "tiep": [
+        "s3",
+        "start"
+      ]
+    },
+    "s3": {
+      "ten": "Chăm sóc và tiêu chí xuất viện ca nặng",
+      "the": [
+        "XV-01",
+        "XV-02"
+      ],
+      "tiep": [
+        "start"
+      ]
+    }
+  },
+  "ca": {
+    "de": "Giật mình chới với gợi ý cần khám nhóm biến chứng nào?",
+    "chon": [
+      "Chỉ tổn thương da",
+      "Thần kinh"
+    ],
+    "dung": 1,
+    "the": "PD-01"
+  },
+  "hoi": [
+    {
+      "cau": "Trẻ giật mình chới với hoặc có biểu hiện thần kinh?",
+      "co": "PD-01",
+      "khong": "+",
+      "the": "PD-01"
+    },
+    {
+      "cau": "Có dấu hiệu tim mạch hoặc hô hấp bất thường?",
+      "co": "PD-02",
+      "khong": "+",
+      "the": "PD-02"
+    },
+    {
+      "cau": "Đã xác nhận bệnh?",
+      "co": "PT-01",
+      "khong": "NB-01",
+      "the": "NB-01"
+    }
+  ],
+  "ma_the_nguon": {
+    "NB-01": "d1dc38d7b2",
+    "NB-02": "bcb87fdabf",
+    "PD-01": "48e10e95ae",
+    "PD-02": "8af6622adf",
+    "PT-01": "75cae73fdf",
+    "PT-02": "2ab35768db",
+    "XV-01": "293d7dc292",
+    "XV-02": "5866b76b68"
+  }
+}

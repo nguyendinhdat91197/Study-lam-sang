@@ -1,0 +1,103 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "Hen · Nhận diện cơn kịch phát",
+      "the": [
+        "KP-01",
+        "KP-07"
+      ],
+      "tiep": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "s1": {
+      "ten": "Triệu chứng và bằng chứng chẩn đoán",
+      "the": [
+        "CD-01",
+        "CD-02"
+      ],
+      "tiep": [
+        "s2",
+        "start"
+      ]
+    },
+    "s2": {
+      "ten": "Kiểm soát trong bốn tuần",
+      "the": [
+        "DG-01",
+        "DG-02",
+        "DG-03"
+      ],
+      "tiep": [
+        "s3",
+        "start"
+      ]
+    },
+    "s3": {
+      "ten": "Nguyên tắc điều trị",
+      "the": [
+        "NT-01",
+        "NT-02"
+      ],
+      "tiep": [
+        "start"
+      ]
+    }
+  },
+  "ca": {
+    "de": "Không có mục nào trong bốn mục kiểm soát triệu chứng trong bốn tuần qua. Nhận xét gì?",
+    "chon": [
+      "Kiểm soát tốt",
+      "Kiểm soát một phần"
+    ],
+    "dung": 0,
+    "the": "DG-01"
+  },
+  "hoi": [
+    {
+      "cau": "Có dấu hiệu kịch phát nặng theo KP-07?",
+      "co": "KP-07",
+      "khong": "+",
+      "the": "KP-07"
+    },
+    {
+      "cau": "Triệu chứng và chức năng phổi xấu đi cấp hoặc bán cấp?",
+      "co": "KP-01",
+      "khong": "+",
+      "the": "KP-01"
+    },
+    {
+      "cau": "Ca đã được xác nhận hen?",
+      "co": "+",
+      "khong": "CD-01",
+      "the": "CD-01"
+    },
+    {
+      "cau": "Trong 4 tuần qua có mục kiểm soát triệu chứng nào dương tính?",
+      "co": "+",
+      "khong": "DG-01",
+      "the": "DG-01"
+    },
+    {
+      "cau": "Có từ 3 mục dương tính trở lên?",
+      "co": "DG-03",
+      "khong": "DG-02",
+      "the": "DG-03"
+    }
+  ],
+  "ma_the_nguon": {
+    "CD-01": "e8d9d2b593",
+    "CD-02": "d9655b9bab",
+    "DG-01": "9bace93878",
+    "DG-02": "2c6f8b5053",
+    "DG-03": "e0b1332891",
+    "KP-01": "12ab1dfcc6",
+    "KP-07": "56604530c6",
+    "NT-01": "2a209c092c",
+    "NT-02": "abf2238d7b"
+  }
+}

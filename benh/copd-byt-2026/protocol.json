@@ -195,5 +195,37 @@
     "TH-02": "21f77d354f",
     "XN-01": "53953f3e98",
     "XN-03": "aa6cc5dbdb"
-  }
+  },
+  "hoi": [
+    {
+      "cau": "Có dấu hiệu cần nhập viện như khó thở nặng đột ngột hoặc ngủ gà?",
+      "co": "CC-01",
+      "khong": "+",
+      "the": "CC-01"
+    },
+    {
+      "cau": "Có đợt nặng lên mới trong vòng 14 ngày?",
+      "co": "ND-04",
+      "khong": "+",
+      "the": "ND-04"
+    },
+    {
+      "cau": "Đã xác nhận COPD và hiện ổn định?",
+      "co": "+",
+      "khong": "CD-01",
+      "the": "CD-01"
+    },
+    {
+      "cau": "Năm trước có ít nhất một đợt cấp trung bình hoặc nặng?",
+      "co": "PT-05",
+      "khong": "+",
+      "the": "PT-05"
+    },
+    {
+      "cau": "Theo thang đang dùng, mMRC ≥ 2 hoặc CAT ≥ 10?",
+      "co": "PT-04",
+      "khong": "PT-03",
+      "the": "PT-04"
+    }
+  ]
 }

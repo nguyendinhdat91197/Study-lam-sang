@@ -1,0 +1,97 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "Dengue · Dấu hiệu nặng và cảnh báo",
+      "the": [
+        "PD-03",
+        "PD-02",
+        "PD-04"
+      ],
+      "tiep": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "s1": {
+      "ten": "Nhận diện và hỏi bệnh",
+      "the": [
+        "NG-01",
+        "NG-02"
+      ],
+      "tiep": [
+        "s2",
+        "start"
+      ]
+    },
+    "s2": {
+      "ten": "Khám và xét nghiệm",
+      "the": [
+        "KH-02",
+        "CL-01",
+        "CL-02"
+      ],
+      "tiep": [
+        "s3",
+        "start"
+      ]
+    },
+    "s3": {
+      "ten": "Phân độ và hoàn cảnh nhập viện",
+      "the": [
+        "PD-03",
+        "PD-02",
+        "PD-01",
+        "NV-01",
+        "NV-02"
+      ],
+      "tiep": [
+        "start"
+      ]
+    }
+  },
+  "ca": {
+    "de": "Ca nghi sốt xuất huyết có sốc. Cần đối chiếu nhóm nào trước?",
+    "chon": [
+      "Chưa có dấu hiệu cảnh báo",
+      "Sốt xuất huyết nặng"
+    ],
+    "dung": 1,
+    "the": "PD-03"
+  },
+  "hoi": [
+    {
+      "cau": "Có sốc, xuất huyết nặng hoặc dấu hiệu nặng theo PD-03?",
+      "co": "PD-03",
+      "khong": "+",
+      "the": "PD-03"
+    },
+    {
+      "cau": "Có dấu hiệu cảnh báo theo PD-02?",
+      "co": "PD-02",
+      "khong": "+",
+      "the": "PD-02"
+    },
+    {
+      "cau": "Đang trong ngày bệnh 1–7?",
+      "co": "CL-02",
+      "khong": "CL-01",
+      "the": "CL-02"
+    }
+  ],
+  "ma_the_nguon": {
+    "CL-01": "bbf86cb1a9",
+    "CL-02": "fda81d8fec",
+    "KH-02": "769a3400cc",
+    "NG-01": "037e349edc",
+    "NG-02": "5166d4a0e3",
+    "NV-01": "5c37faad3c",
+    "NV-02": "3c0ac1d8c7",
+    "PD-01": "9dea5e4337",
+    "PD-02": "b10b289955",
+    "PD-03": "c68d49e406",
+    "PD-04": "81d66764ef"
+  }
+}

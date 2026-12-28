@@ -1,0 +1,88 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "Viêm da cơ địa · Mức độ và nhập viện",
+      "the": [
+        "PD-02",
+        "NV-01"
+      ],
+      "tiep": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "s1": {
+      "ten": "Nhận diện và tiêu chuẩn chẩn đoán",
+      "the": [
+        "NB-01",
+        "NB-03",
+        "CD-02",
+        "CD-03"
+      ],
+      "tiep": [
+        "s2",
+        "start"
+      ]
+    },
+    "s2": {
+      "ten": "Giai đoạn và mức độ",
+      "the": [
+        "PD-01",
+        "PD-02"
+      ],
+      "tiep": [
+        "s3",
+        "start"
+      ]
+    },
+    "s3": {
+      "ten": "Điều trị nền và phòng bệnh",
+      "the": [
+        "DN-01",
+        "DN-02",
+        "NV-02"
+      ],
+      "tiep": [
+        "start"
+      ]
+    }
+  },
+  "ca": {
+    "de": "Chăm sóc nền cho viêm da cơ địa có bao gồm dưỡng ẩm không?",
+    "chon": [
+      "Không",
+      "Có"
+    ],
+    "dung": 1,
+    "the": "DN-02"
+  },
+  "hoi": [
+    {
+      "cau": "Có tiêu chí nhập viện theo NV-01?",
+      "co": "NV-01",
+      "khong": "+",
+      "the": "NV-01"
+    },
+    {
+      "cau": "Đã xác định viêm da cơ địa?",
+      "co": "DN-02",
+      "khong": "NB-03",
+      "the": "NB-03"
+    }
+  ],
+  "ma_the_nguon": {
+    "CD-02": "74705898e8",
+    "CD-03": "0b812c8188",
+    "DN-01": "9c9799ea1d",
+    "DN-02": "1e731ecf05",
+    "NB-01": "125da291fb",
+    "NB-03": "518d21ac8b",
+    "NV-01": "e3481b5305",
+    "NV-02": "c0b5eefd11",
+    "PD-01": "5072fca817",
+    "PD-02": "f02567c0f8"
+  }
+}

@@ -132,5 +132,31 @@
     "TK-02": "93d28c58cd",
     "TK-03": "656aadc08e",
     "TK-04": "a935270ec0"
-  }
+  },
+  "hoi": [
+    {
+      "cau": "Nghi hạ glucose kèm rối loạn ý thức?",
+      "co": "CC-01",
+      "khong": "+",
+      "the": "CC-01"
+    },
+    {
+      "cau": "Nghi nhiễm toan ketone hoặc tăng áp lực thẩm thấu?",
+      "co": "CC-07",
+      "khong": "+",
+      "the": "CC-07"
+    },
+    {
+      "cau": "Đang đánh giá đái tháo đường thai kỳ?",
+      "co": "TK-01",
+      "khong": "+",
+      "the": "TK-01"
+    },
+    {
+      "cau": "Có triệu chứng tăng glucose điển hình?",
+      "co": "CD-01",
+      "khong": "CD-05",
+      "the": "CD-01"
+    }
+  ]
 }

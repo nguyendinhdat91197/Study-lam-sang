@@ -1193,6 +1193,18 @@ footer{
   #v-the .find{margin:8px 0}
   #v-the .card{scroll-margin-top:146px}
 }
+#path-filter{display:block;width:100%;margin:6px 0 14px;font-size:16px}
+.path-home a[hidden]{display:none}
+.guide{background:var(--soft);border-radius:14px;padding:12px 16px;margin-bottom:16px}
+.guide>summary{cursor:pointer;color:var(--blue);font-weight:650}
+.guide-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.guide-actions button{white-space:normal;min-height:44px;padding:8px 14px;background:var(--surface);border:1px solid var(--line-strong);color:var(--ink);border-radius:9px}
+.guide-actions button:hover,.guide-actions [aria-pressed=true]{border-color:var(--blue);color:var(--blue)}
+.guide-log{padding-left:20px}
+.guide-log li{margin-bottom:6px}
+.guide-result{border-left:4px solid var(--blue);padding:12px;background:var(--surface);border-radius:5px}
+.guide h3{margin:10px 0}
+@media(max-width:760px){.guide-actions{display:grid;grid-template-columns:1fr 1fr}.guide-actions button{padding:6px}.path-home{max-height:310px;overflow:auto}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1276,6 +1288,8 @@ footer{
 <script>
 {
 const DENGUE = /*__DATA__*/null;
+DENGUE.protocol = /*__DENGUE_PROTOCOL__*/null;
+const protocolOf = id => (id === 'dengue' ? DENGUE : BENH[id])?.protocol;
 // Các bệnh khác: benh/<thư mục>/the.json, nhúng lúc dựng trang (build/nhung_benh.py). Chọn bằng ?benh=<mã>.
 const BENH = /*__BENH__*/{};
 // 12 module lâm sàng (schema/module.json), nhúng lúc dựng trang
@@ -1296,7 +1310,7 @@ const D = BID === 'dengue' ? DENGUE : adapt(BENH[BID]);
 // Cấu hình từng bệnh: tab hiện, ô nhập, nhóm đối tượng, nhóm tự chọn theo tuổi (chỉ dùng mốc tuổi có trong nguồn)
 const CFG = BID === 'dengue' ? {
   ten: 'Sốt xuất huyết Dengue', tieu_de: 'Thẻ Dengue tuyến cơ sở', nhan_trang: 'Trang BYT', ot_key: 'dengue-ontap-v1',
-  views: ['tong','the','kham','dieutri','lieu','mophong','kiemtra','ontap','duyet','bang'], inputs: ['age','wt','ht','sex'],
+  views: ['tong','the','protocol','kham','dieutri','lieu','mophong','kiemtra','ontap','duyet','bang'], inputs: ['age','wt','ht','sex'],
   groups: ['Người lớn','Trẻ em','Nhũ nhi','Người cao tuổi','Có bệnh nền','Có thai','Đái tháo đường'],
   auto: ['Người lớn','Trẻ em','Nhũ nhi','Người cao tuổi'],
   who: A => [A < 16 ? 'Trẻ em' : 'Người lớn', ...(A <= 1 ? ['Nhũ nhi'] : []), ...(A >= 60 ? ['Người cao tuổi'] : [])], // trẻ em < 16 tuổi [BYT tr.41]; nhũ nhi ≤ 12 tháng (NG-04); tuổi cao ≥ 60 (gioi_thieu)
@@ -1757,7 +1771,7 @@ function tvKq(){
   const R = window.ClinicalEntry.tra(THUVIEN, tv.ma, TV_BENH);
   el.innerHTML = `<h3>${esc(e.ten)}: thẻ có nhắc tới</h3>
   <div class="note" style="white-space:normal"><strong>Đây là danh sách tra cứu, không phải chẩn đoán phân biệt.</strong> Chỉ gồm ${BENH_LIST.length} bệnh đã có trong hệ thống; nhiều bệnh khác cũng gây triệu chứng này. Thứ tự theo tên bệnh, không theo khả năng mắc.</div>
-  ${R.map(r => `<h4>${esc(r.ten)} (${r.the.length} thẻ)</h4>${BENH[r.benh]?.protocol ? `<a href="?benh=${esc(r.benh)}#protocol">Mở quy trình học →</a>` : ''}${r.the.map(c => `<div class="row"><span><a href="?benh=${esc(r.benh)}&amp;the=${esc(c.ma_the)}#the"><strong>${esc(c.ma_the)}</strong></a>${c.module && modTen[c.module] ? `<br><span class="mut">${esc(modTen[c.module])}</span>` : ''}</span><span>${esc(c.neu)}</span></div>`).join('')}`).join('')}`;
+  ${R.map(r => `<h4>${esc(r.ten)} (${r.the.length} thẻ)</h4>${protocolOf(r.benh) ? `<a href="?benh=${esc(r.benh)}#protocol">Mở quy trình học →</a>` : ''}${r.the.map(c => `<div class="row"><span><a href="?benh=${esc(r.benh)}&amp;the=${esc(c.ma_the)}#the"><strong>${esc(c.ma_the)}</strong></a>${c.module && modTen[c.module] ? `<br><span class="mut">${esc(modTen[c.module])}</span>` : ''}</span><span>${esc(c.neu)}</span></div>`).join('')}`).join('')}`;
 }
 // --- Công cụ dùng chung giữa các bệnh (?cong_cu=thuoc | nguong): gộp chỗ tra cứu, không gộp nội dung. Phép so sánh ở engine/so_sanh.js
 const CCV = { ma: null };
@@ -1861,6 +1875,12 @@ function renderCongCu(){
 }
 function renderChon(){
   setTimeout(() => {
+    $('#path-filter').addEventListener('input', e => {
+      const query = norm(e.target.value.trim());
+      const items = [...document.querySelectorAll('.path-home a')];
+      items.forEach(a => { a.hidden = !norm(a.textContent + ' ' + a.search).includes(query); });
+      $('#path-empty').hidden = items.some(a => !a.hidden);
+    });
     tvList();
     $('#tvq').addEventListener('input', e => { tv.q = e.target.value; tv.ma = null; tvKq(); tvList(); $('#tvpanel').open = !!tv.q.trim(); });
     $('#tvlist').addEventListener('click', e => { const b = e.target.closest('button[data-tv]'); if (!b) return; tv.ma = b.dataset.tv; $('#tvpanel').open = false; tvList(); tvKq(); $('#tvkq').scrollIntoView?.({block: 'start'}); });
@@ -1882,8 +1902,11 @@ function renderChon(){
   </details>
   <div id="tvkq" aria-live="polite"></div>
   <h2>Học theo quy trình</h2>
-  <div class="path-links path-home">${BENH_LIST.filter(b => BENH[b.ma]?.protocol).map(b =>
-    `<a href="?benh=${esc(b.ma)}#protocol">${esc(b.ten)} →<small>${Object.keys(BENH[b.ma].protocol.buoc).length} bước · Ca giả định</small></a>`).join('')}</div>
+  <label class="mut" for="path-filter">Tìm bộ hướng dẫn theo tên hoặc mã bệnh</label>
+  <input id="path-filter" type="search" placeholder="Ví dụ: hen, COPD, tăng huyết áp">
+  <p id="path-empty" hidden>Không tìm thấy bộ hướng dẫn phù hợp.</p>
+  <div class="path-links path-home">${BENH_LIST.filter(b => protocolOf(b.ma)).map(b =>
+    `<a href="?benh=${esc(b.ma)}#protocol">${esc(b.ten)} →<small>${Object.keys(protocolOf(b.ma).buoc).length} bước · Ca giả định</small></a>`).join('')}</div>
   <div class="home-head"><h2>Chọn bệnh</h2><span class="mut">${BENH_LIST.length} bộ thẻ · ${BENH_LIST.reduce((a, b) => a + (+b.so || 0), 0)} thẻ</span></div>
   <p class="mut">Mỗi bộ thẻ bám sát tài liệu nguồn ghi trên ô. Bấm tên bệnh để mở danh sách thẻ.</p>
   <div class="mods">${BENH_LIST.map(b => `<article class="dcard">
@@ -2479,14 +2502,14 @@ if (HOME) { // Trang chủ: chỉ hiện ô chọn bệnh và công cụ tra c�
 } else {
   const tdAll = cards.length > 0 && cards.every(daThamDinh);
   const pill = $('#unval-pill');
-  if (pill && tdAll) { pill.classList.add('ok'); pill.textContent = 'Đã thẩm định'; }
+  if (pill && tdAll) { pill.classList.add('ok'); pill.textContent = 'Thẻ đã thẩm định'; }
   $('#pt-toggle')?.addEventListener('click', () => ptDrawerSet($('#ptdrawer').classList.contains('collapsed')));
   ptDrawerSet(false);
 }
 window.addEventListener('hashchange', () => { if (HOME) location.reload(); else route(); });
 
 ['age','wt','ht','sex'].forEach(id => $('#' + id).addEventListener('input', () => { CA.datNhan(ca, id, id === 'age' && TUOI_THANG && $('#age').value !== '' ? String(num($('#age').value) / 12) : $('#' + id).value); if (id === 'age') { autoWho(); renderCards(); } ca.nhom[BID] = [...st.who]; CA.ghi(ca); ptSync(); if (!$('#v-dieutri').hidden) renderDieutri(); if (!$('#v-lieu').hidden) renderLieu(); if (id === 'age' && !$('#v-kham').hidden) renderKham(); if (id === 'age' && !$('#v-danhgia').hidden) renderDanhgia(); }));
-$('#reset').addEventListener('click', () => { CA.xoa(); ca = CA.rong(); ['age','wt','ht'].forEach(id => $('#' + id).value = ''); $('#sex').value = ''; st.who.clear(); st.q=''; $('#q').value=''; st.hit=null; st.step=1; whoChips(); ptSync(); renderCards(); khamReset(); if (!$('#v-lieu').hidden) renderLieu(); });
+$('#reset').addEventListener('click', () => { window.ClinicalProtocol.reset(); CA.xoa(); ca = CA.rong(); ['age','wt','ht'].forEach(id => $('#' + id).value = ''); $('#sex').value = ''; st.who.clear(); st.q=''; $('#q').value=''; st.hit=null; st.step=1; whoChips(); ptSync(); renderCards(); khamReset(); if (!$('#v-lieu').hidden) renderLieu(); });
 
 // --- Nền sáng/tối: Theo máy → Sáng → Tối; lựa chọn lưu ở localStorage của trình duyệt
 {

@@ -1,6 +1,6 @@
 # Thẻ lâm sàng theo bệnh (Clinical Operating System)
 
-Công cụ học và tra cứu hướng dẫn chẩn đoán, điều trị theo từng bệnh, mỗi thẻ ghi rõ trang tài liệu nguồn. Trang có 13 bộ thẻ, trong đó có ba quy trình học theo tình huống. Toàn bộ trang là một file HTML tĩnh đã gói sẵn dữ liệu, không cần máy chủ hay cơ sở dữ liệu. Mọi dữ liệu gốc nằm trong repo này.
+Công cụ học và tra cứu hướng dẫn chẩn đoán, điều trị theo từng bệnh, mỗi thẻ ghi rõ trang tài liệu nguồn. Trang có 13 bộ thẻ với 13 quy trình học theo tình huống. Toàn bộ trang là một file HTML tĩnh đã gói sẵn dữ liệu, không cần máy chủ hay cơ sở dữ liệu. Mọi dữ liệu gốc nằm trong repo này.
 
 ## Học theo quy trình
 
@@ -11,12 +11,28 @@ Chọn một bệnh trên trang chủ hoặc thêm đường dẫn bên dưới 
 | [COPD](benh/copd-byt-2026/README.md) | `?benh=copd#protocol` | Nhận diện nguy hiểm, hô hấp ký, GOLD và A/B/E, đợt cấp, tái khám |
 | [Viêm gan B](benh/hbv-byt-2026/README.md) | `?benh=hbv#protocol` | Sàng lọc, cấp và mạn, mẹ và con |
 | [Đái tháo đường típ 2](benh/dtd2-byt-2026/README.md) | `?benh=dtd2#protocol` | Hạ glucose, xác nhận chẩn đoán, điều trị, thai kỳ |
+| Dengue | `?benh=dengue#protocol` | Dấu hiệu nặng, xét nghiệm, phân độ và nhập viện |
+| Hen | `?benh=hen#protocol` | Cơn kịch phát, chẩn đoán, kiểm soát triệu chứng |
+| IMCI | `?benh=imci#protocol` | Nhóm tuổi, dấu hiệu nguy hiểm và ho |
+| Sởi | `?benh=soi#protocol` | Sàng lọc, biến chứng, phòng lây |
+| Tay chân miệng | `?benh=tcm#protocol` | Biến chứng, phân tuyến, xuất viện |
+| H. pylori ở trẻ | `?benh=hp#protocol` | Mục tiêu, sinh thiết, kiểm tra sau điều trị |
+| H. pylori ở người lớn | `?benh=hpl#protocol` | Xét nghiệm, diệt trừ và thất bại |
+| Tăng huyết áp AHA/ACC | `?benh=tha#protocol` | Cấp cứu, phân loại và lối sống |
+| Tăng huyết áp ISH | `?benh=ish#protocol` | Cấp cứu, xác nhận và đánh giá |
+| Viêm da cơ địa | `?benh=vdcd#protocol` | Mức độ, triệu chứng, chăm sóc nền |
+
+### Nhập dữ kiện ca giả định
+
+Mở **Nhập dữ kiện ca giả định** trong Quy trình. Đọc tiêu chí ở **Vì sao cần hỏi?** trước khi chọn Có hoặc Không. Hệ thống chuyển đến câu tiếp theo hoặc gợi ý một thẻ để đối chiếu. Chưa khai thác và Không áp dụng đều dừng tại câu đang hỏi. Chọn Sửa để xóa các lựa chọn từ câu đó trở đi hoặc Làm lại ca để xóa tất cả. Các câu trả lời chỉ nằm trong bộ nhớ của trang, mất khi tải lại hay chuyển bệnh và không ghi vào hồ sơ khám.
+
+Ví dụ học COPD từ ca giả định ổn định, đã xác nhận COPD, có một đợt cấp trung bình năm trước. Chọn Không → Không → Có → Có để mở PT-05. Sửa câu đầu thành Có để chuyển sang thẻ nhập viện CC-01 và bỏ các dữ kiện phụ thuộc phía sau.
 
 Quy trình là các nhánh đọc do người soạn kết nối, chưa được thẩm định. Mỗi bệnh có một ca giả định tự kiểm tra. Hệ thống không suy luận từ hồ sơ người bệnh, phân loại tự động hay kê đơn trong chế độ này.
 
 ### Bảo trì quy trình
 
-Mỗi `protocol.json` chứa các bước bắt đầu từ `start`, danh sách mã thẻ, các bước tiếp theo và câu hỏi luyện tập. Mốc phiên bản nội dung dùng cùng hàm với duyệt thẻ (đối tượng, câu hỏi và trả lời). Khi sửa thẻ, kiểm tra lại các nhánh, nguồn và đáp án có liên quan. Sau khi rà xong, chạy `python3 build/check_protocol.py --record copd` (thay mã bệnh tương ứng), rồi `npm run build`. Việc ghi mốc không thay đổi trạng thái duyệt. Bộ kiểm thử kiểm tra liên kết hỏng, bước không thể tới và phản hồi của ca giả định.
+Mỗi `protocol.json` chứa các bước bắt đầu từ `start`, danh sách mã thẻ, các bước tiếp theo và câu hỏi luyện tập. Danh sách `hoi` dùng `the` để giải thích câu hỏi, `co` và `khong` ghi mã thẻ đích hoặc dấu `+` để hỏi tiếp. Câu cuối phải dẫn đến thẻ. Không liên kết thẻ Cần sửa hoặc Đề nghị bỏ. Mốc phiên bản nội dung dùng cùng hàm với duyệt thẻ (đối tượng, câu hỏi và trả lời). Khi sửa thẻ, kiểm tra lại các nhánh, nguồn và đáp án có liên quan. Sau khi rà xong, chạy `python3 build/check_protocol.py --record copd` (thay mã bệnh tương ứng), rồi `npm run build`. Việc ghi mốc không thay đổi trạng thái duyệt. Bộ kiểm thử kiểm tra liên kết hỏng, bước không thể tới và phản hồi của ca giả định.
 
 Kiến trúc, mô hình dữ liệu và lộ trình: xem [`docs/KIEN-TRUC.md`](docs/KIEN-TRUC.md).
 
