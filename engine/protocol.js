@@ -2,7 +2,7 @@
 window.ClinicalProtocol = {
   // Chỉ giữ lựa chọn trong trang đang mở. Không ghi vào hồ sơ khám hay gửi lên máy chủ.
   answers: [],
-  reset() { this.answers = []; },
+  reset() { this.answers = []; window.StudyWorkspace.reset(); },
   guide(panel, pack, byCode, esc) {
     const steps = pack.protocol.hoi;
     const labels = {co:'Có', khong:'Không', chua:'Chưa khai thác', bo:'Không áp dụng'};
@@ -32,13 +32,13 @@ window.ClinicalProtocol = {
           ${last === 'bo' ? '<p>Dừng nhánh này. Chọn chủ đề phù hợp với đối tượng hoặc sửa câu trả lời.</p>' : ''}`}
         <div class="mut"><button class="lk" data-go="${esc(c.ma_the)}">Mở thẻ ${esc(c.ma_the)}</button> · ${esc(c.nguon)} · ${esc(c.trang_thai)}</div>
         </div>
-        <div class="guide-actions">${button('reset','Làm lại ca')}</div>`;
+        <div class="guide-actions">${button('reset','Làm lại câu hỏi')}</div>`;
       panel.onclick = e => {
         const b = e.target.closest('button');
         if (!b) return;
         const {answer,guide} = b.dataset;
         if (answer) this.answers = [...this.answers.slice(0,count), answer];
-        else if (guide === 'reset') this.reset();
+        else if (guide === 'reset') this.answers = [];
         else if (guide !== undefined) this.answers = this.answers.slice(0, Number(guide));
         else return;
         draw();
@@ -88,7 +88,7 @@ window.ClinicalProtocol = {
       <select aria-label="Chọn chủ đề quy trình">${Object.entries(buoc).map(([k,n]) =>
         `<option value="${k}" ${k === id ? 'selected' : ''}>${esc(n.ten)}</option>`).join('')}</select></div>
       <p class="mut">Quy trình học · Nháp chưa thẩm định · Không dùng để ra quyết định điều trị.</p>
-      <details class="guide"></details><h2 tabindex="-1">${esc(node.ten)}</h2>
+      <div class="study-tools"></div><details class="guide"></details><h2 tabindex="-1">${esc(node.ten)}</h2>
       <div class="path-grid"><div>${node.the.map((code,i) => {
         const c = byCode[code];
         return `<details class="path-card" ${i ? '' : 'open'}><summary>${esc(c.neu)}</summary>
@@ -101,6 +101,7 @@ window.ClinicalProtocol = {
       <div role="status"></div></details>
       <a href="#bang">Xem tài liệu nguồn →</a></div></div>`;
     this.guide(box.querySelector('.guide'), pack, byCode, esc);
+    box.dataset.node = id;
     box.querySelector('select').onchange = e => { location.hash = 'protocol/' + e.target.value; };
     const options = box.querySelectorAll('[data-choice]');
     options.forEach((btn, i) => btn.onclick = () => {

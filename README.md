@@ -22,9 +22,19 @@ Chọn một bệnh trên trang chủ hoặc thêm đường dẫn bên dưới 
 | Tăng huyết áp ISH | `?benh=ish#protocol` | Cấp cứu, xác nhận và đánh giá |
 | Viêm da cơ địa | `?benh=vdcd#protocol` | Mức độ, triệu chứng, chăm sóc nền |
 
+### Sơ đồ, số đo và bảng đối chiếu
+
+Trong tab **Quy trình** của từng bệnh, mở một trong ba công cụ ngay phía trên phần nhập ca.
+
+- **Sơ đồ quy trình** hiển thị đường ngắn nhất từ đầu đến bước đang học và các nhánh có thể mở tiếp. Đây là sơ đồ điều hướng, không phải lịch sử lượt bấm.
+- **Số đo ca giả định** có ba nhóm gồm hô hấp, huyết áp và đường huyết ngoài thai kỳ. Nhập tỷ số FEV₁/FVC dưới dạng phần trăm (ví dụ 69,9), phân biệt với FEV₁ tính theo phần trăm dự đoán. Glucose lúc đói dùng mg/dL. Số đo chỉ giúp tra thẻ, không tự điền câu trả lời hay thay đổi kết quả đánh giá ca. Danh sách ô còn trống chỉ áp dụng cho nhóm đang xem.
+- **So sánh theo tình huống** đặt thẻ nguồn cạnh nhau theo từng tiêu chí. Bốn chủ đề gồm khó thở, sốt và ban, hai hướng dẫn huyết áp và H. pylori theo nhóm tuổi. Mở liên kết ở từng ô để đọc thẻ đầy đủ trong tab mới.
+
+Số đo chỉ tồn tại trong bộ nhớ trang đang mở. Chuyển bước trong cùng quy trình vẫn giữ số đo. Dùng **Xóa mọi số đo** để xóa cả ba nhóm. **Làm lại câu hỏi** chỉ xóa câu trả lời phân nhánh. Tải lại trang sẽ xóa cả hai. Không nhập dữ liệu người bệnh thật.
+
 ### Nhập dữ kiện ca giả định
 
-Mở **Nhập dữ kiện ca giả định** trong Quy trình. Đọc tiêu chí ở **Vì sao cần hỏi?** trước khi chọn Có hoặc Không. Hệ thống chuyển đến câu tiếp theo hoặc gợi ý một thẻ để đối chiếu. Chưa khai thác và Không áp dụng đều dừng tại câu đang hỏi. Chọn Sửa để xóa các lựa chọn từ câu đó trở đi hoặc Làm lại ca để xóa tất cả. Các câu trả lời chỉ nằm trong bộ nhớ của trang, mất khi tải lại hay chuyển bệnh và không ghi vào hồ sơ khám.
+Mở **Nhập dữ kiện ca giả định** trong Quy trình. Đọc tiêu chí ở **Vì sao cần hỏi?** trước khi chọn Có hoặc Không. Hệ thống chuyển đến câu tiếp theo hoặc gợi ý một thẻ để đối chiếu. Chưa khai thác và Không áp dụng đều dừng tại câu đang hỏi. Chọn Sửa để xóa các lựa chọn từ câu đó trở đi hoặc Làm lại câu hỏi để xóa toàn bộ câu trả lời. Các câu trả lời chỉ nằm trong bộ nhớ của trang, mất khi tải lại hay chuyển bệnh và không ghi vào hồ sơ khám.
 
 Ví dụ học COPD từ ca giả định ổn định, đã xác nhận COPD, có một đợt cấp trung bình năm trước. Chọn Không → Không → Có → Có để mở PT-05. Sửa câu đầu thành Có để chuyển sang thẻ nhập viện CC-01 và bỏ các dữ kiện phụ thuộc phía sau.
 

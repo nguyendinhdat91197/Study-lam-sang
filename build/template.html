@@ -1205,6 +1205,25 @@ footer{
 .guide-result{border-left:4px solid var(--blue);padding:12px;background:var(--surface);border-radius:5px}
 .guide h3{margin:10px 0}
 @media(max-width:760px){.guide-actions{display:grid;grid-template-columns:1fr 1fr}.guide-actions button{padding:6px}.path-home{max-height:310px;overflow:auto}}
+/* Công cụ đối chiếu trong quy trình */
+.study-tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.study-tools>details{flex:1 1 200px;background:var(--surface);border:1px solid var(--line);border-radius:12px;min-width:0;padding:12px 14px}
+.study-tools>details[open]{flex-basis:100%;border-color:var(--blue)}
+.study-tools summary{cursor:pointer;line-height:1.45;color:var(--blue);font-weight:650}
+.study-tools label{display:block;margin-top:12px;font-weight:600}
+.study-tools :is(input,select){display:block;margin-top:6px;width:100%;min-width:0;min-height:44px;font-size:16px}
+.study-tools article{line-height:1.55;overflow-wrap:anywhere;padding:10px 0}
+.study-tools small{display:block;color:var(--mut)}
+.study-map{display:grid;justify-items:center;gap:6px;text-align:center}
+.study-map>div,.compare-body>div,.measure-fields{display:grid;width:100%;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr))}
+.study-map a{display:block;background:var(--soft);color:var(--blue);padding:12px;border-radius:10px;text-decoration:none;border:1px solid var(--line)}
+.study-map a:hover{border-color:var(--blue)}
+.study-map [aria-current=step]{font-weight:750;color:var(--surface);background:var(--blue)}
+.study-map [aria-current=step]::before{content:"Đang học · "}
+.compare-body section{background:var(--soft);border-radius:10px;padding:14px}
+.compare-body h4{color:var(--blue);margin:0}
+.measure-out details{border-top:1px solid var(--line);padding:10px 0}
+@media(max-width:600px){.study-tools>details{flex-basis:100%;padding:10px 12px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -2466,7 +2485,9 @@ function show(v){
   });
   if (v !== 'the') $('#back-path').hidden = true;
   if (v === 'protocol') {
-    window.ClinicalProtocol.mount($('#v-protocol'),D,byCode,esc,location.hash.split('/')[1]);
+    const box = $('#v-protocol');
+    window.ClinicalProtocol.mount(box,D,byCode,esc,location.hash.split('/')[1]);
+    window.StudyWorkspace.mount(box.querySelector('.study-tools'), BID, {...BENH,dengue:DENGUE},box.dataset.node,esc);
   }
   $('#v-chon').hidden = true;
   if (v !== 'tong') cheDo = cheDoCua(v);

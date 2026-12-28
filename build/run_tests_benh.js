@@ -7,6 +7,7 @@ const w = new JSDOM(html, {runScripts: 'dangerously', url: 'https://x.test/', pr
 require('./test_copd')(w.__BENH.copd);
 require('./test_hbv')(w.__BENH.hbv);
 require('./test_protocol')(w);
+require('./test_study')(w);
 const out = {}; let fail = 0;
 for (const [ma, P] of Object.entries(w.__BENH || {})) {
   if (!(P.ca_kiem_thu || []).length) continue;
