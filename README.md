@@ -2,6 +2,23 @@
 
 Công cụ học và tra cứu hướng dẫn chẩn đoán, điều trị theo từng bệnh, mỗi thẻ ghi rõ trang tài liệu nguồn. Trang có 13 bộ thẻ với 13 quy trình học theo tình huống. Toàn bộ trang là một file HTML tĩnh đã gói sẵn dữ liệu, không cần máy chủ hay cơ sở dữ liệu. Mọi dữ liệu gốc nằm trong repo này.
 
+## Luyện bệnh án
+
+Mở **Luyện bệnh án** trên trang chủ hoặc **Mô phỏng** trong từng bộ hướng dẫn. Bốn ca do người soạn xây dựng, chưa qua thẩm định chuyên môn. Không nhập thông tin bệnh nhân thật.
+
+| Đường dẫn sau `index.html` | Bệnh án | Trọng tâm |
+|---|---|---|
+| `?benh=copd#mophong` | Khó thở khi leo cầu thang | Đọc hô hấp ký, phân nhóm và chọn hướng điều trị |
+| `?benh=hen#mophong` | Khò khè về đêm | Đáp ứng giãn phế quản và kiểm soát triệu chứng |
+| `?benh=dengue#mophong` | Sốt ngày thứ ba | Nhận diện cảnh báo và phân độ lại khi diễn biến thay đổi |
+| `?benh=dtd2#mophong` | Khát nhiều và sụt cân | Xác nhận đái tháo đường, phân biệt với phân típ và theo dõi |
+
+Mỗi ca gồm bảy mốc, mỗi mốc đúng được một điểm. Mở **Hồ sơ đã mở** để xem các dữ kiện đã biết. Chọn đáp án sẽ khóa mốc đó, hiện giải thích và liên kết thẻ nguồn. Sau khi đọc phản hồi, người học tiếp tục theo cùng một kịch bản dù chọn đúng hay sai. Cuối ca, các mốc sai tự mở để ôn lại. Điểm chỉ phục vụ tự học.
+
+Bấm **Danh sách ca** rồi **Tiếp tục bài đang làm** để trở lại ca trong cùng trang. Tải lại trang, chuyển sang bệnh khác hoặc bắt đầu lại sẽ mất tiến độ. Ca giả định độc lập với số đo ở tab Quy trình. Các mô phỏng diễn biến Dengue cũ vẫn nằm dưới bệnh án mới.
+
+Dữ liệu nằm ở `benh_an` trong `protocol.json`. Mỗi mốc có thông tin mới, câu hỏi, ba cặp lựa chọn và phản hồi, chỉ số đáp án đúng tính từ 0 và mã thẻ nguồn. Khi sửa, đối chiếu lại cả ba lựa chọn với nguồn và chạy `npm run build`.
+
 ## Học theo quy trình
 
 Chọn một bệnh trên trang chủ hoặc thêm đường dẫn bên dưới sau `index.html`. Trên điện thoại, dùng thanh dưới để chuyển giữa thẻ, quy trình và ôn tập. Chọn tên bước để chuyển chủ đề hoặc chọn nhánh tiếp theo. Nút mở thẻ đưa tới nguyên văn và nguồn. Bấm “Quay lại bước đang học” để tiếp tục.

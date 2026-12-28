@@ -1224,6 +1224,24 @@ footer{
 .compare-body h4{color:var(--blue);margin:0}
 .measure-out details{border-top:1px solid var(--line);padding:10px 0}
 @media(max-width:600px){.study-tools>details{flex-basis:100%;padding:10px 12px}}
+.ba-menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:10px}
+.ba-menu a,.ba{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
+.ba-menu a{font-weight:650;color:var(--blue);text-decoration:none}
+.ba-menu a:hover{border-color:var(--blue)}
+.ba-menu small{display:block;color:var(--mut);margin-bottom:6px}
+.ba{max-width:820px;margin:16px auto;line-height:1.55}
+.ba,.ba [role=status]{scroll-margin-top:152px;outline:none}
+.ba h2{margin:8px 0}
+.ba .simopt{white-space:normal;overflow-wrap:anywhere}
+.ba-top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.ba progress{width:100%;height:10px;accent-color:var(--blue)}
+.ba details{margin:12px 0;padding:10px 0;border-bottom:1px solid var(--line)}
+.ba summary{cursor:pointer;color:var(--blue);font-weight:600}
+.ba-fact{padding:12px 16px;border-left:4px solid var(--blue);background:var(--soft);border-radius:5px}
+.ba-fact p{margin-top:0}
+.ba [data-ba]{min-height:44px;margin:4px 0;white-space:normal}
+.ba :is([data-ba=start],[data-ba=next]){background:var(--blue);color:var(--surface)}
+@media(max-width:600px){.ba{padding:12px}.ba-menu{grid-template-columns:1fr 1fr}.ba-menu a{padding:12px;font-size:14px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1336,7 +1354,7 @@ const CFG = BID === 'dengue' ? {
   foot: 'Công cụ hỗ trợ tra cứu, không thay quyết định lâm sàng. Mỗi thẻ ghi nguồn và trang PDF của QĐ 3848; thẻ có nhãn [Suy ra] là gợi ý do mình suy luận. Liều và dịch chỉ lấy từ bảng thẻ.'
 } : (ch => ({
   ten: D.benh.ten, tieu_de: ch.tieu_de, nhan_trang: ch.nhan_trang, ot_key: BID + '-ontap-v1',
-  views: ['tong','the',...(D.protocol ? ['protocol'] : []),...((D.danh_gia || []).length ? ['danhgia'] : []),'dieutri',...((D.lieu || []).length ? ['lieu'] : []),'kiemtra','ontap','duyet','bang'], inputs: [...(ch.quy_tac_tuoi.length || ch.pham_vi_tuoi ? ['age'] : []), ...((D.lieu || []).some(m => m.nhom.some(g => g.kieu === 'theo_can' || (g.kieu === 'bang' && g.dong.some(d => Object.keys(d).some(k => k.startsWith('can_')))))) ? ['wt'] : [])],
+  views: ['tong','the',...(D.protocol ? ['protocol'] : []),...((D.danh_gia || []).length ? ['danhgia'] : []),'dieutri',...((D.lieu || []).length ? ['lieu'] : []),...(D.protocol?.benh_an ? ['mophong'] : []),'kiemtra','ontap','duyet','bang'], inputs: [...(ch.quy_tac_tuoi.length || ch.pham_vi_tuoi ? ['age'] : []), ...((D.lieu || []).some(m => m.nhom.some(g => g.kieu === 'theo_can' || (g.kieu === 'bang' && g.dong.some(d => Object.keys(d).some(k => k.startsWith('can_')))))) ? ['wt'] : [])],
   groups: ch.nhom_doi_tuong, auto: [...new Set(ch.quy_tac_tuoi.map(r => r.nhom))],
   // Mốc tuổi lấy từ cau_hinh.quy_tac_tuoi trong the.json, mỗi mốc ghi nguồn
   who: A => ch.quy_tac_tuoi.filter(r => (r.tu == null || A >= r.tu) && (r.duoi == null || A < r.duoi)).map(r => r.nhom),
@@ -1920,6 +1938,10 @@ function renderChon(){
     <div id="tvlist"></div>
   </details>
   <div id="tvkq" aria-live="polite"></div>
+  <h2>Luyện bệnh án</h2>
+  <p class="mut">7 mốc từ tiếp nhận đến tổng kết · Ca giả định chưa thẩm định</p>
+  <div class="ba-menu">${BENH_LIST.filter(b => protocolOf(b.ma)?.benh_an).map(b =>
+    `<a href="?benh=${esc(b.ma)}#mophong"><small>${esc(b.ten)}</small>${esc(protocolOf(b.ma).benh_an.ten)} →</a>`).join('')}</div>
   <h2>Học theo quy trình</h2>
   <label class="mut" for="path-filter">Tìm bộ hướng dẫn theo tên hoặc mã bệnh</label>
   <input id="path-filter" type="search" placeholder="Ví dụ: hen, COPD, tăng huyết áp">
@@ -2293,7 +2315,8 @@ function renderMophong(){
   const box = $('#v-mophong');
   const head = `<h2>Mô phỏng ca bệnh</h2><div class="note" style="white-space:normal"><strong>Ca giả lập, không phải người bệnh thật.</strong> Mỗi mốc chỉ mở khi bạn đã chọn và bấm sang mốc sau; trang không tự chuyển mốc theo thời gian. Kết quả không lưu lại.</div>`;
   if (!sim.id) {
-    box.innerHTML = head + `<div class="sims">${simCases().map(c => `<div class="card"><div class="top"><strong>${esc(c.tieu_de)}</strong>${simDraftNote(c)}</div><p class="mut">${esc(c.tuoi)} tuổi, ${esc(c.gioi || '')}. ${simSteps(c.case_id).length} mốc.</p><p><button type="button" data-sim="${esc(c.case_id)}">Bắt đầu ca</button></p></div>`).join('') || '<p class="empty">Chưa có ca nào trong gói dữ liệu.</p>'}</div>`;
+    const legacy = BID !== 'dengue' ? '' : head + `<div class="sims">${simCases().map(c => `<div class="card"><div class="top"><strong>${esc(c.tieu_de)}</strong>${simDraftNote(c)}</div><p class="mut">${esc(c.tuoi)} tuổi, ${esc(c.gioi || '')}. ${simSteps(c.case_id).length} mốc.</p><p><button type="button" data-sim="${esc(c.case_id)}">Bắt đầu ca</button></p></div>`).join('') || '<p class="empty">Chưa có ca nào trong gói dữ liệu.</p>'}</div>`;
+    window.StudyCase.render(box,D,BID,esc,legacy);
     return;
   }
   const c = simCases().find(x => x.case_id === sim.id), steps = simSteps(sim.id);
@@ -2487,6 +2510,8 @@ function show(v){
   if (v === 'protocol') {
     const box = $('#v-protocol');
     window.ClinicalProtocol.mount(box,D,byCode,esc,location.hash.split('/')[1]);
+    if (D.protocol.benh_an) box.querySelector('.guide').insertAdjacentHTML('beforebegin',
+      '<p><a href="#mophong">Luyện bệnh án 7 mốc · ' + esc(D.protocol.benh_an.ten) + ' →</a></p>');
     window.StudyWorkspace.mount(box.querySelector('.study-tools'), BID, {...BENH,dengue:DENGUE},box.dataset.node,esc);
   }
   $('#v-chon').hidden = true;

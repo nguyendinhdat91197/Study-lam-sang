@@ -47,7 +47,7 @@ const set = (id, mo_ta, ok, detail = '') => { R[id] = {mo_ta, status: ok ? 'Đ�
   const cd = p => p.txt('#modebar [aria-current]');
   const a = mo('?benh=hen#the'), b = mo('?benh=hen#danhgia'), c = mo('?benh=hen#dieutri'), d1 = mo('#kham'), d2 = mo('#lieu');
   set('TC-WS-11', 'Địa chỉ cũ mở đúng tab và đúng chế độ', cd(a) === 'Học tập' && cd(b) === 'Chẩn đoán' && cd(c) === 'Điều trị' && cd(d1) === 'Chẩn đoán' && cd(d2) === 'Học tập' && !d1.d.getElementById('v-kham').hidden && !d2.d.getElementById('v-lieu').hidden, [a, b, c, d1, d2].map(cd).join());
-  set('TC-WS-12', 'Mỗi chế độ chỉ hiện tab của mình cộng Tổng quan', a.tab().join() === 'tong,the,protocol,lieu,kiemtra,ontap,duyet,bang' && b.tab().join() === 'tong,danhgia' && c.tab().join() === 'tong,dieutri' && d1.tab().join() === 'tong,kham', [a, b, c, d1].map(p => p.tab().join()).join(' | '));
+  set('TC-WS-12', 'Mỗi chế độ chỉ hiện tab của mình cộng Tổng quan', a.tab().join() === 'tong,the,protocol,lieu,mophong,kiemtra,ontap,duyet,bang' && b.tab().join() === 'tong,danhgia' && c.tab().join() === 'tong,dieutri' && d1.tab().join() === 'tong,kham', [a, b, c, d1].map(p => p.tab().join()).join(' | '));
   const td = p => (p.w.__D.the || []).filter(x => x.trang_thai === 'Đã thẩm định' || (x.tham_dinh_nguoi && x.tham_dinh_ngay)).length;
   const dd = mo('#dieutri');
   const dung = p => p.d.querySelectorAll('#v-dieutri .card').length <= td(p) && [...p.d.querySelectorAll('#v-dieutri .card .code')].every(x => { const t = p.w.__D.the.find(y => y.ma_the === x.textContent); return t.trang_thai === 'Đã thẩm định' || (t.tham_dinh_nguoi && t.tham_dinh_ngay); });

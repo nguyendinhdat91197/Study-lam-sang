@@ -227,5 +227,151 @@
       "khong": "PT-03",
       "the": "PT-04"
     }
-  ]
+  ],
+  "benh_an": {
+    "ten": "Khó thở khi leo cầu thang",
+    "tiep_nhan": "Nam 64 tuổi, ho khạc đờm nhiều năm. Gần đây ông phải nghỉ khi lên cầu thang. Chưa từng dùng thuốc duy trì.",
+    "moc": [
+      {
+        "the": "CC-01",
+        "du_kien": "Ông đến phòng khám và đang nói được cả câu.",
+        "hoi": "Trước khi đi sâu vào bệnh sử, cần xác định điều gì?",
+        "chon": [
+          [
+            "Chọn dụng cụ hít nào?",
+            "Cần đánh giá mức khẩn cấp trước khi bàn thuốc duy trì."
+          ],
+          [
+            "Đã tiêm chủng khi nào?",
+            "Tiền sử tiêm chủng chưa trả lời câu hỏi về nguy hiểm hiện tại."
+          ],
+          [
+            "Có khó thở nặng đột ngột, co kéo hay ngủ gà không?",
+            "Diễn biến nặng có thể thay đổi ngay nơi xử trí."
+          ]
+        ],
+        "dung": 2
+      },
+      {
+        "the": "BS-03",
+        "du_kien": "Khó thở tăng từ từ, không có dấu hiệu cấp cứu. Ông từng hút thuốc 35 bao-năm.",
+        "hoi": "Thông tin nào còn thiếu để đánh giá nguy cơ đợt cấp?",
+        "chon": [
+          [
+            "Chỉ số bao-năm",
+            "Đã biết phơi nhiễm, nhưng chưa biết tiền sử đợt cấp."
+          ],
+          [
+            "Số đợt và mức độ từng đợt trong năm trước",
+            "Mức độ và thời điểm của đợt cấp quyết định nhánh nguy cơ."
+          ],
+          [
+            "Tổng số lần ho tuần qua",
+            "Tần suất ho không cho biết số đợt cấp trung bình hoặc nặng."
+          ]
+        ],
+        "dung": 1
+      },
+      {
+        "the": "KH-01",
+        "du_kien": "Năm trước có một đợt cấp được ghi nhận mức trung bình. Hôm nay khám phổi không phát hiện bất thường rõ.",
+        "hoi": "Nên hiểu kết quả khám này ra sao?",
+        "chon": [
+          [
+            "Vẫn cần đánh giá chức năng hô hấp",
+            "Khám phổi có thể bình thường dù có bệnh."
+          ],
+          [
+            "Đủ để loại trừ COPD",
+            "Khám bình thường không loại trừ tắc nghẽn."
+          ],
+          [
+            "Đủ để xác định hen",
+            "Chưa có bằng chứng biến thiên dòng khí."
+          ]
+        ],
+        "dung": 0
+      },
+      {
+        "the": "XN-01",
+        "du_kien": "Người bệnh ổn định và thực hiện được hô hấp ký.",
+        "hoi": "Phép đo nào trực tiếp đánh giá tắc nghẽn dai dẳng?",
+        "chon": [
+          [
+            "SpO₂ lúc nghỉ",
+            "SpO₂ phản ánh oxy hóa máu, không đo tắc nghẽn."
+          ],
+          [
+            "Chỉ FEV₁ trước giãn phế quản",
+            "Thiếu tỷ số sau nghiệm pháp."
+          ],
+          [
+            "FEV₁/FVC sau giãn phế quản",
+            "Tỷ số sau test là chỉ số cần đối chiếu với tiêu chuẩn tắc nghẽn."
+          ]
+        ],
+        "dung": 2
+      },
+      {
+        "the": "CD-01",
+        "du_kien": "Sau giãn phế quản, FEV₁ là 1,80 L và FVC là 3,00 L. FEV₁ đạt 64% dự đoán.",
+        "hoi": "Tỷ số cần đối chiếu với ngưỡng 70% là bao nhiêu?",
+        "chon": [
+          [
+            "Bằng 70%",
+            "70% là mốc so sánh, không phải kết quả đo."
+          ],
+          [
+            "60%, dưới ngưỡng",
+            "1,80 chia 3,00 bằng 0,60. Kết quả phù hợp tắc nghẽn trong bệnh cảnh này."
+          ],
+          [
+            "64%, dưới ngưỡng",
+            "64% là FEV₁ so với dự đoán, không phải FEV₁/FVC."
+          ]
+        ],
+        "dung": 1
+      },
+      {
+        "the": "PT-05",
+        "du_kien": "Sau đánh giá phân biệt, bác sĩ xác nhận COPD. mMRC 1, CAT 8. Nhớ lại đợt cấp năm trước.",
+        "hoi": "Phân nhóm A/B/E theo hướng dẫn đang học?",
+        "chon": [
+          [
+            "Nhóm E",
+            "Một đợt cấp trung bình trong năm trước đã đủ xếp E dù ít triệu chứng."
+          ],
+          [
+            "Nhóm A",
+            "Nhóm A đòi hỏi không có đợt cấp trung bình hoặc nặng năm trước."
+          ],
+          [
+            "Nhóm B",
+            "Nhóm B không phù hợp tiền sử đợt cấp này."
+          ]
+        ],
+        "dung": 0
+      },
+      {
+        "the": "DT-04",
+        "du_kien": "Không có đặc điểm hen, bạch cầu ái toan 110 tế bào/µL. Có sẵn các thuốc hít phù hợp.",
+        "hoi": "Phối hợp khởi đầu nào được ưu tiên để thảo luận theo thẻ nhóm E?",
+        "chon": [
+          [
+            "ICS đơn trị",
+            "Đơn trị ICS không phải lựa chọn ưu tiên trên thẻ nhóm E."
+          ],
+          [
+            "Mặc định phối hợp ba thuốc cho mọi ca",
+            "Thẻ yêu cầu cân nhắc đặc điểm hen và bạch cầu ái toan, không áp dụng đồng loạt."
+          ],
+          [
+            "LABA + LAMA",
+            "Đây là lựa chọn ưu tiên ở nhóm E. Khi tái khám cần kiểm tra thao tác hít."
+          ]
+        ],
+        "dung": 2
+      }
+    ]
+  }
 }

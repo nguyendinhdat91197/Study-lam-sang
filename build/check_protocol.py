@@ -12,6 +12,7 @@ for path in Path(__file__).resolve().parents[1].glob('benh/*/protocol.json'):
     protocol = json.loads(path.read_text(encoding='utf-8'))
     refs = {code for node in protocol['buoc'].values() for code in node['the']}
     refs.add(protocol['ca']['the'])
+    refs.update(step['the'] for step in protocol.get('benh_an', {}).get('moc', []))
     for question in protocol['hoi']:
         refs.update({question['the'], question['co'], question['khong']} - {'+'})
     cards = {c['ma_the']: c for c in pack['the']}
