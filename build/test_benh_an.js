@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
 module.exports = w => {
   const api = w.StudyCase;
-  for (const id of ['copd','hen','dengue','dtd2']) {
+  for (const id of ['copd','hen','dengue','dtd2','cap']) {
     const pack = id === 'dengue' ? w.__D : w.__BENH[id];
     api.validate(pack);
     const rows = pack.protocol.benh_an.moc;

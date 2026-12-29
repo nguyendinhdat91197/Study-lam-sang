@@ -16,8 +16,8 @@ window.StudyWorkspace = (() => {
     ]]
   };
   const topics = {
-    lung: ['Khó thở · Hen và COPD', ['hen','copd'], [
-      ['Biểu hiện',['CD-02','ND-01']], ['Hô hấp ký',['CD-03','CD-01']], ['Diễn biến nặng',['KP-07','CC-01']]
+    lung: ['Khó thở · Hen, COPD và viêm phổi ở người lớn', ['hen','copd','cap'], [
+      ['Biểu hiện',['CD-02','ND-01','ND-02']], ['Thăm dò',['CD-03','CD-01','XN-02']], ['Diễn biến nặng',['KP-07','CC-01','CC-01']]
     ]],
     fever: ['Sốt và ban · Sởi, tay chân miệng và Dengue', ['soi','tcm','dengue'], [
       ['Nhận diện',['NB-03','NB-01','NG-01']], ['Cảnh báo',['SL-01','PD-01','PD-02']]

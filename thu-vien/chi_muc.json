@@ -21,6 +21,15 @@
     "S-SOT7",
     "thuoc:Paracetamol đơn chất"
    ],
+   "cap": [
+    "ND-02",
+    "ND-03",
+    "KH-02",
+    "PB-01",
+    "CD-03",
+    "TH-03",
+    "TD-03"
+   ],
    "copd": [
     "PB-01",
     "CD-05"
@@ -348,6 +357,9 @@
     "NV-04",
     "S-LUDU"
    ],
+   "cap": [
+    "CC-03"
+   ],
    "hen": [
     "KP-08",
     "K-LOMO"
@@ -430,6 +442,9 @@
     "NV-08",
     "S-UONG"
    ],
+   "cap": [
+    "PT-05"
+   ],
    "imci": [
     "TC-01",
     "PTC-01",
@@ -471,6 +486,12 @@
   "ten": "Khó thở",
   "loai": "trieu_chung",
   "dung_trong": {
+   "cap": [
+    "BS-01",
+    "BS-04",
+    "PB-02",
+    "TH-03"
+   ],
    "copd": [
     "ND-01",
     "ND-02",
@@ -541,6 +562,14 @@
   "dung_trong": {
    "dengue": [
     "PB-01"
+   ],
+   "cap": [
+    "ND-02",
+    "BS-01",
+    "KH-02",
+    "PB-01",
+    "PB-02",
+    "TH-03"
    ],
    "copd": [
     "ND-01",
@@ -771,6 +800,9 @@
     "NV-03",
     "S-TUOI60"
    ],
+   "cap": [
+    "ND-03"
+   ],
    "copd": [
     "CC-03"
    ],
@@ -796,6 +828,13 @@
     "S-BENHMAN",
     "S-BENHNEN",
     "thuoc:Aspirin, clopidogrel đang dùng vì bệnh nền"
+   ],
+   "cap": [
+    "DT-01",
+    "TH-04",
+    "TD-05",
+    "KT-01",
+    "KT-04"
    ],
    "copd": [
     "CC-03",
@@ -1031,6 +1070,11 @@
     "PD-03",
     "E-SUYHH"
    ],
+   "cap": [
+    "ND-04",
+    "CC-01",
+    "TD-02"
+   ],
    "copd": [
     "CC-01",
     "XN-02",
@@ -1058,6 +1102,11 @@
    "dengue": [
     "PD-03",
     "E-TRIGIAC"
+   ],
+   "cap": [
+    "CC-03",
+    "KH-03",
+    "PT-01"
    ],
    "copd": [
     "CC-01"
@@ -1159,6 +1208,10 @@
    "dengue": [
     "CT-07"
    ],
+   "cap": [
+    "KH-03",
+    "PT-02"
+   ],
    "copd": [
     "KT-05"
    ],
@@ -1205,6 +1258,9 @@
     "CT-07",
     "CT-09",
     "dich_truyen:2"
+   ],
+   "cap": [
+    "CC-01"
    ],
    "hbv": [
     "KH-02",
@@ -1375,6 +1431,9 @@
     "CL-06",
     "CL-11",
     "I-HCT"
+   ],
+   "cap": [
+    "CC-04"
    ],
    "hbv": [
     "XN-04"
@@ -1626,6 +1685,9 @@
     "CL-13",
     "I-TRANDICH"
    ],
+   "cap": [
+    "KT-03"
+   ],
    "hbv": [
     "TD-02",
     "TD-05",
@@ -1658,6 +1720,14 @@
     "CL-09",
     "CL-13",
     "I-TRANDICH"
+   ],
+   "cap": [
+    "CC-02",
+    "XN-02",
+    "XN-04",
+    "CD-01",
+    "CD-02",
+    "KT-03"
    ],
    "copd": [
     "PB-04"
@@ -1863,6 +1933,9 @@
   "dung_trong": {
    "dengue": [
     "NV-10"
+   ],
+   "cap": [
+    "TD-03"
    ],
    "copd": [
     "CC-01",

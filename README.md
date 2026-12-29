@@ -1,13 +1,14 @@
 # Thẻ lâm sàng theo bệnh (Clinical Operating System)
 
-Công cụ học và tra cứu hướng dẫn chẩn đoán, điều trị theo từng bệnh, mỗi thẻ ghi rõ trang tài liệu nguồn. Trang có 13 bộ thẻ với 13 quy trình học theo tình huống. Toàn bộ trang là một file HTML tĩnh đã gói sẵn dữ liệu, không cần máy chủ hay cơ sở dữ liệu. Mọi dữ liệu gốc nằm trong repo này.
+Công cụ học và tra cứu hướng dẫn chẩn đoán, điều trị theo từng bệnh, mỗi thẻ ghi rõ trang tài liệu nguồn. Trang có 14 bộ thẻ với 14 quy trình học theo tình huống. Toàn bộ trang là một file HTML tĩnh đã gói sẵn dữ liệu, không cần máy chủ hay cơ sở dữ liệu. Mọi dữ liệu gốc nằm trong repo này.
 
 ## Luyện bệnh án
 
-Mở **Luyện bệnh án** trên trang chủ hoặc **Mô phỏng** trong từng bộ hướng dẫn. Bốn ca do người soạn xây dựng, chưa qua thẩm định chuyên môn. Không nhập thông tin bệnh nhân thật.
+Mở **Luyện bệnh án** trên trang chủ hoặc **Mô phỏng** trong từng bộ hướng dẫn. Năm ca do người soạn xây dựng, chưa qua thẩm định chuyên môn. Không nhập thông tin bệnh nhân thật.
 
 | Đường dẫn sau `index.html` | Bệnh án | Trọng tâm |
 |---|---|---|
+| `?benh=cap#mophong` | Sốt, ho đờm và đau ngực | Viêm phổi cộng đồng ở người lớn, ATS, CURB-65 và đáp ứng điều trị |
 | `?benh=copd#mophong` | Khó thở khi leo cầu thang | Đọc hô hấp ký, phân nhóm và chọn hướng điều trị |
 | `?benh=hen#mophong` | Khò khè về đêm | Đáp ứng giãn phế quản và kiểm soát triệu chứng |
 | `?benh=dengue#mophong` | Sốt ngày thứ ba | Nhận diện cảnh báo và phân độ lại khi diễn biến thay đổi |
@@ -25,6 +26,7 @@ Chọn một bệnh trên trang chủ hoặc thêm đường dẫn bên dưới 
 
 | Bộ thẻ | Đường dẫn | Phạm vi |
 |---|---|---|
+| [Viêm phổi cộng đồng ở người lớn](benh/cap-byt-2026/README.md) | `?benh=cap#protocol` | Bài tính CURB-65, ATS và đánh giá lại |
 | [COPD](benh/copd-byt-2026/README.md) | `?benh=copd#protocol` | Nhận diện nguy hiểm, hô hấp ký, GOLD và A/B/E, đợt cấp, tái khám |
 | [Viêm gan B](benh/hbv-byt-2026/README.md) | `?benh=hbv#protocol` | Sàng lọc, cấp và mạn, mẹ và con |
 | [Đái tháo đường típ 2](benh/dtd2-byt-2026/README.md) | `?benh=dtd2#protocol` | Hạ glucose, xác nhận chẩn đoán, điều trị, thai kỳ |

@@ -1242,6 +1242,7 @@ footer{
 .ba [data-ba]{min-height:44px;margin:4px 0;white-space:normal}
 .ba :is([data-ba=start],[data-ba=next]){background:var(--blue);color:var(--surface)}
 @media(max-width:600px){.ba{padding:12px}.ba-menu{grid-template-columns:1fr 1fr}.ba-menu a{padding:12px;font-size:14px}}
+.guide .measure-fields :is(input,select){display:block;width:100%;min-width:0;min-height:44px;font-size:16px}.guide output{display:block;padding:12px;background:var(--surface);border-radius:8px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -2513,6 +2514,7 @@ function show(v){
     if (D.protocol.benh_an) box.querySelector('.guide').insertAdjacentHTML('beforebegin',
       '<p><a href="#mophong">Luyện bệnh án 7 mốc · ' + esc(D.protocol.benh_an.ten) + ' →</a></p>');
     window.StudyWorkspace.mount(box.querySelector('.study-tools'), BID, {...BENH,dengue:DENGUE},box.dataset.node,esc);
+    if (BID === "cap") window.StudyCurb.mount(box);
   }
   $('#v-chon').hidden = true;
   if (v !== 'tong') cheDo = cheDoCua(v);

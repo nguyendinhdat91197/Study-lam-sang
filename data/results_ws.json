@@ -152,7 +152,7 @@
  "TC-WS-14": {
   "mo_ta": "Liên kết triệu chứng dẫn tới thẻ hoặc quy trình có thật",
   "status": "Đạt",
-  "detail": "49 mục, 1029 liên kết; sai: không"
+  "detail": "49 mục, 1076 liên kết; sai: không"
  },
  "TC-WS-15": {
   "mo_ta": "Không gán phần trăm ngoài nội dung thẻ; có ghi rõ không phải chẩn đoán phân biệt",
