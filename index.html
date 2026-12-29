@@ -1272,6 +1272,53 @@ footer{
 .ba :is([data-ba=start],[data-ba=next]){background:var(--blue);color:var(--surface)}
 @media(max-width:600px){.ba{padding:12px}.ba-menu{grid-template-columns:1fr 1fr}.ba-menu a{padding:12px;font-size:14px}}
 .guide .measure-fields :is(input,select){display:block;width:100%;min-width:0;min-height:44px;font-size:16px}.guide output{display:block;padding:12px;background:var(--surface);border-radius:8px}
+/* === Tối ưu gọn gàng 12/2026 === */
+.guide-result:focus{outline:none}
+.home-filter{margin-top:10px;max-width:520px}
+.home-filter label{margin-bottom:4px}
+.dcard-foot{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px}
+.dcard-foot a{min-height:36px;padding:4px 11px;border-radius:99px}
+.dcard-foot a.pri-link{padding-inline:16px}
+.dcard-main{padding:13px 16px 10px;gap:4px}
+.dcard-top b{font-size:16.5px}
+#study-dock a{white-space:nowrap}
+@media(max-width:760px){
+  /* Một hệ điều hướng trên điện thoại: thanh dưới + tab; bỏ hàng chip bệnh (đã có Trang chủ) */
+  #benhbar{display:none!important}
+  body:has(#study-dock) #meta{display:none}
+  body:has(#study-dock)[data-view=tong] #meta{display:-webkit-box}
+  header.shell{padding-top:8px;padding-bottom:8px}
+  header.shell .hrow{align-items:center}
+  header.shell h1{font-size:1.05rem;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+  .unval-pill{font-size:11px;padding:2px 8px}
+  .pt-bar{min-height:44px;padding:4px 0}
+  #pt-toggle,#reset{min-height:36px}
+  .nav-shell{padding-top:5px;padding-bottom:5px}
+  .modes a,.modes span.off{padding:6px 10px}
+  nav.tabs.it{display:none}
+  #study-dock a{font-size:12px;letter-spacing:-.01em;padding-inline:2px}
+  /* Thẻ bệnh ở trang chủ: gọn thành 1 khối thấp */
+  .mods{gap:8px}
+  .dcard{border-top-width:1px;border-left:3px solid var(--amber-line)}
+  .dcard-main{padding:10px 12px 6px;gap:2px}
+  .dcard-top b{font-size:15.5px}
+  .dcard-src,.dcard-st{font-size:12.5px}
+  .dcard-foot{padding:6px 10px 10px;border-top:0;background:transparent;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .dcard-foot::-webkit-scrollbar{display:none}
+  .dcard-foot a{flex:none;min-height:36px;font-size:12.5px}
+  .home-quick{padding:14px}
+  .home-q-help{display:none}
+  .home-head{margin-top:20px}
+  /* Câu hỏi Có/Không: nhãn bên trái, nút bên phải trên cùng một hàng */
+  .kq{flex-wrap:nowrap;align-items:center;gap:8px;padding:8px 0}
+  .kq>div:first-child{flex:1 1 auto}
+  .kq>.tri{flex:none}
+  .kq:has(input){flex-wrap:wrap}
+  .tri button{min-height:40px;padding:4px 10px}
+  .tri button[data-x=chua]{font-size:0}
+  .tri button[data-x=chua]::after{content:"Chưa";font-size:13px}
+  .kg{padding:12px}
+}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -2747,8 +2794,8 @@ function renderChon(){
   setTimeout(() => {
     $('#path-filter').addEventListener('input', e => {
       const query = norm(e.target.value.trim());
-      const items = [...document.querySelectorAll('.path-home a')];
-      items.forEach(a => { a.hidden = !norm(a.textContent + ' ' + a.search).includes(query); });
+      const items = [...document.querySelectorAll('#v-chon .dcard')];
+      items.forEach(a => { a.hidden = !norm(a.dataset.tim).includes(query); });
       $('#path-empty').hidden = items.some(a => !a.hidden);
     });
     tvList();
@@ -2771,19 +2818,11 @@ function renderChon(){
     <div id="tvlist"></div>
   </details>
   <div id="tvkq" aria-live="polite"></div>
-  <h2>Luyện bệnh án</h2>
-  <p class="mut">7 mốc từ tiếp nhận đến tổng kết · Ca giả định chưa thẩm định</p>
-  <div class="ba-menu">${BENH_LIST.filter(b => protocolOf(b.ma)?.benh_an).map(b =>
-    `<a href="?benh=${esc(b.ma)}#mophong"><small>${esc(b.ten)}</small>${esc(protocolOf(b.ma).benh_an.ten)} →</a>`).join('')}</div>
-  <h2>Học theo quy trình</h2>
-  <label class="mut" for="path-filter">Tìm bộ hướng dẫn theo tên hoặc mã bệnh</label>
-  <input id="path-filter" type="search" placeholder="Ví dụ: hen, COPD, tăng huyết áp">
-  <p id="path-empty" hidden>Không tìm thấy bộ hướng dẫn phù hợp.</p>
-  <div class="path-links path-home">${BENH_LIST.filter(b => protocolOf(b.ma)).map(b =>
-    `<a href="?benh=${esc(b.ma)}#protocol">${esc(b.ten)} →<small>${Object.keys(protocolOf(b.ma).buoc).length} bước · Ca giả định</small></a>`).join('')}</div>
   <div class="home-head"><h2>Chọn bệnh</h2><span class="mut">${BENH_LIST.length} bộ thẻ · ${BENH_LIST.reduce((a, b) => a + (+b.so || 0), 0)} thẻ</span></div>
-  <p class="mut">Mỗi bộ thẻ bám sát tài liệu nguồn ghi trên ô. Bấm tên bệnh để mở danh sách thẻ.</p>
-  <div class="mods">${BENH_LIST.map(b => `<article class="dcard">
+  <div class="home-filter"><label class="mut" for="path-filter">Lọc theo tên bệnh hoặc tài liệu nguồn</label>
+  <input id="path-filter" type="search" placeholder="Ví dụ: hen, COPD, tăng huyết áp" autocomplete="off"></div>
+  <p id="path-empty" class="empty" hidden>Không tìm thấy bệnh phù hợp. Thử từ khác.</p>
+  <div class="mods">${BENH_LIST.map(b => { const pr = protocolOf(b.ma); return `<article class="dcard" data-tim="${esc(b.ten + ' ' + b.ma + ' ' + b.nguon)}">
     <a class="dcard-main" href="?benh=${esc(b.ma)}#the">
       <div class="dcard-top"><b>${esc(b.ten)}</b><span class="dcard-cnt">${b.so} thẻ</span></div>
       <div class="dcard-src">${esc(b.nguon)}</div>
@@ -2791,11 +2830,13 @@ function renderChon(){
     </a>
     <div class="dcard-foot">
       <a class="pri-link" href="?benh=${esc(b.ma)}#the">Học thẻ</a>
-      ${b.co_lieu ? `<a href="?benh=${esc(b.ma)}#lieu">Máy tính liều</a>` : ''}
+      ${pr ? `<a href="?benh=${esc(b.ma)}#protocol">Quy trình</a>` : ''}
+      ${pr?.benh_an ? `<a href="?benh=${esc(b.ma)}#mophong" title="${esc(pr.benh_an.ten)}">Bệnh án</a>` : ''}
       ${b.tab_ca ? `<a href="?benh=${esc(b.ma)}#${esc(b.tab_ca)}">${esc(b.ten_ca)}</a>` : ''}
+      ${b.co_lieu ? `<a href="?benh=${esc(b.ma)}#lieu">Tính liều</a>` : ''}
       <a href="?benh=${esc(b.ma)}#tong">Tổng quan</a>
     </div>
-  </article>`).join('')}</div>
+  </article>`; }).join('')}</div>
 `;
 }
 function renderTong(){
@@ -3333,8 +3374,11 @@ if (BENH_LIST.length > 1) {
   $('#benhbar').innerHTML = `<a href="./"${HOME && !CC ? ' aria-current="page"' : ''}>Tất cả bệnh</a>` + BENH_LIST.map(b => `<a href="?benh=${esc(b.ma)}#tong"${!HOME && b.ma === BID ? ' aria-current="page"' : ''}>${esc(b.ten)}</a>`).join('') + [['thuoc', 'Tra theo thuốc'], ['nguong', 'Ngưỡng theo tuổi']].map(([k, t]) => `<a href="?cong_cu=${k}"${CC === k ? ' aria-current="page"' : ''}>${t}</a>`).join('');
   centerIn($('#benhbar'), $('#benhbar a[aria-current]')); edges($('#benhbar'));
 }
+function tabsDem(){ const n = [...document.querySelectorAll('#tabbar a')].filter(a => a.offsetParent !== null).length; document.querySelector('nav.tabs').classList.toggle('it', n <= 1); }
+window.addEventListener('resize', tabsDem);
 function show(v){
   document.body.dataset.view = v;
+  requestAnimationFrame(tabsDem);
   document.querySelectorAll('#study-dock a').forEach(a => {
     if (a.hash === '#' + v) a.setAttribute('aria-current','page');
     else a.removeAttribute('aria-current');
