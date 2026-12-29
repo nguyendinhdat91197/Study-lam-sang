@@ -47,7 +47,7 @@ const set = (id, mo_ta, ok, detail = '') => { R[id] = {mo_ta, status: ok ? 'Đ�
   const cd = p => p.txt('#modebar [aria-current]');
   const a = mo('?benh=hen#the'), b = mo('?benh=hen#danhgia'), c = mo('?benh=hen#dieutri'), d1 = mo('#kham'), d2 = mo('#lieu');
   set('TC-WS-11', 'Địa chỉ cũ mở đúng tab và đúng chế độ', cd(a) === 'Học tập' && cd(b) === 'Chẩn đoán' && cd(c) === 'Điều trị' && cd(d1) === 'Chẩn đoán' && cd(d2) === 'Học tập' && !d1.d.getElementById('v-kham').hidden && !d2.d.getElementById('v-lieu').hidden, [a, b, c, d1, d2].map(cd).join());
-  set('TC-WS-12', 'Mỗi chế độ chỉ hiện tab của mình cộng Tổng quan', a.tab().join() === 'tong,the,lieu,kiemtra,ontap,duyet,bang' && b.tab().join() === 'tong,danhgia' && c.tab().join() === 'tong,dieutri' && d1.tab().join() === 'tong,kham', [a, b, c, d1].map(p => p.tab().join()).join(' | '));
+  set('TC-WS-12', 'Mỗi chế độ chỉ hiện tab của mình cộng Tổng quan', a.tab().join() === 'tong,the,protocol,lieu,mophong,kiemtra,ontap,duyet,bang' && b.tab().join() === 'tong,danhgia' && c.tab().join() === 'tong,dieutri' && d1.tab().join() === 'tong,kham', [a, b, c, d1].map(p => p.tab().join()).join(' | '));
   const td = p => (p.w.__D.the || []).filter(x => x.trang_thai === 'Đã thẩm định' || (x.tham_dinh_nguoi && x.tham_dinh_ngay)).length;
   const dd = mo('#dieutri');
   const dung = p => p.d.querySelectorAll('#v-dieutri .card').length <= td(p) && [...p.d.querySelectorAll('#v-dieutri .card .code')].every(x => { const t = p.w.__D.the.find(y => y.ma_the === x.textContent); return t.trang_thai === 'Đã thẩm định' || (t.tham_dinh_nguoi && t.tham_dinh_ngay); });
@@ -116,10 +116,31 @@ const set = (id, mo_ta, ok, detail = '') => { R[id] = {mo_ta, status: ok ? 'Đ�
   const B = {dengue: w.__D.the, ...Object.fromEntries(Object.entries(w.__BENH).map(([k, p]) => [k, p.the]))};
   setTimeout(() => {
     const nut = [...h.d.querySelectorAll('#tvlist button[data-tv]')]; const sai = []; let pt = false, so = 0;
-    for (const n of nut) { n.click(); const kq = h.d.getElementById('tvkq'); if (/\d\s*%/.test(kq.textContent.replace(/Chỉ gồm.*?mắc\./, ''))) pt = true;
-      for (const a of kq.querySelectorAll('a[href]')) { so++; const u = new URLSearchParams(a.getAttribute('href').split('#')[0].slice(1)); if (!(B[u.get('benh')] || []).some(c => c.ma_the === u.get('the'))) sai.push(a.getAttribute('href')); } }
-    set('TC-WS-14', 'Mọi kết quả của lối vào triệu chứng dẫn tới thẻ có thật', nut.length > 0 && so > 0 && !sai.length, `${nut.length} mục, ${so} liên kết; sai: ${sai.join(',') || 'không'}`);
-    set('TC-WS-15', 'Kết quả không có phần trăm; có ghi rõ không phải chẩn đoán phân biệt', !pt && /không phải chẩn đoán phân biệt/.test(h.d.getElementById('tvkq').textContent));
+    // Danh sách nút được dựng lại sau mỗi lần chọn. Luôn bấm nút đang gắn trên trang.
+    for (const n of nut) {
+      const key = n.dataset.tv;
+      h.d.querySelector('#tvlist button[data-tv="' + key + '"]').click();
+      const kq = h.d.getElementById('tvkq');
+      const copy = kq.cloneNode(true);
+      const links = copy.querySelectorAll('a[href]');
+      if (!links.length) sai.push(key);
+      for (const a of links) {
+        so++;
+        const url = new URL(a.href), id = url.searchParams.get('benh');
+        if (url.hash === '#protocol') {
+          if (!(id === 'dengue' ? w.__D : w.__BENH[id])?.protocol) sai.push(a.href);
+          continue;
+        }
+        const c = (B[id] || []).find(c => c.ma_the === url.searchParams.get('the'));
+        if (!c) sai.push(a.href);
+        // Ngưỡng phần trăm trong nguyên văn thẻ không phải xác suất chẩn đoán.
+        const text = a.closest('.row')?.lastElementChild;
+        if (c && text?.textContent === c.neu) text.remove();
+      }
+      if (/\d\s*%/.test(copy.textContent)) pt = true;
+    }
+    set('TC-WS-14', 'Liên kết triệu chứng dẫn tới thẻ hoặc quy trình có thật', nut.length > 0 && so > 0 && !sai.length, `${nut.length} mục, ${so} liên kết; sai: ${sai.join(',') || 'không'}`);
+    set('TC-WS-15', 'Không gán phần trăm ngoài nội dung thẻ; có ghi rõ không phải chẩn đoán phân biệt', !pt && /không phải chẩn đoán phân biệt/.test(h.d.getElementById('tvkq').textContent));
     const g = mo('?benh=hen&the=KP-07#the');
     set('TC-WS-16', 'Liên kết từ lối vào mở đúng thẻ', !!g.d.querySelector('#c-KP-07.hit'));
     h.nhap('tvq', 'zzzz'); set('TC-WS-17', 'Tìm không thấy thì báo rõ, không gợi ý bừa', h.d.querySelectorAll('#tvlist button').length === 0 && /Không có mục nào khớp/.test(h.txt('#tvlist')));

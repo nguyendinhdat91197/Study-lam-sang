@@ -1,0 +1,346 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "Sàng lọc nguy hiểm · ATS",
+      "the": [
+        "CC-01",
+        "CC-05",
+        "CC-02",
+        "CC-03",
+        "CC-04"
+      ],
+      "tiep": [
+        "nghi",
+        "diem"
+      ]
+    },
+    "nghi": {
+      "ten": "Hỏi bệnh và khám phổi",
+      "the": [
+        "ND-02",
+        "ND-03",
+        "BS-01",
+        "KH-01",
+        "KH-02"
+      ],
+      "tiep": [
+        "xn",
+        "pb"
+      ]
+    },
+    "pb": {
+      "ten": "Đau ngực hoặc diễn biến không điển hình",
+      "the": [
+        "BS-04",
+        "PB-02",
+        "PB-01",
+        "PB-03"
+      ],
+      "tiep": [
+        "xn"
+      ]
+    },
+    "xn": {
+      "ten": "X-quang và xét nghiệm",
+      "the": [
+        "XN-01",
+        "XN-02",
+        "XN-03",
+        "CD-01",
+        "CD-02",
+        "XN-04",
+        "CD-03"
+      ],
+      "tiep": [
+        "diem",
+        "pb"
+      ]
+    },
+    "diem": {
+      "ten": "CURB-65 và hoàn cảnh chăm sóc",
+      "the": [
+        "PT-01",
+        "PT-02",
+        "PT-03",
+        "PT-04",
+        "PT-05",
+        "BS-03"
+      ],
+      "tiep": [
+        "dt",
+        "start"
+      ]
+    },
+    "dt": {
+      "ten": "Nguyên tắc điều trị và an toàn",
+      "the": [
+        "BS-02",
+        "DT-01",
+        "DT-02",
+        "DT-03",
+        "TH-01",
+        "TH-02"
+      ],
+      "tiep": [
+        "td"
+      ]
+    },
+    "td": {
+      "ten": "Đánh giá đáp ứng",
+      "the": [
+        "TD-01",
+        "TD-02",
+        "TD-03",
+        "TD-04",
+        "TD-05"
+      ],
+      "tiep": [
+        "kt",
+        "start"
+      ]
+    },
+    "kt": {
+      "ten": "Chuyển đường uống và tái khám",
+      "the": [
+        "TH-03",
+        "TH-04",
+        "KT-01",
+        "KT-02",
+        "KT-03",
+        "KT-04"
+      ],
+      "tiep": []
+    }
+  },
+  "ca": {
+    "de": "Người bệnh 65 tuổi, tỉnh, urê 7 mmol/L, nhịp thở 30 lần/phút, huyết áp 120/75 mmHg. CURB-65 bao nhiêu điểm?",
+    "chon": [
+      "1 điểm",
+      "2 điểm (tuổi và nhịp thở)",
+      "3 điểm"
+    ],
+    "dung": 1,
+    "the": "PT-01"
+  },
+  "hoi": [
+    {
+      "cau": "Có suy hô hấp cần thông khí cơ học hoặc sốc nhiễm khuẩn cần vận mạch?",
+      "the": "CC-01",
+      "co": "CC-01",
+      "khong": "+"
+    },
+    {
+      "cau": "Có ít nhất ba tiêu chuẩn phụ ATS sau khi rà soát CC-02 đến CC-04?",
+      "the": "CC-05",
+      "co": "CC-05",
+      "khong": "+"
+    },
+    {
+      "cau": "Đang đánh giá đáp ứng sau khởi trị?",
+      "the": "TD-01",
+      "co": "TD-01",
+      "khong": "+"
+    },
+    {
+      "cau": "Đã có chẩn đoán viêm phổi cộng đồng ở người lớn?",
+      "the": "ND-01",
+      "co": "PT-01",
+      "khong": "XN-02"
+    }
+  ],
+  "benh_an": {
+    "ten": "Sốt, ho đờm và đau ngực",
+    "tiep_nhan": "Nữ 68 tuổi, sống tại nhà, sốt và ho đờm ba ngày, đau ngực phải khi hít sâu.",
+    "moc": [
+      {
+        "the": "CC-01",
+        "du_kien": "Vừa tiếp nhận người bệnh có khó thở.",
+        "hoi": "Cần đánh giá ưu tiên vấn đề nào?",
+        "chon": [
+          [
+            "Suy hô hấp và sốc nhiễm khuẩn",
+            "Nhu cầu thông khí cơ học hoặc thuốc vận mạch trong sốc là tiêu chuẩn chính ATS."
+          ],
+          [
+            "Lịch tiêm phòng",
+            "Thông tin dự phòng không xác định nguy cơ tức thời."
+          ],
+          [
+            "Chờ đủ urê để tính điểm",
+            "Không trì hoãn đánh giá cấp cứu vì còn thiếu xét nghiệm."
+          ]
+        ],
+        "dung": 0
+      },
+      {
+        "the": "ND-03",
+        "du_kien": "Tỉnh, nói được cả câu, không cần thở máy hoặc vận mạch. Nhiệt độ hiện tại 37,2°C.",
+        "hoi": "Người nhà kể đã sốt cao hôm qua. Hiện không sốt có loại trừ viêm phổi không?",
+        "chon": [
+          [
+            "Có, mọi ca đều phải sốt khi khám",
+            "Người cao tuổi có thể không sốt tại thời điểm khám."
+          ],
+          [
+            "Không sốt xác nhận nguyên nhân do virus",
+            "Nhiệt độ đơn độc không xác định căn nguyên."
+          ],
+          [
+            "Không, cần hỏi tiếp diễn biến ho đờm và khó thở",
+            "Biểu hiện ở người cao tuổi có thể không rầm rộ."
+          ]
+        ],
+        "dung": 2
+      },
+      {
+        "the": "KH-01",
+        "du_kien": "Ho đờm mủ, rét run lúc khởi bệnh. Khám đáy phổi phải thấy rung thanh tăng, gõ đục và rì rào phế nang giảm.",
+        "hoi": "Cụm dấu hiệu gợi ý gì?",
+        "chon": [
+          [
+            "Đã xác định được vi khuẩn gây bệnh",
+            "Khám giúp định hướng tổn thương, chưa định danh tác nhân."
+          ],
+          [
+            "Hội chứng đông đặc",
+            "Ba dấu hiệu cùng vị trí phù hợp hội chứng đông đặc."
+          ],
+          [
+            "Khám phổi bình thường",
+            "Có bất thường khu trú khi sờ, gõ và nghe."
+          ]
+        ],
+        "dung": 1
+      },
+      {
+        "the": "XN-02",
+        "du_kien": "Nhịp thở 30 lần/phút, huyết áp 118/74 mmHg. Người bệnh ổn định để thực hiện hình ảnh học.",
+        "hoi": "Thăm dò ban đầu nào giúp tìm đám mờ phế nang?",
+        "chon": [
+          [
+            "X-quang ngực",
+            "Có thể thấy đám mờ theo thùy và hình phế quản hơi."
+          ],
+          [
+            "Chỉ đo CRP",
+            "CRP không mô tả vị trí tổn thương."
+          ],
+          [
+            "Chỉ đo hô hấp ký",
+            "Hô hấp ký không cho hình ảnh tổn thương phế nang."
+          ]
+        ],
+        "dung": 0
+      },
+      {
+        "the": "CD-03",
+        "du_kien": "Phim có đám mờ đồng nhất thùy dưới phải, hình phế quản hơi. Bác sĩ xác nhận viêm phổi cộng đồng.",
+        "hoi": "Có thể kết luận gì về căn nguyên từ bệnh cảnh và phim?",
+        "chon": [
+          [
+            "Chắc chắn do phế cầu",
+            "Hình ảnh này không đặc hiệu cho phế cầu."
+          ],
+          [
+            "Đã chứng minh kháng thuốc",
+            "Phim phổi không đánh giá độ nhạy kháng sinh."
+          ],
+          [
+            "Chưa xác định được tác nhân cụ thể",
+            "Kiểu biểu hiện và phim gợi ý viêm phổi nhưng không đủ để định danh tác nhân."
+          ]
+        ],
+        "dung": 2
+      },
+      {
+        "the": "PT-01",
+        "du_kien": "Người bệnh 68 tuổi, không lú lẫn mới, urê 7 mmol/L, nhịp thở 30 lần/phút, huyết áp 118/74 mmHg.",
+        "hoi": "Tính CURB-65 cho ca giả định.",
+        "chon": [
+          [
+            "3 điểm",
+            "Urê đúng 7 chưa vượt ngưỡng."
+          ],
+          [
+            "2 điểm",
+            "Tuổi và nhịp thở mỗi mục một điểm. Urê phải trên 7 mmol/L mới tính, huyết áp chưa đạt tiêu chí."
+          ],
+          [
+            "1 điểm",
+            "Nhịp thở đúng 30 vẫn được tính cùng tuổi."
+          ]
+        ],
+        "dung": 1
+      },
+      {
+        "the": "TD-01",
+        "du_kien": "Bác sĩ đã đánh giá ATS và hoàn cảnh chăm sóc, quyết định điều trị nội trú. Sau 48 giờ người bệnh còn sốt và khó thở tăng.",
+        "hoi": "Ưu tiên tiếp theo là gì?",
+        "chon": [
+          [
+            "Đánh giá lại ngay tình trạng nặng, biến chứng và phác đồ",
+            "Triệu chứng xấu đi cần đánh giá ngay, không chờ đủ 72 giờ."
+          ],
+          [
+            "Chỉ hẹn tái khám sau xuất viện",
+            "Chưa xác nhận ổn định để ra viện."
+          ],
+          [
+            "Chỉ dựa vào phim cũ để giữ nguyên kế hoạch",
+            "Cần đánh giá diễn biến lâm sàng mới."
+          ]
+        ],
+        "dung": 0
+      }
+    ]
+  },
+  "ma_the_nguon": {
+    "BS-01": "3e5513781e",
+    "BS-02": "b7b41c2a08",
+    "BS-03": "039a800893",
+    "BS-04": "4017fd9dfc",
+    "CC-01": "6c379c2366",
+    "CC-02": "9388ec5b2d",
+    "CC-03": "c45c329f01",
+    "CC-04": "4b76785083",
+    "CC-05": "99d02d5972",
+    "CD-01": "d1ca228e77",
+    "CD-02": "d2564c6340",
+    "CD-03": "755b6fae75",
+    "DT-01": "1d5835643c",
+    "DT-02": "fadf9f5194",
+    "DT-03": "28e0bf736e",
+    "KH-01": "2c4f0a200c",
+    "KH-02": "6ec28480e3",
+    "KT-01": "ce61cac6db",
+    "KT-02": "b998be4ece",
+    "KT-03": "6271df592c",
+    "KT-04": "3d1d8b67b7",
+    "ND-01": "db9392b537",
+    "ND-02": "9c99f68ee3",
+    "ND-03": "952ce0b164",
+    "PB-01": "64fec750cd",
+    "PB-02": "9f15c685d2",
+    "PB-03": "9985c77703",
+    "PT-01": "a7dc38084b",
+    "PT-02": "4cfb44ad67",
+    "PT-03": "c350cd0e68",
+    "PT-04": "6d24a56c05",
+    "PT-05": "b046a693ec",
+    "TD-01": "3d1430298e",
+    "TD-02": "a667e1ceb0",
+    "TD-03": "9baad07568",
+    "TD-04": "523df64c97",
+    "TD-05": "60fc760fc7",
+    "TH-01": "8d8bed50b4",
+    "TH-02": "815dbed106",
+    "TH-03": "91835834f7",
+    "TH-04": "99728697fe",
+    "XN-01": "c87701bb83",
+    "XN-02": "81f85a45d5",
+    "XN-03": "b91cfc802a",
+    "XN-04": "6009559ddb"
+  }
+}

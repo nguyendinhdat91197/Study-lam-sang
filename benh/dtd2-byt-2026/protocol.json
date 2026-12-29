@@ -1,0 +1,309 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "Rối loạn glucose · Nhận diện cấp cứu",
+      "the": [
+        "CC-01",
+        "CC-02",
+        "CC-03",
+        "CC-06",
+        "CC-07"
+      ],
+      "tiep": [
+        "ha",
+        "xn",
+        "thai"
+      ]
+    },
+    "ha": {
+      "ten": "Hạ glucose · Phân biệt theo tri giác",
+      "the": [
+        "CC-01",
+        "CC-04",
+        "CC-05"
+      ],
+      "tiep": [
+        "td"
+      ]
+    },
+    "xn": {
+      "ten": "Ngoài thai kỳ · Xét nghiệm và xác nhận",
+      "the": [
+        "CD-01",
+        "CD-02",
+        "CD-03",
+        "CD-04",
+        "CD-05",
+        "CD-06",
+        "CD-08"
+      ],
+      "tiep": [
+        "dg"
+      ]
+    },
+    "dg": {
+      "ten": "Đã xác định típ 2 · Đánh giá toàn diện",
+      "the": [
+        "DG-01",
+        "DG-02",
+        "DG-03",
+        "DG-04",
+        "DG-05"
+      ],
+      "tiep": [
+        "dt"
+      ]
+    },
+    "dt": {
+      "ten": "Lựa chọn điều trị theo bệnh đồng mắc",
+      "the": [
+        "DT-01",
+        "DT-02",
+        "DT-03",
+        "DT-04",
+        "DT-05"
+      ],
+      "tiep": [
+        "td"
+      ]
+    },
+    "td": {
+      "ten": "Theo dõi đáp ứng",
+      "the": [
+        "TD-01",
+        "TD-02",
+        "TD-03",
+        "TD-04"
+      ],
+      "tiep": []
+    },
+    "thai": {
+      "ten": "Thai kỳ và sau sinh",
+      "the": [
+        "TK-01",
+        "TK-02",
+        "TK-03",
+        "TK-04"
+      ],
+      "tiep": []
+    }
+  },
+  "ca": {
+    "de": "Ca giả định ngoài thai kỳ, chỉ một xét nghiệm bất thường và không tăng glucose rõ ràng. Đã đủ xác nhận chưa?",
+    "chon": [
+      "Đã đủ",
+      "Cần xác nhận thêm"
+    ],
+    "dung": 1,
+    "the": "CD-05"
+  },
+  "ma_the_nguon": {
+    "CC-01": "347155ab23",
+    "CC-02": "bc8f2cfcb0",
+    "CC-03": "0df90ec869",
+    "CC-04": "c0bd4b6481",
+    "CC-05": "8c138eb7aa",
+    "CC-06": "5b86459fab",
+    "CC-07": "a0f65a7172",
+    "CD-01": "73992e2b3f",
+    "CD-02": "bd8cd88bb4",
+    "CD-03": "3d88064b31",
+    "CD-04": "897167c5e9",
+    "CD-05": "e2fd7ed905",
+    "CD-06": "b5df0c5cc7",
+    "CD-08": "2045634b6e",
+    "DG-01": "e239e9a0c6",
+    "DG-02": "1d04b8e8f0",
+    "DG-03": "5c6281a847",
+    "DG-04": "f202abc613",
+    "DG-05": "904acff0c9",
+    "DT-01": "d135b6faef",
+    "DT-02": "b3faa4eeeb",
+    "DT-03": "48271b0ab3",
+    "DT-04": "40b934b36d",
+    "DT-05": "a6841bb32d",
+    "ND-02": "5cf5e32ed1",
+    "TD-01": "6aa7090c9c",
+    "TD-02": "f89a2ad64b",
+    "TD-03": "e88e0b4600",
+    "TD-04": "0cb8882b76",
+    "TK-01": "2c34e9ca91",
+    "TK-02": "93d28c58cd",
+    "TK-03": "656aadc08e",
+    "TK-04": "a935270ec0"
+  },
+  "hoi": [
+    {
+      "cau": "Nghi hạ glucose kèm rối loạn ý thức?",
+      "co": "CC-01",
+      "khong": "+",
+      "the": "CC-01"
+    },
+    {
+      "cau": "Nghi nhiễm toan ketone hoặc tăng áp lực thẩm thấu?",
+      "co": "CC-07",
+      "khong": "+",
+      "the": "CC-07"
+    },
+    {
+      "cau": "Đang đánh giá đái tháo đường thai kỳ?",
+      "co": "TK-01",
+      "khong": "+",
+      "the": "TK-01"
+    },
+    {
+      "cau": "Có triệu chứng tăng glucose điển hình?",
+      "co": "CD-01",
+      "khong": "CD-05",
+      "the": "CD-01"
+    }
+  ],
+  "benh_an": {
+    "ten": "Khát nhiều và sụt cân",
+    "tiep_nhan": "Nam 52 tuổi, khát nhiều, tiểu nhiều và sụt cân không chủ ý trong vài tuần. Chưa được chẩn đoán đái tháo đường.",
+    "moc": [
+      {
+        "the": "CC-07",
+        "du_kien": "Người bệnh đến khám lần đầu vì triệu chứng tăng glucose.",
+        "hoi": "Tình huống nào cần ưu tiên đánh giá khẩn trước khi tiếp tục quy trình ngoại trú?",
+        "chon": [
+          [
+            "Chỉ cần biết lịch khám mắt trước đây",
+            "Khám mắt không giải quyết nguy cơ cấp hiện tại."
+          ],
+          [
+            "Chỉ cần biết cân nặng một năm trước",
+            "Diễn tiến cân nặng không thay thế đánh giá biến chứng cấp."
+          ],
+          [
+            "Nghi nhiễm toan ketone hoặc tăng áp lực thẩm thấu",
+            "Hai tình huống này đòi hỏi đánh giá cấp cứu, không chờ lịch xét nghiệm thường quy."
+          ]
+        ],
+        "dung": 2
+      },
+      {
+        "the": "ND-02",
+        "du_kien": "Sau đánh giá ban đầu, người bệnh ổn định và không nghi biến chứng tăng glucose cấp.",
+        "hoi": "Cần làm rõ đặc điểm nào của bệnh sử?",
+        "chon": [
+          [
+            "Chỉ dựa vào tuổi để phân típ",
+            "Tuổi không thay thế bệnh sử và đánh giá phân típ."
+          ],
+          [
+            "Sụt cân có chủ ý hay không, kèm khát và tiểu nhiều ra sao?",
+            "Sụt cân không giải thích được cùng tiểu nhiều và khát nhiều gợi ý tăng glucose có triệu chứng."
+          ],
+          [
+            "Chỉ hỏi số đo vòng bụng cũ",
+            "Vòng bụng không xác định bộ triệu chứng điển hình."
+          ]
+        ],
+        "dung": 1
+      },
+      {
+        "the": "DG-03",
+        "du_kien": "Người bệnh còn kể tê và nóng rát hai bàn chân.",
+        "hoi": "Khám nào đánh giá trực tiếp thần kinh ngoại biên?",
+        "chon": [
+          [
+            "Phản xạ gân Achilles, xúc giác, rung và monofilament",
+            "Các phép khám này khảo sát nhiều thành phần chức năng thần kinh ngoại biên."
+          ],
+          [
+            "Chỉ quan sát màu da bàn chân",
+            "Quan sát không đánh giá được cảm giác bảo vệ."
+          ],
+          [
+            "Chỉ đo vòng cổ chân",
+            "Không đo được chức năng cảm giác."
+          ]
+        ],
+        "dung": 0
+      },
+      {
+        "the": "ND-02",
+        "du_kien": "Không thấy mất mô hay hoại tử. Bộ triệu chứng tăng glucose điển hình được xác nhận. Người bệnh vừa ăn sáng.",
+        "hoi": "Có thể đối chiếu ngay xét nghiệm nào với triệu chứng điển hình?",
+        "chon": [
+          [
+            "Ghi mẫu sau ăn là glucose đói",
+            "Mẫu vừa ăn không đáp ứng điều kiện nhịn đói."
+          ],
+          [
+            "Chỉ dựa vào glucose nước tiểu",
+            "Không phải loại mẫu trong tiêu chí đang xét."
+          ],
+          [
+            "Glucose huyết tương tĩnh mạch bất kỳ",
+            "Với triệu chứng điển hình, kết quả bất kỳ có tiêu chí riêng."
+          ]
+        ],
+        "dung": 2
+      },
+      {
+        "the": "CD-01",
+        "du_kien": "Kết quả glucose huyết tương tĩnh mạch bất kỳ là 228 mg/dL.",
+        "hoi": "Kết luận nào phù hợp nhất?",
+        "chon": [
+          [
+            "Chưa thể đánh giá vì mẫu không nhịn đói",
+            "Đang áp dụng tiêu chí glucose bất kỳ kèm triệu chứng điển hình."
+          ],
+          [
+            "Đủ tiêu chuẩn đái tháo đường, cần phân típ riêng",
+            "Triệu chứng điển hình đi kèm kết quả từ 200 mg/dL trở lên. Tiêu chí này chưa xác định típ."
+          ],
+          [
+            "Khẳng định ngay típ 2 vì tuổi trên 50",
+            "Tuổi và một kết quả glucose chưa đủ để phân típ."
+          ]
+        ],
+        "dung": 1
+      },
+      {
+        "the": "DT-01",
+        "du_kien": "Sau đánh giá bổ sung, bác sĩ xác nhận đái tháo đường típ 2. Người bệnh làm việc theo ca.",
+        "hoi": "Khi xây dựng kế hoạch điều trị cần ưu tiên gì?",
+        "chon": [
+          [
+            "Cá nhân hóa mục tiêu và lối sống theo hoàn cảnh",
+            "Lịch làm việc ảnh hưởng khả năng thực hiện kế hoạch. Cần chọn mục tiêu và cách theo dõi phù hợp."
+          ],
+          [
+            "Áp cùng một mục tiêu cho mọi người",
+            "Không xét đến hoàn cảnh và nguy cơ riêng."
+          ],
+          [
+            "Chỉ lập kế hoạch sau khi có biến chứng",
+            "Lập kế hoạch ngay giúp chủ động kiểm soát bệnh."
+          ]
+        ],
+        "dung": 0
+      },
+      {
+        "the": "TD-01",
+        "du_kien": "Người bệnh chưa từng được khám võng mạc và hiện không nhìn mờ.",
+        "hoi": "Thời điểm tầm soát võng mạc ở ca này?",
+        "chon": [
+          [
+            "Chờ khi nhìn mờ",
+            "Tầm soát nhằm phát hiện tổn thương trước khi có triệu chứng."
+          ],
+          [
+            "Chỉ khám nếu phải dùng insulin",
+            "Mốc khám này không phụ thuộc việc đã dùng insulin hay chưa."
+          ],
+          [
+            "Ngay khi chẩn đoán típ 2",
+            "Hướng dẫn đặt mốc tầm soát tại thời điểm chẩn đoán, kể cả chưa có triệu chứng mắt."
+          ]
+        ],
+        "dung": 2
+      }
+    ]
+  }
+}

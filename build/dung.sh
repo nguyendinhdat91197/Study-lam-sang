@@ -9,6 +9,7 @@
 set -e
 D=$(dirname "$0"); O="$D/out"
 mkdir -p "$O"
+python3 "$D/check_protocol.py"
 python3 -I "$D/build_pack.py" "$D/../benh/dengue/nguon" auto "$O" "$D/../data/pack.json"
 for f in "$D"/../benh/[!_]*/the.json; do python3 -I "$D/kiem_tra_benh.py" "$f"; done
 python3 -I "$D/kiem_so_sanh.py"

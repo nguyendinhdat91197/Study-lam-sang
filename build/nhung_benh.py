@@ -7,6 +7,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from benh_chung import doc_goi, ma_noi_dung
 
 goc = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'benh')
+with open(os.path.join(goc, 'dengue', 'protocol.json'), encoding='utf-8') as file:
+    dengue_protocol = json.dumps(json.load(file), ensure_ascii=False).replace('</', r'<\/')
 benh = {}
 for f in sorted(glob.glob(os.path.join(goc, '*', 'the.json'))):
     if os.path.basename(os.path.dirname(f)).startswith('_'): continue   # benh/_mau: thư mục mẫu, không đưa lên trang
@@ -26,5 +28,5 @@ for h in sys.argv[1:]:
     s = open(h, encoding='utf-8').read()
     if s.count('/*__BENH__*/{}') != 1:
         sys.exit(f'{h}: không thấy đúng một chỗ giữ /*__BENH__*/{{}}')
-    open(h, 'w', encoding='utf-8').write(s.replace('/*__BENH__*/{}', '/*__BENH__*/' + js).replace('/*__MODULE__*/[]', '/*__MODULE__*/' + mod).replace('/*__THUVIEN__*/{}', '/*__THUVIEN__*/' + tv).replace('/*__BIETDUOC__*/{muc: []}', '/*__BIETDUOC__*/' + bd).replace('/*__NGUONG_DENGUE__*/[]', '/*__NGUONG_DENGUE__*/' + ngd).replace('/*__ENGINE__*/', eng))
+    open(h, 'w', encoding='utf-8').write(s.replace('/*__DENGUE_PROTOCOL__*/null', dengue_protocol).replace('/*__BENH__*/{}', '/*__BENH__*/' + js).replace('/*__MODULE__*/[]', '/*__MODULE__*/' + mod).replace('/*__THUVIEN__*/{}', '/*__THUVIEN__*/' + tv).replace('/*__BIETDUOC__*/{muc: []}', '/*__BIETDUOC__*/' + bd).replace('/*__NGUONG_DENGUE__*/[]', '/*__NGUONG_DENGUE__*/' + ngd).replace('/*__ENGINE__*/', eng))
     print(f'{h}: nhúng {len(benh)} bệnh ({", ".join(benh)})')

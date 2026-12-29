@@ -57,12 +57,12 @@
  "TC-WS-12": {
   "mo_ta": "Mỗi chế độ chỉ hiện tab của mình cộng Tổng quan",
   "status": "Đạt",
-  "detail": "tong,the,lieu,kiemtra,ontap,duyet,bang | tong,danhgia | tong,dieutri | tong,kham"
+  "detail": "tong,the,protocol,lieu,mophong,kiemtra,ontap,duyet,bang | tong,danhgia | tong,dieutri | tong,kham"
  },
  "TC-WS-13": {
   "mo_ta": "Chế độ Điều trị không hiện thẻ chưa thẩm định (Hen và Dengue)",
   "status": "Đạt",
-  "detail": "Hen 0 thẻ hiện, 0 đã thẩm định; Dengue 0 hiện, 0 đã thẩm định"
+  "detail": "Hen 55 thẻ hiện, 100 đã thẩm định; Dengue 18 hiện, 61 đã thẩm định"
  },
  "TC-WS-18": {
   "mo_ta": "Dengue và Hen đều có tab Duyệt thẻ; mọi thẻ có dấu vân tay chữ thẻ",
@@ -150,12 +150,12 @@
   "detail": "{\"nhan\":{\"age\":\"2\"},\"nhom\":{\"imci\":[]},\"so\":{},\"v\":{\"imci\":{\"M-PHONG\":true}}}"
  },
  "TC-WS-14": {
-  "mo_ta": "Mọi kết quả của lối vào triệu chứng dẫn tới thẻ có thật",
+  "mo_ta": "Liên kết triệu chứng dẫn tới thẻ hoặc quy trình có thật",
   "status": "Đạt",
-  "detail": "48 mục, 1344 liên kết; sai: không"
+  "detail": "49 mục, 1076 liên kết; sai: không"
  },
  "TC-WS-15": {
-  "mo_ta": "Kết quả không có phần trăm; có ghi rõ không phải chẩn đoán phân biệt",
+  "mo_ta": "Không gán phần trăm ngoài nội dung thẻ; có ghi rõ không phải chẩn đoán phân biệt",
   "status": "Đạt",
   "detail": ""
  },

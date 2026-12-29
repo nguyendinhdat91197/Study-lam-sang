@@ -1,0 +1,94 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "IMCI · Chọn phác đồ theo tuổi",
+      "the": [
+        "QT-01",
+        "QT-02"
+      ],
+      "tiep": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "s1": {
+      "ten": "Trẻ nhỏ · Sàng lọc bệnh nặng",
+      "the": [
+        "SS-01",
+        "SS-02"
+      ],
+      "tiep": [
+        "start"
+      ]
+    },
+    "s2": {
+      "ten": "Trẻ lớn hơn · Dấu hiệu nguy hiểm",
+      "the": [
+        "NH-01",
+        "NH-02"
+      ],
+      "tiep": [
+        "s3",
+        "start"
+      ]
+    },
+    "s3": {
+      "ten": "Trẻ từ 2 tháng đến dưới 5 tuổi · Ho hoặc khó thở",
+      "the": [
+        "HO-01",
+        "HO-02"
+      ],
+      "tiep": [
+        "start"
+      ]
+    }
+  },
+  "ca": {
+    "de": "Trẻ một tháng bú kém. Cần đọc phần nào?",
+    "chon": [
+      "Kiểm tra bệnh nặng ở trẻ nhỏ",
+      "Chỉ xem phân loại ho ở trẻ lớn"
+    ],
+    "dung": 0,
+    "the": "SS-01"
+  },
+  "hoi": [
+    {
+      "cau": "Trẻ thuộc nhóm nhỏ tuổi của phác đồ phần 2 theo QT-02?",
+      "co": "SS-01",
+      "khong": "+",
+      "the": "QT-02"
+    },
+    {
+      "cau": "Đã xác nhận trẻ thuộc nhóm tuổi của phần 1?",
+      "co": "+",
+      "khong": "QT-02",
+      "the": "QT-02"
+    },
+    {
+      "cau": "Có dấu hiệu nguy hiểm toàn thân theo NH-01?",
+      "co": "NH-02",
+      "khong": "+",
+      "the": "NH-01"
+    },
+    {
+      "cau": "Trẻ ho hoặc khó thở?",
+      "co": "HO-01",
+      "khong": "QT-01",
+      "the": "HO-01"
+    }
+  ],
+  "ma_the_nguon": {
+    "HO-01": "2e9548455a",
+    "HO-02": "fac03c864a",
+    "NH-01": "f0c30d5731",
+    "NH-02": "5188e4f7c9",
+    "QT-01": "c4d6587ee3",
+    "QT-02": "54b214a04c",
+    "SS-01": "b88cd9f9ea",
+    "SS-02": "90df654a4f"
+  }
+}

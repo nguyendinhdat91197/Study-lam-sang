@@ -1,0 +1,93 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "Nghi sởi · Sàng lọc nguy hiểm",
+      "the": [
+        "SL-01",
+        "SL-02"
+      ],
+      "tiep": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "s1": {
+      "ten": "Nhận diện và xét nghiệm",
+      "the": [
+        "NB-01",
+        "NB-02",
+        "CD-01",
+        "CD-02"
+      ],
+      "tiep": [
+        "s2",
+        "start"
+      ]
+    },
+    "s2": {
+      "ten": "Biến chứng",
+      "the": [
+        "PD-01",
+        "PD-02"
+      ],
+      "tiep": [
+        "s3",
+        "start"
+      ]
+    },
+    "s3": {
+      "ten": "Hạn chế lây nhiễm",
+      "the": [
+        "DP-01",
+        "DP-02"
+      ],
+      "tiep": [
+        "start"
+      ]
+    }
+  },
+  "ca": {
+    "de": "Trẻ nghi sởi có co giật. Có dấu hiệu cảnh báo không?",
+    "chon": [
+      "Không",
+      "Có"
+    ],
+    "dung": 1,
+    "the": "SL-01"
+  },
+  "hoi": [
+    {
+      "cau": "Có bất kỳ dấu hiệu cảnh báo nào trong SL-01?",
+      "co": "SL-01",
+      "khong": "+",
+      "the": "SL-01"
+    },
+    {
+      "cau": "Ca thuộc nhóm nguy cơ trong SL-02?",
+      "co": "SL-02",
+      "khong": "+",
+      "the": "SL-02"
+    },
+    {
+      "cau": "Đã xác định sởi?",
+      "co": "PD-02",
+      "khong": "CD-02",
+      "the": "CD-02"
+    }
+  ],
+  "ma_the_nguon": {
+    "CD-01": "90cef4eba6",
+    "CD-02": "eb3286c635",
+    "DP-01": "49a373abe4",
+    "DP-02": "4c1455496f",
+    "NB-01": "9a7e3855f8",
+    "NB-02": "3942beca71",
+    "PD-01": "f39d05a472",
+    "PD-02": "6201aaf403",
+    "SL-01": "4f36c0885b",
+    "SL-02": "35948d9e4c"
+  }
+}

@@ -1,6 +1,67 @@
 # Thẻ lâm sàng theo bệnh (Clinical Operating System)
 
-Công cụ học và tra cứu hướng dẫn chẩn đoán, điều trị theo từng bệnh, mỗi thẻ ghi rõ trang tài liệu nguồn. Hiện có: sốt xuất huyết Dengue (QĐ 3848/QĐ-BYT), hen phế quản (Sổ tay GINA 2025), IMCI, tay chân miệng (QĐ 292/QĐ-BYT) và tăng huyết áp (AHA/ACC 2025). Toàn bộ trang là một file HTML tĩnh đã gói sẵn dữ liệu, không cần máy chủ hay cơ sở dữ liệu. Mọi dữ liệu gốc nằm trong repo này.
+Công cụ học và tra cứu hướng dẫn chẩn đoán, điều trị theo từng bệnh, mỗi thẻ ghi rõ trang tài liệu nguồn. Trang có 14 bộ thẻ với 14 quy trình học theo tình huống. Toàn bộ trang là một file HTML tĩnh đã gói sẵn dữ liệu, không cần máy chủ hay cơ sở dữ liệu. Mọi dữ liệu gốc nằm trong repo này.
+
+## Luyện bệnh án
+
+Mở **Luyện bệnh án** trên trang chủ hoặc **Mô phỏng** trong từng bộ hướng dẫn. Năm ca do người soạn xây dựng, chưa qua thẩm định chuyên môn. Không nhập thông tin bệnh nhân thật.
+
+| Đường dẫn sau `index.html` | Bệnh án | Trọng tâm |
+|---|---|---|
+| `?benh=cap#mophong` | Sốt, ho đờm và đau ngực | Viêm phổi cộng đồng ở người lớn, ATS, CURB-65 và đáp ứng điều trị |
+| `?benh=copd#mophong` | Khó thở khi leo cầu thang | Đọc hô hấp ký, phân nhóm và chọn hướng điều trị |
+| `?benh=hen#mophong` | Khò khè về đêm | Đáp ứng giãn phế quản và kiểm soát triệu chứng |
+| `?benh=dengue#mophong` | Sốt ngày thứ ba | Nhận diện cảnh báo và phân độ lại khi diễn biến thay đổi |
+| `?benh=dtd2#mophong` | Khát nhiều và sụt cân | Xác nhận đái tháo đường, phân biệt với phân típ và theo dõi |
+
+Mỗi ca gồm bảy mốc, mỗi mốc đúng được một điểm. Mở **Hồ sơ đã mở** để xem các dữ kiện đã biết. Chọn đáp án sẽ khóa mốc đó, hiện giải thích và liên kết thẻ nguồn. Sau khi đọc phản hồi, người học tiếp tục theo cùng một kịch bản dù chọn đúng hay sai. Cuối ca, các mốc sai tự mở để ôn lại. Điểm chỉ phục vụ tự học.
+
+Bấm **Danh sách ca** rồi **Tiếp tục bài đang làm** để trở lại ca trong cùng trang. Tải lại trang, chuyển sang bệnh khác hoặc bắt đầu lại sẽ mất tiến độ. Ca giả định độc lập với số đo ở tab Quy trình. Các mô phỏng diễn biến Dengue cũ vẫn nằm dưới bệnh án mới.
+
+Dữ liệu nằm ở `benh_an` trong `protocol.json`. Mỗi mốc có thông tin mới, câu hỏi, ba cặp lựa chọn và phản hồi, chỉ số đáp án đúng tính từ 0 và mã thẻ nguồn. Khi sửa, đối chiếu lại cả ba lựa chọn với nguồn và chạy `npm run build`.
+
+## Học theo quy trình
+
+Chọn một bệnh trên trang chủ hoặc thêm đường dẫn bên dưới sau `index.html`. Trên điện thoại, dùng thanh dưới để chuyển giữa thẻ, quy trình và ôn tập. Chọn tên bước để chuyển chủ đề hoặc chọn nhánh tiếp theo. Nút mở thẻ đưa tới nguyên văn và nguồn. Bấm “Quay lại bước đang học” để tiếp tục.
+
+| Bộ thẻ | Đường dẫn | Phạm vi |
+|---|---|---|
+| [Viêm phổi cộng đồng ở người lớn](benh/cap-byt-2026/README.md) | `?benh=cap#protocol` | Bài tính CURB-65, ATS và đánh giá lại |
+| [COPD](benh/copd-byt-2026/README.md) | `?benh=copd#protocol` | Nhận diện nguy hiểm, hô hấp ký, GOLD và A/B/E, đợt cấp, tái khám |
+| [Viêm gan B](benh/hbv-byt-2026/README.md) | `?benh=hbv#protocol` | Sàng lọc, cấp và mạn, mẹ và con |
+| [Đái tháo đường típ 2](benh/dtd2-byt-2026/README.md) | `?benh=dtd2#protocol` | Hạ glucose, xác nhận chẩn đoán, điều trị, thai kỳ |
+| Dengue | `?benh=dengue#protocol` | Dấu hiệu nặng, xét nghiệm, phân độ và nhập viện |
+| Hen | `?benh=hen#protocol` | Cơn kịch phát, chẩn đoán, kiểm soát triệu chứng |
+| IMCI | `?benh=imci#protocol` | Nhóm tuổi, dấu hiệu nguy hiểm và ho |
+| Sởi | `?benh=soi#protocol` | Sàng lọc, biến chứng, phòng lây |
+| Tay chân miệng | `?benh=tcm#protocol` | Biến chứng, phân tuyến, xuất viện |
+| H. pylori ở trẻ | `?benh=hp#protocol` | Mục tiêu, sinh thiết, kiểm tra sau điều trị |
+| H. pylori ở người lớn | `?benh=hpl#protocol` | Xét nghiệm, diệt trừ và thất bại |
+| Tăng huyết áp AHA/ACC | `?benh=tha#protocol` | Cấp cứu, phân loại và lối sống |
+| Tăng huyết áp ISH | `?benh=ish#protocol` | Cấp cứu, xác nhận và đánh giá |
+| Viêm da cơ địa | `?benh=vdcd#protocol` | Mức độ, triệu chứng, chăm sóc nền |
+
+### Sơ đồ, số đo và bảng đối chiếu
+
+Trong tab **Quy trình** của từng bệnh, mở một trong ba công cụ ngay phía trên phần nhập ca.
+
+- **Sơ đồ quy trình** hiển thị đường ngắn nhất từ đầu đến bước đang học và các nhánh có thể mở tiếp. Đây là sơ đồ điều hướng, không phải lịch sử lượt bấm.
+- **Số đo ca giả định** có ba nhóm gồm hô hấp, huyết áp và đường huyết ngoài thai kỳ. Nhập tỷ số FEV₁/FVC dưới dạng phần trăm (ví dụ 69,9), phân biệt với FEV₁ tính theo phần trăm dự đoán. Glucose lúc đói dùng mg/dL. Số đo chỉ giúp tra thẻ, không tự điền câu trả lời hay thay đổi kết quả đánh giá ca. Danh sách ô còn trống chỉ áp dụng cho nhóm đang xem.
+- **So sánh theo tình huống** đặt thẻ nguồn cạnh nhau theo từng tiêu chí. Bốn chủ đề gồm khó thở, sốt và ban, hai hướng dẫn huyết áp và H. pylori theo nhóm tuổi. Mở liên kết ở từng ô để đọc thẻ đầy đủ trong tab mới.
+
+Số đo chỉ tồn tại trong bộ nhớ trang đang mở. Chuyển bước trong cùng quy trình vẫn giữ số đo. Dùng **Xóa mọi số đo** để xóa cả ba nhóm. **Làm lại câu hỏi** chỉ xóa câu trả lời phân nhánh. Tải lại trang sẽ xóa cả hai. Không nhập dữ liệu người bệnh thật.
+
+### Nhập dữ kiện ca giả định
+
+Mở **Nhập dữ kiện ca giả định** trong Quy trình. Đọc tiêu chí ở **Vì sao cần hỏi?** trước khi chọn Có hoặc Không. Hệ thống chuyển đến câu tiếp theo hoặc gợi ý một thẻ để đối chiếu. Chưa khai thác và Không áp dụng đều dừng tại câu đang hỏi. Chọn Sửa để xóa các lựa chọn từ câu đó trở đi hoặc Làm lại câu hỏi để xóa toàn bộ câu trả lời. Các câu trả lời chỉ nằm trong bộ nhớ của trang, mất khi tải lại hay chuyển bệnh và không ghi vào hồ sơ khám.
+
+Ví dụ học COPD từ ca giả định ổn định, đã xác nhận COPD, có một đợt cấp trung bình năm trước. Chọn Không → Không → Có → Có để mở PT-05. Sửa câu đầu thành Có để chuyển sang thẻ nhập viện CC-01 và bỏ các dữ kiện phụ thuộc phía sau.
+
+Quy trình là các nhánh đọc do người soạn kết nối, chưa được thẩm định. Mỗi bệnh có một ca giả định tự kiểm tra. Hệ thống không suy luận từ hồ sơ người bệnh, phân loại tự động hay kê đơn trong chế độ này.
+
+### Bảo trì quy trình
+
+Mỗi `protocol.json` chứa các bước bắt đầu từ `start`, danh sách mã thẻ, các bước tiếp theo và câu hỏi luyện tập. Danh sách `hoi` dùng `the` để giải thích câu hỏi, `co` và `khong` ghi mã thẻ đích hoặc dấu `+` để hỏi tiếp. Câu cuối phải dẫn đến thẻ. Không liên kết thẻ Cần sửa hoặc Đề nghị bỏ. Mốc phiên bản nội dung dùng cùng hàm với duyệt thẻ (đối tượng, câu hỏi và trả lời). Khi sửa thẻ, kiểm tra lại các nhánh, nguồn và đáp án có liên quan. Sau khi rà xong, chạy `python3 build/check_protocol.py --record copd` (thay mã bệnh tương ứng), rồi `npm run build`. Việc ghi mốc không thay đổi trạng thái duyệt. Bộ kiểm thử kiểm tra liên kết hỏng, bước không thể tới và phản hồi của ca giả định.
 
 Kiến trúc, mô hình dữ liệu và lộ trình: xem [`docs/KIEN-TRUC.md`](docs/KIEN-TRUC.md).
 

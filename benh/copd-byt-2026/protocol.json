@@ -1,0 +1,377 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "Khó thở · Nhận diện nguy hiểm",
+      "the": [
+        "CC-01",
+        "CC-02",
+        "CC-03"
+      ],
+      "tiep": [
+        "cap",
+        "nghi"
+      ]
+    },
+    "cap": {
+      "ten": "Đợt cấp · Đánh giá tại bệnh viện",
+      "the": [
+        "ND-04",
+        "BS-04",
+        "PB-04",
+        "XN-03",
+        "CC-04"
+      ],
+      "tiep": [
+        "hotro",
+        "ravien"
+      ]
+    },
+    "hotro": {
+      "ten": "Hỗ trợ hô hấp và đánh giá lại",
+      "the": [
+        "DT-05",
+        "TD-04",
+        "DT-06",
+        "TD-05"
+      ],
+      "tiep": [
+        "ravien"
+      ]
+    },
+    "nghi": {
+      "ten": "Nghi COPD · Bệnh sử và phân biệt",
+      "the": [
+        "BS-01",
+        "BS-02",
+        "KH-01",
+        "PB-01",
+        "PB-02",
+        "PB-03"
+      ],
+      "tiep": [
+        "do"
+      ]
+    },
+    "do": {
+      "ten": "Xác nhận tắc nghẽn sau giãn phế quản",
+      "the": [
+        "XN-01",
+        "CD-01",
+        "CD-02",
+        "CD-03"
+      ],
+      "tiep": [
+        "nhom",
+        "nghi"
+      ]
+    },
+    "nhom": {
+      "ten": "Đã xác nhận COPD · Phân tầng GOLD và A/B/E",
+      "the": [
+        "PT-01",
+        "PT-02",
+        "BS-03",
+        "PT-03",
+        "PT-04",
+        "PT-05",
+        "PT-06"
+      ],
+      "tiep": [
+        "a",
+        "b",
+        "e",
+        "taikham"
+      ]
+    },
+    "a": {
+      "ten": "Nhóm A · Chưa dùng thuốc duy trì",
+      "the": [
+        "DT-02",
+        "TH-01",
+        "TH-02"
+      ],
+      "tiep": [
+        "taikham"
+      ]
+    },
+    "b": {
+      "ten": "Nhóm B · Chưa dùng thuốc duy trì",
+      "the": [
+        "DT-03",
+        "TH-01"
+      ],
+      "tiep": [
+        "taikham"
+      ]
+    },
+    "e": {
+      "ten": "Nhóm E · Chưa dùng thuốc duy trì",
+      "the": [
+        "DT-04",
+        "TH-01"
+      ],
+      "tiep": [
+        "taikham"
+      ]
+    },
+    "taikham": {
+      "ten": "Đang điều trị · Kiểm tra kỹ thuật hít và đáp ứng",
+      "the": [
+        "TD-01",
+        "TD-02",
+        "TD-03",
+        "DT-07"
+      ],
+      "tiep": [
+        "nhom"
+      ]
+    },
+    "ravien": {
+      "ten": "Chuẩn bị ra viện và theo dõi",
+      "the": [
+        "KT-01",
+        "KT-02",
+        "KT-03",
+        "KT-04"
+      ],
+      "tiep": [
+        "taikham"
+      ]
+    }
+  },
+  "ca": {
+    "de": "Ca giả định đã xác nhận COPD, ít khó thở và có một đợt cấp trung bình trong năm trước. Xếp nhóm nào?",
+    "chon": [
+      "Nhóm A",
+      "Nhóm B",
+      "Nhóm E",
+      "Chưa đủ dữ liệu"
+    ],
+    "dung": 2,
+    "the": "PT-05"
+  },
+  "ma_the_nguon": {
+    "BS-01": "ade59120eb",
+    "BS-02": "19302f243c",
+    "BS-03": "871a577028",
+    "BS-04": "2f321e0d97",
+    "CC-01": "227f5e7744",
+    "CC-02": "4e813f89f5",
+    "CC-03": "6e67267335",
+    "CC-04": "ec9d8936b5",
+    "CD-01": "4a4b6aa601",
+    "CD-02": "9b7a557130",
+    "CD-03": "481eacf238",
+    "DT-02": "2488f0a1d7",
+    "DT-03": "e6b5527c6f",
+    "DT-04": "55a9d0056c",
+    "DT-05": "392f794e41",
+    "DT-06": "8176d0affb",
+    "DT-07": "982f04b524",
+    "KH-01": "258ce6c3df",
+    "KT-01": "bb3b9cec29",
+    "KT-02": "d46f183aea",
+    "KT-03": "90613f5d2f",
+    "KT-04": "1d0a582e92",
+    "ND-04": "c2ad100b23",
+    "PB-01": "c3fed8dbd6",
+    "PB-02": "b146dd8e29",
+    "PB-03": "79a1aa90c4",
+    "PB-04": "69a85cdd61",
+    "PT-01": "5c03b5db2f",
+    "PT-02": "8acabe1a63",
+    "PT-03": "8fa09d0341",
+    "PT-04": "eca1917be4",
+    "PT-05": "0375c762b4",
+    "PT-06": "0fa2ce41c2",
+    "TD-01": "d5f04a55b3",
+    "TD-02": "f0e781f40c",
+    "TD-03": "a65305e197",
+    "TD-04": "5818cb7e2c",
+    "TD-05": "488a426e27",
+    "TH-01": "762ef3eba8",
+    "TH-02": "21f77d354f",
+    "XN-01": "53953f3e98",
+    "XN-03": "aa6cc5dbdb"
+  },
+  "hoi": [
+    {
+      "cau": "Có dấu hiệu cần nhập viện như khó thở nặng đột ngột hoặc ngủ gà?",
+      "co": "CC-01",
+      "khong": "+",
+      "the": "CC-01"
+    },
+    {
+      "cau": "Có đợt nặng lên mới trong vòng 14 ngày?",
+      "co": "ND-04",
+      "khong": "+",
+      "the": "ND-04"
+    },
+    {
+      "cau": "Đã xác nhận COPD và hiện ổn định?",
+      "co": "+",
+      "khong": "CD-01",
+      "the": "CD-01"
+    },
+    {
+      "cau": "Năm trước có ít nhất một đợt cấp trung bình hoặc nặng?",
+      "co": "PT-05",
+      "khong": "+",
+      "the": "PT-05"
+    },
+    {
+      "cau": "Theo thang đang dùng, mMRC ≥ 2 hoặc CAT ≥ 10?",
+      "co": "PT-04",
+      "khong": "PT-03",
+      "the": "PT-04"
+    }
+  ],
+  "benh_an": {
+    "ten": "Khó thở khi leo cầu thang",
+    "tiep_nhan": "Nam 64 tuổi, ho khạc đờm nhiều năm. Gần đây ông phải nghỉ khi lên cầu thang. Chưa từng dùng thuốc duy trì.",
+    "moc": [
+      {
+        "the": "CC-01",
+        "du_kien": "Ông đến phòng khám và đang nói được cả câu.",
+        "hoi": "Trước khi đi sâu vào bệnh sử, cần xác định điều gì?",
+        "chon": [
+          [
+            "Chọn dụng cụ hít nào?",
+            "Cần đánh giá mức khẩn cấp trước khi bàn thuốc duy trì."
+          ],
+          [
+            "Đã tiêm chủng khi nào?",
+            "Tiền sử tiêm chủng chưa trả lời câu hỏi về nguy hiểm hiện tại."
+          ],
+          [
+            "Có khó thở nặng đột ngột, co kéo hay ngủ gà không?",
+            "Diễn biến nặng có thể thay đổi ngay nơi xử trí."
+          ]
+        ],
+        "dung": 2
+      },
+      {
+        "the": "BS-03",
+        "du_kien": "Khó thở tăng từ từ, không có dấu hiệu cấp cứu. Ông từng hút thuốc 35 bao-năm.",
+        "hoi": "Thông tin nào còn thiếu để đánh giá nguy cơ đợt cấp?",
+        "chon": [
+          [
+            "Chỉ số bao-năm",
+            "Đã biết phơi nhiễm, nhưng chưa biết tiền sử đợt cấp."
+          ],
+          [
+            "Số đợt và mức độ từng đợt trong năm trước",
+            "Mức độ và thời điểm của đợt cấp quyết định nhánh nguy cơ."
+          ],
+          [
+            "Tổng số lần ho tuần qua",
+            "Tần suất ho không cho biết số đợt cấp trung bình hoặc nặng."
+          ]
+        ],
+        "dung": 1
+      },
+      {
+        "the": "KH-01",
+        "du_kien": "Năm trước có một đợt cấp được ghi nhận mức trung bình. Hôm nay khám phổi không phát hiện bất thường rõ.",
+        "hoi": "Nên hiểu kết quả khám này ra sao?",
+        "chon": [
+          [
+            "Vẫn cần đánh giá chức năng hô hấp",
+            "Khám phổi có thể bình thường dù có bệnh."
+          ],
+          [
+            "Đủ để loại trừ COPD",
+            "Khám bình thường không loại trừ tắc nghẽn."
+          ],
+          [
+            "Đủ để xác định hen",
+            "Chưa có bằng chứng biến thiên dòng khí."
+          ]
+        ],
+        "dung": 0
+      },
+      {
+        "the": "XN-01",
+        "du_kien": "Người bệnh ổn định và thực hiện được hô hấp ký.",
+        "hoi": "Phép đo nào trực tiếp đánh giá tắc nghẽn dai dẳng?",
+        "chon": [
+          [
+            "SpO₂ lúc nghỉ",
+            "SpO₂ phản ánh oxy hóa máu, không đo tắc nghẽn."
+          ],
+          [
+            "Chỉ FEV₁ trước giãn phế quản",
+            "Thiếu tỷ số sau nghiệm pháp."
+          ],
+          [
+            "FEV₁/FVC sau giãn phế quản",
+            "Tỷ số sau test là chỉ số cần đối chiếu với tiêu chuẩn tắc nghẽn."
+          ]
+        ],
+        "dung": 2
+      },
+      {
+        "the": "CD-01",
+        "du_kien": "Sau giãn phế quản, FEV₁ là 1,80 L và FVC là 3,00 L. FEV₁ đạt 64% dự đoán.",
+        "hoi": "Tỷ số cần đối chiếu với ngưỡng 70% là bao nhiêu?",
+        "chon": [
+          [
+            "Bằng 70%",
+            "70% là mốc so sánh, không phải kết quả đo."
+          ],
+          [
+            "60%, dưới ngưỡng",
+            "1,80 chia 3,00 bằng 0,60. Kết quả phù hợp tắc nghẽn trong bệnh cảnh này."
+          ],
+          [
+            "64%, dưới ngưỡng",
+            "64% là FEV₁ so với dự đoán, không phải FEV₁/FVC."
+          ]
+        ],
+        "dung": 1
+      },
+      {
+        "the": "PT-05",
+        "du_kien": "Sau đánh giá phân biệt, bác sĩ xác nhận COPD. mMRC 1, CAT 8. Nhớ lại đợt cấp năm trước.",
+        "hoi": "Phân nhóm A/B/E theo hướng dẫn đang học?",
+        "chon": [
+          [
+            "Nhóm E",
+            "Một đợt cấp trung bình trong năm trước đã đủ xếp E dù ít triệu chứng."
+          ],
+          [
+            "Nhóm A",
+            "Nhóm A đòi hỏi không có đợt cấp trung bình hoặc nặng năm trước."
+          ],
+          [
+            "Nhóm B",
+            "Nhóm B không phù hợp tiền sử đợt cấp này."
+          ]
+        ],
+        "dung": 0
+      },
+      {
+        "the": "DT-04",
+        "du_kien": "Không có đặc điểm hen, bạch cầu ái toan 110 tế bào/µL. Có sẵn các thuốc hít phù hợp.",
+        "hoi": "Phối hợp khởi đầu nào được ưu tiên để thảo luận theo thẻ nhóm E?",
+        "chon": [
+          [
+            "ICS đơn trị",
+            "Đơn trị ICS không phải lựa chọn ưu tiên trên thẻ nhóm E."
+          ],
+          [
+            "Mặc định phối hợp ba thuốc cho mọi ca",
+            "Thẻ yêu cầu cân nhắc đặc điểm hen và bạch cầu ái toan, không áp dụng đồng loạt."
+          ],
+          [
+            "LABA + LAMA",
+            "Đây là lựa chọn ưu tiên ở nhóm E. Khi tái khám cần kiểm tra thao tác hít."
+          ]
+        ],
+        "dung": 2
+      }
+    ]
+  }
+}

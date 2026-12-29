@@ -1,0 +1,250 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "Hen · Nhận diện cơn kịch phát",
+      "the": [
+        "KP-01",
+        "KP-07"
+      ],
+      "tiep": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "s1": {
+      "ten": "Triệu chứng và bằng chứng chẩn đoán",
+      "the": [
+        "CD-01",
+        "CD-02"
+      ],
+      "tiep": [
+        "s2",
+        "start"
+      ]
+    },
+    "s2": {
+      "ten": "Kiểm soát trong bốn tuần",
+      "the": [
+        "DG-01",
+        "DG-02",
+        "DG-03"
+      ],
+      "tiep": [
+        "s3",
+        "start"
+      ]
+    },
+    "s3": {
+      "ten": "Nguyên tắc điều trị",
+      "the": [
+        "NT-01",
+        "NT-02"
+      ],
+      "tiep": [
+        "start"
+      ]
+    }
+  },
+  "ca": {
+    "de": "Không có mục nào trong bốn mục kiểm soát triệu chứng trong bốn tuần qua. Nhận xét gì?",
+    "chon": [
+      "Kiểm soát tốt",
+      "Kiểm soát một phần"
+    ],
+    "dung": 0,
+    "the": "DG-01"
+  },
+  "hoi": [
+    {
+      "cau": "Có dấu hiệu kịch phát nặng theo KP-07?",
+      "co": "KP-07",
+      "khong": "+",
+      "the": "KP-07"
+    },
+    {
+      "cau": "Triệu chứng và chức năng phổi xấu đi cấp hoặc bán cấp?",
+      "co": "KP-01",
+      "khong": "+",
+      "the": "KP-01"
+    },
+    {
+      "cau": "Ca đã được xác nhận hen?",
+      "co": "+",
+      "khong": "CD-01",
+      "the": "CD-01"
+    },
+    {
+      "cau": "Trong 4 tuần qua có mục kiểm soát triệu chứng nào dương tính?",
+      "co": "+",
+      "khong": "DG-01",
+      "the": "DG-01"
+    },
+    {
+      "cau": "Có từ 3 mục dương tính trở lên?",
+      "co": "DG-03",
+      "khong": "DG-02",
+      "the": "DG-03"
+    }
+  ],
+  "ma_the_nguon": {
+    "CD-01": "e8d9d2b593",
+    "CD-02": "d9655b9bab",
+    "CD-03": "74ee09fde9",
+    "DG-01": "9bace93878",
+    "DG-02": "2c6f8b5053",
+    "DG-03": "e0b1332891",
+    "KP-01": "12ab1dfcc6",
+    "KP-07": "56604530c6",
+    "NT-01": "2a209c092c",
+    "NT-02": "abf2238d7b"
+  },
+  "benh_an": {
+    "ten": "Khò khè về đêm",
+    "tiep_nhan": "Nữ 26 tuổi, nhiều tháng nay đôi lúc ho và khò khè. Đến khám giữa hai lần xuất hiện triệu chứng.",
+    "moc": [
+      {
+        "the": "KP-07",
+        "du_kien": "Người bệnh vừa bước vào phòng khám.",
+        "hoi": "Ưu tiên đánh giá gì trước?",
+        "chon": [
+          [
+            "Chỉ hỏi tiền sử dị ứng",
+            "Tiền sử dị ứng không đánh giá mức nặng hiện tại."
+          ],
+          [
+            "Chỉ đếm số lần ho tháng trước",
+            "Dữ liệu quá khứ không thay đánh giá hô hấp ngay lúc khám."
+          ],
+          [
+            "Khả năng nói, nhịp thở, co kéo và SpO₂",
+            "Cần nhận diện kịch phát nặng trước khi đánh giá ngoại trú."
+          ]
+        ],
+        "dung": 2
+      },
+      {
+        "the": "CD-02",
+        "du_kien": "Hiện tỉnh, nói cả câu, không co kéo, nhịp thở 16 lần/phút, SpO₂ khí phòng 98%.",
+        "hoi": "Câu hỏi nào khai thác tính biến thiên của triệu chứng?",
+        "chon": [
+          [
+            "Một lần ho kéo dài bao nhiêu giây?",
+            "Thời lượng một tiếng ho không phản ánh diễn biến giữa các cơn."
+          ],
+          [
+            "Cơn có thay đổi theo thời gian, ban đêm hay khi gắng sức không?",
+            "Tính dao động và yếu tố khởi phát hỗ trợ định hướng hen."
+          ],
+          [
+            "Cân nặng lúc sinh là bao nhiêu?",
+            "Không trực tiếp xác định tính biến thiên của cơn hiện tại."
+          ]
+        ],
+        "dung": 1
+      },
+      {
+        "the": "CD-01",
+        "du_kien": "Triệu chứng tăng về đêm và sau chạy bộ, nhiều ngày hoàn toàn bình thường. Hôm nay nghe phổi không ran.",
+        "hoi": "Dữ kiện hiện có cho phép kết luận gì?",
+        "chon": [
+          [
+            "Nghi hen, cần bằng chứng khách quan về dòng khí thay đổi",
+            "Triệu chứng dao động phù hợp hen nhưng chưa đủ xác nhận."
+          ],
+          [
+            "Loại trừ hen vì không có ran",
+            "Khám một thời điểm không mô tả biến thiên theo thời gian."
+          ],
+          [
+            "Khẳng định hen chỉ từ ho về đêm",
+            "Thiếu bằng chứng giới hạn dòng khí thay đổi."
+          ]
+        ],
+        "dung": 0
+      },
+      {
+        "the": "CD-03",
+        "du_kien": "Phòng khám có hô hấp ký. Người bệnh đủ điều kiện thực hiện nghiệm pháp.",
+        "hoi": "Chọn cách kiểm tra đáp ứng giãn phế quản ở người lớn.",
+        "chon": [
+          [
+            "Chỉ đo SpO₂ sau vận động",
+            "Không đo được đáp ứng giãn phế quản theo thẻ."
+          ],
+          [
+            "Đo FEV₁ một lần duy nhất",
+            "Không có trị số đối chiếu để tính mức tăng."
+          ],
+          [
+            "Đo trước và sau thuốc, so sánh mức tăng theo mL và phần trăm",
+            "Cần đối chiếu cả mức tăng tuyệt đối và tương đối của FEV₁ hoặc FVC."
+          ]
+        ],
+        "dung": 2
+      },
+      {
+        "the": "CD-03",
+        "du_kien": "FEV₁ trước test 2,00 L, sau test 2,30 L. Nghiệm pháp đạt chất lượng.",
+        "hoi": "Diễn giải mức thay đổi theo tiêu chuẩn đang học?",
+        "chon": [
+          [
+            "Tăng 300 mL nhưng chỉ 1,5%",
+            "0,30 chia 2,00 bằng 0,15 tức 15%."
+          ],
+          [
+            "Tăng 300 mL và 15%, đáp ứng đáng kể",
+            "Tăng 0,30 L, bằng 15% so với ban đầu. Đạt cả hai ngưỡng của thẻ người lớn."
+          ],
+          [
+            "Tăng 30 mL và 15%",
+            "0,30 L tương ứng 300 mL."
+          ]
+        ],
+        "dung": 1
+      },
+      {
+        "the": "DG-02",
+        "du_kien": "Bác sĩ đã xác nhận hen. Trong bốn tuần qua có thức giấc do hen và hạn chế hoạt động. Hai mục kiểm soát còn lại âm tính.",
+        "hoi": "Mức kiểm soát triệu chứng hiện tại?",
+        "chon": [
+          [
+            "Kiểm soát một phần",
+            "Có hai mục dương tính trong bốn mục."
+          ],
+          [
+            "Kiểm soát tốt",
+            "Kiểm soát tốt cần không có mục dương tính."
+          ],
+          [
+            "Không kiểm soát",
+            "Mức này cần ba hoặc bốn mục dương tính."
+          ]
+        ],
+        "dung": 0
+      },
+      {
+        "the": "NT-01",
+        "du_kien": "Người bệnh chưa điều trị duy trì, hỏi về mục tiêu phòng đợt nặng.",
+        "hoi": "Nguyên tắc nào phù hợp để thảo luận?",
+        "chon": [
+          [
+            "Chờ đến khi phải nhập viện mới cân nhắc ICS",
+            "Không cần chờ xảy ra đợt nặng mới bàn điều trị có ICS."
+          ],
+          [
+            "Bỏ qua kiểm soát viêm nếu hôm nay không khò khè",
+            "Một lần khám không triệu chứng không loại bỏ nguy cơ tương lai."
+          ],
+          [
+            "Phác đồ có corticosteroid dạng hít (ICS)",
+            "Thẻ nhấn mạnh điều trị có ICS sau chẩn đoán để giảm nguy cơ đợt nặng."
+          ]
+        ],
+        "dung": 2
+      }
+    ]
+  }
+}

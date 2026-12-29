@@ -1,0 +1,245 @@
+{
+  "phien_ban": 1,
+  "trang_thai": "Nháp chờ duyệt",
+  "buoc": {
+    "start": {
+      "ten": "Dengue · Dấu hiệu nặng và cảnh báo",
+      "the": [
+        "PD-03",
+        "PD-02",
+        "PD-04"
+      ],
+      "tiep": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "s1": {
+      "ten": "Nhận diện và hỏi bệnh",
+      "the": [
+        "NG-01",
+        "NG-02"
+      ],
+      "tiep": [
+        "s2",
+        "start"
+      ]
+    },
+    "s2": {
+      "ten": "Khám và xét nghiệm",
+      "the": [
+        "KH-02",
+        "CL-01",
+        "CL-02"
+      ],
+      "tiep": [
+        "s3",
+        "start"
+      ]
+    },
+    "s3": {
+      "ten": "Phân độ và hoàn cảnh nhập viện",
+      "the": [
+        "PD-03",
+        "PD-02",
+        "PD-01",
+        "NV-01",
+        "NV-02"
+      ],
+      "tiep": [
+        "start"
+      ]
+    }
+  },
+  "ca": {
+    "de": "Ca nghi sốt xuất huyết có sốc. Cần đối chiếu nhóm nào trước?",
+    "chon": [
+      "Chưa có dấu hiệu cảnh báo",
+      "Sốt xuất huyết nặng"
+    ],
+    "dung": 1,
+    "the": "PD-03"
+  },
+  "hoi": [
+    {
+      "cau": "Có sốc, xuất huyết nặng hoặc dấu hiệu nặng theo PD-03?",
+      "co": "PD-03",
+      "khong": "+",
+      "the": "PD-03"
+    },
+    {
+      "cau": "Có dấu hiệu cảnh báo theo PD-02?",
+      "co": "PD-02",
+      "khong": "+",
+      "the": "PD-02"
+    },
+    {
+      "cau": "Đang trong ngày bệnh 1–7?",
+      "co": "CL-02",
+      "khong": "CL-01",
+      "the": "CL-02"
+    }
+  ],
+  "ma_the_nguon": {
+    "CL-01": "bbf86cb1a9",
+    "CL-02": "fda81d8fec",
+    "DT-01": "d34134dab1",
+    "KH-02": "769a3400cc",
+    "NG-01": "037e349edc",
+    "NG-02": "5166d4a0e3",
+    "NV-01": "5c37faad3c",
+    "NV-02": "3c0ac1d8c7",
+    "NV-04": "cb031c81f8",
+    "PD-01": "9dea5e4337",
+    "PD-02": "b10b289955",
+    "PD-03": "c68d49e406",
+    "PD-04": "81d66764ef"
+  },
+  "benh_an": {
+    "ten": "Sốt ngày thứ ba",
+    "tiep_nhan": "Nam 24 tuổi, sốt cao liên tục ba ngày, đau mỏi người. Đến khám tại cơ sở y tế gần nhà.",
+    "moc": [
+      {
+        "the": "PD-03",
+        "du_kien": "Cần xác định thứ tự đánh giá ngay khi tiếp nhận.",
+        "hoi": "Nhóm dấu hiệu nào cần kiểm tra trước?",
+        "chon": [
+          [
+            "Sốc, suy hô hấp, xuất huyết nặng, tổn thương cơ quan",
+            "Những dấu hiệu này có thể đặt người bệnh vào nhóm nặng, cần đánh giá khẩn."
+          ],
+          [
+            "Chỉ đo nhiệt độ",
+            "Nhiệt độ không phản ánh đầy đủ tưới máu và tổn thương cơ quan."
+          ],
+          [
+            "Chờ kết quả NS1 mới đánh giá",
+            "Không trì hoãn nhận diện nguy hiểm để chờ xét nghiệm."
+          ]
+        ],
+        "dung": 0
+      },
+      {
+        "the": "NG-01",
+        "du_kien": "Tỉnh táo, không khó thở, không ghi nhận chảy máu nặng. Chưa có bằng chứng sốc.",
+        "hoi": "Nhóm thông tin nào giúp nhận diện Dengue?",
+        "chon": [
+          [
+            "Chỉ hỏi số lần dùng thuốc hạ sốt",
+            "Không xác định được dịch tễ và cụm triệu chứng."
+          ],
+          [
+            "Chỉ hỏi từng mắc Dengue hay chưa",
+            "Tiền sử này không đủ đánh giá đợt sốt mới."
+          ],
+          [
+            "Vùng dịch, ngày sốt, buồn nôn, đau cơ và phát ban",
+            "Cần ghép dịch tễ, thời gian sốt và biểu hiện đi kèm."
+          ]
+        ],
+        "dung": 2
+      },
+      {
+        "the": "KH-02",
+        "du_kien": "Đang sống tại vùng dịch, có buồn nôn và đau cơ. Chi ấm, CRT 2 giây, mạch và huyết áp ổn định.",
+        "hoi": "Diễn giải riêng CRT tại thời điểm khám?",
+        "chon": [
+          [
+            "Loại trừ mọi nguy cơ diễn tiến nặng",
+            "Một lần khám không dự báo được toàn bộ diễn tiến."
+          ],
+          [
+            "Phù hợp tưới máu bình thường theo chỉ số này",
+            "CRT không quá 2 giây phù hợp tưới máu bình thường, vẫn cần tìm các dấu hiệu khác."
+          ],
+          [
+            "Đủ kết luận sốc",
+            "Chỉ số này không chứng minh sốc."
+          ]
+        ],
+        "dung": 1
+      },
+      {
+        "the": "CL-02",
+        "du_kien": "Xét nghiệm cơ bản đã được lấy. Cần chọn xét nghiệm kháng nguyên cho ngày bệnh thứ ba.",
+        "hoi": "Lựa chọn phù hợp với giai đoạn này?",
+        "chon": [
+          [
+            "NS1 bằng ELISA hoặc test nhanh",
+            "Ngày thứ ba nằm trong khoảng ưu tiên phát hiện NS1."
+          ],
+          [
+            "Chờ sau ngày thứ bảy mới tìm NS1",
+            "Bỏ qua khoảng thời gian ưu tiên của thẻ."
+          ],
+          [
+            "Dùng số lượng tiểu cầu để xác định kháng nguyên",
+            "Công thức máu không đo kháng nguyên NS1."
+          ]
+        ],
+        "dung": 0
+      },
+      {
+        "the": "PD-01",
+        "du_kien": "NS1 dương tính. Khám và xét nghiệm chưa ghi nhận dấu hiệu cảnh báo hay tiêu chí nặng. Người bệnh uống được.",
+        "hoi": "Phân độ lúc này?",
+        "chon": [
+          [
+            "Dengue nặng vì NS1 dương tính",
+            "NS1 không phân độ nặng."
+          ],
+          [
+            "Có cảnh báo vì chỉ buồn nôn",
+            "Buồn nôn đơn độc khác với nôn nhiều đạt tiêu chí cảnh báo."
+          ],
+          [
+            "Dengue chưa có dấu hiệu cảnh báo",
+            "Đã đủ tiêu chuẩn nhận diện và chưa có dấu hiệu cảnh báo hoặc nặng."
+          ]
+        ],
+        "dung": 2
+      },
+      {
+        "the": "DT-01",
+        "du_kien": "Gia đình có thể theo dõi sát, nhà gần cơ sở y tế. Đã rà soát và không có yếu tố nhập viện trên thẻ NV-01.",
+        "hoi": "Chọn nơi theo dõi theo dữ kiện hiện tại.",
+        "chon": [
+          [
+            "Nhập hồi sức chỉ vì NS1 dương tính",
+            "Kết quả NS1 không phải tiêu chí hồi sức."
+          ],
+          [
+            "Ngoại trú có theo dõi tại y tế cơ sở và hướng dẫn tái khám",
+            "Phù hợp phân độ hiện tại và điều kiện theo dõi. Cần dặn các dấu hiệu phải trở lại ngay."
+          ],
+          [
+            "Ra về mà không cần theo dõi",
+            "Ngoại trú vẫn cần theo dõi diễn tiến."
+          ]
+        ],
+        "dung": 1
+      },
+      {
+        "the": "NV-04",
+        "du_kien": "Hôm sau sốt giảm nhưng người bệnh đau bụng nhiều liên tục và nôn nhiều.",
+        "hoi": "Cần thay đổi kế hoạch thế nào?",
+        "chon": [
+          [
+            "Đến cơ sở y tế ngay để đánh giá và phân độ lại",
+            "Đau bụng nhiều và nôn nhiều là lý do phải khám lại ngay dù sốt giảm."
+          ],
+          [
+            "Đợi sốt tăng lại mới đi khám",
+            "Hạ sốt không loại trừ chuyển nặng."
+          ],
+          [
+            "Giữ nguyên lịch vì phân độ hôm trước còn nhẹ",
+            "Phân độ cũ không thay thế đánh giá khi có triệu chứng mới."
+          ]
+        ],
+        "dung": 0
+      }
+    ]
+  }
+}
