@@ -1319,6 +1319,20 @@ footer{
   .tri button[data-x=chua]::after{content:"Chưa";font-size:13px}
   .kg{padding:12px}
 }
+/* === Mũi tên cho hàng cuộn ngang và chuyển bước === */
+.scr{position:relative}
+.scr-b{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:36px;height:36px;min-height:0;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--surface);border:1px solid var(--blue-line);color:var(--blue);box-shadow:var(--shadow-md)}
+.scr-b.l{left:2px}.scr-b.r{right:2px}
+.scr-b svg{width:18px;height:18px}
+.scr-b:hover:not(:disabled){background:var(--blue-btn);border-color:var(--blue-btn);color:#fff}
+nav.tabs.scr .scr-b{width:32px;height:32px}
+.buoc-nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.buoc-nav button{display:flex;align-items:center;gap:10px;text-align:left;min-height:56px;padding:8px 14px;line-height:1.3;font-size:14px}
+.buoc-nav button.pri{justify-content:space-between;grid-column:2}
+.buoc-nav button span{min-width:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.buoc-nav small{display:block;font-size:11.5px;font-weight:600;opacity:.8}
+.buoc-nav .ic{flex:none}
+@media(max-width:600px){.buoc-nav button{padding:8px 10px;font-size:13px;gap:6px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1380,7 +1394,7 @@ footer{
   <section id="v-protocol" hidden></section>
   <section id="v-the">
     <div id="back-path" hidden></div>
-    <div class="rail sx" id="rail"></div>
+    <div class="scr"><div class="rail sx" id="rail"></div></div>
     <div class="find"><input id="q" type="search" placeholder="Tìm mã thẻ, triệu chứng, xử trí (không dấu)..." aria-label="Tìm thẻ"><button id="clr" type="button" hidden>Xóa tìm</button><div class="kieu" id="kieuxem" role="group" aria-label="Kiểu xem thẻ"><button type="button" data-k="gon">Gọn</button><button type="button" data-k="du">Đầy đủ</button></div></div>
     <div id="stepbox"></div>
   </section>
@@ -1575,6 +1589,20 @@ function railHTML(){
 $('#rail').addEventListener('click', e => { const b = e.target.closest('button[data-s]'); if (!b) return; st.step = +b.dataset.s; st.q = ''; $('#q').value=''; st.hit = null; renderCards(); });
 // Vùng cuộn ngang: gắn lớp fl/fr khi bên trái/phải còn nội dung bị che
 function edges(el){ if (!el) return; const m = el.scrollWidth - el.clientWidth; el.classList.toggle('fl', m > 1 && el.scrollLeft > 2); el.classList.toggle('fr', m > 1 && el.scrollLeft < m - 2); }
+// Mũi tên trái/phải cho hàng cuộn ngang: chỉ hiện khi phía đó còn mục bị che
+const MT = [];
+function muiTen(el){
+  if (!el || el._mt) return; const box = el.parentElement; box.classList.add('scr');
+  const nut = (huong, nhan, d) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'scr-b ' + huong; b.hidden = true; b.setAttribute('aria-label', nhan);
+    b.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+    b.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); const k = (huong === 'l' ? -1 : 1) * Math.max(120, el.clientWidth * .75); el.scrollBy ? el.scrollBy({left: k, behavior: 'smooth'}) : (el.scrollLeft += k); });
+    box.append(b); return b; };
+  const l = nut('l', 'Xem các mục phía trước', 'm15 6-6 6 6 6'), r = nut('r', 'Xem các mục tiếp theo', 'm9 6 6 6-6 6');
+  el._mt = () => { const m = el.scrollWidth - el.clientWidth; l.hidden = !(m > 1 && el.scrollLeft > 2); r.hidden = !(m > 1 && el.scrollLeft < m - 2); };
+  el.addEventListener('scroll', el._mt, {passive: true}); MT.push(el); el._mt();
+}
+const mtAll = () => { for (const el of MT) if (el.isConnected) el._mt(); };
+window.addEventListener('resize', mtAll);
 function centerIn(el, item){ if (!el || !item || el.scrollWidth <= el.clientWidth) return; el.scrollLeft = item.offsetLeft - (el.clientWidth - item.offsetWidth) / 2; edges(el); }
 for (const id of ['benhbar', 'ptsum', 'rail', 'tabbar', 'who']) { const el = document.getElementById(id); if (el) el.addEventListener('scroll', () => edges(el), {passive: true}); }
 window.addEventListener('resize', () => ['benhbar', 'ptsum', 'rail', 'tabbar', 'who'].forEach(id => edges(document.getElementById(id))));
@@ -1599,14 +1627,18 @@ function renderCards(){
     if (!list.length) html += `<div class="empty">Bước này không có thẻ cho đối tượng đã chọn.</div>`;
     const hid = cards.filter(c => c.buoc == st.step).length - list.length;
     if (hid > 0) html += `<p class="mut">Đang ẩn ${hid} thẻ của đối tượng khác.</p>`;
+    const vt = steps.indexOf(s), tr = steps[vt - 1], sa = steps[vt + 1];
+    html += `<nav class="buoc-nav" aria-label="Chuyển bước">${tr ? `<button type="button" data-buoc="${esc(tr.buoc)}"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg><span><small>Bước trước</small>${esc(tr.buoc)}. ${esc(tr.ten_buoc)}</span></button>` : '<span></span>'}${sa ? `<button type="button" class="pri" data-buoc="${esc(sa.buoc)}"><span><small>Bước tiếp theo</small>${esc(sa.buoc)}. ${esc(sa.ten_buoc)}</span>${SVG_ARR}</button>` : '<span></span>'}</nav>`;
   }
   $('#stepbox').innerHTML = html;
+  muiTen($('#rail')); requestAnimationFrame(mtAll);
   kieuSync();
   const back = $('#back-path a');
   const target = st.hit && document.getElementById('c-' + st.hit);
   if (target && back && !$('#back-path').hidden) target.prepend(back.cloneNode(true));
   learnRefresh();
 }
+$('#stepbox').addEventListener('click', e => { const b = e.target.closest('button[data-buoc]'); if (!b) return; st.step = +b.dataset.buoc; st.q = ''; $('#q').value = ''; st.hit = null; renderCards(); $('#rail').scrollIntoView?.({block: 'start'}); });
 // Kiểu xem thẻ: "gon" cắt chữ NẾU/THÌ còn vài dòng (bấm Xem đủ để mở), "du" hiện toàn văn
 let KIEU = (() => { try { return localStorage.getItem('the-kieu') === 'du' ? 'du' : 'gon'; } catch (e) { return 'gon'; } })();
 function kieuSync(){
@@ -2014,6 +2046,7 @@ function renderChon(){
       $('#path-empty').hidden = items.some(a => !a.hidden);
     });
     tvList();
+    document.querySelectorAll('#v-chon .dcard-foot').forEach(muiTen);
     $('#tvq').addEventListener('input', e => { tv.q = e.target.value; tv.ma = null; tvKq(); tvList(); $('#tvpanel').open = !!tv.q.trim(); });
     $('#tvlist').addEventListener('click', e => { const b = e.target.closest('button[data-tv]'); if (!b) return; tv.ma = b.dataset.tv; $('#tvpanel').open = false; tvList(); tvKq(); $('#tvkq').scrollIntoView?.({block: 'start'}); });
   }, 0);
@@ -2043,14 +2076,14 @@ function renderChon(){
       <div class="dcard-src">${esc(b.nguon)}</div>
       <div class="dcard-st">${esc(b.trang_thai)}</div>
     </a>
-    <div class="dcard-foot">
+    <div class="scr"><div class="dcard-foot">
       <a class="pri-link" href="?benh=${esc(b.ma)}#the">Học thẻ</a>
       ${pr ? `<a href="?benh=${esc(b.ma)}#protocol">Quy trình</a>` : ''}
       ${pr?.benh_an ? `<a href="?benh=${esc(b.ma)}#mophong" title="${esc(pr.benh_an.ten)}">Bệnh án</a>` : ''}
       ${b.tab_ca ? `<a href="?benh=${esc(b.ma)}#${esc(b.tab_ca)}">${esc(b.ten_ca)}</a>` : ''}
       ${b.co_lieu ? `<a href="?benh=${esc(b.ma)}#lieu">Tính liều</a>` : ''}
       <a href="?benh=${esc(b.ma)}#tong">Tổng quan</a>
-    </div>
+    </div></div>
   </article>`; }).join('')}</div>
 `;
 }
@@ -2593,7 +2626,7 @@ function tabsDem(){ const n = [...document.querySelectorAll('#tabbar a')].filter
 window.addEventListener('resize', tabsDem);
 function show(v){
   document.body.dataset.view = v;
-  requestAnimationFrame(tabsDem);
+  requestAnimationFrame(() => { tabsDem(); muiTen($('#tabbar')); mtAll(); });
   document.querySelectorAll('#study-dock a').forEach(a => {
     if (a.hash === '#' + v) a.setAttribute('aria-current','page');
     else a.removeAttribute('aria-current');
